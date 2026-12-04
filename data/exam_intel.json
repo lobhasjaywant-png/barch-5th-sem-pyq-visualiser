@@ -1,0 +1,728 @@
+{
+  "totalQuestions": 273,
+  "subjects": {
+    "hoa": {
+      "slug": "hoa",
+      "code": "AR 5.07",
+      "title": "History of Architecture 4",
+      "file": "history-of-architecture.html",
+      "totalQuestions": 26,
+      "chapterCount": 4,
+      "repeatCount": 17,
+      "dec2025Count": 6,
+      "sessions": [
+        "Dec 2022",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "Modernist Masters",
+          "count": 4,
+          "pct": 15
+        },
+        {
+          "topic": "Bauhaus & Modernism",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Colonial Urbanism & Bombay",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Colonial Urbanism & New Delhi",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Colonial Urbanism & Settlements",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Critical Regionalism & Post-Modernism",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Indo-Saracenic Architecture",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Industrial Revolution & New Typologies",
+          "count": 2,
+          "pct": 8
+        },
+        {
+          "topic": "Architects & Landmarks",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Architects &amp; Landmarks",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Avant-Garde Movements",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Bauhaus &amp; Modernism",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Colonial Urbanism &amp; New Delhi",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Colonial Urbanism &amp; Settlements",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Critical Regionalism &amp; Post-Modernism",
+          "count": 1,
+          "pct": 4
+        },
+        {
+          "topic": "Industrial Revolution &amp; New Typologies",
+          "count": 1,
+          "pct": 4
+        }
+      ],
+      "topTopics": [
+        "Modernist Masters",
+        "Bauhaus & Modernism",
+        "Colonial Urbanism & Bombay"
+      ],
+      "highYieldQids": [
+        "HOA-Q02",
+        "HOA-Q03",
+        "HOA-Q04",
+        "HOA-Q10",
+        "HOA-Q14",
+        "HOA-Q15",
+        "HOA-Q16",
+        "HOA-Q17",
+        "HOA-Q18",
+        "HOA-Q19",
+        "HOA-Q20",
+        "HOA-Q21",
+        "HOA-Q22",
+        "HOA-Q23",
+        "HOA-Q24",
+        "HOA-Q25",
+        "HOA-Q26"
+      ],
+      "formulas": []
+    },
+    "bc": {
+      "slug": "bc",
+      "code": "AR 5.02",
+      "title": "Building Construction",
+      "file": "building-construction.html",
+      "totalQuestions": 28,
+      "chapterCount": 7,
+      "repeatCount": 27,
+      "dec2025Count": 0,
+      "sessions": [
+        "Dec 2019",
+        "Dec 2022",
+        "Dec 2023",
+        "Dec 2024"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "Basement & Waterproofing",
+          "count": 8,
+          "pct": 29
+        },
+        {
+          "topic": "Passive Solar & Insulation",
+          "count": 6,
+          "pct": 21
+        },
+        {
+          "topic": "Skylights & Atriums",
+          "count": 5,
+          "pct": 18
+        },
+        {
+          "topic": "Terrace Garden",
+          "count": 4,
+          "pct": 14
+        },
+        {
+          "topic": "Green Walls",
+          "count": 2,
+          "pct": 7
+        },
+        {
+          "topic": "Ramps & Parking",
+          "count": 2,
+          "pct": 7
+        },
+        {
+          "topic": "Wet Area & Section",
+          "count": 1,
+          "pct": 4
+        }
+      ],
+      "topTopics": [
+        "Basement & Waterproofing",
+        "Passive Solar & Insulation",
+        "Skylights & Atriums"
+      ],
+      "highYieldQids": [
+        "BC-Q01",
+        "BC-Q02",
+        "BC-Q03",
+        "BC-Q04",
+        "BC-Q05",
+        "BC-Q06",
+        "BC-Q07",
+        "BC-Q08",
+        "BC-Q09",
+        "BC-Q10",
+        "BC-Q11",
+        "BC-Q12",
+        "BC-Q13",
+        "BC-Q14",
+        "BC-Q16",
+        "BC-Q17",
+        "BC-Q18",
+        "BC-Q19",
+        "BC-Q20",
+        "BC-Q21",
+        "BC-Q22",
+        "BC-Q23",
+        "BC-Q24",
+        "BC-Q25",
+        "BC-Q26",
+        "BC-Q27",
+        "BC-Q28"
+      ],
+      "formulas": []
+    },
+    "tos": {
+      "slug": "tos",
+      "code": "AR 5.03",
+      "title": "Theory of Structures 5",
+      "file": "theory-of-structures.html",
+      "totalQuestions": 49,
+      "chapterCount": 7,
+      "repeatCount": 32,
+      "dec2025Count": 8,
+      "sessions": [
+        "Dec 2019",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "geotech",
+          "count": 15,
+          "pct": 31
+        },
+        {
+          "topic": "retaining-walls",
+          "count": 11,
+          "pct": 22
+        },
+        {
+          "topic": "rcc-design",
+          "count": 8,
+          "pct": 16
+        },
+        {
+          "topic": "continuous-beams",
+          "count": 6,
+          "pct": 12
+        },
+        {
+          "topic": "indeterminacy",
+          "count": 6,
+          "pct": 12
+        },
+        {
+          "topic": "steel-design",
+          "count": 3,
+          "pct": 6
+        }
+      ],
+      "topTopics": [
+        "geotech",
+        "retaining-walls",
+        "rcc-design"
+      ],
+      "highYieldQids": [
+        "TOS-Q01",
+        "TOS-Q03",
+        "TOS-Q04",
+        "TOS-Q06",
+        "TOS-Q07",
+        "TOS-Q08",
+        "TOS-Q09",
+        "TOS-Q15",
+        "TOS-Q16",
+        "TOS-Q17",
+        "TOS-Q18",
+        "TOS-Q19",
+        "TOS-Q21",
+        "TOS-Q23",
+        "TOS-Q26",
+        "TOS-Q27",
+        "TOS-Q28",
+        "TOS-Q29",
+        "TOS-Q31",
+        "TOS-Q32",
+        "TOS-Q33",
+        "TOS-Q35",
+        "TOS-Q37",
+        "TOS-Q38",
+        "TOS-Q40",
+        "TOS-Q42",
+        "TOS-Q43",
+        "TOS-Q44",
+        "TOS-Q45",
+        "TOS-Q46",
+        "TOS-Q47",
+        "TOS-Q48",
+        "TOS-Q49"
+      ],
+      "formulas": [
+        {
+          "heading": "Static Indeterminacy (D s = D se + D si )",
+          "body": "2D Pin-Jointed Truss:  Ds = (m + r) − 2j    [Dse = r − 3,  Dsi = m − (2j − 3)]\n3D Pin-Jointed Truss:  Ds = (m + r) − 3j    [Dse = r − 6,  Dsi = m − (3j − 6)]\n2D Rigid Frame / Beam: Ds = 3m + r − 3j − rr   (or  Ds = 3C + r − 3 − rr,  C = closed loops)\n3D Rigid Space Frame:  Ds = 6m + r − 6j − rr"
+        },
+        {
+          "heading": "Kinematic Indeterminacy (D k )",
+          "body": "2D Truss:              Dk = 2j − r\n2D Frame (extensible): Dk = 3j − r + rr\n2D Frame (inextensible): Dk = 3j − r − m_inext + rr"
+        },
+        {
+          "heading": "Slope Deflection Equations",
+          "body": "M_AB = MF_AB + (2EI / L) (2θ_A + θ_B − 3Δ / L)\nM_BA = MF_BA + (2EI / L) (θ_A + 2θ_B − 3Δ / L)"
+        },
+        {
+          "heading": "Moment Distribution Method (MDM)",
+          "body": "Distribution Factor:   DF_i = k_i / Σk     (ΣDF at any rigid joint = 1.0)\nCarry-Over Factor:     COF = +1/2  to far fixed end   |   COF = 0  to far hinged/roller end\nOverhang / Cantilever: k = 0  (balances with its own static cantilever moment; DF = 0)"
+        },
+        {
+          "heading": "Sway vs Non-Sway Frames",
+          "body": "M_final = M_non-sway + λ · M_sway       where   λ = −R / R_sway"
+        },
+        {
+          "heading": "Flexure: Singly &amp; Doubly Reinforced Beams",
+          "body": "Neutral Axis Depth:   xu / d = (0.87 fy Ast) / (0.36 fck b d)\nMoment of Resistance: Mu = 0.87 fy Ast (d − 0.42 xu)   [under-reinforced, xu ≤ xu,max]\nDoubly Reinforced:    Mu &gt; Mu,lim  ⇒  Ast = Ast1 + Ast2,  Ast1 = Mu,lim / [0.87 fy (d − 0.42 xu,max)]\n                      Ast2 = (Mu − Mu,lim) / [0.87 fy (d − d')] ,   Asc = (Mu − Mu,lim) / [fsc (d − d')]"
+        },
+        {
+          "heading": "Shear, Bond &amp; Deflection Checks",
+          "body": "Stirrup Spacing:  Sv = (0.87 fy Asv d) / Vus   ≤   min(0.75 d, 300 mm)\nMin. Shear Steel: Asv / (b Sv) ≥ 0.4 / (0.87 fy)\nDevelopment Len.: Ld = (φ σs) / (4 τbd)   [increase τbd by 60% for deformed bars in tension]\nBasic L/d Ratio:  Cantilever = 7,  Simply Supported = 20,  Continuous = 26  (× kt × kc)"
+        },
+        {
+          "heading": "Short vs Slender Columns",
+          "body": "Axial Capacity (e ≤ 0.05D):  Pu = 0.4 fck Ac + 0.67 fy Asc\nBiaxial Bending (Cl. 39.6):  (Mux / Mux1)^αn + (Muy / Muy1)^αn ≤ 1.0   (αn = 1.0 to 2.0)"
+        },
+        {
+          "heading": "Rankine Active &amp; Passive Pressure",
+          "body": "Active Coefficient:   Ka = (1 − sin φ) / (1 + sin φ) = tan²(45° − φ/2)\nPassive Coefficient:  Kp = (1 + sin φ) / (1 − sin φ) = 1 / Ka\nAt depth z (dry):     pa = Ka γ z + Ka q      ⇒   Total Thrust Pa = ½ Ka γ H² + Ka q H\nWith water table:     Use submerged γ' = γsat − γw below WT + hydrostatic pressure γw zw"
+        },
+        {
+          "heading": "Tension Members",
+          "body": "Gross Yielding:   Tdg = Ag fy / γm0\nNet Rupture:      Tdn = 0.9 An fu / γm1   (angles/channels: use Cl. 6.3.3 with β factor)\nBlock Shear:      Tdb = min(Tdb1, Tdb2)   combining shear yielding/rupture + tension rupture/yielding"
+        },
+        {
+          "heading": "Compression Members &amp; Beams",
+          "body": "Compression:   Pd = Ae fcd   where fcd depends on KL/r, fy, and imperfection factor α\nFlexure:       Md = βb Zp fy / γm0   (βb = 1.0 plastic/compact, Ze/Zp for semi-compact)\nShear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]"
+        }
+      ]
+    },
+    "hvac": {
+      "slug": "hvac",
+      "code": "AR 5.04",
+      "title": "HVAC, Mech. Mobility & Fire Safety",
+      "file": "hvac-mobility-fire.html",
+      "totalQuestions": 55,
+      "chapterCount": 5,
+      "repeatCount": 34,
+      "dec2025Count": 6,
+      "sessions": [
+        "Dec 2019",
+        "Dec 2022",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "fire-safety",
+          "count": 19,
+          "pct": 35
+        },
+        {
+          "topic": "mobility-lifts",
+          "count": 18,
+          "pct": 33
+        },
+        {
+          "topic": "loads-comfort",
+          "count": 10,
+          "pct": 18
+        },
+        {
+          "topic": "hvac-systems",
+          "count": 8,
+          "pct": 15
+        }
+      ],
+      "topTopics": [
+        "fire-safety",
+        "mobility-lifts",
+        "loads-comfort"
+      ],
+      "highYieldQids": [
+        "HVAC-Q01",
+        "HVAC-Q02",
+        "HVAC-Q03",
+        "HVAC-Q04",
+        "HVAC-Q06",
+        "HVAC-Q16",
+        "HVAC-Q19",
+        "HVAC-Q21",
+        "HVAC-Q22",
+        "HVAC-Q24",
+        "HVAC-Q25",
+        "HVAC-Q26",
+        "HVAC-Q28",
+        "HVAC-Q29",
+        "HVAC-Q30",
+        "HVAC-Q31",
+        "HVAC-Q34",
+        "HVAC-Q35",
+        "HVAC-Q36",
+        "HVAC-Q37",
+        "HVAC-Q38",
+        "HVAC-Q39",
+        "HVAC-Q40",
+        "HVAC-Q42",
+        "HVAC-Q43",
+        "HVAC-Q44",
+        "HVAC-Q45",
+        "HVAC-Q46",
+        "HVAC-Q47",
+        "HVAC-Q50",
+        "HVAC-Q51",
+        "HVAC-Q52",
+        "HVAC-Q53",
+        "HVAC-Q54",
+        "HVAC-Q55"
+      ],
+      "formulas": [
+        {
+          "heading": "Key Formula",
+          "body": "1 TR (Ton of Refrigeration) = 3.517 kW = 12,000 BTU/hr = 3,024 kcal/hr\nCOP (Cooling) = Cooling Effect (kW) / Work Input (kW) &nbsp;|&nbsp; kW/TR = 3.517 / COP\nSensible Heat Factor (SHF) = Sensible Heat (Q<sub>s</sub>) / Total Heat (Q<sub>s</sub> + Q<sub>L</sub>)"
+        },
+        {
+          "heading": "Cooling Load Components",
+          "body": "Sensible Heat (SI): Q<sub>s</sub> = ṁ · c<sub>p</sub> · ΔT = 1.21 · (L/s) · ΔT (Watts) &nbsp;|&nbsp; (IP): Q<sub>s</sub> = 1.08 · CFM · ΔT (°F)\nLatent Heat (IP): Q<sub>L</sub> = 0.68 · CFM · Δω (gr/lb) &nbsp;|&nbsp; Total Air Flow: CFM = Q<sub>s</sub> / (1.08 × ΔT<sub>supply</sub>)\nPlant Capacity (TR) = Grand Total Heat (kW) / 3.517 &nbsp;|&nbsp; Typical thumb rule: 1 TR per 12–18 m² (130–200 sq ft)"
+        },
+        {
+          "heading": "Key Formula",
+          "body": "Balance Point Temp: T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub> + Q<sub>int</sub>)<sub>sensible</sub> / (UA)\nIf T<sub>out</sub> &gt; T<sub>out,bal</sub> &rarr; Cooling Required &nbsp;|&nbsp; If T<sub>out</sub> &lt; T<sub>out,bal</sub> &rarr; Heating Required"
+        },
+        {
+          "heading": "2.5 External, Internal &amp; Coil Load Equations (CLTD/CLF/SHGF &amp; Non-Zero Bypass Factor)",
+          "body": "<strong>External Room Loads:</strong>\n&bull; Opaque Wall/Roof/Floor: Q<sub>opaque</sub> = U &middot; A &middot; CLTD\n&bull; Fenestration Solar Transmission: Q<sub>trans</sub> = A<sub>unshaded</sub> &middot; SHGF<sub>max</sub> &middot; SC &middot; CLF &nbsp; (0 &le; CLF &le; 1; radiative lag &amp; decrement)\n&bull; Infiltration (Building Load): Q<sub>s,inf</sub> = &#7745;<sub>o</sub> &middot; c<sub>p,m</sub> &middot; (T<sub>o</sub> &minus; T<sub>i</sub>) &nbsp;|&nbsp; Q<sub>l,inf</sub> = &#7745;<sub>o</sub> &middot; h<sub>fg</sub> &middot; (W<sub>o</sub> &minus; W<sub>i</sub>)\n&bull; Air Change Method: V<sub>o</sub> = (ACH &middot; V) / 3600 (m&sup3;/s) &nbsp; [0.2–0.5 tight to 2.0 loose]\n&bull; Crack Method: V<sub>o</sub> = A &middot; C &middot; (&Delta;P)<sup>n</sup> &nbsp; (0.4 &le; n &le; 1.0; &Delta;P = &Delta;P<sub>wind</sub> + &Delta;P<sub>stack</sub> + &Delta;P<sub>bld</sub>)\n\n<strong>Internal Room Loads:</strong>\n&bull; Occupants: Q<sub>s,occ</sub> = N &middot; SHG &middot; CLF &nbsp;|&nbsp; Q<sub>l,occ</sub> = N &middot; LHG &nbsp; (Latent CLF = 1.0)\n&bull; Lighting: Q<sub>s,light</sub> = W<sub>installed</sub> &middot; UF &middot; BF &middot; CLF &nbsp; (Ballast Factor BF = 1.25 fluorescent, 1.0 incandescent)\n&bull; Appliances: Q<sub>s,app</sub> = W &middot; UF &middot; CLF &nbsp;|&nbsp; Q<sub>l,app</sub> = W &middot; LHF &nbsp; (Coffee brewer 330 W, Toaster 1882 W, Food warmer 2300 W/m&sup2;)\n\n<strong>Cooling Coil Capacity (Non-Zero Bypass Factor X):</strong>\n&bull; By-passed Ventilation (V<sub>vent</sub> &middot; X) enters <em>Room Load</em>; contacted air (1 &minus; X) enters <em>Coil Load</em>:\n  Q<sub>s,vent</sub> = &#7745;<sub>vent</sub>(1 &minus; X) c<sub>p,m</sub> (T<sub>o</sub> &minus; T<sub>i</sub>) &nbsp;|&nbsp; Q<sub>l,vent</sub> = &#7745;<sub>vent</sub>(1 &minus; X) h<sub>fg</sub> (W<sub>o</sub> &minus; W<sub>i</sub>)\n&bull; Supply Duct &amp; Supply Fan (~5% of room sensible) &rarr; <em>Room/Building Load</em>; Return Duct Q<sub>s,ret</sub> = U<sub>ins</sub> &middot; A<sub>exp</sub> &middot; (T<sub>o</sub> &minus; T<sub>i</sub>) &rarr; <em>Coil Load</em>\n&bull; Total Coil Load: Q<sub>s,c</sub> = Q<sub>s,r</sub> + Q<sub>s,vent</sub> + Q<sub>s,ret</sub> &nbsp;|&nbsp; Q<sub>l,c</sub> = Q<sub>l,r</sub> + Q<sub>l,vent</sub> + Q<sub>l,ret</sub> &nbsp;|&nbsp; Q<sub>t,c</sub> = Q<sub>s,c</sub> + Q<sub>l,c</sub>"
+        },
+        {
+          "heading": "Drive Systems",
+          "body": "Round Trip Time (RTT) = 2H/v + (S + 1)(t<sub>s</sub> + t<sub>d</sub>) + 2P · t<sub>p</sub>\nInterval (I) = RTT / N (Target: 25–35 s for premium offices; 40–60 s residential)\n5-Min Handling Capacity (HC%) = [ (300 × P × N) / (RTT × Total Population) ] × 100\n<span style=\"font-size:11.5px;color:var(--ink-muted)\">H = travel height (m), v = rated speed (m/s), S = probable stops, t<sub>s</sub> = flight/stop time, t<sub>d</sub> = door open/close time, P = 80% rated passengers, t<sub>p</sub> = transfer time/person, N = no. of lifts.</span>"
+        },
+        {
+          "heading": "Geometry &amp; Structural Planning",
+          "body": "Horizontal Run: L = H / tan(θ) + L<sub>upper</sub> + L<sub>lower</sub> &nbsp;(typically + 4.0 to 5.2 m for upper/lower flat landings)\nExample (30°, H = 4.5 m): L ≈ 4.5 / 0.577 + 4.8 m ≈ 12.6 m total footprint\nPractical Capacity ≈ 60–75% of Theoretical Capacity (due to hesitation &amp; standing gaps)"
+        },
+        {
+          "heading": "Active Suppression &amp; Smoke Control",
+          "body": "Occupant Load = Gross Floor Area (m²) / Occupant Load Factor (m²/person)\nRequired Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit\n(Stairs: 25–50 persons/unit | Doors &amp; Corridors: 40–75 persons/unit depending on occupancy)"
+        },
+        {
+          "heading": "Key Formula",
+          "body": "<strong>5-Step Sprinkler Sizing &amp; Hydraulics (Lecture Slides + IS 15105 §13.2):</strong>\n1. Classify Occupancy Hazard &rarr; 2. Total Water Demand = Design Density &times; AMAO &rarr; 3. Operating Heads = AMAO / Coverage per Head\n4. Remote Head Flow: Q = Max Coverage &times; Density &rarr; 5. Required Pressure: P = (Q / K)<sup>2</sup>\n&bull; K-Factor Conversion: K<sub>metric</sub> (Lpm/bar<sup>0.5</sup>) = 14.4 &times; K<sub>imperial</sub> (gpm/psi<sup>0.5</sup>) &nbsp;|&nbsp; Static Head: &beta; = 0.1 h (bar)\n&bull; Hazen-Williams Friction Loss: p = [6.05 &times; 10<sup>5</sup> / (C<sup>1.85</sup> &middot; d<sup>4.87</sup>)] &middot; L &middot; Q<sup>1.85</sup> &nbsp; (C = 100 CI, 120 MS/GI)"
+        }
+      ]
+    },
+    "esr": {
+      "slug": "esr",
+      "code": "AR 5.05",
+      "title": "Energy Systems & Renewables",
+      "file": "energy-systems-renewables.html",
+      "totalQuestions": 40,
+      "chapterCount": 6,
+      "repeatCount": 19,
+      "dec2025Count": 6,
+      "sessions": [
+        "Dec 2022",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "solar-systems",
+          "count": 9,
+          "pct": 22
+        },
+        {
+          "topic": "codes-ratings",
+          "count": 6,
+          "pct": 15
+        },
+        {
+          "topic": "climate-passive",
+          "count": 5,
+          "pct": 12
+        },
+        {
+          "topic": "building-tech",
+          "count": 4,
+          "pct": 10
+        },
+        {
+          "topic": "solar-geometry",
+          "count": 4,
+          "pct": 10
+        },
+        {
+          "topic": "sustainability",
+          "count": 4,
+          "pct": 10
+        },
+        {
+          "topic": "exam-guide",
+          "count": 3,
+          "pct": 8
+        },
+        {
+          "topic": "renewables",
+          "count": 3,
+          "pct": 8
+        },
+        {
+          "topic": "fundamentals",
+          "count": 2,
+          "pct": 5
+        }
+      ],
+      "topTopics": [
+        "solar-systems",
+        "codes-ratings",
+        "climate-passive"
+      ],
+      "highYieldQids": [
+        "ESR-Q05",
+        "ESR-Q14",
+        "ESR-Q15",
+        "ESR-Q17",
+        "ESR-Q18",
+        "ESR-Q20",
+        "ESR-Q22",
+        "ESR-Q24",
+        "ESR-Q25",
+        "ESR-Q26",
+        "ESR-Q27",
+        "ESR-Q28",
+        "ESR-Q30",
+        "ESR-Q31",
+        "ESR-Q33",
+        "ESR-Q35",
+        "ESR-Q36",
+        "ESR-Q37",
+        "ESR-Q38",
+        "ESR-Q39",
+        "ESR-Q40"
+      ],
+      "formulas": [
+        {
+          "heading": "Solar Geometry, Sun-Path Diagrams &amp; Shading Masks",
+          "body": "Solar Altitude (α): sin α = sin φ · sin δ + cos φ · cos δ · cos ω\nSolar Noon Altitude: α_noon = 90° − |φ − δ|   |   Zenith Angle (θ_z) = 90° − α\nHorizontal Shadow Angle (HSA) = γ_sun − γ_wall   (for vertical fins)\nVertical Shadow Angle (VSA) = arctan( tan α / cos HSA )   (for horizontal overhangs)\nOverhang Depth (D) = Window Height (H) / tan(VSA)"
+        },
+        {
+          "heading": "Step-by-Step SPV Sizing Workflow",
+          "body": "1. Daily Energy Load (E_AC) = Σ (Wattage × Quantity × Operating Hours)   [Wh/day]\n2. Array Capacity (P_kWp) = E_AC / (PSH × PR)\n   where PSH = Peak Sun Hours (India avg 4.5–5.5 h/day), PR = Performance Ratio (0.75–0.80)\n3. Inverter Rating (kVA) ≥ Connected Peak Load × 1.25   (or ≥ P_kWp / 0.85)\n4. Battery Bank (Ah) = (E_AC × Days of Autonomy) / (V_sys × DoD × η_inv × η_batt)\n   where DoD = Depth of Discharge (0.50 Lead-Acid, 0.80 LiFePO4), η_inv ≈ 0.90, η_batt ≈ 0.85"
+        },
+        {
+          "heading": "Renewables: Solar Thermal, Wind, Biomass, Geothermal, WtE, CHP &amp; District Cooling",
+          "body": "Solar Water Heating: Q = m · c_p · ΔT   (c_p = 4.186 kJ/kg·°C; 1 kWh = 3,600 kJ)\nMNRE Collector Area Benchmark: ~2.0 m² per 100 LPD (Liters Per Day at 60°C)\nWind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)"
+        },
+        {
+          "heading": "Passive Solar &amp; Bioclimatic Building Design",
+          "body": "Time Lag (φ): Delay (hours) between peak exterior and interior surface temperature (target 8–12 h)\nDecrement Factor (μ): Ratio of interior temperature swing to exterior swing (μ = ΔT_in / ΔT_out)"
+        },
+        {
+          "heading": "Energy Conservation: Global Climate Agenda, ECSBC 2024, ENS, GRIHA &amp; Carbon",
+          "body": "Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m²)\nOverall Heat Transfer Coefficient: U = 1 / R_total   [W/m²·K],   where R_total = R_si + Σ(d/k) + R_so\nLight-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG ≥ 1.25 for daylight without overheating)"
+        }
+      ]
+    },
+    "est": {
+      "slug": "est",
+      "code": "AR 5.06",
+      "title": "Estimating & Costing",
+      "file": "estimating-costing.html",
+      "totalQuestions": 75,
+      "chapterCount": 6,
+      "repeatCount": 60,
+      "dec2025Count": 4,
+      "sessions": [
+        "Dec 2019",
+        "Dec 2022",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025"
+      ],
+      "topicBreakdown": [
+        {
+          "topic": "Estimation Theory &amp; Sanctions",
+          "count": 17,
+          "pct": 23
+        },
+        {
+          "topic": "Area &amp; Preliminary Estimates",
+          "count": 14,
+          "pct": 19
+        },
+        {
+          "topic": "Quantity Take-off",
+          "count": 13,
+          "pct": 17
+        },
+        {
+          "topic": "Rate Analysis",
+          "count": 12,
+          "pct": 16
+        },
+        {
+          "topic": "Cost Index (BCI)",
+          "count": 10,
+          "pct": 13
+        },
+        {
+          "topic": "MCQs &amp; Concrete Mixes",
+          "count": 9,
+          "pct": 12
+        }
+      ],
+      "topTopics": [
+        "Estimation Theory &amp; Sanctions",
+        "Area &amp; Preliminary Estimates",
+        "Quantity Take-off"
+      ],
+      "highYieldQids": [
+        "EST-Q01",
+        "EST-Q02",
+        "EST-Q03",
+        "EST-Q04",
+        "EST-Q05",
+        "EST-Q06",
+        "EST-Q07",
+        "EST-Q08",
+        "EST-Q09",
+        "EST-Q10",
+        "EST-Q11",
+        "EST-Q12",
+        "EST-Q13",
+        "EST-Q14",
+        "EST-Q15",
+        "EST-Q16",
+        "EST-Q17",
+        "EST-Q18",
+        "EST-Q19",
+        "EST-Q20",
+        "EST-Q21",
+        "EST-Q22",
+        "EST-Q23",
+        "EST-Q24",
+        "EST-Q25",
+        "EST-Q26",
+        "EST-Q36",
+        "EST-Q38",
+        "EST-Q39",
+        "EST-Q40",
+        "EST-Q41",
+        "EST-Q42",
+        "EST-Q43",
+        "EST-Q44",
+        "EST-Q45",
+        "EST-Q46",
+        "EST-Q47",
+        "EST-Q49",
+        "EST-Q50",
+        "EST-Q51",
+        "EST-Q52",
+        "EST-Q55",
+        "EST-Q56",
+        "EST-Q57",
+        "EST-Q58",
+        "EST-Q59",
+        "EST-Q60",
+        "EST-Q61",
+        "EST-Q62",
+        "EST-Q63",
+        "EST-Q64",
+        "EST-Q65",
+        "EST-Q66",
+        "EST-Q67",
+        "EST-Q68",
+        "EST-Q70",
+        "EST-Q72",
+        "EST-Q73",
+        "EST-Q74",
+        "EST-Q75"
+      ],
+      "formulas": [
+        {
+          "heading": "Preliminary vs. Detailed Estimates",
+          "body": "Plinth Area Estimate = Plinth Area (m&sup2;) &times; Plinth Area Rate (&#8377;/m&sup2;) &times; (Current BCI / Base BCI)<br>Cubic Content Estimate = Plinth Area &times; Height (Floor-to-Roof) &times; Cube Rate (&#8377;/m&sup3;)<br>Revised Estimate = Required when sanctioned cost is exceeded by &gt; 5% or material deviation &gt; 10%"
+        },
+        {
+          "heading": "Long-Wall / Short-Wall (Separate Wall) Method",
+          "body": "Long-Wall Length (Out-to-Out) = Centre-to-Centre Length + Breadth of Item (B)<br>Short-Wall Length (In-to-In) = Centre-to-Centre Length &minus; Breadth of Item (B)"
+        },
+        {
+          "heading": "Centre-Line Method &amp; Junction Deductions",
+          "body": "Net Centre-Line Length = Total Centre-Line Length &minus; (0.5 &times; Breadth of Item &times; Number of T-Junctions)<br>L-Junction (Corner) Deduction = 0 &nbsp;|&nbsp; Cross (+) Junction Deduction = 1.0 &times; Breadth (2 T-junctions)"
+        },
+        {
+          "heading": "Dry-to-Wet Volume Conversion Factors",
+          "body": "Concrete Dry Volume = 1.54 &times; Wet Volume (m&sup3;) &nbsp;|&nbsp; Mortar Dry Volume = 1.33 &times; Wet Volume (m&sup3;)<br>Component Volume = (Mix Part / Sum of Mix Parts) &times; Dry Volume<br>Cement Bags (50 kg) = Cement Volume (m&sup3;) / 0.0347 &nbsp;(since 1 m&sup3; cement = 1440 kg = 28.8 bags)<br>Nominal Bricks (190&times;90&times;90 mm, 10 mm mortar) = 1 / (0.20 &times; 0.10 &times; 0.10) = 500 bricks / m&sup3;"
+        },
+        {
+          "heading": "BBS Cutting Length &amp; Bend Deductions",
+          "body": "Unit Weight of Steel (kg/m) = d&sup2; / 162.2 &nbsp;(where d is bar diameter in mm)<br>Standard Hook Allowance (180&deg;) = 9d per hook (or 10d for mild steel U-hook; 18d for both ends)<br>Crank / Bent-up Bar Extra Length = 0.42 &times; H &nbsp;(at 45&deg;, where H = effective vertical crank depth)<br>Bend Deductions: 45&deg; bend = 1d &nbsp;|&nbsp; 90&deg; bend = 2d &nbsp;|&nbsp; 135&deg; stirrup hook bend = 3d"
+        },
+        {
+          "heading": "Road &amp; Embankment Earthwork Formulas",
+          "body": "Trapezoidal (Average End Area) Rule: V = (L / 2) &times; [A&#8321; + A&#8345; + 2(A&#8322; + A&#8323; + &hellip; + A&#8345;&#8331;&#8321;)]<br>Prismoidal (Simpson's) Rule (even intervals): V = (L / 3) &times; [A&#8321; + A&#8345; + 4(A&#8322; + A&#8324; + &hellip;) + 2(A&#8323; + A&#8325; + &hellip;)]<br>Mid-Sectional Area Method: V = (B&middot;d<sub>m</sub> + s&middot;d<sub>m</sub>&sup2;) &times; L &nbsp;where d<sub>m</sub> = (d&#8321; + d&#8322;) / 2"
+        },
+        {
+          "heading": "Depreciation &amp; Capitalisation Formulas",
+          "body": "Straight-Line Method: Annual Depreciation D = (C &minus; S) / n<br>Constant Percentage (Declining Balance): D<sub>rate</sub> = 1 &minus; (S / C)<sup>1/n</sup> &nbsp;|&nbsp; Value after m yrs = C(1 &minus; D<sub>rate</sub>)<sup>m</sup><br>Sinking Fund Annual Instalment: I = S &middot; i / [(1 + i)<sup>n</sup> &minus; 1]<br>Year's Purchase (YP): YP = 1 / (i<sub>r</sub> + i<sub>s</sub>) &nbsp;(dual rate) &nbsp;or&nbsp; YP = 1 / i &nbsp;(perpetuity)<br>Capitalised Value = Net Annual Rent &times; Year's Purchase (YP)"
+        },
+        {
+          "heading": "Financial Securities, Advances &amp; Escalation",
+          "body": "Earnest Money Deposit (EMD): 1% &ndash; 2% of estimated cost (submitted with tender; forfeited if bidder backs out)<br>Security Deposit (SD): 5% &ndash; 10% of contract value (EMD adjusted + retention deducted from running bills)<br>Mobilisation Advance: 5% &ndash; 10% of contract value against bank guarantee; recovered pro-rata from RA bills<br>Price Escalation (CPWD 10CC): &Delta;V = W &times; [P<sub>m</sub>(M<sub>1</sub>&minus;M<sub>0</sub>)/M<sub>0</sub> + P<sub>l</sub>(L<sub>1</sub>&minus;L<sub>0</sub>)/L<sub>0</sub> + P<sub>f</sub>(F<sub>1</sub>&minus;F<sub>0</sub>)/F<sub>0</sub>]"
+        }
+      ]
+    }
+  }
+}

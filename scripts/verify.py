@@ -1,3 +1,4 @@
+import json
 import os
 import re
 import shutil
@@ -117,6 +118,12 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
         if not msvg and not has_img:
             errors.append(f'{fname} {qid}: missing both <svg> and local <img> visual')
             continue
+        mh2 = re.search(r'<div class="q-prompt"[^>]*>.*?<h2[^>]*>(.*?)</h2>', c, re.S)
+        h2_txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh2.group(1))).strip() if mh2 else ''
+        if not mh2 or h2_txt == qid or len(h2_txt) < 5:
+            errors.append(f'{fname} {qid}: missing or raw-QID .q-prompt h2')
+        if 'btn-recall' not in c or 'btn-revise' not in c:
+            errors.append(f'{fname} {qid}: missing .btn-recall or .btn-revise in .q-actions')
         if msvg:
             total_svgs += 1
             attrs, inner = msvg.group(1), msvg.group(2)
@@ -137,6 +144,15 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
             check_js(sc, f'{fname} script #{i+1}')
 
     print(f'{fname}: {len(qids)}/{expected_count} cards | Visuals & Accessible SVGs OK')
+
+intel_path = os.path.join(BASE_DIR, 'data', 'exam_intel.json')
+if not os.path.exists(intel_path):
+    errors.append('Missing data/exam_intel.json (run scripts/build_exam_intel.py)')
+else:
+    with open(intel_path, 'r', encoding='utf-8') as f:
+        intel = json.load(f)
+    if intel.get('totalQuestions') != total_qids:
+        errors.append(f'exam_intel.json totalQuestions={intel.get("totalQuestions")} != {total_qids}')
 
 print(f'\nVerified {total_qids} questions, {total_svgs} accessible SVGs, {total_imgs} local images | Node JS check: {has_node}')
 if errors:

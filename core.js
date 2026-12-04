@@ -66,6 +66,56 @@
     } catch (_) {}
   }
 
+  function getConfMap(slug) {
+    try {
+      const raw = localStorage.getItem('pyq_conf_' + slug);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveConfMap(slug, map) {
+    try {
+      localStorage.setItem('pyq_conf_' + slug, JSON.stringify(map));
+    } catch (_) {}
+  }
+
+  function playChime(freq, dur) {
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      const ctx = new Ctx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq || 587.33;
+      gain.gain.setValueAtTime(0.06, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + (dur || 0.14));
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + (dur || 0.14));
+    } catch (_) {}
+  }
+
+  function animateCounter(el, target, suffix) {
+    if (!el) return;
+    if (prefersReducedMotion()) {
+      el.textContent = String(target) + (suffix || '');
+      return;
+    }
+    const start = performance.now();
+    const dur = 520;
+    function tick(now) {
+      const p = Math.min(1, (now - start) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased)) + (suffix || '');
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
   function getSubjectProgress(slug, total) {
     const set = getRevisedSet(slug);
     const count = set.size;
@@ -120,12 +170,25 @@
     const cards = Array.from(document.querySelectorAll('.q-card[data-qid]'));
     const chapters = Array.from(document.querySelectorAll('.chapter[id]'));
     const revisedSet = getRevisedSet(slug);
+    const confMap = getConfMap(slug);
     const reduce = prefersReducedMotion();
+    let sfxEnabled = false;
+    let weakOnly = false;
+    let focusIndex = 0;
 
     const searchInput = document.getElementById('searchInput');
     const topicSelect = document.getElementById('topicFilter');
     const typeSelect = document.getElementById('typeFilter');
     const repeatCheck = document.getElementById('repeatOnly');
+    let weakCheck = document.getElementById('weakOnly');
+    if (!weakCheck && repeatCheck && repeatCheck.parentNode && repeatCheck.parentNode.parentNode) {
+      const lbl = document.createElement('label');
+      lbl.className = 'toggle-row';
+      lbl.style.cssText = 'display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-muted);cursor:pointer;';
+      lbl.innerHTML = '<input type="checkbox" id="weakOnly"><span>Weak / Review</span>';
+      repeatCheck.parentNode.insertAdjacentElement('afterend', lbl);
+      weakCheck = lbl.querySelector('#weakOnly');
+    }
     const sessionChips = Array.from(document.querySelectorAll('[data-filter-session]'));
     const guideToc = document.getElementById('guideToc');
     const jumpList = document.getElementById('jumpList');
@@ -196,7 +259,9 @@
       const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
       const topic = topicSelect ? topicSelect.value : 'all';
       const qtype = typeSelect ? typeSelect.value : 'all';
-      const repOnly = repeatCheck ? repeatCheck.checked : false;
+      const repeatCheckVal = repeatCheck ? repeatCheck.checked : false;
+      const repOnly = repeatCheckVal;
+      weakOnly = weakCheck ? weakCheck.checked : false;
       let visibleCount = 0;
 
       cards.forEach((card) => {
@@ -204,23 +269,27 @@
         const cTopic = card.dataset.topic || '';
         const cType = card.dataset.type || '';
         const cRep = card.dataset.repeated === 'true';
+        const qid = card.dataset.qid;
+        const cConf = confMap[qid] || '';
         const text = card.textContent.toLowerCase();
 
         const okSession = activeSession === 'all' || sessions.includes(activeSession.toLowerCase());
         const okTopic = topic === 'all' || cTopic === topic;
         const okType = qtype === 'all' || cType === qtype;
-        const okRep = !repOnly || cRep;
+        const okRep = !repOnly || cRep || sessions.includes('dec 2025');
+        const okWeak = !weakOnly || (cConf === 'weak' || cConf === 'review');
         const okSearch = !q || text.includes(q);
 
-        const show = okSession && okTopic && okType && okRep && okSearch;
+        const show = okSession && okTopic && okType && okRep && okWeak && okSearch;
         card.classList.toggle('is-hidden', !show);
-        const qid = card.dataset.qid;
         const j = jumpList && jumpList.querySelector(`[data-jump-for="${qid}"]`);
         if (j) j.classList.toggle('is-hidden', !show);
         if (show) visibleCount++;
       });
 
       if (emptyState) emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+      if (typeof syncFocusDeck === 'function') syncFocusDeck();
+      if (typeof syncIntelBars === 'function') syncIntelBars();
     }
 
     sessionChips.forEach((chip) => {
@@ -235,6 +304,7 @@
     if (topicSelect) topicSelect.addEventListener('change', applyFilters);
     if (typeSelect) typeSelect.addEventListener('change', applyFilters);
     if (repeatCheck) repeatCheck.addEventListener('change', applyFilters);
+    if (weakCheck) weakCheck.addEventListener('change', applyFilters);
 
     document.addEventListener('keydown', (e) => {
       if (e.key === '/' && document.activeElement !== searchInput &&
@@ -318,6 +388,46 @@
           const hidden = panel.classList.toggle('is-recall-hidden');
           recBtn.textContent = hidden ? 'Reveal' : 'Hide Answer';
         });
+      }
+
+      // Confidence Mastery Pills (Weak / Review / Got It)
+      if (actions && !actions.querySelector('.conf-group')) {
+        const cg = document.createElement('div');
+        cg.className = 'conf-group';
+        cg.innerHTML = `
+          <button type="button" class="conf-btn conf-weak" data-conf="weak" title="Needs study (1)">Weak</button>
+          <button type="button" class="conf-btn conf-review" data-conf="review" title="Review again (2)">Review</button>
+          <button type="button" class="conf-btn conf-gotit" data-conf="gotit" title="Mastered (3)">Got It</button>`;
+        const syncConfUI = () => {
+          const cur = confMap[qid] || '';
+          cg.querySelectorAll('.conf-btn').forEach((b) => {
+            b.classList.toggle('active', b.dataset.conf === cur);
+          });
+        };
+        cg.querySelectorAll('.conf-btn').forEach((b) => {
+          b.addEventListener('click', () => {
+            const val = b.dataset.conf;
+            if (confMap[qid] === val) {
+              delete confMap[qid];
+            } else {
+              confMap[qid] = val;
+              if (val === 'gotit') {
+                revisedSet.add(qid);
+                saveRevisedSet(slug, revisedSet);
+                if (sfxEnabled) playChime(659.25, 0.14);
+              } else if (val === 'weak' || val === 'review') {
+                revisedSet.delete(qid);
+                saveRevisedSet(slug, revisedSet);
+              }
+            }
+            saveConfMap(slug, confMap);
+            syncConfUI();
+            updateProgressUI();
+            if (weakOnly) applyFilters();
+          });
+        });
+        syncConfUI();
+        actions.appendChild(cg);
       }
     });
 
@@ -528,10 +638,12 @@
       }
     }
 
-    // Photo Lightbox
+    // Photo Lightbox (with Prev/Next + Click-to-Zoom)
     const photoImgs = Array.from(document.querySelectorAll('.plate img, .photo-card img'));
     if (photoImgs.length > 0) {
       let lb = document.getElementById('pyqLightbox');
+      let lbImgs = photoImgs;
+      let lbIdx = 0;
       if (!lb) {
         lb = document.createElement('div');
         lb.id = 'pyqLightbox';
@@ -543,36 +655,338 @@
             <img id="pyqLbImg" alt="">
             <div class="photo-lightbox-bar">
               <div id="pyqLbCap"></div>
-              <button type="button" class="btn btn-sm" id="pyqLbClose">Close</button>
+              <div class="photo-lightbox-nav">
+                <button type="button" class="btn btn-sm" id="pyqLbPrev">&larr; Prev</button>
+                <button type="button" class="btn btn-sm" id="pyqLbNext">Next &rarr;</button>
+                <button type="button" class="btn btn-sm" id="pyqLbClose">Close</button>
+              </div>
             </div>
           </div>`;
         document.body.appendChild(lb);
-        const closeLb = () => lb.classList.remove('is-open');
+        const lbImg = lb.querySelector('#pyqLbImg');
+        const lbCap = lb.querySelector('#pyqLbCap');
+        const showLbAt = (idx) => {
+          if (!lbImgs.length) return;
+          lbIdx = (idx + lbImgs.length) % lbImgs.length;
+          const img = lbImgs[lbIdx];
+          const fig = img.closest('figure');
+          const cap = fig ? fig.querySelector('figcaption') : null;
+          lbImg.classList.remove('is-zoomed');
+          lbImg.src = img.dataset.full || img.src;
+          lbImg.alt = img.alt || '';
+          if (lbCap) lbCap.innerHTML = (cap ? cap.innerHTML : (img.alt || '')) + (lbImgs.length > 1 ? ` <span style="opacity:.65;">(${lbIdx + 1}/${lbImgs.length})</span>` : '');
+        };
+        const closeLb = () => { lb.classList.remove('is-open'); lbImg.classList.remove('is-zoomed'); };
         lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
         lb.querySelector('#pyqLbClose').addEventListener('click', closeLb);
+        lb.querySelector('#pyqLbPrev').addEventListener('click', () => showLbAt(lbIdx - 1));
+        lb.querySelector('#pyqLbNext').addEventListener('click', () => showLbAt(lbIdx + 1));
+        lbImg.addEventListener('click', () => lbImg.classList.toggle('is-zoomed'));
         document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
+          if (!lb.classList.contains('is-open')) return;
+          if (e.key === 'Escape') closeLb();
+          else if (e.key === 'ArrowLeft') showLbAt(lbIdx - 1);
+          else if (e.key === 'ArrowRight') showLbAt(lbIdx + 1);
         });
+        lb._showAt = showLbAt;
       }
       photoImgs.forEach((img) => {
         img.addEventListener('click', () => {
-          const lbImg = document.getElementById('pyqLbImg');
-          const lbCap = document.getElementById('pyqLbCap');
-          const fig = img.closest('figure');
-          const cap = fig ? fig.querySelector('figcaption') : null;
-          if (lbImg) { lbImg.src = img.dataset.full || img.src; lbImg.alt = img.alt || ''; }
-          if (lbCap) lbCap.innerHTML = cap ? cap.innerHTML : (img.alt || '');
+          const scope = img.closest('.q-card, .chapter') || document;
+          lbImgs = Array.from(scope.querySelectorAll('.plate img, .photo-card img'));
+          const idx = Math.max(0, lbImgs.indexOf(img));
           lb.classList.add('is-open');
+          if (lb._showAt) lb._showAt(idx);
         });
       });
+    }
+
+    // ==================== TOPIC WEIGHTAGE BARS ====================
+    let syncIntelBars = null;
+    const pyqBank = document.getElementById('pyqBank');
+    const pyqControls = pyqBank ? pyqBank.querySelector('.pyq-controls') : null;
+    if (pyqBank && pyqControls && cards.length > 0) {
+      const topicCounts = {};
+      const topicLabels = {};
+      if (topicSelect) {
+        Array.from(topicSelect.options).forEach((o) => {
+          if (o.value && o.value !== 'all') topicLabels[o.value] = o.textContent.trim();
+        });
+      }
+      cards.forEach((c) => {
+        const t = c.dataset.topic || 'General';
+        topicCounts[t] = (topicCounts[t] || 0) + 1;
+      });
+      const sortedTopics = Object.entries(topicCounts).sort((a, b) => b[1] - a[1]);
+      const maxC = sortedTopics.length ? sortedTopics[0][1] : 1;
+
+      const panel = document.createElement('section');
+      panel.className = 'intel-panel';
+      panel.innerHTML = `
+        <div class="intel-head">
+          <span class="intel-title">Exam Topic Weightage (${cards.length} PYQs)</span>
+          <span class="intel-sub">Click any topic bar to filter questions &amp; Focus Deck</span>
+        </div>
+        <div class="intel-bars"></div>`;
+      const barsWrap = panel.querySelector('.intel-bars');
+
+      sortedTopics.forEach(([key, cnt]) => {
+        const pct = Math.round((cnt / cards.length) * 100);
+        const rel = Math.max(12, Math.round((cnt / maxC) * 100));
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'intel-bar-row';
+        btn.dataset.intelTopic = key;
+        const label = topicLabels[key] || key;
+        btn.innerHTML = `
+          <div class="intel-bar-meta">
+            <span>${label}</span>
+            <span class="intel-bar-count">${cnt} Qs · ${pct}%</span>
+          </div>
+          <div class="intel-bar-track"><span class="intel-bar-fill" style="width:${rel}%"></span></div>`;
+        btn.addEventListener('click', () => {
+          if (!topicSelect) return;
+          topicSelect.value = topicSelect.value === key ? 'all' : key;
+          applyFilters();
+        });
+        barsWrap.appendChild(btn);
+      });
+      pyqControls.insertAdjacentElement('beforebegin', panel);
+
+      syncIntelBars = () => {
+        const cur = topicSelect ? topicSelect.value : 'all';
+        barsWrap.querySelectorAll('.intel-bar-row').forEach((r) => {
+          r.classList.toggle('is-active', r.dataset.intelTopic === cur);
+        });
+      };
+    }
+
+    // ==================== FORMULA & CODE CHEAT-SHEET DRAWER ====================
+    const topActions = document.querySelector('.topbar-actions');
+    const formulaBoxes = Array.from(document.querySelectorAll('#studyGuide .formula-box'));
+    let toggleFormulaDrawer = null;
+    if (topActions && formulaBoxes.length > 0) {
+      const fBtn = document.createElement('button');
+      fBtn.type = 'button';
+      fBtn.className = 'btn btn-sm';
+      fBtn.id = 'formulaDrawerBtn';
+      fBtn.textContent = 'Formulas (F)';
+      topActions.prepend(fBtn);
+
+      const bd = document.createElement('div');
+      bd.className = 'formula-drawer-backdrop';
+      const dr = document.createElement('aside');
+      dr.className = 'formula-drawer';
+      dr.setAttribute('aria-label', 'Quick Formula & Code Sheet');
+      dr.innerHTML = `
+        <div class="formula-drawer-head">
+          <h3>Quick Formula &amp; Code Sheet</h3>
+          <button type="button" class="btn btn-sm" id="closeFormulaDrawer">Close</button>
+        </div>
+        <div class="formula-drawer-body"></div>`;
+      const body = dr.querySelector('.formula-drawer-body');
+      formulaBoxes.forEach((fb, i) => {
+        const ch = fb.closest('.chapter');
+        const chTitle = ch ? (ch.querySelector('h3, h2') || {}).textContent : '';
+        const item = document.createElement('div');
+        item.className = 'formula-drawer-item';
+        item.innerHTML = `<h4>${chTitle || ('Formula ' + (i + 1))}</h4><div class="formula-box">${fb.innerHTML}</div>`;
+        body.appendChild(item);
+      });
+      document.body.appendChild(bd);
+      document.body.appendChild(dr);
+
+      toggleFormulaDrawer = (force) => {
+        const open = typeof force === 'boolean' ? force : !dr.classList.contains('is-open');
+        dr.classList.toggle('is-open', open);
+        bd.classList.toggle('is-open', open);
+      };
+      fBtn.addEventListener('click', () => toggleFormulaDrawer());
+      bd.addEventListener('click', () => toggleFormulaDrawer(false));
+      dr.querySelector('#closeFormulaDrawer').addEventListener('click', () => toggleFormulaDrawer(false));
+    }
+
+    // ==================== FOCUS DECK MODE (STORY/REEL STYLE) ====================
+    let syncFocusDeck = null;
+    if (topActions && pyqBank && cards.length > 0) {
+      const focusBtn = document.createElement('button');
+      focusBtn.type = 'button';
+      focusBtn.className = 'btn btn-sm';
+      focusBtn.id = 'focusModeBtn';
+      focusBtn.textContent = 'Focus Deck';
+      topActions.prepend(focusBtn);
+
+      const fbar = document.createElement('div');
+      fbar.className = 'focus-bar';
+      fbar.innerHTML = `
+        <div class="focus-story-track"><span class="focus-story-fill" id="focusStoryFill"></span></div>
+        <div class="focus-bar-row">
+          <span class="focus-counter" id="focusCounter">Card 1 of ${cards.length}</span>
+          <div class="focus-nav">
+            <button type="button" class="btn btn-sm" id="focusPrev">&larr; Prev</button>
+            <button type="button" class="btn btn-sm" id="focusFlip">Flip Answer</button>
+            <button type="button" class="btn btn-sm" id="focusNext">Next &rarr;</button>
+            <button type="button" class="btn btn-sm" id="focusSfx">SFX: Off</button>
+            <button type="button" class="btn btn-sm" id="focusExit">Exit Focus</button>
+          </div>
+          <span class="focus-kbd-hint">Keys: &larr;/&rarr; nav · Space flip · 1/2/3 mastery · F formulas · Esc exit</span>
+        </div>`;
+      pyqBank.insertAdjacentElement('afterbegin', fbar);
+
+      const getVisibleCards = () => cards.filter((c) => !c.classList.contains('is-hidden'));
+
+      syncFocusDeck = () => {
+        const vis = getVisibleCards();
+        cards.forEach((c) => c.classList.remove('is-focus-active'));
+        if (!document.body.classList.contains('is-focus-mode') || vis.length === 0) return;
+        if (focusIndex >= vis.length) focusIndex = 0;
+        if (focusIndex < 0) focusIndex = vis.length - 1;
+        const active = vis[focusIndex];
+        active.classList.add('is-focus-active');
+        const cntEl = document.getElementById('focusCounter');
+        const fillEl = document.getElementById('focusStoryFill');
+        const qid = active.dataset.qid || '';
+        if (cntEl) cntEl.textContent = `Card ${focusIndex + 1} of ${vis.length} (${qid})`;
+        if (fillEl) fillEl.style.transform = `scaleX(${((focusIndex + 1) / vis.length).toFixed(4)})`;
+      };
+
+      const setFocusMode = (on) => {
+        document.body.classList.toggle('is-focus-mode', on);
+        focusBtn.classList.toggle('active', on);
+        focusBtn.textContent = on ? 'Exit Focus' : 'Focus Deck';
+        if (on) {
+          setViewMode('qa');
+          focusIndex = 0;
+          syncFocusDeck();
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        } else {
+          cards.forEach((c) => c.classList.remove('is-focus-active'));
+        }
+      };
+
+      focusBtn.addEventListener('click', () => setFocusMode(!document.body.classList.contains('is-focus-mode')));
+      fbar.querySelector('#focusExit').addEventListener('click', () => setFocusMode(false));
+      fbar.querySelector('#focusPrev').addEventListener('click', () => { focusIndex--; syncFocusDeck(); });
+      fbar.querySelector('#focusNext').addEventListener('click', () => {
+        const vis = getVisibleCards();
+        if (focusIndex >= vis.length - 1 && sfxEnabled) playChime(783.99, 0.22);
+        focusIndex++;
+        syncFocusDeck();
+      });
+      fbar.querySelector('#focusFlip').addEventListener('click', () => {
+        const vis = getVisibleCards();
+        const active = vis[focusIndex];
+        const rec = active && active.querySelector('.btn-recall');
+        if (rec) rec.click();
+      });
+      const sfxBtn = fbar.querySelector('#focusSfx');
+      sfxBtn.addEventListener('click', () => {
+        sfxEnabled = !sfxEnabled;
+        sfxBtn.textContent = sfxEnabled ? 'SFX: On' : 'SFX: Off';
+        if (sfxEnabled) playChime(523.25, 0.12);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) return;
+        const lbOpen = document.getElementById('pyqLightbox')?.classList.contains('is-open');
+        if (lbOpen) return;
+        if ((e.key === 'f' || e.key === 'F') && toggleFormulaDrawer) {
+          e.preventDefault();
+          toggleFormulaDrawer();
+          return;
+        }
+        if (!document.body.classList.contains('is-focus-mode')) return;
+        if (e.key === 'Escape') {
+          if (document.querySelector('.formula-drawer.is-open') && toggleFormulaDrawer) toggleFormulaDrawer(false);
+          else setFocusMode(false);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          fbar.querySelector('#focusNext').click();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          fbar.querySelector('#focusPrev').click();
+        } else if (e.key === ' ') {
+          e.preventDefault();
+          fbar.querySelector('#focusFlip').click();
+        } else if (e.key === '1' || e.key === '2' || e.key === '3') {
+          const vis = getVisibleCards();
+          const active = vis[focusIndex];
+          const map = { '1': 'weak', '2': 'review', '3': 'gotit' };
+          const btn = active && active.querySelector(`.conf-btn[data-conf="${map[e.key]}"]`);
+          if (btn) btn.click();
+        }
+      });
+
+      // URL Deep-Links (?mode=focus | ?mode=predicted | ?mode=weak)
+      const params = new URLSearchParams(window.location.search);
+      const urlMode = params.get('mode');
+      if (urlMode === 'predicted' && repeatCheck) {
+        repeatCheck.checked = true;
+        applyFilters();
+        setFocusMode(true);
+      } else if (urlMode === 'weak' && weakCheck) {
+        weakCheck.checked = true;
+        applyFilters();
+        setFocusMode(true);
+      } else if (urlMode === 'focus') {
+        setFocusMode(true);
+      }
     }
 
     updateProgressUI();
     applyFilters();
   }
 
+  function initHub() {
+    initTheme();
+    const grid = document.getElementById('subjectGrid');
+    if (!grid) return;
+
+    fetch('./data/exam_intel.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((intel) => {
+        if (!intel || !intel.subjects) return;
+        let totalQ = 0;
+        let totalRev = 0;
+        let totalWeak = 0;
+
+        Object.values(intel.subjects).forEach((sub) => {
+          totalQ += sub.totalQuestions;
+          const rev = getRevisedSet(sub.slug).size;
+          const conf = getConfMap(sub.slug);
+          const weak = Object.values(conf).filter((v) => v === 'weak' || v === 'review').length;
+          totalRev += rev;
+          totalWeak += weak;
+
+          const card = grid.querySelector(`[data-subject-slug="${sub.slug}"]`);
+          if (!card) return;
+
+          const progWrap = card.querySelector('.flash-progress');
+          if (progWrap) {
+            const pct = sub.totalQuestions ? Math.round((rev / sub.totalQuestions) * 100) : 0;
+            progWrap.innerHTML = `
+              <div class="flash-progress-meta"><span>Mastery: ${rev}/${sub.totalQuestions}</span><span>${pct}%</span></div>
+              <div class="flash-progress-track"><span class="flash-progress-fill" style="width:${pct}%"></span></div>`;
+          }
+          const topWrap = card.querySelector('.flash-topics');
+          if (topWrap && Array.isArray(sub.topTopics)) {
+            topWrap.innerHTML = sub.topTopics
+              .map((t) => `<span class="flash-topic-chip">${t}</span>`)
+              .join('');
+          }
+        });
+
+        animateCounter(document.getElementById('hubTotalQs'), totalQ, '');
+        animateCounter(document.getElementById('hubMastered'), totalRev, '');
+        animateCounter(document.getElementById('hubReadiness'), totalQ ? Math.round((totalRev / totalQ) * 100) : 0, '%');
+        animateCounter(document.getElementById('hubWeak'), totalWeak, '');
+      })
+      .catch(() => {});
+  }
+
   window.PYQEngine = {
     initTheme,
+    initHub,
     initSubjectPage,
     getSubjectProgress,
     showToast
