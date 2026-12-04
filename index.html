@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B.Arch 3rd Year (5th Sem) PYQ Interactive Visualiser Hub</title>
+  <meta name="description" content="Interactive animated exam visualisers covering 243 PYQs across 6 B.Arch 5th Semester subjects (2019–2024).">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-title">
+      <span class="topbar-code">SPA New Delhi · B.Arch III Year · V Semester</span>
+      <span class="topbar-name">PYQ Interactive Visualiser Hub</span>
+    </div>
+    <div class="topbar-actions">
+      <div class="progress-pill">
+        <span id="hubTotalProg">0 / 243 revised</span>
+        <div class="progress-bar-mini"><span id="hubTotalBar"></span></div>
+      </div>
+      <button id="resetAllBtn" class="btn btn-sm" type="button">Reset Progress</button>
+      <button id="themeToggle" class="btn btn-sm" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="hub-wrap">
+    <section class="hub-hero">
+      <div>
+        <h1>3rd Year 5th Sem PYQs — Visual &amp; Exam-Ready</h1>
+        <p>
+          All <strong>41 scanned pages</strong> across <strong>6 subjects</strong> and <strong>21 past exam papers</strong> (2019–2024)
+          transformed into step-animated diagrams with live plain-English narration, worked numericals, IS/NBC code tables, and active-recall exam answers.
+        </p>
+        <div class="banner-stats">
+          <div class="stat-box"><span class="stat-num">6</span><span class="stat-lbl">Subjects</span></div>
+          <div class="stat-box"><span class="stat-num">21</span><span class="stat-lbl">Exam Papers</span></div>
+          <div class="stat-box"><span class="stat-num">243</span><span class="stat-lbl">Questions</span></div>
+          <div class="stat-box"><span class="stat-num">100%</span><span class="stat-lbl">Offline Ready</span></div>
+        </div>
+      </div>
+
+      <div class="vis-canvas-wrap" style="padding:14px;">
+        <svg viewBox="0 0 360 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hub-hero-title hub-hero-desc">
+          <title id="hub-hero-title">B.Arch 5th Semester Study System</title>
+          <desc id="hub-hero-desc">Architectural portal frame, truss, solar path, and airflow diagram representing the six 5th semester subjects.</desc>
+          <rect x="0" y="0" width="360" height="210" rx="8" fill="none"/>
+          <g stroke="var(--border)" stroke-width="1" opacity="0.6">
+            <line x1="30" y1="30" x2="330" y2="30"/>
+            <line x1="30" y1="75" x2="330" y2="75"/>
+            <line x1="30" y1="120" x2="330" y2="120"/>
+            <line x1="30" y1="165" x2="330" y2="165"/>
+            <line x1="70" y1="20" x2="70" y2="185"/>
+            <line x1="180" y1="20" x2="180" y2="185"/>
+            <line x1="290" y1="20" x2="290" y2="185"/>
+          </g>
+          <path d="M85 165 L85 80 L180 50 L275 80 L275 165" fill="none" stroke="var(--ink)" stroke-width="3"/>
+          <line x1="65" y1="165" x2="295" y2="165" stroke="var(--border-strong)" stroke-width="2.5"/>
+          <path d="M85 80 L275 80 M132 65 L132 80 L180 50 L228 80 L228 65" fill="none" stroke="var(--teal)" stroke-width="1.8"/>
+          <path d="M40 130 Q 110 95, 180 120 T 320 100" fill="none" stroke="var(--accent)" stroke-width="2.5" class="anim-flow"/>
+          <circle cx="300" cy="45" r="14" fill="var(--amber)" opacity="0.85" class="anim-pulse"/>
+          <text x="180" y="192" text-anchor="middle" font-size="10.5" font-family="var(--font-mono)" fill="var(--ink-muted)">STRUCTURE · SYSTEMS · ENERGY · COST · HISTORY</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="how-to-strip" aria-label="How to use this study app">
+      <div class="how-step">
+        <strong>01 · STEP-BY-STEP NARRATION</strong>
+        Each diagram plays in numbered steps with a plain-English narration bar underneath. Switch to <em>All</em> anytime for the full static view.
+      </div>
+      <div class="how-step">
+        <strong>02 · CLICK HOTSPOTS &amp; RECALL</strong>
+        Click any highlighted diagram component to inspect its exact role, then toggle <em>Test Yourself Mode</em> to practice active recall before checking the exam answer.
+      </div>
+      <div class="how-step">
+        <strong>03 · SHARE ANY QUESTION</strong>
+        Use <em>Copy Link</em> on any question card to send a direct link to classmates, or deploy this entire folder as a static site in seconds.
+      </div>
+    </section>
+
+    <section class="subject-grid" id="subjectGrid">
+      <a class="subject-card" href="./building-construction.html" data-subj="building-construction" data-total="28">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.02</span>
+          <span class="badge badge-session">4 Papers · 2019–24</span>
+        </div>
+        <h2>Building Construction</h2>
+        <p>Basement waterproofing, deep &amp; pile foundations, flat roof insulation, movement joints, curtain walls, space frames, shells &amp; precast systems.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">28 Questions</span>
+          <span class="key-chip">Section Details</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 28 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+
+      <a class="subject-card" href="./theory-of-structures.html" data-subj="theory-of-structures" data-total="41">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.03</span>
+          <span class="badge badge-session">3 Papers · 2019, 23–24</span>
+        </div>
+        <h2>Theory of Structures 5</h2>
+        <p>Static &amp; kinematic indeterminacy, moment distribution, slope deflection, IS 456:2000 RCC beams/slabs/columns, shear &amp; steel connections.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">41 Questions</span>
+          <span class="key-chip">IS 456 &amp; Steel Tables</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 41 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+
+      <a class="subject-card" href="./hvac-mobility-fire.html" data-subj="hvac-mobility-fire" data-total="49">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.04</span>
+          <span class="badge badge-session">4 Papers · 2019–24</span>
+        </div>
+        <h2>HVAC, Mech. Mobility &amp; Fire Safety</h2>
+        <p>VCRS cycles, AHU &amp; chilled-water loops, cooling load, psychrometrics, NBC-2016 elevators &amp; escalators, fire zones, sprinklers &amp; smoke control.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">49 Questions</span>
+          <span class="key-chip">NBC-2016 Annexures</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 49 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+
+      <a class="subject-card" href="./energy-systems-renewables.html" data-subj="energy-systems-renewables" data-total="34">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.05</span>
+          <span class="badge badge-session">3 Papers · 2022–24</span>
+        </div>
+        <h2>Energy Systems &amp; Renewables</h2>
+        <p>Solar geometry &amp; Gangtok sun-path charts, PV sizing &amp; net-zero retrofits, solar thermal, wind, biogas, passive cooling &amp; ECBC/GRIHA.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">34 Questions</span>
+          <span class="key-chip">Solar &amp; PV Sizing</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 34 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+
+      <a class="subject-card" href="./estimating-costing.html" data-subj="estimating-costing" data-total="71">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.06</span>
+          <span class="badge badge-session">4 Papers · 2019–24</span>
+        </div>
+        <h2>Estimating &amp; Costing</h2>
+        <p>Long-wall/short-wall &amp; centre-line quantity take-offs, rate analysis, bar bending schedules, valuation, depreciation, tenders &amp; MCQs.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">71 Questions</span>
+          <span class="key-chip">Worked Take-Offs</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 71 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+
+      <a class="subject-card" href="./history-of-architecture.html" data-subj="history-of-architecture" data-total="20">
+        <div class="subject-card-top">
+          <span class="badge badge-qid">AR 5.07</span>
+          <span class="badge badge-session">3 Papers · 2022–24</span>
+        </div>
+        <h2>History of Architecture 4</h2>
+        <p>Modernism, Bauhaus, Le Corbusier, F.L. Wright, Mies, Louis Kahn, Brutalism, Post-Modernism, Deconstructivism &amp; Critical Regionalism.</p>
+        <div class="key-chips" style="margin-bottom:10px;">
+          <span class="key-chip">20 Questions</span>
+          <span class="key-chip">Parti &amp; Timelines</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;">
+          <span>Revision Progress</span>
+          <span class="subj-prog-txt">0 / 20 (0%)</span>
+        </div>
+        <div class="subject-prog-bar"><span class="subj-prog-fill"></span></div>
+      </a>
+    </section>
+  </main>
+
+  <script src="./core.js"></script>
+  <script>
+    (function () {
+      PYQEngine.initTheme();
+      const cards = document.querySelectorAll('.subject-card[data-subj]');
+      function renderHubProgress() {
+        let grandDone = 0;
+        let grandTotal = 0;
+        cards.forEach((card) => {
+          const slug = card.dataset.subj;
+          const total = parseInt(card.dataset.total || '0', 10);
+          const prog = PYQEngine.getSubjectProgress(slug, total);
+          grandDone += prog.count;
+          grandTotal += prog.total;
+          const txt = card.querySelector('.subj-prog-txt');
+          const fill = card.querySelector('.subj-prog-fill');
+          if (txt) txt.textContent = `${prog.count} / ${prog.total} (${prog.pct}%)`;
+          if (fill) fill.style.transform = `scaleX(${(prog.total ? prog.count / prog.total : 0).toFixed(4)})`;
+        });
+        const totTxt = document.getElementById('hubTotalProg');
+        const totBar = document.getElementById('hubTotalBar');
+        if (totTxt) totTxt.textContent = `${grandDone} / ${grandTotal} revised`;
+        if (totBar) totBar.style.transform = `scaleX(${(grandTotal ? grandDone / grandTotal : 0).toFixed(4)})`;
+      }
+      renderHubProgress();
+      const resetBtn = document.getElementById('resetAllBtn');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+          cards.forEach((c) => {
+            try { localStorage.removeItem('pyq_revised_' + c.dataset.subj); } catch (_) {}
+          });
+          renderHubProgress();
+          PYQEngine.showToast('All revision progress cleared');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
