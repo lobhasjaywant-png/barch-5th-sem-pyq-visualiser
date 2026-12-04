@@ -13,10 +13,15 @@
 </head>
 <body data-subject="energy-systems-renewables">
   <header class="topbar">
-    <a href="index.html" class="back-link">← All Subjects</a>
+    <a class="back-link" href="./index.html">← Hub</a>
     <div class="topbar-title">
       <span class="topbar-code">AR 5.05</span>
       <span class="topbar-name">Energy Systems &amp; Renewables</span>
+    </div>
+    <div class="view-tabs" role="tablist" aria-label="View mode">
+      <button type="button" class="view-tab active" data-set-view="all">All</button>
+      <button type="button" class="view-tab" data-set-view="guide">Study Guide</button>
+      <button type="button" class="view-tab" data-set-view="qa">Solved PYQs</button>
     </div>
     <div class="search-wrap">
       <span class="search-icon">🔍</span>
@@ -24,79 +29,210 @@
     </div>
     <div class="topbar-actions">
       <div class="progress-pill">
-        <span id="progressText">0 / 34 revised</span>
+        <span id="progressText">0/34</span>
         <span class="progress-bar-mini"><span id="progressBar"></span></span>
       </div>
-      <button type="button" id="toggleAllRecall" class="btn btn-sm">Test Yourself Mode</button>
-      <button type="button" id="themeToggle" class="btn btn-sm">Dark Mode</button>
+      <button type="button" id="toggleAllRecall" class="btn btn-sm">Test Yourself</button>
+      <button type="button" id="themeToggle" class="btn btn-sm">Dark</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar">
-      <div class="filter-group">
-        <span class="filter-label">Exam Session</span>
-        <div class="chip-row">
-          <button type="button" class="filter-chip active" data-filter-session="all">All</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2022">Dec 2022</button>
-        </div>
+      <div class="toc-group">
+        <span class="toc-heading">Part I · Study Guide</span>
+        <div id="guideToc" class="jump-list"></div>
       </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="topicFilter">Topic</label>
-        <select id="topicFilter" class="filter-select">
-          <option value="all">All Topics</option>
-          <option value="solar-geometry">Solar Geometry &amp; Shading</option>
-          <option value="solar-systems">Solar PV, BIPV &amp; Thermal</option>
-          <option value="climate-passive">Climate &amp; Passive Design</option>
-          <option value="codes-ratings">ECBC, ENS &amp; Green Ratings</option>
-          <option value="renewables">Renewables &amp; Wind</option>
-          <option value="sustainability">Embodied Energy, Carbon &amp; NAPCC</option>
-          <option value="building-tech">District Cooling, BAS &amp; Smart Tech</option>
-          <option value="fundamentals">Electrical &amp; Lighting Fundamentals</option>
-          <option value="exam-guide">Paper Strategy &amp; Sections</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="typeFilter">Question Type</label>
-        <select id="typeFilter" class="filter-select">
-          <option value="all">All Types</option>
-          <option value="numerical">Numerical / Design</option>
-          <option value="diagram">Diagram-Heavy</option>
-          <option value="theory">Theory &amp; Codes</option>
-          <option value="guide">Section / Strategy Guide</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="toggle-row">
-          <span>Repeated Themes Only</span>
-          <input type="checkbox" id="repeatOnly">
-        </label>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Quick Jump (34 Questions)</span>
+      <div class="toc-group">
+        <span class="toc-heading">Part II · Solved PYQs (34)</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
 
     <main class="main-col">
       <section class="subject-banner">
-        <div>
-          <h1>AR 5.05 — Energy Systems &amp; Renewables</h1>
-          <p>Interactive animated visualisers, worked SPV/BIPV/Solar-Thermal numericals, Gangtok sun-path shading, and ECBC/ENS/GRIHA exam answers across Dec 2022, Dec 2023 &amp; Dec 2024 papers.</p>
-        </div>
-        <div class="banner-stats">
-          <div class="stat-box"><span class="stat-num">34</span><span class="stat-lbl">Cards</span></div>
-          <div class="stat-box"><span class="stat-num">3</span><span class="stat-lbl">Sessions</span></div>
-          <div class="stat-box"><span class="stat-num">6</span><span class="stat-lbl">Numericals</span></div>
-          <div class="stat-box"><span class="stat-num">100%</span><span class="stat-lbl">Coverage</span></div>
-        </div>
+        <span class="subject-kicker">B.Arch Semester V · AR 5.05</span>
+        <h1>Energy Systems &amp; Renewables</h1>
+        <p>Complete syllabus study guide and 34 solved previous-year questions (Dec 2022, Dec 2023, Dec 2024) covering solar geometry, SPV/BIPV sizing, solar thermal, wind, biogas, passive bioclimatic design, and ECBC/ENS/GRIHA compliance.</p>
       </section>
+
+      <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
+      <section id="studyGuide" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part I · Complete Syllabus</span>
+            <h2>Study Guide</h2>
+          </div>
+        </div>
+
+        <article class="chapter" id="ch-1">
+          <span class="chapter-num">Chapter 01</span>
+          <h3>Solar Geometry, Sun-Path Diagrams &amp; Shading Masks</h3>
+          <p>Solar radiation incident on a building envelope depends on Earth–Sun geometry: latitude ($\phi$), solar declination ($\delta$), and hour angle ($\omega$, where $15^\circ = 1\text{ hour}$ from solar noon). Declination varies sinusoidally between $+23.45^\circ$ (June 21, Summer Solstice) and $-23.45^\circ$ (December 21, Winter Solstice), crossing $0^\circ$ at the March 21 and September 23 Equinoxes.</p>
+          <div class="formula-box">Solar Altitude (α): sin α = sin φ · sin δ + cos φ · cos δ · cos ω
+Solar Noon Altitude: α_noon = 90° − |φ − δ|   |   Zenith Angle (θ_z) = 90° − α
+Horizontal Shadow Angle (HSA) = γ_sun − γ_wall   (for vertical fins)
+Vertical Shadow Angle (VSA) = arctan( tan α / cos HSA )   (for horizontal overhangs)
+Overhang Depth (D) = Window Height (H) / tan(VSA)</div>
+          <p><strong>Reading Stereographic Sun-Path Charts (e.g., Gangtok $27.3^\circ\text{N}$):</strong> Concentric circles denote solar altitude ($\alpha = 0^\circ$ at the horizon perimeter, $90^\circ$ at the zenith center). Radial spokes mark solar azimuth ($\gamma$, $0^\circ$ North clockwise to $180^\circ$ South). Curved east–west arcs trace the sun's path on solstices and equinoxes; hour loops cross them. At $27.3^\circ\text{N}$, solar noon reaches $86.15^\circ$ in June (nearly overhead) and $39.25^\circ$ in December.</p>
+          <p><strong>Plotting Shading Masks:</strong> Overlay a transparent shading protractor aligned with the wall azimuth ($\gamma_{\text{wall}}$):</p>
+          <ul>
+            <li><strong>Horizontal Overhang:</strong> Produces a curved segment parallel to the VSA arc; blocks high-angle summer sun on South facades while admitting low-angle winter sun.</li>
+            <li><strong>Vertical Fin:</strong> Produces a straight radial sector bounded by HSA angles; effective on East/West facades when sun azimuth approaches wall normal.</li>
+            <li><strong>Egg-Crate (Louvre + Fin):</strong> Intersection of VSA arc and HSA radial sectors; controls oblique low-angle afternoon sun on SW/SE facades.</li>
+          </ul>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Solar Date</th><th>Declination ($\delta$)</th><th>Sunrise / Sunset Azimuth</th><th>Noon Altitude at Gangtok ($27.3^\circ\text{N}$)</th><th>Noon Altitude at Delhi ($28.6^\circ\text{N}$)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Summer Solstice (Jun 21)</td><td>$+23.45^\circ$</td><td>ENE ($\approx 63^\circ$) / WNW ($\approx 297^\circ$)</td><td>$86.15^\circ$ (South)</td><td>$84.85^\circ$ (South)</td></tr>
+              <tr><td>Equinoxes (Mar 21, Sep 23)</td><td>$0^\circ$</td><td>Due East ($90^\circ$) / Due West ($270^\circ$)</td><td>$62.70^\circ$ (South)</td><td>$61.40^\circ$ (South)</td></tr>
+              <tr><td>Winter Solstice (Dec 21)</td><td>$-23.45^\circ$</td><td>ESE ($\approx 117^\circ$) / WSW ($\approx 243^\circ$)</td><td>$39.25^\circ$ (South)</td><td>$37.95^\circ$ (South)</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-2">
+          <span class="chapter-num">Chapter 02</span>
+          <h3>Solar Photovoltaic (PV) Systems &amp; Sizing</h3>
+          <p>Photovoltaic cells convert irradiance directly into DC electricity via the p–n junction. In India, optimum fixed tilt equals site latitude ($\beta \approx \phi$, facing due South) for maximum annual yield; increasing tilt to $\phi + 15^\circ$ favors winter generation, while $\phi - 15^\circ$ favors summer.</p>
+          <table class="ref-table">
+            <thead>
+              <tr><th>PV Technology</th><th>Module Efficiency</th><th>Area per kWp</th><th>Temp. Coefficient</th><th>Architectural Application</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Monocrystalline Si</td><td>19% – 22%</td><td>$5.5\text{–}6.5\text{ m}^2$</td><td>$-0.35\%/^\circ\text{C}$</td><td>Space-constrained rooftops, high-yield urban arrays</td></tr>
+              <tr><td>Polycrystalline Si</td><td>15% – 17%</td><td>$7.0\text{–}8.5\text{ m}^2$</td><td>$-0.42\%/^\circ\text{C}$</td><td>Cost-sensitive institutional and industrial roofs</td></tr>
+              <tr><td>Thin-Film (CdTe / a-Si)</td><td>10% – 13%</td><td>$9.0\text{–}12.0\text{ m}^2$</td><td>$-0.20\%/^\circ\text{C}$</td><td>Curved roofs, hot climates, diffuse-light facades</td></tr>
+              <tr><td>BIPV Glazing / Tiles</td><td>8% – 15%</td><td>$8.0\text{–}14.0\text{ m}^2$</td><td>$-0.30\text{ to }-0.40\%/^\circ\text{C}$</td><td>Curtain walls, skylights, spandrels, atrium canopies</td></tr>
+            </tbody>
+          </table>
+          <h4>System Topologies</h4>
+          <ul>
+            <li><strong>Grid-Tied (On-Grid):</strong> PV array $\rightarrow$ string/micro-inverter $\rightarrow$ bi-directional net meter $\rightarrow$ utility grid. Lowest cost, no battery bank, shuts down during grid outage (anti-islanding protection).</li>
+            <li><strong>Off-Grid (Stand-Alone):</strong> PV array $\rightarrow$ MPPT charge controller $\rightarrow$ battery bank ($12/24/48\text{ V}$) $\rightarrow$ inverter $\rightarrow$ AC loads. Requires autonomy sizing for cloudy days.</li>
+            <li><strong>Hybrid:</strong> Combines grid net-metering with battery backup for critical loads during outages.</li>
+          </ul>
+          <h4>Step-by-Step SPV Sizing Workflow</h4>
+          <div class="formula-box">1. Daily Energy Load (E_AC) = Σ (Wattage × Quantity × Operating Hours)   [Wh/day]
+2. Array Capacity (P_kWp) = E_AC / (PSH × PR)
+   where PSH = Peak Sun Hours (India avg 4.5–5.5 h/day), PR = Performance Ratio (0.75–0.80)
+3. Inverter Rating (kVA) ≥ Connected Peak Load × 1.25   (or ≥ P_kWp / 0.85)
+4. Battery Bank (Ah) = (E_AC × Days of Autonomy) / (V_sys × DoD × η_inv × η_batt)
+   where DoD = Depth of Discharge (0.50 Lead-Acid, 0.80 LiFePO4), η_inv ≈ 0.90, η_batt ≈ 0.85</div>
+        </article>
+
+        <article class="chapter" id="ch-3">
+          <span class="chapter-num">Chapter 03</span>
+          <h3>Solar Thermal, Wind, Biomass &amp; Geothermal</h3>
+          <p>Non-PV renewables supply low-grade heat, mechanical shaft power, and dispatchable fuel directly at building or campus scale.</p>
+          <div class="formula-box">Solar Water Heating: Q = m · c_p · ΔT   (c_p = 4.186 kJ/kg·°C; 1 kWh = 3,600 kJ)
+MNRE Collector Area Benchmark: ~2.0 m² per 100 LPD (Liters Per Day at 60°C)
+Wind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)</div>
+          <table class="ref-table">
+            <thead>
+              <tr><th>System</th><th>Variant A</th><th>Variant B</th><th>Selection Rule</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Solar Thermal</td><td><strong>Flat-Plate Collector (FPC):</strong> Copper absorber + selective coating + tempered glass; $60\text{–}80^\circ\text{C}$.</td><td><strong>Evacuated Tube (ETC):</strong> Concentric borosilicate vacuum tubes; $80\text{–}120^\circ\text{C}$, minimal convection loss.</td><td>Use FPC for hard-water/high-pressure; ETC for cold/cloudy regions and faster morning recovery.</td></tr>
+              <tr><td>Wind Turbines</td><td><strong>HAWT (Horizontal Axis):</strong> High $C_p$ ($0.35\text{–}0.45$), requires yaw drive and tall mast.</td><td><strong>VAWT (Vertical Axis — Darrieus/Savonius):</strong> Omnidirectional, $C_p$ ($0.15\text{–}0.30$), low noise.</td><td>HAWT for open sites/wind farms; VAWT for turbulent urban rooftops.</td></tr>
+              <tr><td>Biogas Digesters</td><td><strong>KVIC Floating-Drum:</strong> Masonry pit + steel gas holder; constant pressure, higher steel cost.</td><td><strong>Deenbandhu Fixed-Dome:</strong> Underground brick-mortar dome; variable pressure, 30% cheaper, zero rust.</td><td>Deenbandhu for rural/institutional campuses; KVIC where steady gas pressure is needed.</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Geothermal &amp; Earth-Air Tunnels (EAT):</strong> Soil temperature below $3\text{–}4\text{ m}$ stabilizes near the site's annual mean dry-bulb temperature. An open- or closed-loop EAT draws ventilation air through buried pipes ($20\text{–}40\text{ m}$ long, $2\text{–}4\text{ m/s}$) to pre-cool hot summer air or pre-heat cold winter air. Ground-Source Heat Pumps (GSHP) couple a refrigerant loop to vertical boreholes ($50\text{–}120\text{ m}$) or horizontal trenches, achieving $\text{COP} = 3.5\text{–}5.0$.</p>
+        </article>
+
+        <article class="chapter" id="ch-4">
+          <span class="chapter-num">Chapter 04</span>
+          <h3>Passive Solar &amp; Bioclimatic Building Design</h3>
+          <p>Passive design matches envelope thermal inertia, ventilation, and solar exposure to local psychrometric conditions before sizing mechanical HVAC.</p>
+          <div class="formula-box">Time Lag (φ): Delay (hours) between peak exterior and interior surface temperature (target 8–12 h)
+Decrement Factor (μ): Ratio of interior temperature swing to exterior swing (μ = ΔT_in / ΔT_out)</div>
+          <ul>
+            <li><strong>Thermal Mass &amp; Night Flush:</strong> High-density masonry or concrete ($250\text{–}350\text{ mm}$) absorbs daytime indoor heat, then purges stored heat via cross-ventilation when night ambient DBT drops below indoor temperature. Effective only where diurnal swing $\Delta T &gt; 10^\circ\text{C}$.</li>
+            <li><strong>Evaporative Cooling:</strong> Direct evaporative coolers pass air through wetted pads, dropping DBT toward WBT while raising RH (suited to Hot-Dry zones). Indirect evaporative cooling (e.g., roof ponds, plate heat exchangers) cools supply air without adding indoor moisture.</li>
+            <li><strong>Trombe Wall:</strong> South-facing glazing over a $50\text{–}100\text{ mm}$ air cavity and a dark $200\text{–}400\text{ mm}$ masonry wall. Top and bottom dampers allow daytime thermosyphon air circulation into the room; closing dampers at night prevents reverse heat loss while the wall radiates stored heat inward.</li>
+          </ul>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Indian Climate Zone</th><th>Dominant Stress</th><th>Envelope &amp; Massing</th><th>Passive Cooling / Heating Strategy</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Hot-Dry (Jodhpur, Jaipur)</td><td>High daytime DBT, intense radiation, high diurnal $\Delta T$</td><td>Compact courtyard plan, thick high-mass walls, small shaded openings, white/high-SRI roof</td><td>Night flush ventilation, direct evaporative cooling, earth-air tunnel, sunken courtyards</td></tr>
+              <tr><td>Warm-Humid (Mumbai, Chennai)</td><td>High RH ($&gt;70\%$), low diurnal $\Delta T$</td><td>Elongated E–W plan, lightweight low-mass walls, large shaded openings (N/S), stilts</td><td>Continuous cross-ventilation, stack effect, deep verandas, solar chimney</td></tr>
+              <tr><td>Composite (Delhi, Lucknow)</td><td>Extreme summer + cold winter + monsoon</td><td>Moderate thermal mass, operable shading, buffer spaces on West</td><td>Seasonal mode-switching: night flush + evap cooling (summer), passive solar gain (winter)</td></tr>
+              <tr><td>Cold (Gangtok, Shimla, Leh)</td><td>Low DBT, high heating degree days</td><td>Compact low surface-to-volume ratio, insulated envelope, dark South glazing</td><td>Trombe wall, sunspace/solarium, direct gain with night insulation shutters</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-5">
+          <span class="chapter-num">Chapter 05</span>
+          <h3>ECBC, GRIHA, IGBC &amp; Net-Zero Building Retrofits</h3>
+          <p>Indian building energy codes regulate commercial and residential envelopes through prescriptive limits or whole-building performance modeling.</p>
+          <div class="formula-box">Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m²)
+Overall Heat Transfer Coefficient: U = 1 / R_total   [W/m²·K],   where R_total = R_si + Σ(d/k) + R_so
+Light-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG ≥ 1.25 for daylight without overheating)</div>
+          <ul>
+            <li><strong>ECBC 2017 (Commercial):</strong> Applies to buildings with connected load $\ge 100\text{ kW}$ or contract demand $\ge 120\text{ kVA}$. Defines three tiers—<strong>ECBC</strong>, <strong>ECBC+</strong>, and <strong>SuperECBC</strong>—via either the Prescriptive Path (component U-values, SHGC, LPD, chiller COP) or Whole-Building Performance (EPI) Path.</li>
+            <li><strong>Eco-Niwas Samhita (ENS, Residential):</strong> Part I limits Residential Envelope Transmittance Value ($\text{RETV} \le 15\text{ W/m}^2$ for Warm-Humid, Composite, and Hot-Dry zones) and requires minimum openable window-to-floor area ($A_{\text{open}}/A_{\text{floor}} \ge 12.5\text{–}16.7\%$ by zone) and roof $U \le 1.2\text{ W/m}^2\text{K}$.</li>
+            <li><strong>GRIHA &amp; IGBC Ratings:</strong> GRIHA evaluates projects on a 100-point scale (1–5 stars; $\ge 86$ points = 5 stars) across site planning, energy optimization, water, and materials. IGBC rates buildings Certified/Silver/Gold/Platinum and administers IGBC Net Zero Energy/Water/Waste certifications.</li>
+          </ul>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Metric / System</th><th>ECBC / ENS Benchmark</th><th>Retrofit Action for Net-Zero</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Opaque Roof &amp; Wall $U$-Value</td><td>Roof $U \le 0.33\text{ W/m}^2\text{K}$ (ECBC); Wall $U \le 0.40\text{ W/m}^2\text{K}$</td><td>Over-deck XPS/PUF insulation ($50\text{–}75\text{ mm}$) + cool roof coating ($\text{SRI} \ge 78$)</td></tr>
+              <tr><td>Fenestration (SHGC &amp; VLT)</td><td>$\text{SHGC} \le 0.27$ (non-North), $\text{VLT} \ge 0.27$, $\text{WWR} \le 40\%$</td><td>Double-glazed low-e DGU + external shading + light shelves for deep daylighting</td></tr>
+              <tr><td>Lighting Power Density (LPD)</td><td>Office LPD $\le 9.5\text{ W/m}^2$ (ECBC) / $7.5\text{ W/m}^2$ (ECBC+)</td><td>LED task-ambient retrofit + daylight-linked dimming &amp; PIR occupancy sensors</td></tr>
+              <tr><td>Net-Zero Renewable Offset</td><td>EPI target $\le 70\text{–}90\text{ kWh/m}^2/\text{yr}$ (SuperECBC office)</td><td>Step 1: Passive load cut $\rightarrow$ Step 2: Efficient HVAC/LED $\rightarrow$ Step 3: Rooftop SPV + net metering ($\text{EPI}_{\text{net}} \le 0$)</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- ==================== PART II: SOLVED PYQs ==================== -->
+      <section id="pyqBank" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part II · Solved Archive</span>
+            <h2>Previous Year Questions (34)</h2>
+          </div>
+        </div>
+
+        <div class="pyq-controls">
+          <div class="chip-row">
+            <button type="button" class="filter-chip active" data-filter-session="all">All</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2022">Dec 2022</button>
+          </div>
+          <select id="topicFilter" class="filter-select" aria-label="Filter by topic">
+            <option value="all">All Topics</option>
+            <option value="solar-geometry">Solar Geometry &amp; Shading</option>
+            <option value="solar-systems">Solar PV, BIPV &amp; Thermal</option>
+            <option value="climate-passive">Climate &amp; Passive Design</option>
+            <option value="codes-ratings">ECBC, ENS &amp; Green Ratings</option>
+            <option value="renewables">Renewables &amp; Wind</option>
+            <option value="sustainability">Embodied Energy, Carbon &amp; NAPCC</option>
+            <option value="building-tech">District Cooling, BAS &amp; Smart Tech</option>
+            <option value="fundamentals">Electrical &amp; Lighting Fundamentals</option>
+            <option value="exam-guide">Paper Strategy &amp; Sections</option>
+          </select>
+          <select id="typeFilter" class="filter-select" aria-label="Filter by question type">
+            <option value="all">All Types</option>
+            <option value="numerical">Numerical / Design</option>
+            <option value="diagram">Diagram-Heavy</option>
+            <option value="theory">Theory &amp; Codes</option>
+            <option value="guide">Section / Strategy Guide</option>
+          </select>
+          <label class="toggle-row">
+            <input type="checkbox" id="repeatOnly">
+            <span>Repeated Themes Only</span>
+          </label>
+        </div>
 
       <article class="q-card" id="ESR-Q01" data-qid="ESR-Q01" data-session="Dec 2023" data-topic="exam-guide" data-type="guide" data-repeated="false">
         <div class="q-head">
@@ -3043,6 +3179,7 @@ Annual Monetary Savings (@ ₹8/kWh) = 4,952 × ₹8 ≈ <strong>₹39,616 / yea
       </article>
 
       <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing the search or switching session/topic filters.</div>
+      </section>
     </main>
   </div>
 

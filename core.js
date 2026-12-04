@@ -2,6 +2,7 @@
   'use strict';
 
   const THEME_KEY = 'pyq_theme';
+  const VIEW_KEY = 'pyq_view_mode';
   const prefersReducedMotion = () =>
     window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -9,7 +10,7 @@
     document.documentElement.setAttribute('data-theme', theme);
     try { localStorage.setItem(THEME_KEY, theme); } catch (_) {}
     const btn = document.getElementById('themeToggle');
-    if (btn) btn.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    if (btn) btn.textContent = theme === 'dark' ? 'Light' : 'Dark';
   }
 
   function initTheme() {
@@ -47,9 +48,7 @@
     el.textContent = msg;
     el.classList.add('is-visible');
     if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      el.classList.remove('is-visible');
-    }, 2200);
+    toastTimer = setTimeout(() => { el.classList.remove('is-visible'); }, 2200);
   }
 
   function getRevisedSet(slug) {
@@ -76,7 +75,7 @@
 
   function extractStepNote(stage, stepNum, totalSteps) {
     if (stepNum === 0) {
-      return 'Full diagram view — click any highlighted element below to inspect its role and exam details.';
+      return 'Full diagram view — click any element to inspect details.';
     }
     const group = stage.querySelector(`[data-step="${stepNum}"]`);
     if (!group) return `Step ${stepNum} of ${totalSteps}`;
@@ -96,16 +95,32 @@
     const texts = Array.from(group.querySelectorAll('text'))
       .map((t) => t.textContent.replace(/\s+/g, ' ').trim())
       .filter(Boolean);
-    if (texts.length > 0) {
-      return texts.slice(0, 4).join(' — ');
-    }
+    if (texts.length > 0) return texts.slice(0, 4).join(' — ');
     return `Step ${stepNum} of ${totalSteps}`;
+  }
+
+  function initViewMode() {
+    let mode = 'all';
+    try { mode = localStorage.getItem(VIEW_KEY) || 'all'; } catch (_) {}
+    const tabs = Array.from(document.querySelectorAll('[data-set-view]'));
+    function setMode(m) {
+      mode = m;
+      document.body.setAttribute('data-view-mode', m);
+      try { localStorage.setItem(VIEW_KEY, m); } catch (_) {}
+      tabs.forEach((t) => t.classList.toggle('active', t.dataset.setView === m));
+    }
+    if (tabs.length > 0) {
+      setMode(mode);
+      tabs.forEach((t) => t.addEventListener('click', () => setMode(t.dataset.setView)));
+    }
   }
 
   function initSubjectPage(cfg) {
     initTheme();
+    initViewMode();
     const slug = (cfg && cfg.subjectSlug) || document.body.dataset.subject || 'subject';
     const cards = Array.from(document.querySelectorAll('.q-card[data-qid]'));
+    const chapters = Array.from(document.querySelectorAll('.chapter[id]'));
     const revisedSet = getRevisedSet(slug);
     const reduce = prefersReducedMotion();
 
@@ -114,6 +129,7 @@
     const typeSelect = document.getElementById('typeFilter');
     const repeatCheck = document.getElementById('repeatOnly');
     const sessionChips = Array.from(document.querySelectorAll('[data-filter-session]'));
+    const guideToc = document.getElementById('guideToc');
     const jumpList = document.getElementById('jumpList');
     const emptyState = document.getElementById('emptyState');
     const toggleAllRecallBtn = document.getElementById('toggleAllRecall');
@@ -121,6 +137,20 @@
     let activeSession = 'all';
     let allRecallHidden = false;
 
+    // Populate Study Guide TOC if #guideToc exists
+    if (guideToc && guideToc.children.length === 0 && chapters.length > 0) {
+      chapters.forEach((ch, idx) => {
+        const h = ch.querySelector('h3, h2');
+        const label = h ? h.textContent.trim() : ch.id;
+        const a = document.createElement('a');
+        a.href = '#' + ch.id;
+        a.className = 'jump-item';
+        a.innerHTML = `<span class="jump-qid">Ch.${idx + 1}</span><span class="jump-title">${label}</span>`;
+        guideToc.appendChild(a);
+      });
+    }
+
+    // Populate PYQ TOC
     if (jumpList && jumpList.children.length === 0) {
       cards.forEach((card) => {
         const qid = card.dataset.qid || card.id;
@@ -154,7 +184,7 @@
       const pText = document.getElementById('progressText');
       const pBar = document.getElementById('progressBar');
       const ratio = total ? done / total : 0;
-      if (pText) pText.textContent = `${done} / ${total} revised`;
+      if (pText) pText.textContent = `${done}/${total}`;
       if (pBar) pBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
 
@@ -202,14 +232,10 @@
     if (typeSelect) typeSelect.addEventListener('change', applyFilters);
     if (repeatCheck) repeatCheck.addEventListener('change', applyFilters);
 
-    // Instant keyboard shortcuts (no animation per /animate 100+/day rule)
     document.addEventListener('keydown', (e) => {
       if (e.key === '/' && document.activeElement !== searchInput &&
           !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) {
-        if (searchInput) {
-          e.preventDefault();
-          searchInput.focus();
-        }
+        if (searchInput) { e.preventDefault(); searchInput.focus(); }
       } else if (e.key === 'Escape' && document.activeElement === searchInput) {
         searchInput.value = '';
         searchInput.blur();
@@ -221,17 +247,16 @@
       toggleAllRecallBtn.addEventListener('click', () => {
         allRecallHidden = !allRecallHidden;
         toggleAllRecallBtn.classList.toggle('active', allRecallHidden);
-        toggleAllRecallBtn.textContent = allRecallHidden ? 'Show All Answers' : 'Test Yourself Mode';
+        toggleAllRecallBtn.textContent = allRecallHidden ? 'Show Answers' : 'Test Yourself';
         cards.forEach((card) => {
           const panel = card.querySelector('.answer-panel');
           const btn = card.querySelector('.btn-recall');
           if (panel) panel.classList.toggle('is-recall-hidden', allRecallHidden);
-          if (btn) btn.textContent = allRecallHidden ? 'Reveal Answer' : 'Test Yourself';
+          if (btn) btn.textContent = allRecallHidden ? 'Reveal' : 'Hide Answer';
         });
       });
     }
 
-    // Card actions: Revise, Recall, and Deep-Link Share
     cards.forEach((card) => {
       const qid = card.dataset.qid || card.id;
       const actions = card.querySelector('.q-actions');
@@ -284,9 +309,10 @@
       const recBtn = card.querySelector('.btn-recall');
       const panel = card.querySelector('.answer-panel');
       if (recBtn && panel) {
+        recBtn.textContent = 'Hide Answer';
         recBtn.addEventListener('click', () => {
           const hidden = panel.classList.toggle('is-recall-hidden');
-          recBtn.textContent = hidden ? 'Reveal Answer' : 'Test Yourself';
+          recBtn.textContent = hidden ? 'Reveal' : 'Hide Answer';
         });
       }
     });
@@ -301,23 +327,18 @@
         const activate = () => {
           const title = hs.dataset.title || hs.dataset.hotspot || 'Component';
           const desc = hs.dataset.desc || '';
-          if (infoBox) {
-            infoBox.innerHTML = `<strong>${title}:</strong> ${desc}`;
-          }
+          if (infoBox) infoBox.innerHTML = `<strong>${title}:</strong> ${desc}`;
           hotspots.forEach((h) => h.classList.remove('hotspot-selected'));
           hs.classList.add('hotspot-selected');
         };
         hs.addEventListener('click', activate);
         hs.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            activate();
-          }
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); }
         });
       });
     });
 
-    // Enhanced step-based animation player with Step Pills, Speed, Progress Track, Narration & Viewport Auto-Pause
+    // Quiet step-diagram player
     const stageControllers = [];
     document.querySelectorAll('.vis-stage').forEach((stage) => {
       const totalSteps = parseInt(stage.dataset.steps || '0', 10);
@@ -328,15 +349,14 @@
       const label = stage.querySelector('[data-vis-step-label]');
       const canvasWrap = stage.querySelector('.vis-canvas-wrap');
       const stepEls = Array.from(stage.querySelectorAll('[data-step]'));
-      const baseMs = parseInt(stage.dataset.stepMs || '2400', 10);
+      const baseMs = parseInt(stage.dataset.stepMs || '2600', 10);
 
-      let currentStep = reduce ? 0 : (totalSteps > 0 ? 1 : 0); // 0 = show all
+      let currentStep = reduce ? 0 : (totalSteps > 0 ? 1 : 0);
       let playing = !reduce && totalSteps > 1;
       let inView = true;
       let speed = 1;
       let timer = null;
 
-      // Inject Step Pills, Progress Track & Live Narration Bar if totalSteps > 0
       let pillsWrap = null;
       let trackFill = null;
       let narrationBox = null;
@@ -363,7 +383,6 @@
         speedBtn.type = 'button';
         speedBtn.className = 'vis-speed';
         speedBtn.textContent = '1×';
-        speedBtn.title = 'Cycle playback speed';
         speedBtn.addEventListener('click', () => {
           speed = speed === 1 ? 1.5 : (speed === 1.5 ? 0.65 : 1);
           speedBtn.textContent = speed === 1 ? '1×' : (speed > 1 ? '1.5×' : '0.65×');
@@ -402,28 +421,19 @@
         stepEls.forEach((el) => {
           const s = parseInt(el.dataset.step, 10);
           el.classList.remove('step-hidden', 'step-active', 'step-past');
-          if (showAll) {
+          if (showAll) el.classList.add('step-active');
+          else if (s < currentStep) el.classList.add('step-past');
+          else if (s === currentStep) {
             el.classList.add('step-active');
-          } else if (s < currentStep) {
-            el.classList.add('step-past');
-          } else if (s === currentStep) {
-            el.classList.add('step-active');
-            // Subtle 35ms stagger for child shapes inside newly active step
             if (!reduce) {
               Array.from(el.children).forEach((ch, idx) => {
-                if (idx < 8) {
-                  ch.style.transitionDelay = `${idx * 35}ms`;
-                }
+                if (idx < 8) ch.style.transitionDelay = `${idx * 35}ms`;
               });
             }
-          } else {
-            el.classList.add('step-hidden');
-          }
+          } else el.classList.add('step-hidden');
         });
 
-        if (label) {
-          label.textContent = showAll ? `All ${totalSteps} Steps` : `Step ${currentStep} / ${totalSteps}`;
-        }
+        if (label) label.textContent = showAll ? `All ${totalSteps}` : `${currentStep}/${totalSteps}`;
         if (pillsWrap) {
           pillsWrap.querySelectorAll('.step-pill').forEach((p) => {
             p.classList.toggle('active', parseInt(p.dataset.stepTarget, 10) === currentStep);
@@ -435,16 +445,13 @@
         }
         if (narrationBox) {
           const note = extractStepNote(stage, currentStep, totalSteps);
-          const tag = showAll ? 'FULL VIEW' : `STEP ${currentStep}/${totalSteps}`;
+          const tag = showAll ? 'FULL' : `STEP ${currentStep}/${totalSteps}`;
           narrationBox.innerHTML = `<strong>${tag}</strong> ${note}`;
         }
         stage.dispatchEvent(new CustomEvent('vis:step', { detail: { step: currentStep, total: totalSteps } }));
       }
 
-      function stopTimer() {
-        if (timer) { clearInterval(timer); timer = null; }
-      }
-
+      function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
       function startTimer() {
         if (totalSteps <= 1 || reduce) return;
         stopTimer();
@@ -465,18 +472,14 @@
           playBtn.textContent = playing ? 'Pause' : 'Play';
           renderStep();
           if (playing) startTimer();
-          stage.dispatchEvent(new CustomEvent('vis:playstate', { detail: { playing } }));
         });
       }
-
       if (resetBtn) {
         resetBtn.addEventListener('click', () => {
           currentStep = totalSteps > 0 ? 1 : 0;
           renderStep();
-          stage.dispatchEvent(new CustomEvent('vis:reset'));
         });
       }
-
       if (prevBtn && totalSteps > 0) {
         prevBtn.addEventListener('click', () => {
           playing = false;
@@ -486,7 +489,6 @@
           renderStep();
         });
       }
-
       if (nextBtn && totalSteps > 0) {
         nextBtn.addEventListener('click', () => {
           playing = false;
@@ -504,7 +506,6 @@
       }
     });
 
-    // Pause off-screen diagrams automatically
     if ('IntersectionObserver' in window && stageControllers.length > 0) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -515,17 +516,16 @@
       stageControllers.forEach((c) => io.observe(c.stage));
     }
 
-    // Highlight deep-linked question on load
     if (window.location.hash) {
       const target = document.getElementById(window.location.hash.slice(1));
-      if (target && target.classList.contains('q-card')) {
-        target.classList.add('is-highlighted');
+      if (target) {
+        if (target.classList.contains('q-card')) target.classList.add('is-highlighted');
         setTimeout(() => target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 80);
       }
     }
 
-    // Photo Lightbox for real architectural photographs
-    const photoImgs = Array.from(document.querySelectorAll('.photo-card img'));
+    // Photo Lightbox
+    const photoImgs = Array.from(document.querySelectorAll('.plate img, .photo-card img'));
     if (photoImgs.length > 0) {
       let lb = document.getElementById('pyqLightbox');
       if (!lb) {
@@ -539,7 +539,7 @@
             <img id="pyqLbImg" alt="">
             <div class="photo-lightbox-bar">
               <div id="pyqLbCap"></div>
-              <button type="button" class="btn btn-sm" id="pyqLbClose">Close (Esc)</button>
+              <button type="button" class="btn btn-sm" id="pyqLbClose">Close</button>
             </div>
           </div>`;
         document.body.appendChild(lb);
@@ -556,10 +556,7 @@
           const lbCap = document.getElementById('pyqLbCap');
           const fig = img.closest('figure');
           const cap = fig ? fig.querySelector('figcaption') : null;
-          if (lbImg) {
-            lbImg.src = img.dataset.full || img.src;
-            lbImg.alt = img.alt || '';
-          }
+          if (lbImg) { lbImg.src = img.dataset.full || img.src; lbImg.alt = img.alt || ''; }
           if (lbCap) lbCap.innerHTML = cap ? cap.innerHTML : (img.alt || '');
           lb.classList.add('is-open');
         });

@@ -41,139 +41,332 @@
 </svg>
 
   <header class="topbar">
-    <a class="back-link" href="./index.html">← All Subjects</a>
+    <a class="back-link" href="./index.html">← Hub</a>
     <div class="topbar-title">
       <span class="topbar-code">AR 5.03</span>
       <span class="topbar-name">Theory of Structures 5</span>
     </div>
+    <div class="view-tabs" role="tablist" aria-label="View Mode">
+      <button type="button" class="view-tab active" data-set-view="all">All</button>
+      <button type="button" class="view-tab" data-set-view="guide">Study Guide</button>
+      <button type="button" class="view-tab" data-set-view="qa">Solved PYQs</button>
+    </div>
     <div class="search-wrap">
-      <span class="search-icon">🔍</span>
+      <span class="search-icon">⌕</span>
       <input type="search" id="searchInput" class="search-input" placeholder="Search questions, formulas, IS 456, MDM...">
     </div>
     <div class="topbar-actions">
       <div class="progress-pill">
-        <span id="progressText">0 / 41 revised</span>
+        <span id="progressText">0/41</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
       </div>
-      <button type="button" id="toggleAllRecall" class="btn btn-sm">Test Yourself Mode</button>
-      <button type="button" id="themeToggle" class="btn btn-sm">Dark Mode</button>
+      <button type="button" id="toggleAllRecall" class="btn btn-sm">Test Yourself</button>
+      <button type="button" id="themeToggle" class="btn btn-sm">Dark</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar">
-      <div class="filter-group">
-        <span class="filter-label">Exam Session</span>
-        <div class="chip-row">
-          <button type="button" class="filter-chip active" data-filter-session="all">All (41)</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2019">Dec 2019</button>
-        </div>
+      <div class="toc-group">
+        <span class="toc-heading">Part I · Study Guide</span>
+        <div id="guideToc" class="jump-list"></div>
       </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="topicFilter">Topic</label>
-        <select id="topicFilter" class="filter-select">
-          <option value="all">All Topics</option>
-          <option value="indeterminacy">Indeterminacy &amp; Structural Forms</option>
-          <option value="continuous-beams">Continuous Beams &amp; MDM</option>
-          <option value="rcc-design">RCC Design &amp; Detailing</option>
-          <option value="steel-design">Steel Design &amp; Sections</option>
-          <option value="retaining-walls">Retaining Walls</option>
-          <option value="geotech">Soil Mechanics &amp; Foundations</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="typeFilter">Question Type</label>
-        <select id="typeFilter" class="filter-select">
-          <option value="all">All Types</option>
-          <option value="numerical">Numerical / Design</option>
-          <option value="sketch">Detailing / Sketch</option>
-          <option value="theory">Theory / Concepts</option>
-          <option value="mixed">Multi-Part</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="toggle-row">
-          <span>Repeated Concepts Only</span>
-          <input type="checkbox" id="repeatOnly">
-        </label>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Quick Jump (TOS-Q01 – Q41)</span>
+      <div class="toc-group">
+        <span class="toc-heading">Part II · Solved PYQs (41)</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
 
     <main class="main-col">
       <section class="subject-banner">
-        <div>
-          <h1>AR 5.03 — Theory of Structures 5</h1>
-          <p>Complete exam-ready visualiser covering Indeterminacy, Moment Distribution, RCC &amp; Steel Beams, Retaining Walls, and Soil Mechanics / Foundations.</p>
-        </div>
-        <div class="banner-stats">
-          <div class="stat-box"><span class="stat-num">41</span><span class="stat-lbl">Questions</span></div>
-          <div class="stat-box"><span class="stat-num">3</span><span class="stat-lbl">Papers</span></div>
-          <div class="stat-box"><span class="stat-num">IS 456</span><span class="stat-lbl">Tables</span></div>
-        </div>
+        <span class="subject-kicker">AR 5.03 · B.Arch Semester V · Structural Analysis &amp; Design</span>
+        <h1>Theory of Structures 5</h1>
+        <p>Complete syllabus monograph and 41 worked past-year questions covering static and kinematic indeterminacy, moment distribution, IS 456:2000 RCC design, retaining walls, and IS 800:2007 steel design.</p>
       </section>
 
-      
-      <details class="q-card" id="ref-tables">
-        <summary class="q-head" style="cursor:pointer; list-style:none;">
-          <div class="q-badges">
-            <span class="badge badge-qid">REF</span>
-            <span class="badge badge-session">IS 456:2000 &amp; Steel Tables</span>
-            <span class="badge badge-topic">Provided in Dec 2024 Paper (Pages 15–16)</span>
-          </div>
-          <span class="btn btn-sm">Click to Expand / Collapse Tables</span>
-        </summary>
-        <div class="answer-panel">
-          <div class="exam-answer">
-            <h3>IS 456:2000 Table 12 — Bending Moment Coefficients (Cl. 22.5.1)</h3>
-            <table class="exam-table">
-              <tr><th>Type of Load</th><th>Near Middle of End Span</th><th>Middle of Interior Span</th><th>Support Next to End Support</th><th>Other Interior Supports</th></tr>
-              <tr><td>Dead + Imposed (Fixed)</td><td>+1/12</td><td>+1/16</td><td>−1/10</td><td>−1/12</td></tr>
-              <tr><td>Imposed (Not Fixed)</td><td>+1/10</td><td>+1/12</td><td>−1/9</td><td>−1/9</td></tr>
-            </table>
-            <h3>IS 456:2000 Table 13 — Shear Force Coefficients (Cl. 22.5.1 &amp; 22.5.2)</h3>
-            <table class="exam-table">
-              <tr><th>Type of Load</th><th>At End Support</th><th>Next to End (Outer)</th><th>Next to End (Inner)</th><th>Other Interior Supports</th></tr>
-              <tr><td>Dead + Imposed (Fixed)</td><td>0.40</td><td>0.60</td><td>0.55</td><td>0.50</td></tr>
-              <tr><td>Imposed (Not Fixed)</td><td>0.45</td><td>0.60</td><td>0.60</td><td>0.60</td></tr>
-            </table>
-            <h3>IS 456:2000 Table 19 (τc, N/mm²) &amp; Table 20 (τc,max, N/mm²)</h3>
-            <table class="exam-table">
-              <tr><th>100 As / bd</th><th>M15</th><th>M20</th><th>M25</th><th>M30</th><th>M35</th><th>M40+</th></tr>
-              <tr><td>≤ 0.15</td><td>0.28</td><td>0.28</td><td>0.29</td><td>0.29</td><td>0.29</td><td>0.30</td></tr>
-              <tr><td>0.25</td><td>0.35</td><td>0.36</td><td>0.36</td><td>0.37</td><td>0.37</td><td>0.38</td></tr>
-              <tr><td>0.50</td><td>0.46</td><td>0.48</td><td>0.49</td><td>0.50</td><td>0.50</td><td>0.51</td></tr>
-              <tr><td>0.75</td><td>0.54</td><td>0.56</td><td>0.57</td><td>0.59</td><td>0.59</td><td>0.60</td></tr>
-              <tr><td>1.00</td><td>0.60</td><td>0.62</td><td>0.64</td><td>0.66</td><td>0.67</td><td>0.68</td></tr>
-              <tr><td>1.50</td><td>0.68</td><td>0.72</td><td>0.74</td><td>0.76</td><td>0.78</td><td>0.79</td></tr>
-              <tr><td>2.00</td><td>0.71</td><td>0.79</td><td>0.82</td><td>0.84</td><td>0.86</td><td>0.88</td></tr>
-              <tr><td>≥ 3.00</td><td>0.71</td><td>0.82</td><td>0.92</td><td>0.96</td><td>0.99</td><td>1.01</td></tr>
-              <tr><th>τc,max (Table 20)</th><th>2.5</th><th>2.8</th><th>3.1</th><th>3.5</th><th>3.7</th><th>4.0</th></tr>
-            </table>
-            <h3>Rolled Steel Section Properties (Key Sections from Paper Page 16)</h3>
-            <table class="exam-table">
-              <tr><th>Section</th><th>Weight (kg/m)</th><th>Area (cm²)</th><th>D (mm)</th><th>bf (mm)</th><th>tf (mm)</th><th>tw (mm)</th><th>Z_ez (cm³)</th><th>Z_pz (cm³)</th></tr>
-              <tr><td>ISHB 250</td><td>51.0</td><td>64.96</td><td>250</td><td>250</td><td>9.7</td><td>6.9</td><td>618.9</td><td>678.73</td></tr>
-              <tr><td>ISMB 300</td><td>44.2</td><td>56.26</td><td>300</td><td>140</td><td>12.4</td><td>7.5</td><td>573.6</td><td>651.74</td></tr>
-              <tr><td>ISLB 300</td><td>37.7</td><td>48.08</td><td>300</td><td>150</td><td>9.4</td><td>6.7</td><td>488.9</td><td>554.32</td></tr>
-              <tr><td>ISMC 300</td><td>35.8</td><td>45.64</td><td>300</td><td>90</td><td>13.6</td><td>7.6</td><td>424.2</td><td>496.77</td></tr>
-              <tr><td>ISMB 250</td><td>37.3</td><td>47.55</td><td>250</td><td>125</td><td>12.5</td><td>6.9</td><td>410.5</td><td>465.71</td></tr>
-              <tr><td>ISLB 275</td><td>33.0</td><td>42.02</td><td>275</td><td>140</td><td>8.8</td><td>6.4</td><td>392.4</td><td>443.09</td></tr>
-              <tr><td>ISMB 225</td><td>31.2</td><td>39.72</td><td>225</td><td>110</td><td>11.8</td><td>6.5</td><td>305.9</td><td>348.27</td></tr>
-              <tr><td>ISMB 200</td><td>25.4</td><td>32.33</td><td>200</td><td>100</td><td>10.8</td><td>5.7</td><td>223.5</td><td>253.86</td></tr>
-            </table>
+      <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
+      <section id="studyGuide" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part I · Syllabus Monograph</span>
+            <h2>Complete Theory &amp; Design Reference</h2>
           </div>
         </div>
-      </details>
+
+        <article class="chapter" id="ch-1">
+          <span class="chapter-num">Chapter 01</span>
+          <h3>Static &amp; Kinematic Indeterminacy</h3>
+          <p>Static indeterminacy (<em>D<sub>s</sub></em>) counts how many unknown forces exceed the available static equilibrium equations. When <em>D<sub>s</sub></em> = 0 and the structure is geometrically stable, it is statically determinate. Kinematic indeterminacy (<em>D<sub>k</sub></em>) counts the independent joint displacements (translations and rotations) needed to define the deformed shape.</p>
+
+          <h4>Static Indeterminacy (D<sub>s</sub> = D<sub>se</sub> + D<sub>si</sub>)</h4>
+          <p>Split <em>D<sub>s</sub></em> into external indeterminacy (<em>D<sub>se</sub> = r − e</em>, where <em>r</em> is total support reactions and <em>e</em> is equilibrium equations: 3 in 2D, 6 in 3D) and internal indeterminacy (<em>D<sub>si</sub></em> from closed loops or redundant members).</p>
+          <div class="formula-box">2D Pin-Jointed Truss:  Ds = (m + r) − 2j    [Dse = r − 3,  Dsi = m − (2j − 3)]
+3D Pin-Jointed Truss:  Ds = (m + r) − 3j    [Dse = r − 6,  Dsi = m − (3j − 6)]
+2D Rigid Frame / Beam: Ds = 3m + r − 3j − rr   (or  Ds = 3C + r − 3 − rr,  C = closed loops)
+3D Rigid Space Frame:  Ds = 6m + r − 6j − rr</div>
+          <p>Here <em>r<sub>r</sub></em> is the number of internal force releases. An internal hinge in a 2D frame releases bending moment: if <em>m'</em> members meet at an internal hinge, it provides <em>r<sub>r</sub> = m' − 1</em> releases. A 2D beam with only vertical loads has 2 equilibrium equations (<em>ΣF<sub>y</sub> = 0, ΣM = 0</em>), so <em>D<sub>s</sub> = r<sub>v</sub> − 2 − r<sub>r</sub></em>.</p>
+
+          <h4>Kinematic Indeterminacy (D<sub>k</sub>)</h4>
+          <p>Every free rigid joint in 2D has 3 degrees of freedom (<em>u, v, θ</em>) and every pin joint in a 2D truss has 2 (<em>u, v</em>). Subtract restrained displacements at supports. If members are treated as axially inextensible (standard for hand analysis of beams and frames), subtract 1 translation per member (<em>m<sub>inext</sub></em>).</p>
+          <div class="formula-box">2D Truss:              Dk = 2j − r
+2D Frame (extensible): Dk = 3j − r + rr
+2D Frame (inextensible): Dk = 3j − r − m_inext + rr</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr><th>Support / Release Type (2D)</th><th>Restrained Reactions (r)</th><th>Kinematic Restraints</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Fixed Support</td><td>3 (H, V, M)</td><td>3 (u = v = θ = 0)</td><td>0 DOF at support</td></tr>
+              <tr><td>Pinned / Hinged Support</td><td>2 (H, V)</td><td>2 (u = v = 0)</td><td>1 DOF (rotation θ)</td></tr>
+              <tr><td>Roller / Rocker Support</td><td>1 (V)</td><td>1 (v = 0)</td><td>2 DOF (u, θ)</td></tr>
+              <tr><td>Guided Roller</td><td>2 (V, M)</td><td>2 (v = θ = 0)</td><td>1 DOF (u)</td></tr>
+              <tr><td>Internal Hinge (m' members)</td><td>Releases (m' − 1) moments</td><td>Adds (m' − 1) rotations</td><td>Cannot transfer bending moment</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-2">
+          <span class="chapter-num">Chapter 02</span>
+          <h3>Slope Deflection &amp; Moment Distribution Method</h3>
+          <p>Both methods are displacement-based approaches for indeterminate beams and rigid frames. Clockwise moments on member ends and clockwise joint rotations are taken as positive.</p>
+
+          <h4>Slope Deflection Equations</h4>
+          <p>For a prismatic member AB of length <em>L</em> and flexural rigidity <em>EI</em> with support settlement <em>Δ</em> (positive when B settles downward relative to A, rotating the chord clockwise):</p>
+          <div class="formula-box">M_AB = MF_AB + (2EI / L) (2θ_A + θ_B − 3Δ / L)
+M_BA = MF_BA + (2EI / L) (θ_A + 2θ_B − 3Δ / L)</div>
+          <p>Apply joint equilibrium (<em>ΣM = 0</em> at each free joint) and, for frames with sidesway, the shear equilibrium equation across columns to solve for unknown rotations <em>θ</em> and sway <em>Δ</em>.</p>
+
+          <h4>Moment Distribution Method (MDM)</h4>
+          <p>Lock all joints against rotation, compute Fixed-End Moments (FEMs), then iteratively unlock and balance each joint in proportion to member stiffness until unbalanced moments vanish.</p>
+          <div class="formula-box">Distribution Factor:   DF_i = k_i / Σk     (ΣDF at any rigid joint = 1.0)
+Carry-Over Factor:     COF = +1/2  to far fixed end   |   COF = 0  to far hinged/roller end
+Overhang / Cantilever: k = 0  (balances with its own static cantilever moment; DF = 0)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr><th>Member / Loading Case</th><th>Stiffness (k)</th><th>MF_AB (Left, +ve CW / −ve CCW)</th><th>MF_BA (Right)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Far end fixed, UDL <em>w</em> over full span <em>L</em></td><td>I / L</td><td>−wL² / 12</td><td>+wL² / 12</td></tr>
+              <tr><td>Far end hinged/roller (modified)</td><td>(3/4) I / L</td><td>Subtract ½ MF_BA from MF_AB</td><td>0 (after release)</td></tr>
+              <tr><td>Central point load <em>W</em></td><td>—</td><td>−WL / 8</td><td>+WL / 8</td></tr>
+              <tr><td>Eccentric point load <em>W</em> at <em>a</em> from A, <em>b</em> from B</td><td>—</td><td>−Wab² / L²</td><td>+Wa²b / L²</td></tr>
+              <tr><td>Symmetric frame (even spans, symm. load)</td><td>I / (2L) for symm.</td><td>Use centerline symmetry</td><td>No sway</td></tr>
+            </tbody>
+          </table>
+
+          <h4>Sway vs Non-Sway Frames</h4>
+          <p>A portal frame sways when geometry, boundary conditions, or lateral/vertical loading are unsymmetrical. Solve in two stages: (1) prevent sway with an artificial holding force <em>R</em> and run a non-sway MDM; (2) apply an arbitrary lateral sway <em>Δ</em> giving fixed-end sway moments <em>M_s ∝ −6EIΔ / L²</em> (or <em>−3EIΔ / L²</em> for hinged base), run a sway MDM, and compute the sway holding force <em>R<sub>s</sub></em>. Combine linearly:</p>
+          <div class="formula-box">M_final = M_non-sway + λ · M_sway       where   λ = −R / R_sway</div>
+        </article>
+
+        <article class="chapter" id="ch-3">
+          <span class="chapter-num">Chapter 03</span>
+          <h3>Limit State Design of RCC Beams &amp; Slabs (IS 456:2000)</h3>
+          <p>IS 456:2000 uses partial safety factors <em>γ<sub>m</sub></em> = 1.50 for concrete and 1.15 for steel, with load factor 1.5 for <em>DL + LL</em>. The concrete compressive stress block has maximum stress 0.446<em>f<sub>ck</sub></em>, total compressive force <em>C = 0.36 f<sub>ck</sub> b x<sub>u</sub></em>, and centroid at 0.42<em>x<sub>u</sub></em> from the extreme compression fibre.</p>
+
+          <h4>Flexure: Singly &amp; Doubly Reinforced Beams</h4>
+          <div class="formula-box">Neutral Axis Depth:   xu / d = (0.87 fy Ast) / (0.36 fck b d)
+Moment of Resistance: Mu = 0.87 fy Ast (d − 0.42 xu)   [under-reinforced, xu ≤ xu,max]
+Doubly Reinforced:    Mu &gt; Mu,lim  ⇒  Ast = Ast1 + Ast2,  Ast1 = Mu,lim / [0.87 fy (d − 0.42 xu,max)]
+                      Ast2 = (Mu − Mu,lim) / [0.87 fy (d − d')] ,   Asc = (Mu − Mu,lim) / [fsc (d − d')]</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr><th>Steel Grade</th><th>x<sub>u,max</sub> / d</th><th>M<sub>u,lim</sub> / (f<sub>ck</sub> b d²)</th><th>Min. Tension Steel (0.85 b d / f<sub>y</sub>)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Fe 250 (Mild Steel)</td><td>0.53</td><td>0.148</td><td>0.34%</td></tr>
+              <tr><td>Fe 415 (HYSD)</td><td>0.48</td><td>0.138</td><td>0.205%</td></tr>
+              <tr><td>Fe 500 (TMT)</td><td>0.46</td><td>0.133</td><td>0.17%</td></tr>
+            </tbody>
+          </table>
+
+          <h4>Shear, Bond &amp; Deflection Checks</h4>
+          <p>Calculate nominal shear stress <em>τ<sub>v</sub> = V<sub>u</sub> / (b d)</em>. Compare against <em>τ<sub>c</sub></em> from IS 456 Table 19 (based on <em>100 A<sub>st</sub> / bd</em>) and <em>τ<sub>c,max</sub></em> from Table 20. If <em>τ<sub>v</sub> &gt; τ<sub>c,max</sub></em>, increase section size. If <em>τ<sub>c</sub> &lt; τ<sub>v</sub> ≤ τ<sub>c,max</sub></em>, design vertical stirrups for <em>V<sub>us</sub> = V<sub>u</sub> − τ<sub>c</sub> b d</em>:</p>
+          <div class="formula-box">Stirrup Spacing:  Sv = (0.87 fy Asv d) / Vus   ≤   min(0.75 d, 300 mm)
+Min. Shear Steel: Asv / (b Sv) ≥ 0.4 / (0.87 fy)
+Development Len.: Ld = (φ σs) / (4 τbd)   [increase τbd by 60% for deformed bars in tension]
+Basic L/d Ratio:  Cantilever = 7,  Simply Supported = 20,  Continuous = 26  (× kt × kc)</div>
+
+          <h4>One-Way &amp; Two-Way Slabs</h4>
+          <p>Slabs with aspect ratio <em>l<sub>y</sub> / l<sub>x</sub> ≥ 2</em> span one way along <em>l<sub>x</sub></em>. Slabs with <em>l<sub>y</sub> / l<sub>x</sub> &lt; 2</em> span two ways: compute design moments <em>M<sub>x</sub> = α<sub>x</sub> w l<sub>x</sub>²</em> and <em>M<sub>y</sub> = α<sub>y</sub> w l<sub>x</sub>²</em> using IS 456 Table 26 (restrained) or Table 27 (simply supported). Provide corner torsion mesh of area 0.75<em>A<sub>st,x</sub></em> over <em>l<sub>x</sub>/5 × l<sub>x</sub>/5</em> at discontinuous corners.</p>
+        </article>
+
+        <article class="chapter" id="ch-4">
+          <span class="chapter-num">Chapter 04</span>
+          <h3>RCC Columns &amp; Isolated Footings</h3>
+          <p>Columns transfer axial compression and bending moments to foundations. Every column must be checked for slenderness and minimum eccentricity (<em>e<sub>min</sub> = max(L/500 + D/30, 20 mm)</em>).</p>
+
+          <h4>Short vs Slender Columns</h4>
+          <p>A column is short when both <em>l<sub>ex</sub> / D &lt; 12</em> and <em>l<sub>ey</sub> / b &lt; 12</em> (IS 456 Cl. 25.1.2). Effective length <em>l<sub>e</sub></em> depends on end restraint (Table 28: 0.65<em>L</em> fixed-fixed, 0.80<em>L</em> fixed-hinged, 1.0<em>L</em> hinged-hinged, 2.0<em>L</em> cantilever). When <em>e<sub>min</sub> ≤ 0.05 D</em>, use the short axial capacity formula:</p>
+          <div class="formula-box">Axial Capacity (e ≤ 0.05D):  Pu = 0.4 fck Ac + 0.67 fy Asc
+Biaxial Bending (Cl. 39.6):  (Mux / Mux1)^αn + (Muy / Muy1)^αn ≤ 1.0   (αn = 1.0 to 2.0)</div>
+          <p>Longitudinal steel must lie between 0.8% and 6% of gross area (4% practical limit for congestion). Lateral ties must have diameter <em>≥ max(φ<sub>main,max</sub> / 4, 6 mm)</em> and pitch <em>≤ min(least lateral dim., 16 φ<sub>main,min</sub>, 300 mm)</em>.</p>
+
+          <h4>Isolated Pad Footing Design</h4>
+          <p>Size the footing plan area <em>A</em> using service loads and net Safe Bearing Capacity (SBC); design thickness and reinforcement using factored upward soil pressure <em>q<sub>u</sub> = P<sub>u</sub> / A</em>.</p>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Design Check</th><th>Critical Section Location</th><th>Limit / Acceptance Criterion</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Plan Area (Service)</td><td>Base of footing</td><td>A ≥ (P + 0.10 P_self) / SBC_net</td></tr>
+              <tr><td>Bending Moment</td><td>Face of column / pedestal</td><td>Mu = qu · B · [(L − a)/2]² / 2</td></tr>
+              <tr><td>One-Way Shear</td><td>Distance <em>d</em> from column face</td><td>τv = Vu1 / (B d) ≤ τc (Table 19)</td></tr>
+              <tr><td>Two-Way (Punching) Shear</td><td>Perimeter <em>b<sub>0</sub></em> at <em>d/2</em> from column face</td><td>τv = Vu2 / (b0 d) ≤ ks · 0.25 √fck,  ks = min(0.5 + βc, 1.0)</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-5">
+          <span class="chapter-num">Chapter 05</span>
+          <h3>Earth Pressure &amp; Retaining Walls</h3>
+          <p>Retaining walls resist lateral earth pressure from retained backfill and any surface surcharge <em>q</em>. Rankine's theory assumes a vertical smooth wall face with a horizontal or sloped backfill of unit weight <em>γ</em> and angle of internal friction <em>φ</em>.</p>
+
+          <h4>Rankine Active &amp; Passive Pressure</h4>
+          <div class="formula-box">Active Coefficient:   Ka = (1 − sin φ) / (1 + sin φ) = tan²(45° − φ/2)
+Passive Coefficient:  Kp = (1 + sin φ) / (1 − sin φ) = 1 / Ka
+At depth z (dry):     pa = Ka γ z + Ka q      ⇒   Total Thrust Pa = ½ Ka γ H² + Ka q H
+With water table:     Use submerged γ' = γsat − γw below WT + hydrostatic pressure γw zw</div>
+
+          <h4>Proportioning &amp; Stability Checks</h4>
+          <p>Cantilever retaining walls are economical up to 6 m height; above 6 m, use counterfort walls. Typical preliminary proportions: base width <em>B = 0.5H to 0.65H</em>, toe projection <em>0.2B to 0.3B</em>, base slab and stem base thickness <em>H/12 to H/10</em> (stem tapers to 200–250 mm at top).</p>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Stability Check</th><th>Governing Equation</th><th>Required Safety Limit</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Overturning (about toe)</td><td>FOS_OT = ΣM_restoring / ΣM_overturning</td><td>≥ 1.55 (or ≥ 1.4 with 0.9× restoring)</td></tr>
+              <tr><td>Sliding (along base)</td><td>FOS_slide = (μ ΣW + Pp) / Pa</td><td>≥ 1.50 (provide shear key if &lt; 1.50)</td></tr>
+              <tr><td>Bearing &amp; No-Tension</td><td>e = B/2 − (ΣMR − ΣMo) / ΣW</td><td>|e| ≤ B/6  and  q_max = (ΣW/B)(1 + 6e/B) ≤ SBC</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-6">
+          <span class="chapter-num">Chapter 06</span>
+          <h3>Structural Steel Design (IS 800:2007)</h3>
+          <p>IS 800:2007 adopts Limit State Design with partial safety factors <em>γ<sub>m0</sub> = 1.10</em> (yielding/buckling), <em>γ<sub>m1</sub> = 1.25</em> (ultimate tensile rupture), and <em>γ<sub>mb</sub> = γ<sub>mw</sub> = 1.25</em> (shop bolts/welds; 1.50 for site welds).</p>
+
+          <h4>Tension Members</h4>
+          <p>Design strength <em>T<sub>d</sub></em> is the minimum of gross-section yielding, net-section rupture, and block shear:</p>
+          <div class="formula-box">Gross Yielding:   Tdg = Ag fy / γm0
+Net Rupture:      Tdn = 0.9 An fu / γm1   (angles/channels: use Cl. 6.3.3 with β factor)
+Block Shear:      Tdb = min(Tdb1, Tdb2)   combining shear yielding/rupture + tension rupture/yielding</div>
+
+          <h4>Compression Members &amp; Beams</h4>
+          <p>Struts fail by flexural buckling governed by slenderness ratio <em>λ = KL / r</em> and buckling curve (a, b, c, or d) based on cross-section shape and axis of buckling:</p>
+          <div class="formula-box">Compression:   Pd = Ae fcd   where fcd depends on KL/r, fy, and imperfection factor α
+Flexure:       Md = βb Zp fy / γm0   (βb = 1.0 plastic/compact, Ze/Zp for semi-compact)
+Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr><th>IS 800:2007 Parameter</th><th>Value / Rule</th><th>Application</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Buckling Class a / b / c / d</td><td>α = 0.21 / 0.34 / 0.49 / 0.76</td><td>IS rolled I-sections: z-z = class a/b, y-y = class b/c</td></tr>
+              <tr><td>Max. Slenderness (KL/r)</td><td>180 (DL+LL), 250 (wind/seismic), 400 (pure tension)</td><td>Serviceability &amp; reversal limits (Table 3)</td></tr>
+              <tr><td>Bolt Shear Capacity (V<sub>dsb</sub>)</td><td>(fu / √3 γmb) · (nn Anb + ns Asb)</td><td>Standard 4.6 grade: fu = 400 MPa, fy = 240 MPa</td></tr>
+              <tr><td>Fillet Weld Strength (f<sub>wd</sub>)</td><td>fu / (√3 γmw)  over throat area  Lw · tt</td><td>Throat thickness tt = K · s  (K = 0.70 for 90° faces)</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- ==================== PART II: SOLVED PYQs ==================== -->
+      <section id="pyqBank" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part II · Exam Archive</span>
+            <h2>Solved Past-Year Questions (Dec 2019 – Dec 2024)</h2>
+          </div>
+        </div>
+
+        <div class="pyq-controls">
+          <div class="chip-row">
+            <button type="button" class="filter-chip active" data-filter-session="all">All (41)</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2019">Dec 2019</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <select id="topicFilter" class="filter-select" aria-label="Filter by topic">
+              <option value="all">All Topics</option>
+              <option value="indeterminacy">Indeterminacy &amp; Structural Forms</option>
+              <option value="continuous-beams">Continuous Beams &amp; MDM</option>
+              <option value="rcc-design">RCC Design &amp; Detailing</option>
+              <option value="steel-design">Steel Design &amp; Sections</option>
+              <option value="retaining-walls">Retaining Walls</option>
+              <option value="geotech">Soil Mechanics &amp; Foundations</option>
+            </select>
+            <select id="typeFilter" class="filter-select" aria-label="Filter by question type">
+              <option value="all">All Types</option>
+              <option value="numerical">Numerical / Design</option>
+              <option value="sketch">Detailing / Sketch</option>
+              <option value="theory">Theory / Concepts</option>
+              <option value="mixed">Multi-Part</option>
+            </select>
+            <label class="toggle-row" style="font-size:12.5px; display:inline-flex; align-items:center; gap:6px; cursor:pointer;">
+              <input type="checkbox" id="repeatOnly">
+              <span>Repeated Only</span>
+            </label>
+          </div>
+        </div>
+
+        <details class="q-card" id="ref-tables">
+          <summary class="q-head" style="cursor:pointer; list-style:none;">
+            <div class="q-badges">
+              <span class="badge badge-qid">REF</span>
+              <span class="badge badge-session">IS 456:2000 &amp; Steel Tables</span>
+              <span class="badge badge-topic">Provided in Dec 2024 Paper (Pages 15–16)</span>
+            </div>
+            <span class="btn btn-sm">Expand / Collapse Tables</span>
+          </summary>
+          <div class="answer-panel">
+            <div class="exam-answer">
+              <h3>IS 456:2000 Table 12 — Bending Moment Coefficients (Cl. 22.5.1)</h3>
+              <table class="exam-table">
+                <tr><th>Type of Load</th><th>Near Middle of End Span</th><th>Middle of Interior Span</th><th>Support Next to End Support</th><th>Other Interior Supports</th></tr>
+                <tr><td>Dead + Imposed (Fixed)</td><td>+1/12</td><td>+1/16</td><td>−1/10</td><td>−1/12</td></tr>
+                <tr><td>Imposed (Not Fixed)</td><td>+1/10</td><td>+1/12</td><td>−1/9</td><td>−1/9</td></tr>
+              </table>
+              <h3>IS 456:2000 Table 13 — Shear Force Coefficients (Cl. 22.5.1 &amp; 22.5.2)</h3>
+              <table class="exam-table">
+                <tr><th>Type of Load</th><th>At End Support</th><th>Next to End (Outer)</th><th>Next to End (Inner)</th><th>Other Interior Supports</th></tr>
+                <tr><td>Dead + Imposed (Fixed)</td><td>0.40</td><td>0.60</td><td>0.55</td><td>0.50</td></tr>
+                <tr><td>Imposed (Not Fixed)</td><td>0.45</td><td>0.60</td><td>0.60</td><td>0.60</td></tr>
+              </table>
+              <h3>IS 456:2000 Table 19 (τc, N/mm²) &amp; Table 20 (τc,max, N/mm²)</h3>
+              <table class="exam-table">
+                <tr><th>100 As / bd</th><th>M15</th><th>M20</th><th>M25</th><th>M30</th><th>M35</th><th>M40+</th></tr>
+                <tr><td>≤ 0.15</td><td>0.28</td><td>0.28</td><td>0.29</td><td>0.29</td><td>0.29</td><td>0.30</td></tr>
+                <tr><td>0.25</td><td>0.35</td><td>0.36</td><td>0.36</td><td>0.37</td><td>0.37</td><td>0.38</td></tr>
+                <tr><td>0.50</td><td>0.46</td><td>0.48</td><td>0.49</td><td>0.50</td><td>0.50</td><td>0.51</td></tr>
+                <tr><td>0.75</td><td>0.54</td><td>0.56</td><td>0.57</td><td>0.59</td><td>0.59</td><td>0.60</td></tr>
+                <tr><td>1.00</td><td>0.60</td><td>0.62</td><td>0.64</td><td>0.66</td><td>0.67</td><td>0.68</td></tr>
+                <tr><td>1.50</td><td>0.68</td><td>0.72</td><td>0.74</td><td>0.76</td><td>0.78</td><td>0.79</td></tr>
+                <tr><td>2.00</td><td>0.71</td><td>0.79</td><td>0.82</td><td>0.84</td><td>0.86</td><td>0.88</td></tr>
+                <tr><td>≥ 3.00</td><td>0.71</td><td>0.82</td><td>0.92</td><td>0.96</td><td>0.99</td><td>1.01</td></tr>
+                <tr><th>τc,max (Table 20)</th><th>2.5</th><th>2.8</th><th>3.1</th><th>3.5</th><th>3.7</th><th>4.0</th></tr>
+              </table>
+              <h3>Rolled Steel Section Properties (Key Sections from Paper Page 16)</h3>
+              <table class="exam-table">
+                <tr><th>Section</th><th>Weight (kg/m)</th><th>Area (cm²)</th><th>D (mm)</th><th>bf (mm)</th><th>tf (mm)</th><th>tw (mm)</th><th>Z_ez (cm³)</th><th>Z_pz (cm³)</th></tr>
+                <tr><td>ISHB 250</td><td>51.0</td><td>64.96</td><td>250</td><td>250</td><td>9.7</td><td>6.9</td><td>618.9</td><td>678.73</td></tr>
+                <tr><td>ISMB 300</td><td>44.2</td><td>56.26</td><td>300</td><td>140</td><td>12.4</td><td>7.5</td><td>573.6</td><td>651.74</td></tr>
+                <tr><td>ISLB 300</td><td>37.7</td><td>48.08</td><td>300</td><td>150</td><td>9.4</td><td>6.7</td><td>488.9</td><td>554.32</td></tr>
+                <tr><td>ISMC 300</td><td>35.8</td><td>45.64</td><td>300</td><td>90</td><td>13.6</td><td>7.6</td><td>424.2</td><td>496.77</td></tr>
+                <tr><td>ISMB 250</td><td>37.3</td><td>47.55</td><td>250</td><td>125</td><td>12.5</td><td>6.9</td><td>410.5</td><td>465.71</td></tr>
+                <tr><td>ISLB 275</td><td>33.0</td><td>42.02</td><td>275</td><td>140</td><td>8.8</td><td>6.4</td><td>392.4</td><td>443.09</td></tr>
+                <tr><td>ISMB 225</td><td>31.2</td><td>39.72</td><td>225</td><td>110</td><td>11.8</td><td>6.5</td><td>305.9</td><td>348.27</td></tr>
+                <tr><td>ISMB 200</td><td>25.4</td><td>32.33</td><td>200</td><td>100</td><td>10.8</td><td>5.7</td><td>223.5</td><td>253.86</td></tr>
+              </table>
+            </div>
+          </div>
+        </details>
 
       
       <article class="q-card" id="TOS-Q01" data-qid="TOS-Q01" data-session="Dec 2023" data-topic="indeterminacy" data-type="numerical" data-repeated="true">
@@ -3523,6 +3716,7 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
       </article>
 
       <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing the search or switching filters.</div>
+      </section>
     </main>
   </div>
 

@@ -13,10 +13,15 @@
 </head>
 <body data-subject="hvac-mobility-fire">
   <header class="topbar">
-    <a href="./index.html" class="back-link">← All Subjects</a>
+    <a class="back-link" href="./index.html">← Hub</a>
     <div class="topbar-title">
       <span class="topbar-code">AR 5.04</span>
       <span class="topbar-name">HVAC, Mech. Mobility &amp; Fire Safety</span>
+    </div>
+    <div class="view-tabs" role="tablist" aria-label="View mode">
+      <button class="view-tab active" type="button" data-set-view="all">All</button>
+      <button class="view-tab" type="button" data-set-view="guide">Study Guide</button>
+      <button class="view-tab" type="button" data-set-view="qa">Solved PYQs</button>
     </div>
     <div class="search-wrap">
       <span class="search-icon">🔍</span>
@@ -24,76 +29,424 @@
     </div>
     <div class="topbar-actions">
       <div class="progress-pill">
-        <span id="progressText">0 / 49 revised</span>
+        <span id="progressText">0/49</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
       </div>
-      <button id="toggleAllRecall" class="btn btn-sm" type="button">Test Yourself Mode</button>
-      <button id="themeToggle" class="btn btn-sm" type="button">Dark Mode</button>
+      <button id="toggleAllRecall" class="btn btn-sm" type="button">Test Yourself</button>
+      <button id="themeToggle" class="btn btn-sm" type="button">Dark</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar">
-      <div class="filter-group">
-        <span class="filter-label">Exam Session</span>
-        <div class="chip-row">
-          <button class="filter-chip active" type="button" data-filter-session="all">All</button>
-          <button class="filter-chip" type="button" data-filter-session="Dec 2024">Dec 2024</button>
-          <button class="filter-chip" type="button" data-filter-session="Dec 2023">Dec 2023</button>
-          <button class="filter-chip" type="button" data-filter-session="Dec 2022">Dec 2022</button>
-          <button class="filter-chip" type="button" data-filter-session="Dec 2019">Dec 2019</button>
-        </div>
+      <div class="toc-group">
+        <span class="toc-heading">Part I · Study Guide</span>
+        <div id="guideToc" class="jump-list"></div>
       </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="topicFilter">Topic Module</label>
-        <select id="topicFilter" class="filter-select">
-          <option value="all">All Topics (49)</option>
-          <option value="hvac-systems">HVAC &amp; Refrigeration Systems</option>
-          <option value="loads-comfort">Cooling Loads &amp; Thermal Comfort</option>
-          <option value="mobility-lifts">Mechanical Mobility &amp; Lifts</option>
-          <option value="fire-safety">Fire Safety &amp; NBC Part 4</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="typeFilter">Question Type</label>
-        <select id="typeFilter" class="filter-select">
-          <option value="all">All Types</option>
-          <option value="numerical">Numerical / Design Calc</option>
-          <option value="diagram">Schematic / Drawing</option>
-          <option value="theory">Theory / Concept</option>
-          <option value="short-note">Short Notes</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="toggle-row">
-          <span>Repeated Topics Only</span>
-          <input type="checkbox" id="repeatOnly" />
-        </label>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Question Index (49)</span>
+      <div class="toc-group">
+        <span class="toc-heading">Part II · 49 Solved PYQs</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
 
     <main class="main-col">
       <section class="subject-banner">
-        <div>
-          <h1>AR 5.04 — HVAC, Mech. Mobility &amp; Fire Safety</h1>
-          <p>100% PYQ coverage (Dec 2019, Dec 2022, Dec 2023, Dec 2024) with animated VCRS/chiller/NBC-2016 lift/sprinkler visualisers &amp; worked calculations.</p>
-        </div>
-        <div class="banner-stats">
-          <div class="stat-box"><span class="stat-num">49</span><span class="stat-lbl">Questions</span></div>
-          <div class="stat-box"><span class="stat-num">4</span><span class="stat-lbl">Sessions</span></div>
-          <div class="stat-box"><span class="stat-num">NBC</span><span class="stat-lbl">Part 4 &amp; 8</span></div>
-        </div>
+        <span class="subject-kicker">AR 5.04 · Building Services III</span>
+        <h1>HVAC, Mech. Mobility &amp; Fire Safety</h1>
+        <p>Complete syllabus monograph &amp; 49 solved PYQs (Dec 2019 – Dec 2024) covering psychrometrics, cooling load &amp; chiller plants, NBC-2016 lift &amp; escalator planning, and Part 4 fire &amp; life safety.</p>
       </section>
 
-      <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or selecting "All".</div>
+      <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
+      <section id="studyGuide" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part I · Syllabus Study Guide</span>
+            <h2>Core Theory, Codes &amp; Design Formulas</h2>
+          </div>
+        </div>
+
+        <!-- CHAPTER 1 -->
+        <article class="chapter" id="ch-1">
+          <span class="chapter-num">Chapter 01</span>
+          <h3>Psychrometrics &amp; Refrigeration Cycles</h3>
+          <p>Psychrometrics governs the thermodynamic behaviour of moist air (dry air + water vapour). Every air-conditioning process—cooling, dehumidification, heating, or evaporative cooling—is plotted on the psychrometric chart using two independent state properties.</p>
+
+          <h4>Core Psychrometric Properties</h4>
+          <ul>
+            <li><strong>Dry-Bulb Temperature (DBT, T<sub>db</sub>):</strong> Sensible temperature measured by a standard shielded thermometer (°C). Vertical lines on the chart.</li>
+            <li><strong>Wet-Bulb Temperature (WBT, T<sub>wb</sub>):</strong> Temperature recorded by a thermometer whose bulb is wrapped in a wetted wick under airflow. Measures total heat (enthalpy) content; diagonal lines sloping downward to the right.</li>
+            <li><strong>Dew-Point Temperature (DPT, T<sub>dp</sub>):</strong> Temperature at which moist air reaches 100% saturation and condensation begins. Horizontal lines intersecting the saturation curve.</li>
+            <li><strong>Relative Humidity (RH, φ):</strong> Ratio of partial pressure of water vapour to saturation vapour pressure at the same DBT (%). Curved lines from 10% to 100% saturation.</li>
+            <li><strong>Specific Humidity / Humidity Ratio (ω):</strong> Mass of water vapour per unit mass of dry air (g/kg or kg/kg of dry air). Horizontal lines on the vertical right axis.</li>
+            <li><strong>Enthalpy (h):</strong> Total heat content (sensible + latent) per kg of dry air (kJ/kg).</li>
+          </ul>
+
+          <div class="formula-box">1 TR (Ton of Refrigeration) = 3.517 kW = 12,000 BTU/hr = 3,024 kcal/hr
+COP (Cooling) = Cooling Effect (kW) / Work Input (kW) &nbsp;|&nbsp; kW/TR = 3.517 / COP
+Sensible Heat Factor (SHF) = Sensible Heat (Q<sub>s</sub>) / Total Heat (Q<sub>s</sub> + Q<sub>L</sub>)</div>
+
+          <h4>Vapour Compression (VCRS) vs Vapour Absorption (VAM)</h4>
+          <p><strong>VCRS</strong> uses mechanical shaft work via a compressor to raise refrigerant pressure and temperature across four components: <em>Evaporator</em> (low-P liquid absorbs room/chilled-water heat and boils) → <em>Compressor</em> (raises vapour pressure &amp; temperature) → <em>Condenser</em> (rejects heat to ambient air or cooling tower water) → <em>Expansion Valve</em> (throttles high-P liquid back to low-P).</p>
+          <p><strong>VAM</strong> replaces the mechanical compressor with a thermal-chemical loop (Absorber + Solution Pump + Generator) driven by steam, hot water, exhaust gas, or solar collectors. Common pairs: <strong>LiBr–H<sub>2</sub>O</strong> (water is refrigerant, LiBr is absorbent; chilled water &gt; 4 °C for HVAC) and <strong>NH<sub>3</sub>–H<sub>2</sub>O</strong> (ammonia is refrigerant; sub-zero industrial refrigeration).</p>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>VCRS (Vapour Compression)</th>
+                <th>VAM (Vapour Absorption)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Primary Energy Input</td>
+                <td>High-grade electrical power (compressor)</td>
+                <td>Low-grade thermal energy (steam, hot water, waste heat)</td>
+              </tr>
+              <tr>
+                <td>Typical COP</td>
+                <td>3.0 – 6.0 (centrifugal/screw chillers)</td>
+                <td>0.7 (single-effect) to 1.2–1.4 (double-effect LiBr)</td>
+              </tr>
+              <tr>
+                <td>Moving Parts &amp; Noise</td>
+                <td>High-speed compressor; higher vibration/noise</td>
+                <td>Only small solution pump; quiet, low vibration</td>
+              </tr>
+              <tr>
+                <td>Part-Load Performance</td>
+                <td>Drops sharply unless VFD/inverter-driven</td>
+                <td>Flat efficiency down to ~25% load</td>
+              </tr>
+              <tr>
+                <td>Architectural Use</td>
+                <td>Standard commercial, residential, VRF, central plants</td>
+                <td>Hospitals, cogeneration/tri-generation, industrial waste-heat sites</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- CHAPTER 2 -->
+        <article class="chapter" id="ch-2">
+          <span class="chapter-num">Chapter 02</span>
+          <h3>HVAC Systems &amp; Cooling Load Calculation</h3>
+          <p>Architectural HVAC selection balances plant-room footprint, ceiling-plenum depth, acoustic criteria, zoning flexibility, and water availability. Systems fall into three families: Direct Expansion (DX), Variable Refrigerant Flow (VRF/VRV), and Central Chilled-Water plants.</p>
+
+          <h4>System Architecture</h4>
+          <ul>
+            <li><strong>Split / DX Systems:</strong> Refrigerant directly cools room air at the indoor evaporator coil. Zero chilled-water piping, minimal ceiling void, but limited refrigerant pipe run (~30–50 m) and visible outdoor condensers.</li>
+            <li><strong>VRF / VRV Systems:</strong> Inverter-driven outdoor condenser feeds multiple indoor units (cassette, ducted, wall) via insulated copper refrigerant headers and branch selector boxes. Heat-recovery VRF simultaneously cools sunlit perimeter zones and heats shaded zones.</li>
+            <li><strong>Central Chilled-Water Plant:</strong> Chiller (air-cooled or water-cooled + Cooling Tower) produces 6–7 °C chilled water, pumped to <strong>AHUs</strong> (Air Handling Units serving large halls via GI ductwork) or <strong>FCUs</strong> (Fan Coil Units serving individual hotel/office rooms). Return water enters at 12 °C.</li>
+          </ul>
+
+          <h4>Cooling Load Components</h4>
+          <p>Total cooling load equals external heat gains plus internal heat gains, split into <strong>Sensible Heat</strong> (raises DBT) and <strong>Latent Heat</strong> (adds moisture / raises ω):</p>
+          <ul>
+            <li><strong>External Gains:</strong> Solar radiation through fenestration (A × SHGF × SC/SHGC), conduction through roof &amp; walls (U × A × CLTD), and outdoor air infiltration/ventilation.</li>
+            <li><strong>Internal Gains:</strong> Occupants (approx. 75 W sensible + 55 W latent per seated person), lighting (W/m²), and office/IT equipment.</li>
+          </ul>
+
+          <div class="formula-box">Sensible Heat (SI): Q<sub>s</sub> = ṁ · c<sub>p</sub> · ΔT = 1.21 · (L/s) · ΔT (Watts) &nbsp;|&nbsp; (IP): Q<sub>s</sub> = 1.08 · CFM · ΔT (°F)
+Latent Heat (IP): Q<sub>L</sub> = 0.68 · CFM · Δω (gr/lb) &nbsp;|&nbsp; Total Air Flow: CFM = Q<sub>s</sub> / (1.08 × ΔT<sub>supply</sub>)
+Plant Capacity (TR) = Grand Total Heat (kW) / 3.517 &nbsp;|&nbsp; Typical thumb rule: 1 TR per 12–18 m² (130–200 sq ft)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>System Type</th>
+                <th>Typical Capacity</th>
+                <th>Distribution Medium</th>
+                <th>Key Architectural Implication</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Window / Split DX</td>
+                <td>1 – 3 TR per unit</td>
+                <td>Refrigerant (copper)</td>
+                <td>No ducting; facade/balcony condenser clutter; short pipe runs</td>
+              </tr>
+              <tr>
+                <td>Package / Ductable DX</td>
+                <td>5 – 25 TR</td>
+                <td>Conditioned air (GI ducts)</td>
+                <td>Needs 350–450 mm false ceiling void; rooftop/utility deck</td>
+              </tr>
+              <tr>
+                <td>VRF / VRV</td>
+                <td>8 – 64 TR modular</td>
+                <td>Refrigerant + small condensate</td>
+                <td>High zoning precision; minimal shaft space; zero water consumption</td>
+              </tr>
+              <tr>
+                <td>Chilled-Water (AHU + FCU)</td>
+                <td>50 – 2,000+ TR</td>
+                <td>Chilled water (6–12 °C) + Air</td>
+                <td>Dedicated chiller plant room, AHU rooms per floor, cooling tower roof load</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- CHAPTER 3 -->
+        <article class="chapter" id="ch-3">
+          <span class="chapter-num">Chapter 03</span>
+          <h3>Mechanical Mobility — Elevators (NBC-2016 Part 8)</h3>
+          <p>Vertical transportation design determines core efficiency and waiting-time quality of service. Under NBC-2016 Part 8 Section 5A, lift selection depends on building height, occupancy, Round Trip Time (RTT), and 5-minute Handling Capacity.</p>
+
+          <h4>Drive Systems</h4>
+          <ul>
+            <li><strong>Geared / Gearless Traction:</strong> Steel ropes/belts over a traction sheave with a counterweight (equal to car dead weight + 40–50% rated load). Gearless traction handles mid-to-high-rise buildings (1.5 to 10+ m/s).</li>
+            <li><strong>Hydraulic:</strong> Fluid-driven ram/piston pushes the car from below. No overhead machine room needed, but limited to low-rise (≤ 15–18 m / 5–6 floors) and slow speeds (0.25–0.75 m/s).</li>
+            <li><strong>MRL (Machine-Room-Less):</strong> Compact permanent-magnet synchronous gearless motor mounted inside the top of the hoistway. Saves rooftop machine room height; standard for buildings up to ~60–90 m.</li>
+          </ul>
+
+          <div class="formula-box">Round Trip Time (RTT) = 2H/v + (S + 1)(t<sub>s</sub> + t<sub>d</sub>) + 2P · t<sub>p</sub>
+Interval (I) = RTT / N (Target: 25–35 s for premium offices; 40–60 s residential)
+5-Min Handling Capacity (HC%) = [ (300 × P × N) / (RTT × Total Population) ] × 100
+<span style="font-size:11.5px;color:var(--ink-muted)">H = travel height (m), v = rated speed (m/s), S = probable stops, t<sub>s</sub> = flight/stop time, t<sub>d</sub> = door open/close time, P = 80% rated passengers, t<sub>p</sub> = transfer time/person, N = no. of lifts.</span></div>
+
+          <h4>NBC-2016 Lift &amp; Fireman's Lift Norms</h4>
+          <ul>
+            <li><strong>Fireman's Lift:</strong> Mandatory for buildings &gt; 15 m height. Minimum 8-passenger (544 kg) capacity, 1-hour fire-rated enclosure, dual power supply (normal + DG backup), automatic recall to ground floor on fire alarm.</li>
+            <li><strong>Stretcher / Hospital Lift:</strong> Minimum 15–20 passenger (1020–1360 kg) or dedicated car ≥ 1100 × 2100 mm clear internal size with ≥ 900 mm door opening.</li>
+            <li><strong>Machine Room:</strong> Clear height ≥ 2000–2500 mm, well-ventilated, independent access, acoustic isolation from adjacent habitable rooms.</li>
+          </ul>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Capacity (Persons)</th>
+                <th>Rated Load (kg)</th>
+                <th>Min. Car Size (mm)</th>
+                <th>Clear Shaft W × D (mm)</th>
+                <th>Door Width (mm)</th>
+                <th>Pit / Overhead (1.0–1.5 m/s)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>6 Persons</td>
+                <td>408</td>
+                <td>1100 × 1000</td>
+                <td>1750 × 1750</td>
+                <td>700 – 800</td>
+                <td>Pit 1500 / OH 4200 mm</td>
+              </tr>
+              <tr>
+                <td>8 Persons (Fire Lift min)</td>
+                <td>544</td>
+                <td>1300 × 1100</td>
+                <td>1900 × 1900</td>
+                <td>800</td>
+                <td>Pit 1500 / OH 4200 mm</td>
+              </tr>
+              <tr>
+                <td>10 Persons</td>
+                <td>680</td>
+                <td>1350 × 1350</td>
+                <td>2000 × 2100</td>
+                <td>800 – 900</td>
+                <td>Pit 1600 / OH 4400 mm</td>
+              </tr>
+              <tr>
+                <td>13 Persons (Accessible)</td>
+                <td>884</td>
+                <td>2000 × 1100</td>
+                <td>2500 × 1900</td>
+                <td>900</td>
+                <td>Pit 1600 / OH 4500 mm</td>
+              </tr>
+              <tr>
+                <td>16 Persons</td>
+                <td>1088</td>
+                <td>2000 × 1400</td>
+                <td>2600 × 2200</td>
+                <td>1000</td>
+                <td>Pit 1800 / OH 4800 mm</td>
+              </tr>
+              <tr>
+                <td>20 Persons (Stretcher)</td>
+                <td>1360</td>
+                <td>2000 × 1700</td>
+                <td>2600 × 2500</td>
+                <td>1100</td>
+                <td>Pit 1800 / OH 4800 mm</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- CHAPTER 4 -->
+        <article class="chapter" id="ch-4">
+          <span class="chapter-num">Chapter 04</span>
+          <h3>Escalators &amp; Travellators</h3>
+          <p>Escalators provide continuous high-volume vertical movement without waiting intervals, suited to retail malls, airports, and metro stations. Travellators (moving walks) handle horizontal or gently sloped (0°–12°) movement with baggage carts or wheelchairs.</p>
+
+          <h4>Geometry &amp; Structural Planning</h4>
+          <ul>
+            <li><strong>Inclination Angles:</strong> <strong>30°</strong> is standard for comfort and unlimited rise; <strong>35°</strong> saves horizontal floor space but is restricted by code to vertical rises ≤ 6.0 m and speed ≤ 0.5 m/s.</li>
+            <li><strong>Step Widths:</strong> <strong>600 mm</strong> (1 person), <strong>800 mm</strong> (1 person + luggage), <strong>1000 mm</strong> (2 persons abreast; standard for malls &amp; transit).</li>
+            <li><strong>Truss &amp; Pits:</strong> Structural steel truss spans between floor beams with ~1000–1300 mm pit depth at both ends (or intermediate support if horizontal span &gt; 15 m). Clear vertical headroom above step nose must be ≥ 2300 mm, with pinch-point deflectors at floor slab intersections.</li>
+            <li><strong>Layouts:</strong> <em>Criss-cross</em> (stacked compactly; forces shoppers to walk past adjacent retail) vs <em>Parallel</em> (side-by-side or separated; faster direct circulation in transit hubs).</li>
+          </ul>
+
+          <div class="formula-box">Horizontal Run: L = H / tan(θ) + L<sub>upper</sub> + L<sub>lower</sub> &nbsp;(typically + 4.0 to 5.2 m for upper/lower flat landings)
+Example (30°, H = 4.5 m): L ≈ 4.5 / 0.577 + 4.8 m ≈ 12.6 m total footprint
+Practical Capacity ≈ 60–75% of Theoretical Capacity (due to hesitation &amp; standing gaps)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Step Width (mm)</th>
+                <th>Overall Truss Width (mm)</th>
+                <th>Speed (m/s)</th>
+                <th>Theoretical Capacity (p/hr)</th>
+                <th>Practical Capacity (p/hr)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>600 mm (Single)</td>
+                <td>~1150 mm</td>
+                <td>0.50</td>
+                <td>4,500</td>
+                <td>~3,000 – 3,600</td>
+              </tr>
+              <tr>
+                <td>800 mm (Medium)</td>
+                <td>~1350 mm</td>
+                <td>0.50</td>
+                <td>6,750</td>
+                <td>~4,500 – 5,400</td>
+              </tr>
+              <tr>
+                <td>1000 mm (Double)</td>
+                <td>~1550 mm</td>
+                <td>0.50 – 0.65</td>
+                <td>9,000 – 11,700</td>
+                <td>~6,000 – 7,500</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- CHAPTER 5 -->
+        <article class="chapter" id="ch-5">
+          <span class="chapter-num">Chapter 05</span>
+          <h3>Fire &amp; Life Safety (NBC-2016 Part 4)</h3>
+          <p>NBC-2016 Part 4 governs life safety, fire prevention, and fire protection across nine occupancy groups. Architectural compliance rests on passive containment (compartmentation), protected means of egress, active suppression, and smoke control.</p>
+
+          <h4>Occupancy Classification &amp; Compartmentation</h4>
+          <ul>
+            <li><strong>Groups A–J:</strong> A Residential, B Educational, C Institutional (Hospitals), D Assembly, E Business, F Mercantile, G Industrial, H Storage, J Hazardous.</li>
+            <li><strong>Fire Zones (1, 2, 3):</strong> Municipal zoning restricting hazardous/industrial occupancies and mandating Type 1 (4-hr) or Type 2 (3-hr) fire-resistant construction in dense urban cores.</li>
+            <li><strong>Compartmentation:</strong> Divides floor plates with fire-rated walls/slabs, 1–2 hr fire doors, and UL/IS-rated fire dampers in HVAC ducts at every fire-wall penetration. Basements are compartmented into max 750 m² (unsprinklered) or 1500–3000 m² (sprinklered) zones.</li>
+            <li><strong>Refuge Area:</strong> Mandatory in high-rise buildings (&gt; 24 m): first refuge at 24 m (or 7th floor), then every 15 m (or 5th floor) thereafter; min area 15 m² or 0.3 m²/person, open on at least one external side with fire-check door.</li>
+          </ul>
+
+          <h4>Active Suppression &amp; Smoke Control</h4>
+          <ul>
+            <li><strong>Risers:</strong> <em>Dry Riser</em> (empty 100 mm pipe charged by fire tender; buildings 15–30 m) vs <em>Wet Riser</em> (permanently pressurized 100–150 mm pipe with landing valves every floor; buildings &gt; 30 m).</li>
+            <li><strong>Sprinklers:</strong> Automatic quartzoid-bulb heads (68 °C Red for ordinary rooms, 79 °C Yellow, 93 °C Green) covering 9–12 m²/head; extends permissible travel distance by 50%.</li>
+            <li><strong>Water Storage &amp; Pumps:</strong> Static underground tank (50,000–200,000 L) + Terrace tank (10,000–25,000 L) + Main electric pump, Standby diesel pump, and Jockey pump (maintains line pressure).</li>
+            <li><strong>Smoke Control &amp; Pressurization:</strong> Mechanical smoke extraction (6–12 ACH in basements/atriums) + Staircase &amp; lift-lobby pressurization (25–50 Pa positive pressure) to keep escape stairs smoke-free.</li>
+          </ul>
+
+          <div class="formula-box">Occupant Load = Gross Floor Area (m²) / Occupant Load Factor (m²/person)
+Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
+(Stairs: 25–50 persons/unit | Doors &amp; Corridors: 40–75 persons/unit depending on occupancy)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Occupancy Group</th>
+                <th>Occupant Load Factor (m²/person)</th>
+                <th>Max Travel Distance (Unsprinklered)</th>
+                <th>Min. Stair Width (mm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>A · Residential (Apt / Hotel)</td>
+                <td>12.5</td>
+                <td>22.5 m (33.75 m sprinklered)</td>
+                <td>1000 – 1500</td>
+              </tr>
+              <tr>
+                <td>B · Educational</td>
+                <td>4.0</td>
+                <td>22.5 m</td>
+                <td>1500</td>
+              </tr>
+              <tr>
+                <td>C · Institutional (Hospital)</td>
+                <td>15.0</td>
+                <td>22.5 m</td>
+                <td>2000</td>
+              </tr>
+              <tr>
+                <td>D · Assembly (Fixed / Loose)</td>
+                <td>0.6 – 1.5</td>
+                <td>30.0 m</td>
+                <td>2000</td>
+              </tr>
+              <tr>
+                <td>E · Business (Offices)</td>
+                <td>10.0</td>
+                <td>30.0 m (45.0 m sprinklered)</td>
+                <td>1500</td>
+              </tr>
+              <tr>
+                <td>F · Mercantile (Retail)</td>
+                <td>3.0 (G/B) – 6.0 (Upper)</td>
+                <td>30.0 m</td>
+                <td>1500 – 2000</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- ==================== PART II: SOLVED PYQs ==================== -->
+      <section id="pyqBank" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part II · Exam Bank</span>
+            <h2>49 Solved PYQs (Dec 2019 – Dec 2024)</h2>
+          </div>
+        </div>
+
+        <div class="pyq-controls">
+          <div class="chip-row">
+            <button class="filter-chip active" type="button" data-filter-session="all">All</button>
+            <button class="filter-chip" type="button" data-filter-session="Dec 2024">Dec 2024</button>
+            <button class="filter-chip" type="button" data-filter-session="Dec 2023">Dec 2023</button>
+            <button class="filter-chip" type="button" data-filter-session="Dec 2022">Dec 2022</button>
+            <button class="filter-chip" type="button" data-filter-session="Dec 2019">Dec 2019</button>
+          </div>
+          <select id="topicFilter" class="filter-select" aria-label="Filter by topic module">
+            <option value="all">All Topics (49)</option>
+            <option value="hvac-systems">HVAC &amp; Refrigeration Systems</option>
+            <option value="loads-comfort">Cooling Loads &amp; Thermal Comfort</option>
+            <option value="mobility-lifts">Mechanical Mobility &amp; Lifts</option>
+            <option value="fire-safety">Fire Safety &amp; NBC Part 4</option>
+          </select>
+          <select id="typeFilter" class="filter-select" aria-label="Filter by question type">
+            <option value="all">All Types</option>
+            <option value="numerical">Numerical / Design Calc</option>
+            <option value="diagram">Schematic / Drawing</option>
+            <option value="theory">Theory / Concept</option>
+            <option value="short-note">Short Notes</option>
+          </select>
+          <label class="toggle-row" style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-muted);cursor:pointer;">
+            <input type="checkbox" id="repeatOnly" />
+            <span>Repeated Only</span>
+          </label>
+        </div>
+
+        <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or selecting "All".</div>
 
       <article class="q-card" id="HVAC-Q01" data-qid="HVAC-Q01" data-session="Dec 2023" data-topic="hvac-systems" data-type="theory" data-repeated="true">
         <div class="q-head">
@@ -5090,6 +5443,7 @@ Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = 
           </div>
         </div>
       </article>
+      </section>
     </main>
   </div>
 

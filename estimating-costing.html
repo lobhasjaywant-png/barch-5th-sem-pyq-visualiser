@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AR 5.06 Estimating &amp; Costing — Interactive PYQ Visualiser</title>
+  <title>AR 5.06 Estimating &amp; Costing — Editorial Monograph &amp; PYQ Visualiser</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,86 +13,406 @@
 </head>
 <body data-subject="estimating-costing">
   <header class="topbar">
-    <a href="./index.html" class="back-link">← All Subjects</a>
+    <a class="back-link" href="./index.html">&larr; Hub</a>
     <div class="topbar-title">
       <span class="topbar-code">AR 5.06</span>
       <span class="topbar-name">Estimating &amp; Costing</span>
     </div>
+    <div class="view-tabs" role="tablist" aria-label="View Mode">
+      <button type="button" class="view-tab active" data-set-view="all">All</button>
+      <button type="button" class="view-tab" data-set-view="guide">Study Guide</button>
+      <button type="button" class="view-tab" data-set-view="qa">Solved PYQs</button>
+    </div>
     <div class="search-wrap">
-      <span class="search-icon">⌕</span>
-      <input type="search" id="searchInput" class="search-input" placeholder="Search questions, BOQ, rate analysis, BCI...">
+      <span class="search-icon">&#8981;</span>
+      <input type="search" id="searchInput" class="search-input" placeholder="Search chapters, BOQ, rate analysis, BCI...">
     </div>
     <div class="topbar-actions">
       <div class="progress-pill">
-        <span id="progressText">0 / 71 revised</span>
+        <span id="progressText">0/71</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
       </div>
-      <button type="button" id="toggleAllRecall" class="btn">Test Yourself Mode</button>
-      <button type="button" id="themeToggle" class="btn">Dark Mode</button>
+      <button type="button" id="toggleAllRecall" class="btn btn-sm">Test Yourself</button>
+      <button type="button" id="themeToggle" class="btn btn-sm">Dark</button>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar">
-      <div class="filter-group">
-        <span class="filter-label">Exam Session</span>
-        <div class="chip-row">
-          <button type="button" class="filter-chip active" data-filter-session="all">All</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2022">Dec 2022</button>
-          <button type="button" class="filter-chip" data-filter-session="Dec 2019">Dec 2019</button>
-        </div>
+      <div class="toc-group">
+        <span class="toc-heading">Part I &middot; Study Guide</span>
+        <div id="guideToc" class="jump-list"></div>
       </div>
-      <div class="filter-group">
-        <span class="filter-label">Topic</span>
-        <select id="topicFilter" class="filter-select">
-          <option value="all">All Topics</option>
-          <option value="Quantity Take-off">Quantity Take-off</option>
-          <option value="Rate Analysis">Rate Analysis</option>
-          <option value="Area &amp; Preliminary Estimates">Area &amp; Preliminary Estimates</option>
-          <option value="Cost Index (BCI)">Cost Index (BCI)</option>
-          <option value="Estimation Theory &amp; Sanctions">Estimation Theory &amp; Sanctions</option>
-          <option value="MCQs &amp; Concrete Mixes">MCQs &amp; Concrete Mixes</option>
-        </select>
-      </div>
-      <div class="filter-group">
-        <span class="filter-label">Question Type</span>
-        <select id="typeFilter" class="filter-select">
-          <option value="all">All Types</option>
-          <option value="Numerical / Drawing">Numerical / Drawing</option>
-          <option value="Theory / Short Note">Theory / Short Note</option>
-          <option value="Differentiation">Differentiation</option>
-          <option value="MCQ">MCQ</option>
-          <option value="Drawing / Data Reference">Drawing / Data Reference</option>
-        </select>
-      </div>
-      <div class="filter-group">
-        <label class="toggle-row">
-          <span>Repeated Questions Only</span>
-          <input type="checkbox" id="repeatOnly">
-        </label>
-      </div>
-      <div class="filter-group">
-        <span class="filter-label">Quick Jump (71 Questions)</span>
+      <div class="toc-group">
+        <span class="toc-heading">Part II &middot; 71 Solved PYQs</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
 
     <main class="main-col">
       <section class="subject-banner">
-        <div>
-          <h1>AR 5.06 — Estimating &amp; Costing</h1>
-          <p>Interactive step-by-step animated visualisers, worked Measurement &amp; Abstract tables, Rate Analyses, and BCI/Area problems across 4 exam papers.</p>
-        </div>
-        <div class="banner-stats">
-          <div class="stat-box"><span class="stat-num">71</span><span class="stat-lbl">Questions</span></div>
-          <div class="stat-box"><span class="stat-num">4</span><span class="stat-lbl">Papers</span></div>
-          <div class="stat-box"><span class="stat-num">100%</span><span class="stat-lbl">Worked BOQs</span></div>
-        </div>
+        <span class="subject-kicker">AR 5.06 &middot; B.Arch Quantity Surveying &amp; Valuation</span>
+        <h1>Estimating &amp; Costing</h1>
+        <p>Start-to-end technical reference covering IS 1200 measurement rules, centre-line vs long-wall take-offs, rate analysis, bar bending schedules, valuation, and contract administration, followed by 71 worked university PYQs (Dec 2019 &ndash; Dec 2024).</p>
       </section>
 
-      <article class="q-card" id="EST-Q01" data-qid="EST-Q01" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
+      <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
+      <section id="studyGuide" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part I &middot; Syllabus Study Guide</span>
+            <h2>Core Principles, Formulas &amp; IS 1200 Reference</h2>
+          </div>
+        </div>
+
+        <article class="chapter" id="ch-1">
+          <span class="chapter-num">Chapter 01</span>
+          <h3>Types of Estimates &amp; IS 1200 Modes of Measurement</h3>
+          <p>An estimate forecasts the probable cost of a structure before execution. Preliminary estimates establish financial feasibility at the schematic stage, whereas detailed estimates price every item of work from working drawings for administrative approval, technical sanction, and tendering.</p>
+
+          <h4>Preliminary vs. Detailed Estimates</h4>
+          <p>Approximate methods rely on unit rates derived from recently completed buildings of similar specification and structural system. A detailed estimate breaks the project into two documents: the Measurement Sheet (length, breadth, height, and quantity per item) and the Abstract of Estimated Cost (quantities multiplied by Schedule of Rates, plus 3&ndash;5% contingencies and 1.5&ndash;2% work-charged establishment).</p>
+
+          <div class="formula-box">Plinth Area Estimate = Plinth Area (m&sup2;) &times; Plinth Area Rate (&#8377;/m&sup2;) &times; (Current BCI / Base BCI)<br>Cubic Content Estimate = Plinth Area &times; Height (Floor-to-Roof) &times; Cube Rate (&#8377;/m&sup3;)<br>Revised Estimate = Required when sanctioned cost is exceeded by &gt; 5% or material deviation &gt; 10%</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Estimate Type</th>
+                <th>Basis of Calculation</th>
+                <th>Purpose / Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Plinth Area Estimate</strong></td>
+                <td>External built-up area at floor level (excludes open courtyards, cantilevers &amp; lofts)</td>
+                <td>Administrative approval &amp; early budget</td>
+              </tr>
+              <tr>
+                <td><strong>Cube Rate Estimate</strong></td>
+                <td>Plinth area multiplied by height from floor top to flat roof top (or half-pitch)</td>
+                <td>Multi-storeyed buildings with varying heights</td>
+              </tr>
+              <tr>
+                <td><strong>Approximate Quantity</strong></td>
+                <td>Running-metre wall cost + foundation + roof per m&sup2;</td>
+                <td>Quick check when schematic plan is available</td>
+              </tr>
+              <tr>
+                <td><strong>Detailed Estimate</strong></td>
+                <td>Item-by-item quantities from working drawings + DSR/market rates</td>
+                <td>Technical sanction &amp; tender invitation</td>
+              </tr>
+              <tr>
+                <td><strong>Supplementary Estimate</strong></td>
+                <td>Additional work not included in original sanctioned scope</td>
+                <td>Mid-construction scope additions</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h4>IS 1200 Measurement Precision &amp; Deduction Rules</h4>
+          <p>IS 1200 standardises units and tolerances across Indian public works. Linear dimensions are measured to 0.01 m, areas to 0.01 m&sup2;, and volumes to 0.01 m&sup3; (woodwork cross-sections to 0.002 m; steel weight to 0.001 t or 1 kg).</p>
+          <ul>
+            <li><strong>Masonry openings (IS 1200 Part 3):</strong> No deduction is made for openings up to 0.10 m&sup2;, ends of joists/lintels/beams up to 0.05 m&sup2; in section, or bed plates. Openings exceeding 0.10 m&sup2; are deducted in full; jambs and sills are not measured separately.</li>
+            <li><strong>Plastering &amp; pointing (IS 1200 Part 12):</strong> No deduction for openings up to 0.50 m&sup2; (nothing added for jambs/soffits). For openings 0.50 m&sup2; to 3.00 m&sup2;, deduct 50% of the opening area (covers one face and compensates jambs/sills). Above 3.00 m&sup2;, deduct 100% and add jambs, soffits, and sills separately.</li>
+            <li><strong>Painting &amp; distempering:</strong> Multipliers convert flat elevation area to equivalent painted surface (e.g., fully panelled door = 1.30 per side or 2.25&ndash;2.60 both sides combined; fully glazed = 0.50&ndash;0.80 per side; collapsible gate = 1.50; corrugated sheets = 1.14).</li>
+          </ul>
+        </article>
+
+        <article class="chapter" id="ch-2">
+          <span class="chapter-num">Chapter 02</span>
+          <h3>Long-Wall / Short-Wall vs. Centre-Line Method</h3>
+          <p>Quantity take-off for earthwork, foundation concrete, damp-proof course (DPC), plinth masonry, and superstructure brickwork follows either the PWD Long-Wall / Short-Wall method or the Centre-Line method. Both yield identical volumes when junctions are handled accurately.</p>
+
+          <h4>Long-Wall / Short-Wall (Separate Wall) Method</h4>
+          <p>Walls running in one direction (typically the longer plan axis) are treated as external-to-external Long Walls, and perpendicular walls are treated as internal-to-internal Short Walls. Because footing widths step inward as height rises, Long-Wall length decreases from foundation to superstructure while Short-Wall length increases.</p>
+
+          <div class="formula-box">Long-Wall Length (Out-to-Out) = Centre-to-Centre Length + Breadth of Item (B)<br>Short-Wall Length (In-to-In) = Centre-to-Centre Length &minus; Breadth of Item (B)</div>
+
+          <h4>Centre-Line Method &amp; Junction Deductions</h4>
+          <p>The Centre-Line method sums the centre-line lengths of all walls of uniform cross-section in one step and multiplies by breadth and height. At every T-junction, the cross-wall's centre line stops at the main wall's centre line, overlapping half the main wall's breadth. At L-junctions (external corners), the extra half-breadth on the outside is balanced by the missing half-breadth on the inside, so zero deduction applies.</p>
+
+          <div class="formula-box">Net Centre-Line Length = Total Centre-Line Length &minus; (0.5 &times; Breadth of Item &times; Number of T-Junctions)<br>L-Junction (Corner) Deduction = 0 &nbsp;|&nbsp; Cross (+) Junction Deduction = 1.0 &times; Breadth (2 T-junctions)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>Long-Wall / Short-Wall Method</th>
+                <th>Centre-Line Method</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Best Suited For</strong></td>
+                <td>Buildings with varying wall thicknesses or different footing levels</td>
+                <td>Symmetrical plans with uniform wall thickness and circular/hexagonal plans</td>
+              </tr>
+              <tr>
+                <td><strong>Length Change per Course</strong></td>
+                <td>Recalculated at every step (PCC, 1st footing, 2nd footing, plinth, wall)</td>
+                <td>Constant base centre-line; adjust only for T-junctions using current breadth</td>
+              </tr>
+              <tr>
+                <td><strong>Error Risk</strong></td>
+                <td>Low for beginners; each wall itemised explicitly</td>
+                <td>Miscounting T-junctions or mixing different wall thicknesses</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-3">
+          <span class="chapter-num">Chapter 03</span>
+          <h3>Rate Analysis &amp; Material Quantification</h3>
+          <p>Rate analysis establishes the unit rate of an item of work by summing material cost, labour cost, tools and plants (T&amp;P), water charges, and contractor's profit. Standard analyses are computed for 10 m&sup3; of concrete or brickwork, or 100 m&sup2; of plastering/flooring, then divided to obtain the rate per 1 m&sup3; or 1 m&sup2;.</p>
+
+          <h4>Dry-to-Wet Volume Conversion Factors</h4>
+          <p>Voids between coarse and fine aggregates close up when water and cement are added. To produce 1 m&sup3; of compacted wet concrete, dry loose ingredients must total 1.52 to 1.54 m&sup3;. For cement mortar, voids in sand require 1.25 to 1.33 m&sup3; of dry ingredients per 1 m&sup3; of wet mortar.</p>
+
+          <div class="formula-box">Concrete Dry Volume = 1.54 &times; Wet Volume (m&sup3;) &nbsp;|&nbsp; Mortar Dry Volume = 1.33 &times; Wet Volume (m&sup3;)<br>Component Volume = (Mix Part / Sum of Mix Parts) &times; Dry Volume<br>Cement Bags (50 kg) = Cement Volume (m&sup3;) / 0.0347 &nbsp;(since 1 m&sup3; cement = 1440 kg = 28.8 bags)<br>Nominal Bricks (190&times;90&times;90 mm, 10 mm mortar) = 1 / (0.20 &times; 0.10 &times; 0.10) = 500 bricks / m&sup3;</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Work Item (Unit)</th>
+                <th>Dry Volume / Base</th>
+                <th>Key Material &amp; Overhead Norms</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>PCC 1:4:8 (1 m&sup3;)</strong></td>
+                <td>1.54 m&sup3; dry mix</td>
+                <td>Cement = 3.41 bags, Sand = 0.47 m&sup3;, Aggregate = 0.95 m&sup3;</td>
+              </tr>
+              <tr>
+                <td><strong>RCC 1:1.5:3 / M20 (1 m&sup3;)</strong></td>
+                <td>1.54 m&sup3; dry mix</td>
+                <td>Cement = 8.06 bags, Sand = 0.42 m&sup3;, Aggregate = 0.84 m&sup3; (steel measured separately)</td>
+              </tr>
+              <tr>
+                <td><strong>Brickwork 1:6 CM (1 m&sup3;)</strong></td>
+                <td>500 bricks + 0.30 m&sup3; dry mortar</td>
+                <td>Wet mortar &approx; 0.22&ndash;0.24 m&sup3;; dry mortar &approx; 0.30 m&sup3; &rarr; 1.24 bags cement + 0.26 m&sup3; sand</td>
+              </tr>
+              <tr>
+                <td><strong>12 mm Plaster 1:4 (100 m&sup2;)</strong></td>
+                <td>1.20 m&sup3; wet + 30% joints/wastage = 1.56 m&sup3;</td>
+                <td>Dry volume = 1.56 &times; 1.33 &approx; 2.07 m&sup3; &rarr; 12 bags cement + 1.66 m&sup3; sand</td>
+              </tr>
+              <tr>
+                <td><strong>Standard Overheads</strong></td>
+                <td>Applied on (Material + Labour)</td>
+                <td>Water charges = 1.5%, Sundries / T&amp;P = 1&ndash;2%, Contractor's Profit &amp; Overheads = 10&ndash;15%</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-4">
+          <span class="chapter-num">Chapter 04</span>
+          <h3>Bar Bending Schedule (BBS) &amp; Earthwork Volumes</h3>
+          <p>Reinforcement steel is billed by weight in kilograms or metric tonnes, derived from a Bar Bending Schedule that lists bar mark, diameter, shape, number of bars, cutting length, and unit weight. Road, canal, and site grading earthwork is computed from cross-sectional areas along fixed chainage intervals.</p>
+
+          <h4>BBS Cutting Length &amp; Bend Deductions</h4>
+          <p>When a bar is bent, the outer fibres stretch while the centre-line length remains slightly shorter than the sum of straight outer legs. IS 2502 specifies bend deductions and standard hook allowances per diameter <em>d</em>.</p>
+
+          <div class="formula-box">Unit Weight of Steel (kg/m) = d&sup2; / 162.2 &nbsp;(where d is bar diameter in mm)<br>Standard Hook Allowance (180&deg;) = 9d per hook (or 10d for mild steel U-hook; 18d for both ends)<br>Crank / Bent-up Bar Extra Length = 0.42 &times; H &nbsp;(at 45&deg;, where H = effective vertical crank depth)<br>Bend Deductions: 45&deg; bend = 1d &nbsp;|&nbsp; 90&deg; bend = 2d &nbsp;|&nbsp; 135&deg; stirrup hook bend = 3d</div>
+
+          <h4>Road &amp; Embankment Earthwork Formulas</h4>
+          <p>For a uniform formation width <em>B</em>, side slope <em>s</em>:1 (horizontal : vertical), and depth/height <em>d</em> at chainage interval <em>L</em>, the cross-sectional area at any station is <code>A = B&middot;d + s&middot;d&sup2;</code>.</p>
+
+          <div class="formula-box">Trapezoidal (Average End Area) Rule: V = (L / 2) &times; [A&#8321; + A&#8345; + 2(A&#8322; + A&#8323; + &hellip; + A&#8345;&#8331;&#8321;)]<br>Prismoidal (Simpson's) Rule (even intervals): V = (L / 3) &times; [A&#8321; + A&#8345; + 4(A&#8322; + A&#8324; + &hellip;) + 2(A&#8323; + A&#8325; + &hellip;)]<br>Mid-Sectional Area Method: V = (B&middot;d<sub>m</sub> + s&middot;d<sub>m</sub>&sup2;) &times; L &nbsp;where d<sub>m</sub> = (d&#8321; + d&#8322;) / 2</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Bar Diameter (mm)</th>
+                <th>Unit Weight (kg/m)</th>
+                <th>90&deg; Bend Deduction (2d)</th>
+                <th>180&deg; Hook (9d)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>8 mm</td>
+                <td>0.395 kg/m</td>
+                <td>16 mm</td>
+                <td>72 mm</td>
+              </tr>
+              <tr>
+                <td>10 mm</td>
+                <td>0.617 kg/m</td>
+                <td>20 mm</td>
+                <td>90 mm</td>
+              </tr>
+              <tr>
+                <td>12 mm</td>
+                <td>0.888 kg/m</td>
+                <td>24 mm</td>
+                <td>108 mm</td>
+              </tr>
+              <tr>
+                <td>16 mm</td>
+                <td>1.578 kg/m</td>
+                <td>32 mm</td>
+                <td>144 mm</td>
+              </tr>
+              <tr>
+                <td>20 mm</td>
+                <td>2.466 kg/m</td>
+                <td>40 mm</td>
+                <td>180 mm</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-5">
+          <span class="chapter-num">Chapter 05</span>
+          <h3>Valuation, Depreciation &amp; Sinking Fund</h3>
+          <p>Valuation determines the fair market price of a property at a given date for sale, mortgage, municipal taxation, or rent fixation. Cost reflects actual construction expenditure; value reflects present worth, which rises with location demand or falls with physical wear and obsolescence.</p>
+
+          <h4>Market Value vs. Book Value &amp; Scrap vs. Salvage</h4>
+          <ul>
+            <li><strong>Market Value:</strong> Price a property fetches in an open, competitive sale between a willing buyer and a willing seller.</li>
+            <li><strong>Book Value:</strong> Original construction cost minus total accumulated depreciation recorded in accounting books.</li>
+            <li><strong>Salvage Value:</strong> Value of a structure at the end of its utility period without being dismantled.</li>
+            <li><strong>Scrap Value:</strong> Value of dismantled materials (steel, timber, bricks) after deducting demolition cost; typically ~10% of original cost.</li>
+          </ul>
+
+          <h4>Depreciation &amp; Capitalisation Formulas</h4>
+          <div class="formula-box">Straight-Line Method: Annual Depreciation D = (C &minus; S) / n<br>Constant Percentage (Declining Balance): D<sub>rate</sub> = 1 &minus; (S / C)<sup>1/n</sup> &nbsp;|&nbsp; Value after m yrs = C(1 &minus; D<sub>rate</sub>)<sup>m</sup><br>Sinking Fund Annual Instalment: I = S &middot; i / [(1 + i)<sup>n</sup> &minus; 1]<br>Year's Purchase (YP): YP = 1 / (i<sub>r</sub> + i<sub>s</sub>) &nbsp;(dual rate) &nbsp;or&nbsp; YP = 1 / i &nbsp;(perpetuity)<br>Capitalised Value = Net Annual Rent &times; Year's Purchase (YP)</div>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Depreciation Method</th>
+                <th>Annual Charge Behaviour</th>
+                <th>Typical Application</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Straight-Line</strong></td>
+                <td>Uniform every year: (C &minus; S) / n</td>
+                <td>Standard municipal &amp; exam valuation</td>
+              </tr>
+              <tr>
+                <td><strong>Constant Percentage</strong></td>
+                <td>High in early years, tapers off geometrically</td>
+                <td>Plant, machinery, and tax accounting</td>
+              </tr>
+              <tr>
+                <td><strong>Sinking Fund</strong></td>
+                <td>Accumulates compound interest at rate <em>i</em> to recover capital <em>S</em></td>
+                <td>Long-life RCC/masonry buildings</td>
+              </tr>
+              <tr>
+                <td><strong>Quantity Survey</strong></td>
+                <td>Detailed inspection of remaining life per component</td>
+                <td>Refurbishment &amp; forensic valuation</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-6">
+          <span class="chapter-num">Chapter 06</span>
+          <h3>Tenders, Contracts &amp; Specifications</h3>
+          <p>A tender is a contractor's written offer to execute specified work within a stipulated time and cost. Once accepted by the client, the tender, drawings, general conditions, and technical specifications form a legally binding contract.</p>
+
+          <h4>Contract Types &amp; Risk Allocation</h4>
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Contract Type</th>
+                <th>Payment Mechanism</th>
+                <th>When Used</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Item-Rate (Unit Price)</strong></td>
+                <td>Contractor quotes rates against each BOQ item; paid on actual measured quantities</td>
+                <td>Public works (CPWD/PWD) where final quantities may vary</td>
+              </tr>
+              <tr>
+                <td><strong>Percentage-Rate</strong></td>
+                <td>Contractor quotes a single % above or below the department's DSR schedule</td>
+                <td>Routine civil works with fixed schedules of rates</td>
+              </tr>
+              <tr>
+                <td><strong>Lump-Sum</strong></td>
+                <td>Fixed total price for complete work per drawings &amp; specifications</td>
+                <td>Fully designed buildings with minimal expected variations</td>
+              </tr>
+              <tr>
+                <td><strong>Cost-Plus (Fee / %)</strong></td>
+                <td>Actual audited cost reimbursed + fixed fee or % overhead/profit</td>
+                <td>Urgent, repair, or undefined-scope works</td>
+              </tr>
+              <tr>
+                <td><strong>EPC / Turnkey</strong></td>
+                <td>Single-point responsibility for design, procurement, and commissioning</td>
+                <td>Infrastructure, industrial plants, and design-build projects</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h4>Financial Securities, Advances &amp; Escalation</h4>
+          <div class="formula-box">Earnest Money Deposit (EMD): 1% &ndash; 2% of estimated cost (submitted with tender; forfeited if bidder backs out)<br>Security Deposit (SD): 5% &ndash; 10% of contract value (EMD adjusted + retention deducted from running bills)<br>Mobilisation Advance: 5% &ndash; 10% of contract value against bank guarantee; recovered pro-rata from RA bills<br>Price Escalation (CPWD 10CC): &Delta;V = W &times; [P<sub>m</sub>(M<sub>1</sub>&minus;M<sub>0</sub>)/M<sub>0</sub> + P<sub>l</sub>(L<sub>1</sub>&minus;L<sub>0</sub>)/L<sub>0</sub> + P<sub>f</sub>(F<sub>1</sub>&minus;F<sub>0</sub>)/F<sub>0</sub>]</div>
+
+          <p><strong>Specifications:</strong> Brief specifications accompany preliminary estimates to define broad material class (e.g., first-class brickwork, M20 concrete). Detailed specifications form part of the contract document and prescribe material quality, mix proportions, workmanship tolerances, curing duration, and mode of measurement under IS 1200.</p>
+        </article>
+      </section>
+
+      <!-- ==================== PART II: SOLVED PYQs ==================== -->
+      <section id="pyqBank" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part II &middot; Solved PYQ Bank</span>
+            <h2>71 Worked University Questions (Dec 2019 &ndash; Dec 2024)</h2>
+          </div>
+        </div>
+
+        <div class="pyq-controls">
+          <div class="chip-row">
+            <button type="button" class="filter-chip active" data-filter-session="all">All</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2022">Dec 2022</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2019">Dec 2019</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <select id="topicFilter" class="filter-select" aria-label="Filter by Topic">
+              <option value="all">All Topics</option>
+              <option value="Quantity Take-off">Quantity Take-off</option>
+              <option value="Rate Analysis">Rate Analysis</option>
+              <option value="Area &amp; Preliminary Estimates">Area &amp; Preliminary Estimates</option>
+              <option value="Cost Index (BCI)">Cost Index (BCI)</option>
+              <option value="Estimation Theory &amp; Sanctions">Estimation Theory &amp; Sanctions</option>
+              <option value="MCQs &amp; Concrete Mixes">MCQs &amp; Concrete Mixes</option>
+            </select>
+            <select id="typeFilter" class="filter-select" aria-label="Filter by Question Type">
+              <option value="all">All Types</option>
+              <option value="Numerical / Drawing">Numerical / Drawing</option>
+              <option value="Theory / Short Note">Theory / Short Note</option>
+              <option value="Differentiation">Differentiation</option>
+              <option value="MCQ">MCQ</option>
+              <option value="Drawing / Data Reference">Drawing / Data Reference</option>
+            </select>
+            <label class="toggle-row" style="font-size:12.5px;display:inline-flex;align-items:center;gap:5px;cursor:pointer;">
+              <input type="checkbox" id="repeatOnly">
+              <span>Repeated Only</span>
+            </label>
+          </div>
+        </div>
+
+<article class="q-card" id="EST-Q01" data-qid="EST-Q01" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
     <div class="q-badges">
       <span class="badge badge-qid">EST-Q01</span>
@@ -6734,9 +7054,10 @@
   </div>
 </article>
 
-      <div id="emptyState" class="empty-state">
-        No questions match your current filters. Try clearing the search box or switching to "All".
-      </div>
+        <div id="emptyState" class="empty-state">
+          No questions match your current filters. Try clearing the search box or switching to "All".
+        </div>
+      </section>
     </main>
   </div>
 

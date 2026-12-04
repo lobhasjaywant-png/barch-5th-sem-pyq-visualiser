@@ -13,91 +13,380 @@
 </head>
 <body data-subject="building-construction">
   <header class="topbar">
-    <a class="back-link" href="./index.html">← All Subjects</a>
+    <a class="back-link" href="./index.html">← Hub</a>
     <div class="topbar-title">
       <span class="topbar-code">AR 5.02</span>
       <span class="topbar-name">Building Construction</span>
     </div>
+    <div class="view-tabs" role="tablist" aria-label="View mode">
+      <button class="view-tab active" data-set-view="all" type="button">All</button>
+      <button class="view-tab" data-set-view="guide" type="button">Study Guide</button>
+      <button class="view-tab" data-set-view="qa" type="button">Solved PYQs</button>
+    </div>
     <div class="search-wrap">
-      <span class="search-icon">🔍</span>
-      <input id="searchInput" class="search-input" type="search" placeholder="Search questions, layers, IS codes, materials...">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search guide, PYQs, layers, IS codes...">
     </div>
     <div class="topbar-actions">
       <div class="progress-pill">
-        <span id="progressText">0 / 28 revised</span>
+        <span id="progressText">0/28</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
       </div>
-      <button id="toggleAllRecall" class="btn btn-sm" type="button">Test Yourself Mode</button>
-      <button id="themeToggle" class="btn btn-sm" type="button">Dark Mode</button>
+      <button id="toggleAllRecall" class="btn btn-sm" type="button">Test Yourself</button>
+      <button id="themeToggle" class="btn btn-sm" type="button">Dark</button>
     </div>
   </header>
 
   <div class="layout">
-    <aside class="sidebar">
-      <div class="filter-group">
-        <span class="filter-label">Exam Session</span>
-        <div class="chip-row">
-          <button class="filter-chip active" data-filter-session="all" type="button">All</button>
-          <button class="filter-chip" data-filter-session="Dec 2024" type="button">Dec 2024</button>
-          <button class="filter-chip" data-filter-session="Dec 2023" type="button">Dec 2023</button>
-          <button class="filter-chip" data-filter-session="Dec 2022" type="button">Dec 2022</button>
-          <button class="filter-chip" data-filter-session="Dec 2019" type="button">Dec 2019</button>
-        </div>
+    <aside class="sidebar" aria-label="Table of contents">
+      <div class="toc-group">
+        <span class="toc-heading">Part I · Study Guide (7 Ch.)</span>
+        <div id="guideToc" class="jump-list"></div>
       </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="topicFilter">Topic</label>
-        <select id="topicFilter" class="filter-select">
-          <option value="all">All Topics (28)</option>
-          <option value="Basement & Waterproofing">Basement &amp; Waterproofing</option>
-          <option value="Ramps & Parking">Ramps &amp; Parking</option>
-          <option value="Terrace Garden">Terrace Garden</option>
-          <option value="Skylights & Atriums">Skylights &amp; Atriums</option>
-          <option value="Green Walls">Green Walls</option>
-          <option value="Passive Solar & Insulation">Passive Solar &amp; Insulation</option>
-          <option value="Wet Area & Section">Wet Area &amp; Section</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="filter-label" for="typeFilter">Question Type</label>
-        <select id="typeFilter" class="filter-select">
-          <option value="all">All Types</option>
-          <option value="Short Notes">Short Notes / Theory</option>
-          <option value="Construction Drawing">Construction Drawing (Plan/Sec)</option>
-          <option value="Detail Section">1:5 / 1:25 Detail Section</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label class="toggle-row">
-          <span>High-Yield / Repeated Only</span>
-          <input id="repeatOnly" type="checkbox">
-        </label>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Quick Jump (28 Questions)</span>
+      <div class="toc-group">
+        <span class="toc-heading">Part II · Solved PYQs (28)</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
 
     <main class="main-col">
       <section class="subject-banner">
-        <div>
-          <h1>AR 5.02 — Building Construction</h1>
-          <p>Interactive animated construction details, waterproofing assemblies, basement ramps, terrace gardens, skylights, green walls &amp; passive solar systems across Dec 2019 – Dec 2024.</p>
-        </div>
-        <div class="banner-stats">
-          <div class="stat-box"><span class="stat-num">28</span><span class="stat-lbl">Questions</span></div>
-          <div class="stat-box"><span class="stat-num">4</span><span class="stat-lbl">PYQ Papers</span></div>
-          <div class="stat-box"><span class="stat-num">7</span><span class="stat-lbl">Core Topics</span></div>
-        </div>
+        <span class="subject-kicker">AR 5.02 · Architectural Engineering &amp; Construction Detailing</span>
+        <h1>Building Construction</h1>
+        <p>Complete syllabus study guide and 28 solved PYQs (Dec 2019 – Dec 2024) covering passive solar envelopes, roof thermal insulation, deep basement waterproofing, ramps, terrace gardens, skylights, and green walls.</p>
       </section>
 
-      <div id="emptyState" class="empty-state">
-        No questions match your current filters. Try clearing the search or switching session/topic.
-      </div>
+      <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
+      <section id="studyGuide" class="part-section" aria-label="Syllabus Study Guide">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part I · Syllabus Study Guide</span>
+            <h2>Core Construction Systems &amp; Detailing Reference</h2>
+          </div>
+        </div>
+
+        <article class="chapter" id="ch-1">
+          <span class="chapter-num">Chapter 01</span>
+          <h3>Passive Solar Heating &amp; Cooling</h3>
+          <p>Passive systems regulate indoor thermal comfort using building orientation, thermal mass, glazing, and buoyancy-driven airflow without mechanical plant. In exam sections, always indicate solar angle (winter low vs. summer high), thermal mass thickness, and convection arrows.</p>
+
+          <h4>1.1 Cold-Climate Heating: Trombe Wall &amp; Solar Chimney</h4>
+          <ul>
+            <li><strong>Trombe Wall (Indirect Gain):</strong> A 300–450 mm high-density masonry or RCC storage wall painted matte black/dark (absorptance &alpha; &ge; 0.90) behind south-facing double glazing (50–100 mm air cavity). Upper and lower operable vents (~1% of wall area each) drive daytime thermosiphon circulation; vents close at night while stored heat conducts inward with an 8–10 hr time lag.</li>
+            <li><strong>Solar Chimney (Stack Exhaust):</strong> Vertical shaft extending 1.5–2.0 m above the roof with a black-anodized absorber plate and south/west glazing. Solar-heated air rises and exhausts at the top, pulling cooler air from shaded north-side or earth-tube inlets ($\Delta P = \rho g h \Delta T / T$).</li>
+          </ul>
+
+          <h4>1.2 Hot-Dry vs. Warm-Humid Passive Strategies</h4>
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>Hot &amp; Dry (e.g., Jodhpur, Jaipur)</th>
+                <th>Warm &amp; Humid (e.g., Mumbai, Chennai)</th>
+                <th>Composite (e.g., Delhi)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Wall Mass &amp; U-Value</strong></td>
+                <td>300–450 mm brick/stone/rat-trap bond; high thermal mass (9–12 hr lag)</td>
+                <td>Lightweight, low thermal mass (150–200 mm AAC) to cool rapidly at night</td>
+                <td>Insulated cavity wall or AAC + over-deck roof insulation (ECBC compliant)</td>
+              </tr>
+              <tr>
+                <td><strong>Openings &amp; Plan</strong></td>
+                <td>Compact, inward-looking courtyard; small shaded apertures (WWR 10–15%)</td>
+                <td>Linear, staggered plan (1:5–1:7 depth); large cross-ventilation openings (WWR 25–35%)</td>
+                <td>Court + operable shading; seal in peak summer, open in monsoon/winter</td>
+              </tr>
+              <tr>
+                <td><strong>Cooling Mechanism</strong></td>
+                <td>Evaporative cooling (wind tower + wet khus mats), night-flush ventilation, jaali screens</td>
+                <td>Continuous air movement (0.5–1.5 m/s), 900–1200 mm deep eaves/verandahs</td>
+                <td>Seasonal switch: evaporative cooling (Apr–Jun) + solar gain (Dec–Jan)</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-2">
+          <span class="chapter-num">Chapter 02</span>
+          <h3>Roof Thermal Insulation</h3>
+          <p>Exposed flat RCC roofs account for 50–70% of top-floor conductive heat gain in tropical climates. Per <strong>ECBC 2017</strong>, commercial roof U-value must not exceed <strong>0.33 W/m&sup2;&middot;K</strong> (or 0.20–0.26 W/m&sup2;&middot;K for conditioned spaces) alongside high-albedo cool-roof finishes (SRI &ge; 78).</p>
+
+          <h4>2.1 Over-Deck (Inverted) vs. Under-Deck vs. Traditional</h4>
+          <ul>
+            <li><strong>Over-Deck Inverted Roof (Preferred):</strong> 150 mm RCC slab &rarr; 1:80 sloped screed &rarr; 4 mm APP/SBS waterproofing membrane &rarr; 50–75 mm <strong>XPS (Extruded Polystyrene)</strong> or 50 mm PUF boards &rarr; 120 gsm geotextile filter &rarr; 50 mm river-pebble ballast or 40 mm PCC pavers. Placing insulation <em>above</em> the membrane shields the waterproofing from UV degradation and thermal shock (&Delta;T &gt; 40 &deg;C).</li>
+            <li><strong>Under-Deck Insulation:</strong> 50–75 mm rockwool/mineral wool batts (48–64 kg/m&sup3;) or closed-cell elastomeric foam fixed to the slab soffit with GI/nylon pins + aluminium-foil vapour barrier + suspended gypsum false ceiling. Leaves the RCC slab exposed to daytime solar expansion.</li>
+            <li><strong>Traditional Mud Phuska &amp; Foam Concrete:</strong> 75–100 mm compacted clay-bhusa (mud phuska) + 25 mm mud-mortar + 25 mm brick tile, or 75–100 mm cellular lightweight foam concrete (400–600 kg/m&sup3;) topped with broken-china mosaic (SRI &gt; 78).</li>
+          </ul>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Insulation Material</th>
+                <th>Conductivity <em>k</em> (W/m&middot;K)</th>
+                <th>Typical Thickness</th>
+                <th>Placement &amp; Key Advantage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>PUF (Polyurethane Foam)</strong></td>
+                <td>0.022 – 0.026</td>
+                <td>40 – 50 mm</td>
+                <td>Over-deck spray/board; lowest <em>k</em>, monolithic seamless layer</td>
+              </tr>
+              <tr>
+                <td><strong>XPS (Extruded Polystyrene)</strong></td>
+                <td>0.028 – 0.032</td>
+                <td>50 – 75 mm</td>
+                <td>Inverted over-deck; closed-cell (&lt;1% water absorption), high compressive strength (300 kPa)</td>
+              </tr>
+              <tr>
+                <td><strong>Rockwool / Mineral Wool</strong></td>
+                <td>0.035 – 0.040</td>
+                <td>50 – 75 mm</td>
+                <td>Under-deck; non-combustible (Euroclass A1) + acoustic absorption</td>
+              </tr>
+              <tr>
+                <td><strong>Cellular Foam Concrete</strong></td>
+                <td>0.10 – 0.14</td>
+                <td>75 – 100 mm</td>
+                <td>Over-deck screed-cum-insulation; serves as 1:80 slope to rain outlets</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-3">
+          <span class="chapter-num">Chapter 03</span>
+          <h3>Deep Basements &amp; Waterproofing</h3>
+          <p>Double and triple basements (-6.6 m to -10.5 m) resist lateral earth pressure, hydrostatic uplift below the water table, and seepage at cold joints. Reference standards: <strong>IS 3067</strong> (general waterproofing), <strong>IS 2645</strong> (integral waterproofing), and <strong>IS 3370</strong> (liquid-retaining concrete).</p>
+
+          <h4>3.1 Excavation, Dewatering &amp; Retaining Systems</h4>
+          <ul>
+            <li><strong>Dewatering:</strong> Well-point system (suction lift up to 5–6 m in sandy soils) or deep-well submersible pumps (&gt;6 m depth) maintaining the water table 1.0 m below formation level until dead-weight superstructure overcomes uplift.</li>
+            <li><strong>Retaining Walls:</strong> Cantilever/propped RCC retaining wall (300–400 mm, M30/M35) for open-cut sites; <strong>RCC Diaphragm Wall</strong> (600–800 mm) or <strong>Secant Pile Wall</strong> for tight urban plots adjacent to existing foundations.</li>
+          </ul>
+
+          <h4>3.2 Three Principal Basement Waterproofing Methods</h4>
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Assembly &amp; Thickness</th>
+                <th>Joints &amp; Termination</th>
+                <th>Best Application</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Box-Type Positive Membrane Tanking</strong></td>
+                <td>100 mm M10 PCC &rarr; 4 mm APP or 1.5 mm pre-applied HDPE membrane &rarr; 50 mm screed &rarr; 450–600 mm M30/M35 raft &rarr; 300 mm retaining wall &rarr; 115 mm brick protection wall</td>
+                <td>230 mm PVC/swellable waterstop at raft–wall cove fillet; turn membrane up to terminate 300 mm above NGL in reglet</td>
+                <td>High hydrostatic water table; positive-side barrier</td>
+              </tr>
+              <tr>
+                <td><strong>2. Crystalline Integral (IS 2645)</strong></td>
+                <td>Crystalline admixture (0.8–1.0% by cement weight) in M30/M35 concrete (w/c &le; 0.45) + 25 mm crystalline mortar topping</td>
+                <td>Hydrophilic swellable waterbar (20&times;10 mm) at all construction joints; self-heals hairline cracks &le; 0.4 mm</td>
+                <td>Zero-setback diaphragm walls where external tanking is impossible</td>
+              </tr>
+              <tr>
+                <td><strong>3. Cavity-Drainage (Type C)</strong></td>
+                <td>8–20 mm studded/dimpled HDPE membrane on inner face of retaining wall + 115 mm inner block lining</td>
+                <td>Perimeter French drain channel sloped 1:100 to dual submersible sump pumps</td>
+                <td>Retrofit basements or severe water pressure where controlled drainage is safer than full containment</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-4">
+          <span class="chapter-num">Chapter 04</span>
+          <h3>Basement Ramps &amp; Parking Design</h3>
+          <p>Basement ramps must balance vehicle ground clearance, sightlines, stormwater interception, and structural framing against <strong>NBC 2016</strong> and municipal DCR/Bye-law norms.</p>
+
+          <h4>4.1 Geometric &amp; Structural Standards</h4>
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Element</th>
+                <th>Standard Dimension / Ratio</th>
+                <th>Engineering Rationale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ramp Slope</strong></td>
+                <td><strong>1:10</strong> standard (1:8 max for short private/commercial runs)</td>
+                <td>Safe traction and braking; grooved/broom-finished 40 mm VDF or herringbone concrete</td>
+              </tr>
+              <tr>
+                <td><strong>Transition Curves</strong></td>
+                <td><strong>1:20</strong> slope over 3.0–4.0 m at top and bottom</td>
+                <td>Prevents sedan front-bumper and mid-chassis scraping at grade breaks</td>
+              </tr>
+              <tr>
+                <td><strong>Ramp Width</strong></td>
+                <td><strong>3.5–4.0 m</strong> (one-way) / <strong>6.5–7.5 m</strong> (two-way) + 300 mm kerbs</td>
+                <td>Min inner turning radius 4.5 m, outer radius 8.5–9.0 m for curved/helical ramps</td>
+              </tr>
+              <tr>
+                <td><strong>Parking Bay &amp; Aisle</strong></td>
+                <td><strong>2.5 m &times; 5.0 m</strong> bay (3.6&times;5.0 m accessible) + <strong>6.0 m</strong> aisle (90&deg;)</td>
+                <td>7.5–8.5 m structural column grid accommodates 3 bays cleanly</td>
+              </tr>
+              <tr>
+                <td><strong>Clear Headroom</strong></td>
+                <td><strong>2.40 m</strong> clear below soffit/ducts (3.3–3.6 m floor-to-floor)</td>
+                <td>Allows 500–600 mm RCC beams + 450 mm HVAC/sprinkler zones</td>
+              </tr>
+              <tr>
+                <td><strong>Drainage &amp; Ventilation</strong></td>
+                <td>300&times;300 mm grated trench drain at top &amp; bottom; 6–12 ACH exhaust</td>
+                <td>Oil-grit interceptor + dual sump pumps; jet fans + CO sensors per NBC Part 4</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="chapter" id="ch-5">
+          <span class="chapter-num">Chapter 05</span>
+          <h3>Terrace Gardens &amp; Wet Area Details</h3>
+          <p>Landscape slabs and sunken wet areas fail primarily at penetrations, thresholds, and perimeter upstands. Separate the waterproofing layer from plant roots and maintain positive drainage under saturated soil.</p>
+
+          <h4>5.1 Intensive vs. Extensive Terrace Gardens</h4>
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Extensive Green Roof</th>
+                <th>Intensive Terrace Garden</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Soil Depth &amp; Load</strong></td>
+                <td>75 – 150 mm; 1.0 – 1.8 kN/m&sup2; saturated</td>
+                <td>300 – 600 mm (up to 1000 mm in tree planters); 4.0 – 6.5 kN/m&sup2;</td>
+              </tr>
+              <tr>
+                <td><strong>7-Layer Buildup (Bottom-Up)</strong></td>
+                <td colspan="2">150–200 mm RCC slab &rarr; 1:80 sloped screed &rarr; 4 mm root-resistant APP/EPDM membrane (turned up 300 mm into parapet reglet) &rarr; 25 mm protection screed &rarr; 25–30 mm HDPE drainage cell &rarr; 120–150 gsm non-woven geotextile &rarr; lightweight growing medium (coco-peat + perlite + vermicompost)</td>
+              </tr>
+              <tr>
+                <td><strong>Perimeter &amp; Threshold</strong></td>
+                <td colspan="2"><strong>300 mm wide gravel border</strong> (20 mm washed pebbles) along parapet + 110 mm uPVC domed rainwater outlets; indoor FFL stepped <strong>+150 mm</strong> above terrace finished level with recessed slot drain at sliding doors</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h4>5.2 Wet Area Sunken Slab Detail</h4>
+          <ul>
+            <li><strong>Sunken Depth:</strong> 200–300 mm RCC slab drop to house 75–110 mm soil/waste pipes and P/bottle traps at 1:40–1:60 slope.</li>
+            <li><strong>Waterproofing &amp; Filling:</strong> 2 coats polymer-modified cementitious or elastomeric waterproofing on slab and turned up <strong>300 mm</strong> on walls (1800 mm in shower zone) &rarr; 24-hr ponding test &rarr; lightweight brickbat/AAC-bat coba or foam-concrete fill &rarr; 25 mm 1:4 cement mortar bed &rarr; anti-skid tiles sloped 1:60 to nahani trap.</li>
+          </ul>
+        </article>
+
+        <article class="chapter" id="ch-6">
+          <span class="chapter-num">Chapter 06</span>
+          <h3>Skylights &amp; Atriums</h3>
+          <p>Overhead glazing introduces three simultaneous hazards: impact/fall-through safety, excessive solar heat gain (SHGC), and rainwater leakage at the roof curb.</p>
+
+          <h4>6.1 Framing, Safety Glazing &amp; Curb Junction</h4>
+          <ul>
+            <li><strong>Primary &amp; Secondary Framing:</strong> Spans &le; 3 m can use extruded thermally-broken aluminium rafters; spans of 4–6 m require <strong>MS RHS/SHS primary rafters</strong> (e.g., 120&times;60&times;4 mm @ 1.25 m c/c) with aluminium glazing caps, EPDM gaskets, and internal condensation gutters.</li>
+            <li><strong>Mandatory Overhead Safety Glazing:</strong> <strong>24–28 mm Laminated DGU</strong>: 6 mm heat-strengthened tinted/low-E outer pane + 12 mm argon/air cavity + <strong>6.38 mm PVB laminated inner pane</strong> (3+3 mm with 0.38 mm PVB interlayer) so broken glass remains adhered to the film rather than falling onto occupants. Target SHGC &le; 0.25–0.35.</li>
+            <li><strong>Roof-Curb Junction:</strong> 200–250 mm high RCC upstand curb cast monolithically with the roof slab; roof waterproofing turns up to the curb top under a 2 mm anodized aluminium flashing apron.</li>
+            <li><strong>Glare &amp; Heat Control:</strong> Ceramic frit (40–60% coverage), external motorised/fixed louvers, or north-facing sawtooth monitors; operable gable or clerestory louvers at the apex exhaust stratified hot air via stack effect.</li>
+          </ul>
+        </article>
+
+        <article class="chapter" id="ch-7">
+          <span class="chapter-num">Chapter 07</span>
+          <h3>Green Walls &amp; Vertical Facades</h3>
+          <p>Vegetated facades lower exterior wall surface temperatures by 3–6 &deg;C, mitigate Urban Heat Island (UHI) effect, and absorb traffic noise, provided structural loads and moisture isolation are engineered properly.</p>
+
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Attribute</th>
+                <th>Green Facade (Trellis / Cable)</th>
+                <th>Living Wall (Modular Panel / Felt)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Support System</strong></td>
+                <td>SS 316 wire cables (4–6 mm) or galvanized MS/Al trellis mesh anchored off-facade</td>
+                <td>Hot-dip galvanized MS/Al subframe + waterproof PVC/ACP backing board + modular geotextile/planter trays</td>
+              </tr>
+              <tr>
+                <td><strong>Dead + Wet Load</strong></td>
+                <td>15 – 30 kg/m&sup2;</td>
+                <td>40 – 80 kg/m&sup2; (design anchors for saturated weight + wind suction)</td>
+              </tr>
+              <tr>
+                <td><strong>Wall Isolation</strong></td>
+                <td>100 – 150 mm air gap prevents root penetration into plaster/masonry</td>
+                <td>50 – 75 mm ventilated cavity + elastomeric damp-proof coat on parent RCC/brick wall</td>
+              </tr>
+              <tr>
+                <td><strong>Irrigation &amp; Drainage</strong></td>
+                <td>Ground planter or intermediate planter troughs with drip line</td>
+                <td>Automated top/mid-level <strong>drip irrigation</strong> (2–4 L/hr pressure-compensated emitters, solenoid timer) + bottom SS gutter to STP/reuse</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- ==================== PART II: SOLVED PYQs ==================== -->
+      <section id="pyqBank" class="part-section" aria-label="Solved PYQ Bank">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part II · Solved PYQ Bank (Dec 2019 – Dec 2024)</span>
+            <h2>28 Exam Questions with Interactive Sections</h2>
+          </div>
+        </div>
+
+        <div class="pyq-controls">
+          <div class="chip-row">
+            <button class="filter-chip active" data-filter-session="all" type="button">All</button>
+            <button class="filter-chip" data-filter-session="Dec 2024" type="button">Dec 2024</button>
+            <button class="filter-chip" data-filter-session="Dec 2023" type="button">Dec 2023</button>
+            <button class="filter-chip" data-filter-session="Dec 2022" type="button">Dec 2022</button>
+            <button class="filter-chip" data-filter-session="Dec 2019" type="button">Dec 2019</button>
+          </div>
+          <div class="chip-row">
+            <select id="topicFilter" class="filter-select" aria-label="Filter by topic">
+              <option value="all">All Topics (28)</option>
+              <option value="Basement & Waterproofing">Basement &amp; Waterproofing</option>
+              <option value="Ramps & Parking">Ramps &amp; Parking</option>
+              <option value="Terrace Garden">Terrace Garden</option>
+              <option value="Skylights & Atriums">Skylights &amp; Atriums</option>
+              <option value="Green Walls">Green Walls</option>
+              <option value="Passive Solar & Insulation">Passive Solar &amp; Insulation</option>
+              <option value="Wet Area & Section">Wet Area &amp; Section</option>
+            </select>
+            <select id="typeFilter" class="filter-select" aria-label="Filter by question type">
+              <option value="all">All Types</option>
+              <option value="Short Notes">Short Notes / Theory</option>
+              <option value="Construction Drawing">Construction Drawing (Plan/Sec)</option>
+              <option value="Detail Section">1:5 / 1:25 Detail Section</option>
+            </select>
+            <label class="filter-chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+              <input id="repeatOnly" type="checkbox">
+              <span>Repeated Only</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          No questions match your current filters. Try clearing the search or switching session/topic.
+        </div>
 
       <!-- ==================== BC-Q01 ==================== -->
       <article class="q-card" id="BC-Q01" data-qid="BC-Q01" data-session="Dec 2023" data-topic="Passive Solar & Insulation" data-type="Short Notes" data-repeated="true">
@@ -806,9 +1095,10 @@
           <div class="exam-answer">
             <h3>Double Basement Design Parameters (Retail Mall)</h3>
             <ul>
-              <li><strong>Floor-to-Floor Height:</strong> Upper &amp; Lower basements = <strong>3300–3600 mm</strong> each (to accommodate 600 mm beams + 450 mm HVAC/fire ducts + 2400 mm clear headroom).</li>
-              <li><strong>Structural Elements:</strong> RCC Raft = <strong>450–600 mm</strong> (M30/M35); RCC Retaining Wall = <strong>300–350 mm</strong>; PCC Bed = <strong>100–150 mm</strong> (M10/M15).</li>
-              <li><strong>Waterproofing Envelope:</strong> Continuous positive-side barrier from raft PCC up the retaining wall, terminating <strong>300 mm above NGL</strong> inside a reglet groove.</li>
+              <li><strong>Floor-to-Floor Height:</strong> Upper Basement (B1 = -3.60 m) &amp; Lower Basement (B2 = -7.20 m) = <strong>3300–3600 mm</strong> each (accommodates 600 mm RCC beams + 450 mm HVAC/sprinkler ducts + <strong>2400 mm minimum clear headroom</strong>).</li>
+              <li><strong>Structural Elements (M30/M35):</strong> RCC Raft = <strong>450–600 mm</strong> over <strong>100–150 mm M10/M15 PCC</strong>; RCC Retaining Wall = <strong>300–350 mm</strong> with <strong>230 mm PVC waterstop</strong> at raft–wall construction joint and 75×75 mm cement-sand cove fillet.</li>
+              <li><strong>Waterproofing Envelope (IS 3067):</strong> Continuous positive-side tanking (4 mm APP or 1.5 mm pre-applied HDPE membrane + 50 mm protection screed under raft + 115 mm brick protection wall externally), terminating <strong>300 mm above NGL</strong> in a 25×25 mm reglet groove under a 900 mm wide 1:50 plinth protection apron.</li>
+              <li><strong>Floor Finish &amp; Drainage:</strong> 40 mm vacuum-dewatered flooring (VDF) / IPS over 25 mm crystalline screed, sloped 1:100 to perimeter drains connected to oil-grit interceptor and dual sump pumps.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a small 1:100 key section showing B1, B2, NGL, and GF, with circled callouts pointing to the full 1:5 details in BC-Q09 and BC-Q10.</div>
@@ -1593,9 +1883,9 @@
           <div class="exam-answer">
             <h3>Intensive Terrace Garden (6 m × 15 m = 90 m²)</h3>
             <ul>
-              <li><strong>Zoning:</strong> Hardscape dining deck (35 m²) outside cafeteria + Softscape lawn (35 m²) + Raised perimeter planters 600 mm deep (20 m²).</li>
-              <li><strong>Waterproofing &amp; Drainage:</strong> 1:80 sloped screed → 4 mm root-resistant APP membrane → 25 mm protection screed → 30 mm HDPE drainage cell → 120 gsm geotextile → 300 mm (lawn) / 600 mm (planter) lightweight soil.</li>
-              <li><strong>Irrigation:</strong> Automated <strong>drip irrigation</strong> in planters (4 L/hr emitters) + <strong>pop-up micro-sprinklers</strong> for lawn, fed by treated STP/rainwater harvesting tank with moisture sensor.</li>
+              <li><strong>Spatial Zoning:</strong> Hardscape dining deck (35 m², flamed granite/WPC on 50 mm mortar bed) outside cafeteria + Softscape lawn (35 m²) + Raised perimeter planters 600 mm deep (20 m²) for palms/shrubs.</li>
+              <li><strong>7-Layer Waterproofing &amp; Drainage:</strong> 150 mm M25 RCC slab &rarr; 1:80 sloped screed &rarr; 4 mm root-resistant APP membrane (turned up 300 mm into parapet reglet + Al flashing) &rarr; 25 mm protection screed &rarr; 30 mm HDPE drainage cell &rarr; 120 gsm non-woven geotextile &rarr; 300 mm (lawn) / 600 mm (planter) lightweight soil (coco-peat + perlite + garden soil, saturated load 4.5–6.0 kN/m²).</li>
+              <li><strong>Edge, Threshold &amp; Irrigation:</strong> Indoor cafeteria FFL stepped <strong>+150 mm</strong> with recessed SS slot drain at sliding doors; <strong>300 mm wide gravel border</strong> along 1050 mm parapet; automated <strong>drip irrigation</strong> in planters (4 L/hr emitters) + <strong>pop-up micro-sprinklers</strong> for lawn fed from STP/RWH tank.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Dimensioned 6m×15m Plan linked to Cafeteria, plus 1:10 sections through (a) Raised Planter and (b) Cafeteria Threshold + Hard/Soft Junction.</div>
@@ -1955,9 +2245,10 @@
           <div class="exam-answer">
             <h3>Component Specifications (8.5 m × 17 m = 144.5 m²)</h3>
             <ul>
-              <li><strong>Parapet Detail:</strong> 230 mm parapet (1050 mm high) with 25 mm granite coping sloped inward + drip mould; WP membrane turned up <strong>300 mm</strong> into reglet; <strong>300 mm wide gravel border</strong> (20 mm washed pebbles) separating soil from parapet to prevent dampness and keep outlets accessible.</li>
-              <li><strong>Hard–Soft Junction:</strong> 100×200 mm precast RCC / granite kerb separates hardscape pavers (on 50 mm mortar bed) from 250 mm softscape lawn.</li>
-              <li><strong>Planter Section:</strong> 115 mm brick/RCC walls, internal APP WP, 30 mm drainage cell, geotextile, 500 mm soil, bottom weep pipe.</li>
+              <li><strong>7-Layer Terrace Assembly:</strong> 150 mm RCC slab &rarr; 50–100 mm sloped screed (1:80) &rarr; 4 mm root-resistant APP membrane (24-hr ponding test) &rarr; 25 mm protection screed &rarr; 25–30 mm HDPE drainage cell &rarr; 120 gsm geotextile &rarr; 250 mm lightweight soil.</li>
+              <li><strong>Parapet &amp; Gravel Drain Detail:</strong> 230 mm parapet (1050 mm high) with 25 mm granite coping sloped inward + drip mould; WP membrane turned up <strong>300 mm</strong> into reglet + Al flashing; <strong>300 mm wide gravel border</strong> (20 mm washed pebbles) separating soil from parapet to prevent dampness and keep 110 mm uPVC domed rainwater outlets accessible.</li>
+              <li><strong>Hard–Soft Junction:</strong> 100×200 mm precast RCC / granite kerb separates hardscape pavers (on 50 mm 1:4 mortar bed) from 250 mm softscape lawn.</li>
+              <li><strong>Planter Section:</strong> 115 mm brick/RCC walls with 20 mm coping, internal APP WP, 30 mm drainage cell, geotextile, 500 mm soil, and bottom 40 mm PVC weep pipes draining to gravel strip.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> 8.5m×17m Plan + 3 enlarged 1:10 sections (Typical Lawn, Raised Planter, Parapet with 300mm gravel strip &amp; 110mm rainwater pipe).</div>
@@ -2034,9 +2325,9 @@
           <div class="exam-answer">
             <h3>Specifications (5.0 m × 5.0 m School Skylight)</h3>
             <ul>
-              <li><strong>Module &amp; Structure:</strong> 4×4 grid of <strong>1250×1250 mm</strong> panels supported on <strong>120×60×4 mm MS RHS</strong> rafters @ 1250 mm c/c and 60×40 mm purlins, welded to base plates on RCC curb.</li>
-              <li><strong>Glazing:</strong> <strong>24 mm Laminated DGU</strong> (6 mm heat-strengthened tinted outer + 12 mm air gap + 6.38 mm PVB laminated inner safety glass, SHGC 0.28).</li>
-              <li><strong>Roof Junction:</strong> 250 mm high × 200 mm wide RCC curb around 5m×5m opening; brickbat coba/APP roof WP turns up 250 mm on curb, capped with 2 mm anodized Al flashing + condensation gutter.</li>
+              <li><strong>Module &amp; Structure:</strong> 4×4 grid of <strong>1250×1250 mm</strong> panels on a 15°–20° hipped/pyramid pitch, supported by <strong>120×60×4 mm MS RHS</strong> primary rafters @ 1250 mm c/c and 60×40 mm purlins welded to 8 mm MS base plates anchored to the RCC curb with M12 J-bolts.</li>
+              <li><strong>Overhead Safety Glazing:</strong> <strong>24 mm Laminated DGU</strong> (6 mm heat-strengthened tinted outer + 12 mm air/argon gap + <strong>6.38 mm PVB laminated inner</strong> safety glass, SHGC &le; 0.28, VLT ~35%) clamped via EPDM gaskets, thermally-broken Al pressure plates, and structural silicone weather-seal.</li>
+              <li><strong>Roof Junction &amp; Drainage:</strong> 250 mm high × 200 mm wide RCC upstand curb cast around the 5m×5m opening; brickbat coba / 4 mm APP roof waterproofing turns up 250 mm on curb, capped with 2 mm anodized Al flashing apron + internal condensation gutter.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> 5m×5m Plan (1.25m grid), Section through waiting lounge roof, and 1:5 Curb-Baseplate-Glazing Junction Detail.</div>
@@ -2303,10 +2594,10 @@
           <div class="exam-answer">
             <h3>Complete Vertical Specifications (Scale 1:25)</h3>
             <ul>
-              <li><strong>B2 &amp; B1 Tanking:</strong> 100 mm PCC → 4 mm APP membrane → 50 mm screed → 500 mm RCC raft → 230 mm PVC waterstop → 300 mm retaining wall → 115 mm brick protection wall.</li>
-              <li><strong>Ventilator &amp; Plinth:</strong> 900 mm sloped plinth protection (1:50) → WP terminates at +300 mm NGL in reglet → B1 ventilator (+450 mm NGL) with Z-louvers &amp; 450 mm chhajja.</li>
-              <li><strong>Internal Floorings:</strong> B2 &amp; B1 = 40 mm IPS/VDF over 25 mm crystalline screed; GF (+1.20 m) = 20 mm terrazzo/kota/vitrified tile on 30 mm 1:4 CM bed.</li>
-              <li><strong>Ground Floor Roof (+4.80 m):</strong> 150 mm RCC slab + 100 mm avg. brickbat coba (1:80 slope) + china mosaic finish + 1050 mm parapet.</li>
+              <li><strong>B2 &amp; B1 Tanking (M30/M35 RCC):</strong> 100 mm M10 PCC &rarr; 4 mm APP membrane (or 1.5 mm HDPE) &rarr; 50 mm protection screed &rarr; 500 mm RCC raft &rarr; 230 mm PVC waterstop at cove fillet &rarr; 300 mm RCC retaining wall &rarr; 115 mm brick protection wall.</li>
+              <li><strong>Ventilator &amp; Plinth Protection:</strong> 900 mm wide sloped plinth protection (1:50, 75 mm PCC over rammed earth) &rarr; WP terminates at +300 mm NGL in reglet &rarr; B1 ventilator (+450 mm NGL) with rainproof Z-louvers, MS security grill &amp; 450 mm RCC chhajja.</li>
+              <li><strong>Internal Floorings:</strong> B2 (-6.60 m) &amp; B1 (-3.30 m) = 40 mm IPS/VDF over 25 mm crystalline screed; Ground Floor (+1.20 m) = 20 mm terrazzo/kota/vitrified tile on 30 mm 1:4 CM bed over 150 mm RCC slab.</li>
+              <li><strong>Ground Floor Roof (+4.80 m):</strong> 150 mm RCC slab + 100 mm avg. brickbat coba (1:80 slope) + broken china mosaic cool-roof finish + 1050 mm parapet with coping &amp; drip groove.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Continuous 1:25 wall section from B2 PCC up to GF Roof parapet, showing all 4 slabs, ventilator, plinth protection, and waterproofing at foundation, wall, and roof.</div>
@@ -2471,8 +2762,9 @@
           <div class="exam-answer">
             <h3>Residential Terrace Garden (8.0 m × 5.0 m = 40 m²)</h3>
             <ul>
-              <li><strong>Indoor–Outdoor Link:</strong> Living room FFL (+150 mm) opens via 3-track UPVC sliding glass doors onto a 3.5 m × 5.0 m WPC/flamed-granite hardscape deck with recessed slot drain.</li>
-              <li><strong>Waterproofing &amp; Drainage:</strong> 150 mm RCC slab → 1:80 sloped screed → 4 mm root-resistant APP membrane (turned up 300 mm on walls/parapet) → 25 mm protection screed → 25 mm HDPE drainage cell → 120 gsm geotextile → 250 mm lightweight soil.</li>
+              <li><strong>Indoor–Outdoor Threshold:</strong> Living room FFL (+150 mm above terrace) opens via 3-track UPVC sliding glass doors onto a 3.5 m × 5.0 m WPC/flamed-granite hardscape deck with a recessed SS slot drain at the threshold to prevent wind-driven rain ingress.</li>
+              <li><strong>7-Layer Waterproofing &amp; Drainage:</strong> 150 mm M25 RCC slab &rarr; 1:80 sloped screed &rarr; 4 mm root-resistant APP membrane (turned up 300 mm on walls/parapet into reglet + Al flashing) &rarr; 25 mm protection screed &rarr; 25 mm HDPE drainage cell &rarr; 120 gsm geotextile &rarr; 250 mm lightweight soil (shrubs/lawn).</li>
+              <li><strong>Parapet &amp; Planters:</strong> 300 mm wide washed-gravel inspection strip along the 1050 mm parapet draining to 110 mm uPVC domed rainwater downcomers; 115 mm brick perimeter planters (450 mm soil depth) with drip irrigation.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> 8m×5m Plan linked to Living Room + Section through Sliding Door Threshold, Hardscape Deck, Softscape Lawn, and Parapet Drain.</div>
@@ -2547,9 +2839,9 @@
           <div class="exam-answer">
             <h3>Specifications (3.0 m × 4.0 m Courtyard Skylight)</h3>
             <ul>
-              <li><strong>Form &amp; Framing:</strong> Gable/ridge skylight (20° pitch) with <strong>100×50 mm aluminium/MS rafters</strong> @ 1000 mm c/c and extruded Al ridge bar.</li>
-              <li><strong>Glazing:</strong> <strong>24 mm Laminated DGU</strong> (6 mm tinted tempered outer + 12 mm air gap + 6.38 mm laminated inner) clamped with EPDM gaskets &amp; Al pressure plate.</li>
-              <li><strong>Roof Junction &amp; Vent:</strong> 250 mm RCC upstand curb wrapped with terrace waterproofing + Al flashing; <strong>rain-protected louvers</strong> in gable ends exhaust rising courtyard heat.</li>
+              <li><strong>Form &amp; Framing:</strong> Double-pitched gable/ridge skylight (20° slope, ridge along 4.0 m axis) with <strong>100×50 mm thermally-broken aluminium / MS RHS rafters</strong> @ 1000 mm c/c and extruded Al ridge bar anchored to curb with M10 SS fasteners.</li>
+              <li><strong>Overhead Safety Glazing:</strong> <strong>24 mm Laminated DGU</strong> (6 mm tinted tempered outer + 12 mm air gap + <strong>6.38 mm PVB laminated inner</strong>) clamped with EPDM gaskets, Al pressure plate, snap cap, and structural silicone seal.</li>
+              <li><strong>Roof Junction &amp; Stack Vent:</strong> 250 mm high × 200 mm wide RCC upstand curb wrapped with 4 mm APP terrace waterproofing + 2 mm anodized Al flashing + condensation gutter; <strong>rain-protected operable louvers</strong> in both gable ends exhaust rising courtyard heat.</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> 3m×4m Plan, Cross &amp; Longitudinal Sections over courtyard, and 1:5 Curb-Flashing-Pressure Plate Detail.</div>
@@ -2560,6 +2852,8 @@
           </div>
         </div>
       </article>
+
+      </section><!-- /#pyqBank -->
 
     </main>
   </div>
