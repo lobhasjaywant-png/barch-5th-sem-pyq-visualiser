@@ -39,7 +39,6 @@ for fn in REQUIRED_FILES:
     elif fn != '.nojekyll' and os.path.getsize(p) == 0:
         errors.append(f'Empty required repo file: {fn}')
 
-# CSS checks (/animate & /diagram-design gates)
 css_path = os.path.join(BASE_DIR, 'styles.css')
 with open(css_path, 'r', encoding='utf-8') as f:
     css = f.read()
@@ -84,6 +83,7 @@ for lk in links:
 
 total_qids = 0
 total_svgs = 0
+total_imgs = 0
 
 for fname, expected_count in EXPECTED_SUBJECTS.items():
     fpath = os.path.join(BASE_DIR, fname)
@@ -96,6 +96,13 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
     with open(fpath, 'r', encoding='utf-8') as f:
         html = f.read()
 
+    # Verify all local ./assets/img/... files exist on disk
+    for img_rel in re.findall(r'src="(\./assets/img/[^"]+)"', html):
+        total_imgs += 1
+        img_abs = os.path.normpath(os.path.join(BASE_DIR, img_rel[2:]))
+        if not os.path.exists(img_abs) or os.path.getsize(img_abs) == 0:
+            errors.append(f'{fname}: missing or empty local image {img_rel}')
+
     cards = re.split(r'(?=<article[^>]+class="[^"]*q-card)', html)
     qids = []
     for c in cards:
@@ -104,19 +111,22 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
             continue
         qid = mq.group(1)
         qids.append(qid)
+
+        has_img = bool(re.search(r'<img\b[^>]+src="\./assets/img/', c))
         msvg = re.search(r'<svg\b([^>]*)>(.*?)</svg>', c, re.S)
-        if not msvg:
-            errors.append(f'{fname} {qid}: missing <svg>')
+        if not msvg and not has_img:
+            errors.append(f'{fname} {qid}: missing both <svg> and local <img> visual')
             continue
-        total_svgs += 1
-        attrs, inner = msvg.group(1), msvg.group(2)
-        if 'role="img"' not in attrs or 'aria-labelledby=' not in attrs:
-            errors.append(f'{fname} {qid}: <svg> missing role="img" or aria-labelledby')
-        inner_stripped = inner.lstrip()
-        if not inner_stripped.startswith('<title'):
-            errors.append(f'{fname} {qid}: <title> is not the first child of <svg>')
-        if '<desc' not in inner_stripped[:400]:
-            errors.append(f'{fname} {qid}: missing <desc> near start of <svg>')
+        if msvg:
+            total_svgs += 1
+            attrs, inner = msvg.group(1), msvg.group(2)
+            if 'role="img"' not in attrs or 'aria-labelledby=' not in attrs:
+                errors.append(f'{fname} {qid}: <svg> missing role="img" or aria-labelledby')
+            inner_stripped = inner.lstrip()
+            if not inner_stripped.startswith('<title'):
+                errors.append(f'{fname} {qid}: <title> is not the first child of <svg>')
+            if '<desc' not in inner_stripped[:400]:
+                errors.append(f'{fname} {qid}: missing <desc> near start of <svg>')
 
     total_qids += len(qids)
     if len(qids) != expected_count:
@@ -126,9 +136,9 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
         if sc.strip():
             check_js(sc, f'{fname} script #{i+1}')
 
-    print(f'{fname}: {len(qids)}/{expected_count} cards | Accessible SVGs OK')
+    print(f'{fname}: {len(qids)}/{expected_count} cards | Visuals & Accessible SVGs OK')
 
-print(f'\nVerified {total_qids} questions, {total_svgs} accessible SVGs | Node JS check: {has_node}')
+print(f'\nVerified {total_qids} questions, {total_svgs} accessible SVGs, {total_imgs} local images | Node JS check: {has_node}')
 if errors:
     print('ERRORS:')
     for e in errors:

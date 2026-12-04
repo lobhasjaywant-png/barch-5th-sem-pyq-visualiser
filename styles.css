@@ -455,6 +455,9 @@ body[data-view-mode="qa"] #studyGuide { display: none; }
   gap: 16px;
   margin: 6px 0;
 }
+.plate-grid.qna-plates {
+  margin: 14px 0 18px;
+}
 .plate, .photo-card {
   margin: 0;
   background: var(--bg-elevated);
@@ -466,11 +469,13 @@ body[data-view-mode="qa"] #studyGuide { display: none; }
 }
 .plate img, .photo-card img {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
   display: block;
   cursor: zoom-in;
-  background: var(--bg-subtle);
+  background: var(--bg-stage);
+  padding: 6px;
   transition: opacity var(--dur-ui) var(--ease-out);
 }
 .plate figcaption, .photo-card figcaption {

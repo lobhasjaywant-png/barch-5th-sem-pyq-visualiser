@@ -100,24 +100,22 @@
   }
 
   function initViewMode() {
-    let mode = 'all';
-    try { mode = localStorage.getItem(VIEW_KEY) || 'all'; } catch (_) {}
+    try { localStorage.removeItem(VIEW_KEY); } catch (_) {}
     const tabs = Array.from(document.querySelectorAll('[data-set-view]'));
     function setMode(m) {
-      mode = m;
       document.body.setAttribute('data-view-mode', m);
-      try { localStorage.setItem(VIEW_KEY, m); } catch (_) {}
       tabs.forEach((t) => t.classList.toggle('active', t.dataset.setView === m));
     }
     if (tabs.length > 0) {
-      setMode(mode);
+      setMode('all');
       tabs.forEach((t) => t.addEventListener('click', () => setMode(t.dataset.setView)));
     }
+    return setMode;
   }
 
   function initSubjectPage(cfg) {
     initTheme();
-    initViewMode();
+    const setViewMode = initViewMode();
     const slug = (cfg && cfg.subjectSlug) || document.body.dataset.subject || 'subject';
     const cards = Array.from(document.querySelectorAll('.q-card[data-qid]'));
     const chapters = Array.from(document.querySelectorAll('.chapter[id]'));
@@ -146,6 +144,9 @@
         a.href = '#' + ch.id;
         a.className = 'jump-item';
         a.innerHTML = `<span class="jump-qid">Ch.${idx + 1}</span><span class="jump-title">${label}</span>`;
+        a.addEventListener('click', () => {
+          if (document.body.getAttribute('data-view-mode') === 'qa') setViewMode('all');
+        });
         guideToc.appendChild(a);
       });
     }
@@ -161,6 +162,9 @@
         a.className = 'jump-item';
         a.dataset.jumpFor = qid;
         a.innerHTML = `<span class="jump-qid">${qid}</span><span class="jump-title">${title}</span>`;
+        a.addEventListener('click', () => {
+          if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
+        });
         jumpList.appendChild(a);
       });
     }
