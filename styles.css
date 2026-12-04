@@ -858,6 +858,8 @@ body[data-view-mode="qa"] #studyGuide { display: none; }
 .formula-box {
   font-family: var(--font-mono);
   font-size: 13px;
+  line-height: 1.65;
+  white-space: pre-line;
   padding: 10px 14px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
