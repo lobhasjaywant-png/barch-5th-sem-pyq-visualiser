@@ -159,6 +159,87 @@
     const emptyState = document.getElementById('emptyState');
     const toggleAllRecallBtn = document.getElementById('toggleAllRecall');
 
+    // Sync --topbar-h for sticky sidebar, focus-bar & scroll-margin-top
+    const topbarEl = document.querySelector('.topbar');
+    const syncTopbarHeight = () => {
+      if (!topbarEl) return;
+      const h = Math.round(topbarEl.getBoundingClientRect().height);
+      if (h > 0) document.documentElement.style.setProperty('--topbar-h', h + 'px');
+    };
+    syncTopbarHeight();
+    if (topbarEl && typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(syncTopbarHeight).observe(topbarEl);
+    } else {
+      window.addEventListener('resize', syncTopbarHeight, { passive: true });
+    }
+
+    // Wrap wide reference/exam tables for horizontal scroll on mobile
+    document.querySelectorAll('.ref-table, .exam-table').forEach((tbl) => {
+      if (tbl.closest('.table-scroll')) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'table-scroll';
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+    });
+
+    // Slide-out Contents drawer for tablets & mobile (<= 1023px)
+    const sidebarEl = document.querySelector('.sidebar');
+    if (sidebarEl && topbarEl) {
+      if (!sidebarEl.id) sidebarEl.id = 'subjectSidebar';
+      const backLink = topbarEl.querySelector('.back-link');
+      const tocBtn = document.createElement('button');
+      tocBtn.type = 'button';
+      tocBtn.id = 'tocDrawerBtn';
+      tocBtn.className = 'btn btn-sm toc-drawer-btn';
+      tocBtn.setAttribute('aria-expanded', 'false');
+      tocBtn.setAttribute('aria-controls', sidebarEl.id);
+      tocBtn.textContent = 'Contents';
+      if (backLink && backLink.parentNode === topbarEl) {
+        backLink.insertAdjacentElement('afterend', tocBtn);
+      } else {
+        topbarEl.prepend(tocBtn);
+      }
+
+      if (!sidebarEl.querySelector('.sidebar-drawer-head')) {
+        const dHead = document.createElement('div');
+        dHead.className = 'sidebar-drawer-head';
+        dHead.innerHTML = '<span>Contents</span><button type="button" class="btn btn-sm" id="closeTocDrawer">Close</button>';
+        sidebarEl.prepend(dHead);
+      }
+
+      const tocBackdrop = document.createElement('div');
+      tocBackdrop.className = 'toc-drawer-backdrop';
+      document.body.appendChild(tocBackdrop);
+
+      const floatTocBtn = document.createElement('button');
+      floatTocBtn.type = 'button';
+      floatTocBtn.id = 'floatingTocBtn';
+      floatTocBtn.className = 'floating-toc-btn';
+      floatTocBtn.setAttribute('aria-label', 'Open Contents');
+      floatTocBtn.textContent = 'Contents';
+      document.body.appendChild(floatTocBtn);
+
+      const toggleTocDrawer = (force) => {
+        const open = typeof force === 'boolean' ? force : !sidebarEl.classList.contains('is-open');
+        sidebarEl.classList.toggle('is-open', open);
+        tocBackdrop.classList.toggle('is-open', open);
+        document.body.classList.toggle('is-drawer-open', open);
+        tocBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+
+      tocBtn.addEventListener('click', () => toggleTocDrawer());
+      floatTocBtn.addEventListener('click', () => toggleTocDrawer(true));
+      tocBackdrop.addEventListener('click', () => toggleTocDrawer(false));
+      const closeTocBtn = sidebarEl.querySelector('#closeTocDrawer');
+      if (closeTocBtn) closeTocBtn.addEventListener('click', () => toggleTocDrawer(false));
+      sidebarEl.addEventListener('click', (e) => {
+        if (e.target.closest('.jump-item')) toggleTocDrawer(false);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && sidebarEl.classList.contains('is-open')) toggleTocDrawer(false);
+      });
+    }
+
     let activeSession = 'all';
     let allRecallHidden = false;
 
@@ -627,6 +708,23 @@
         lb.querySelector('#pyqLbPrev').addEventListener('click', () => showLbAt(lbIdx - 1));
         lb.querySelector('#pyqLbNext').addEventListener('click', () => showLbAt(lbIdx + 1));
         lbImg.addEventListener('click', () => lbImg.classList.toggle('is-zoomed'));
+        let lbTouchX = 0;
+        let lbTouchY = 0;
+        lb.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches.length === 1) {
+            lbTouchX = e.touches[0].clientX;
+            lbTouchY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+        lb.addEventListener('touchend', (e) => {
+          if (!lb.classList.contains('is-open') || lbImg.classList.contains('is-zoomed')) return;
+          if (!e.changedTouches || e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - lbTouchX;
+          const dy = e.changedTouches[0].clientY - lbTouchY;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+            showLbAt(lbIdx + (dx < 0 ? 1 : -1));
+          }
+        }, { passive: true });
         document.addEventListener('keydown', (e) => {
           if (!lb.classList.contains('is-open')) return;
           if (e.key === 'Escape') closeLb();
