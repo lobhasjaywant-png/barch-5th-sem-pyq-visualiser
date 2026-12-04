@@ -884,9 +884,9 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="exam-answer">
             <h3>1. Given Data &amp; Geometry</h3>
 <ul>
-<li>Room: $6\text{ m} \times 5\text{ m} \times 4\text{ m} \Rightarrow V = 120\text{ m}^3$</li>
-<li>Areas: $A_{\text{walls}} = 2(6+5)\times 4 = 88\text{ m}^2$; $A_{\text{roof}} = 30\text{ m}^2$; $A_{\text{floor}} = 30\text{ m}^2$</li>
-<li>$U = 0.28\text{ W/m}^2\text{K}$; $T_{\text{amb}} = 30^\circ\text{C}$, $T_{\text{in}} = 1^\circ\text{C}$, $T_{\text{ground}} = 10^\circ\text{C}$</li>
+<li>Room: 6 m × 5 m × 4 m \Rightarrow V = 120 m³</li>
+<li>Areas: A<sub>walls</sub> = 2(6+5)× 4 = 88 m²; A<sub>roof</sub> = 30 m²; A<sub>floor</sub> = 30 m²</li>
+<li>U = 0.28 W/m²K; T<sub>amb</sub> = 30°C, T<sub>in</sub> = 1°C, T<sub>ground</sub> = 10°C</li>
 </ul>
 <h3>2. Step-by-Step Load Calculation</h3>
 <div class="formula-box">
@@ -3014,25 +3014,25 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="exam-answer">
             <h3>1. Given Parameters</h3>
 <ul>
-<li>Floors: 8 storeys, Floor Height = 3,600 mm (3.6 m), Total Travel $H = 7 \times 3.6 = 25.2\text{ m}$ (building height 28.8 m)</li>
-<li>Floor Area = 625 m²/floor; Population = 32 residents (4/floor); Speed $v = 1.5\text{ m/s}$</li>
-<li>Door open + close = $5 + 5 = 10\text{ s}$ per stop; Target Wait Time (Interval) $&lt; 30\text{ s}$</li>
+<li>Floors: 8 storeys, Floor Height = 3,600 mm (3.6 m), Total Travel H = 7 × 3.6 = 25.2 m (building height 28.8 m)</li>
+<li>Floor Area = 625 m²/floor; Population = 32 residents (4/floor); Speed v = 1.5 m/s</li>
+<li>Door open + close = 5 + 5 = 10 s per stop; Target Wait Time (Interval) &lt; 30 s</li>
 </ul>
 <h3>2. Round-Trip Time (RTT) &amp; Scheduling Calculation</h3>
 <div class="formula-box">
 • 5-min Peak Demand (Residential ≈ 8% of 32): ~3 persons/5 min (1 lift of 8P = 544 kg easily meets capacity)<br/>
-• Probable Stops ($S$) for $p=3$ passengers across 7 upper floors: $S \approx 7[1 - (6/7)^3] \approx 2.6$ stops (take $S = 3$)<br/>
-• Highest Reversal Floor ($H_{\text{max}}$): ~6.5 floors = $6.5 \times 3.6 = 23.4\text{ m}$<br/>
-• Express Travel Time (Up + Down): $2 \times 23.4 / 1.5 = 31.2\text{ s}$<br/>
-• Door Time ($S + 1$ stops incl. ground = 4 stops): $4 \times 10\text{ s} = 40\text{ s}$ (or for 2 stops = $30\text{ s}$)<br/>
-• Accel/Decel + Passenger Transfer (~2 s/stop + 6 s): $\approx 12\text{ s}$<br/>
-• <strong>Estimated RTT</strong> $\approx 31.2 + 30 + 10 \approx \mathbf{52\text{ to }71\text{ s}}$ (with 2 stops RTT $\approx 52\text{ s}$)<br/><br/>
-• <strong>Interval ($I = \text{RTT} / N$):</strong><br/>
-  – For $N = 1$ lift: $I = 52 / 1 = 52\text{ s}$ (<strong>&gt; 30 s — fails wait-time target</strong>)<br/>
-  – For $N = 2$ lifts (Duplex): $I = 52 / 2 = \mathbf{26\text{ s}}$ (<strong>&lt; 30 s — PASSES!</strong>)
+• Probable Stops (S) for p=3 passengers across 7 upper floors: S ≈ 7[1 - (6/7)³] ≈ 2.6 stops (take S = 3)<br/>
+• Highest Reversal Floor (H<sub>max</sub>): ~6.5 floors = 6.5 × 3.6 = 23.4 m<br/>
+• Express Travel Time (Up + Down): 2 × 23.4 / 1.5 = 31.2 s<br/>
+• Door Time (S + 1 stops incl. ground = 4 stops): 4 × 10 s = 40 s (or for 2 stops = 30 s)<br/>
+• Accel/Decel + Passenger Transfer (~2 s/stop + 6 s): ≈ 12 s<br/>
+• <strong>Estimated RTT</strong> ≈ 31.2 + 30 + 10 ≈ \mathbf52 to 71 s (with 2 stops RTT ≈ 52 s)<br/><br/>
+• <strong>Interval (I = RTT / N):</strong><br/>
+  – For N = 1 lift: I = 52 / 1 = 52 s (<strong>&gt; 30 s — fails wait-time target</strong>)<br/>
+  – For N = 2 lifts (Duplex): I = 52 / 2 = \mathbf26 s (<strong>&lt; 30 s — PASSES!</strong>)
 </div>
 <h3>3. NBC 2016 Recommended Dimensions (8P, 544 kg @ 1.5 m/s)</h3>
-<p>Provide <strong>2 Nos. 8-Passenger (544 kg) Traction Lifts</strong> (one designated as <strong>Fireman's Lift</strong> since height is 28.8 m &gt; 15 m): Car 1300×1100 mm, Shaft 1900×1900 mm, COPD 800 mm, Pit 1600 mm, Overhead $HR = \text{CH} + 2400\text{ mm}$, MR height 2500 mm.</p>
+<p>Provide <strong>2 Nos. 8-Passenger (544 kg) Traction Lifts</strong> (one designated as <strong>Fireman's Lift</strong> since height is 28.8 m &gt; 15 m): Car 1300×1100 mm, Shaft 1900×1900 mm, COPD 800 mm, Pit 1600 mm, Overhead HR = CH + 2400 mm, MR height 2500 mm.</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw duplex 8P lift core (two 1900×1900 mm shafts side-by-side) with 1800 mm common lobby and Fireman&#x27;s Switch.</div>
           <div class="key-chips">
@@ -3344,9 +3344,9 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="exam-answer">
             <h3>1. Given Data</h3>
 <ul>
-<li>Room: $12\text{ m} \times 9\text{ m} \times 3\text{ m} \Rightarrow A_{\text{walls}} = 2(12+9)\times 3 = 126\text{ m}^2$; $A_{\text{roof}} = 108\text{ m}^2$; $A_{\text{floor}} = 108\text{ m}^2$</li>
-<li>$U = 0.28\text{ W/m}^2\text{K}$; $T_{\text{amb}} = 33^\circ\text{C}$, $T_{\text{in}} = 3^\circ\text{C}$, $T_{\text{ground}} = 10^\circ\text{C}$</li>
-<li>Lighting: 4 × 80 W = 320 W for 6 h/day; Infiltration: 8 changes/day, $V = 270\text{ m}^3$, $2\text{ kJ/(m}^3\cdot^\circ\text{C)}$, $\Delta T = 30 - 1 = 29^\circ\text{C}$</li>
+<li>Room: 12 m × 9 m × 3 m \Rightarrow A<sub>walls</sub> = 2(12+9)× 3 = 126 m²; A<sub>roof</sub> = 108 m²; A<sub>floor</sub> = 108 m²</li>
+<li>U = 0.28 W/m²K; T<sub>amb</sub> = 33°C, T<sub>in</sub> = 3°C, T<sub>ground</sub> = 10°C</li>
+<li>Lighting: 4 × 80 W = 320 W for 6 h/day; Infiltration: 8 changes/day, V = 270 m³, 2 kJ/(m³·°C), ΔT = 30 - 1 = 29°C</li>
 </ul>
 <h3>2. Step-by-Step Calculation</h3>
 <div class="formula-box">
@@ -3565,13 +3565,13 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
             <h3>1. External Heat Loads (Through Building Envelope)</h3>
 <ul>
 <li><strong>Solar Heat Gain (Fenestration):</strong> Direct &amp; diffuse solar radiation through windows/skylights (depends on Area, SHGC, Shading).</li>
-<li><strong>Envelope Conduction:</strong> Heat conducted through opaque walls, roof, and exposed floors ($Q = U \cdot A \cdot \text{CLTD}$).</li>
+<li><strong>Envelope Conduction:</strong> Heat conducted through opaque walls, roof, and exposed floors (Q = U · A · CLTD).</li>
 <li><strong>Infiltration &amp; Ventilation:</strong> Outside hot/humid air entering through cracks, doors, or fresh-air intakes (adds both Sensible &amp; Latent heat).</li>
 </ul>
 <h3>2. Internal Heat Loads (Generated Inside)</h3>
 <ul>
 <li><strong>Occupants:</strong> Sensible (~70 W) and Latent (~60 W) body heat per person depending on activity.</li>
-<li><strong>Lighting:</strong> Power dissipated by luminaires ($\text{W/m}^2 \times \text{Area} \times \text{CLF}$).</li>
+<li><strong>Lighting:</strong> Power dissipated by luminaires (W/m² × Area × CLF).</li>
 <li><strong>Equipment &amp; Appliances:</strong> Computers, servers, motors, kitchen/lab equipment.</li>
 </ul>
           </div>
@@ -3680,9 +3680,9 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
             <h3>Steps to Calculate &amp; Size an HVAC System</h3>
 <ol>
 <li><strong>Establish Design Conditions:</strong> Outdoor summer/monsoon DBT &amp; WBT (from ECBC/ASHRAE weather data) and Indoor comfort target (24°C, 50% RH).</li>
-<li><strong>Survey Envelope &amp; Zoning:</strong> Measure wall/roof/glass areas, orientations, $U$-values, SHGC, and group rooms into thermal zones.</li>
+<li><strong>Survey Envelope &amp; Zoning:</strong> Measure wall/roof/glass areas, orientations, U-values, SHGC, and group rooms into thermal zones.</li>
 <li><strong>Compute Peak Cooling Load:</strong> Sum External (solar, conduction, ventilation) + Internal (occupants, lights, equipment) Sensible &amp; Latent loads at peak hour.</li>
-<li><strong>Convert to Tonnage (TR) &amp; Airflow (CFM):</strong> $\text{TR} = \text{Total kW} / 3.517$; $\text{CFM} = \text{Sensible Load (BTU/hr)} / (1.08 \times \Delta T)$.</li>
+<li><strong>Convert to Tonnage (TR) &amp; Airflow (CFM):</strong> TR = Total kW / 3.517; CFM = Sensible Load (BTU/hr) / (1.08 × ΔT).</li>
 <li><strong>Apply Diversity &amp; Safety Factors:</strong> Apply usage diversity (0.75–0.90) + 10% safety factor.</li>
 <li><strong>Select Plant &amp; Distribution:</strong> Choose Split/VRF/Chiller, size AHUs, duct velocities (6–10 m/s), and pipe diameters.</li>
 </ol>
@@ -3772,7 +3772,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
             <h3>a. U-Value (Overall Thermal Transmittance)</h3>
 <ul>
 <li><strong>Definition:</strong> Rate of steady-state heat transfer through 1 m² of a building element (wall, roof, window) per 1 K temperature difference between inside and outside.</li>
-<li><strong>Unit &amp; Formula:</strong> $\text{W/m}^2\text{K}$; $U = 1 / R_{\text{total}}$. Lower $U$-value = superior insulation (ECBC roof $U \le 0.20–0.33\text{ W/m}^2\text{K}$).</li>
+<li><strong>Unit &amp; Formula:</strong> W/m²K; U = 1 / R<sub>total</sub>. Lower U-value = superior insulation (ECBC roof U ≤ 0.20–0.33 W/m²K).</li>
 </ul>
 <h3>b. SHGC (Solar Heat Gain Coefficient)</h3>
 <ul>
@@ -4177,7 +4177,7 @@ Required Total Stair Width (m) = (Floor Occupant Load ÷ Capacity per 500 mm) ×
             <h3>Process of Providing Lifts &amp; Scheduling Calculation (NBC Part 8 Sec 5A)</h3>
 <ol>
 <li><strong>Population &amp; Demand:</strong> Estimate building population (e.g. 10 m²/person for offices) and 5-minute peak arrival rate (Office: 12–15%; Residential: 5–8%; Hotel: 10–12%).</li>
-<li><strong>Select Trial Car &amp; Speed:</strong> Choose car size (8P–20P) and speed ($0.7–1.0\text{ m/s}$ low-rise, $1.5–2.5\text{ m/s}$ mid-rise, $3.0+\text{ m/s}$ high-rise).</li>
+<li><strong>Select Trial Car &amp; Speed:</strong> Choose car size (8P–20P) and speed (0.7–1.0 m/s low-rise, 1.5–2.5 m/s mid-rise, 3.0+ m/s high-rise).</li>
 <li><strong>Calculate Round-Trip Time (RTT):</strong></li>
 </ol>
 <div class="formula-box">
@@ -4185,7 +4185,7 @@ RTT = 2·H_rev / v + (S + 1)·(t_door + t_accel) + 2·P_avg·t_transfer<br/>
 Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = (300 × P_avg × N) / RTT
 </div>
 <ol start="4">
-<li><strong>Verify Quality &amp; Quantity:</strong> Ensure Interval $I \le 25–35\text{ s}$ (office) or $\le 45–60\text{ s}$ (residential) and $\text{HC\%} \ge \text{Peak Demand}$. Check NBC Table I/II for shaft, pit, HR, and MR dimensions.</li>
+<li><strong>Verify Quality &amp; Quantity:</strong> Ensure Interval I ≤ 25–35 s (office) or ≤ 45–60 s (residential) and HC\% ≥ Peak Demand. Check NBC Table I/II for shaft, pit, HR, and MR dimensions.</li>
 </ol>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a vertical travel-time diagram showing Ground → Express Run → Probable Stops (S) → Reversal Floor → Return to Ground.</div>
@@ -4828,12 +4828,12 @@ Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = 
             <h3>1. Diagram Labels &amp; 2. Sizing Parameters</h3>
 <table class="exam-table">
 <tr><th>Diagram Source</th><th>Sizing Parameters Used</th></tr>
-<tr><td><strong>1. Solar Radiation (Window)</strong></td><td>Glass Area ($A$), <strong>SHGC</strong> / Shading Coefficient (<strong>SC</strong>), Projection Factor (<strong>PF</strong>) of overhangs, Solar Heat Gain Factor (SHGF).</td></tr>
-<tr><td><strong>2. Envelope (Roof &amp; Walls)</strong></td><td><strong>U-Value</strong> ($\text{W/m}^2\text{K}$), Surface Area ($A$), Cooling Load Temperature Difference (<strong>CLTD</strong>).</td></tr>
+<tr><td><strong>1. Solar Radiation (Window)</strong></td><td>Glass Area (A), <strong>SHGC</strong> / Shading Coefficient (<strong>SC</strong>), Projection Factor (<strong>PF</strong>) of overhangs, Solar Heat Gain Factor (SHGF).</td></tr>
+<tr><td><strong>2. Envelope (Roof &amp; Walls)</strong></td><td><strong>U-Value</strong> (W/m²K), Surface Area (A), Cooling Load Temperature Difference (<strong>CLTD</strong>).</td></tr>
 <tr><td><strong>3. Ceiling Lights</strong></td><td>Lighting Power Density (<strong>W/m²</strong>), Ballast Factor, Cooling Load Factor (<strong>CLF</strong>).</td></tr>
 <tr><td><strong>4. Equipment (Computer)</strong></td><td>Rated Wattage (W), Usage Factor, CLF.</td></tr>
 <tr><td><strong>5. Occupants</strong></td><td>Number of people, <strong>Sensible &amp; Latent Heat</strong> (W/person by activity), CLF.</td></tr>
-<tr><td><strong>6. Hot Air (Infiltration)</strong></td><td>Air Changes per Hour (<strong>ACH</strong>) / CFM, Outdoor–Indoor $\Delta T$ (Sensible) &amp; $\Delta W$ (Latent).</td></tr>
+<tr><td><strong>6. Hot Air (Infiltration)</strong></td><td>Air Changes per Hour (<strong>ACH</strong>) / CFM, Outdoor–Indoor ΔT (Sensible) &amp; Δ W (Latent).</td></tr>
 </table>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the room section with 5 callout boxes: Solar (SHGC/PF), Lights (W/m²), Equipment (W), Occupants (S+L), and Hot Air Infiltration (ACH).</div>
@@ -4930,9 +4930,9 @@ Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = 
           <div class="exam-answer">
             <h3>Three Main Loads in Air-Conditioning Load Estimation</h3>
 <ol>
-<li><strong>1. Building Envelope Load (External):</strong> Conductive heat gain through walls, roof, and floor ($Q = U \cdot A \cdot \text{CLTD}$) plus solar radiation transmitted through glazing ($A \cdot \text{SHGC} \cdot \text{SHGF}$).</li>
+<li><strong>1. Building Envelope Load (External):</strong> Conductive heat gain through walls, roof, and floor (Q = U · A · CLTD) plus solar radiation transmitted through glazing (A · SHGC · SHGF).</li>
 <li><strong>2. Internal Heat Load:</strong> Heat generated inside the conditioned space by <strong>Occupants</strong> (sensible + latent), <strong>Lighting</strong> (W/m²), and <strong>Equipment/Appliances</strong>.</li>
-<li><strong>3. Infiltration &amp; Ventilation Load (Outdoor Air):</strong> Heat and moisture brought in by uncontrolled air leakage (infiltration) and fresh outdoor air intake (ventilation) for IAQ ($Q_s = 1.21 \cdot \text{L/s} \cdot \Delta T$; $Q_l = 3.0 \cdot \text{L/s} \cdot \Delta W$).</li>
+<li><strong>3. Infiltration &amp; Ventilation Load (Outdoor Air):</strong> Heat and moisture brought in by uncontrolled air leakage (infiltration) and fresh outdoor air intake (ventilation) for IAQ (Q_s = 1.21 · L/s · ΔT; Q_l = 3.0 · L/s · Δ W).</li>
 </ol>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 3-bucket pie/flow diagram feeding into Total Cooling Load (Sensible + Latent) → Tonnage (TR).</div>
@@ -5031,7 +5031,7 @@ Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = 
             <h3>i. Quantity and Quality of Service Factor (Lift Design)</h3>
 <ul>
 <li><strong>Quantity of Service (Handling Capacity, HC%):</strong> Percentage of total building population that the lift system can transport in <strong>5 minutes</strong> during peak traffic (Target: 12–15% offices, 5–8% residential).</li>
-<li><strong>Quality of Service (Interval, $I$):</strong> Average waiting time between consecutive lift departures at the main lobby ($I = \text{RTT} / N$). Target: 25–30 s (premium office), 40–60 s (residential).</li>
+<li><strong>Quality of Service (Interval, I):</strong> Average waiting time between consecutive lift departures at the main lobby (I = RTT / N). Target: 25–30 s (premium office), 40–60 s (residential).</li>
 </ul>
 <h3>ii. Types of Lifts (Mechanism &amp; Use)</h3>
 <ul>
@@ -5245,7 +5245,7 @@ Interval (I) = RTT / N &nbsp;&nbsp;|&nbsp;&nbsp; 5-Min Handling Capacity (HC) = 
 <ul>
 <li><strong>i. Codal Regulations &amp; Fire Sources:</strong> NBC Part 4 regulates electrical shafts, LPG/kitchens, HVAC ducts (fire dampers), and combustible finishes (Class 1 flame spread) to isolate ignition sources.</li>
 <li><strong>ii. Fire Tower vs Fire Staircase:</strong> Both are 2-hr fire-rated enclosed stairs; a <strong>Fire Tower</strong> has an additional <em>open-to-air / naturally ventilated approach lobby</em> (smoke-proof) and is mandatory for high-rise &gt; 24 m (Group A/E) or &gt; 8 storeys.</li>
-<li><strong>iii. Occupancy Calculation:</strong> $\text{Occupants} = \text{Gross Floor Area} \div \text{OLF}$ (NBC Table 3). Essential to size stair widths, exit doors, and refuge areas.</li>
+<li><strong>iii. Occupancy Calculation:</strong> Occupants = Gross Floor Area \div OLF (NBC Table 3). Essential to size stair widths, exit doors, and refuge areas.</li>
 <li><strong>iv. Fire Containment Science:</strong> Limits fire to room of origin via 2-hr fire walls/slabs, self-closing fire doors, intumescent shaft fire-stops, and HVAC fire dampers.</li>
 <li><strong>v. Fire Tender Path &amp; Building Controls:</strong> 6.0 m unobstructed setback/driveway (9 m turning radius, 5 m headroom, 45 T load) dictates site setbacks, podium strength, and gate geometry.</li>
 </ul>
