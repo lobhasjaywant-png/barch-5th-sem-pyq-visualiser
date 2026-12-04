@@ -124,7 +124,10 @@
               <tr><td>Internal Hinge (m' members)</td><td>Releases (m' − 1) moments</td><td>Adds (m' − 1) rotations</td><td>Cannot transfer bending moment</td></tr>
             </tbody>
           </table>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches" loading="lazy"><figcaption>Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
@@ -159,7 +162,11 @@ Overhang / Cantilever: k = 0  (balances with its own static cantilever moment; D
           <h4>Sway vs Non-Sway Frames</h4>
           <p>A portal frame sways when geometry, boundary conditions, or lateral/vertical loading are unsymmetrical. Solve in two stages: (1) prevent sway with an artificial holding force <em>R</em> and run a non-sway MDM; (2) apply an arbitrary lateral sway <em>Δ</em> giving fixed-end sway moments <em>M_s ∝ −6EIΔ / L²</em> (or <em>−3EIΔ / L²</em> for hinged base), run a sway MDM, and compute the sway holding force <em>R<sub>s</sub></em>. Combine linearly:</p>
           <div class="formula-box">M_final = M_non-sway + λ · M_sway       where   λ = −R / R_sway</div>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Continuous Beam SFD & BMD + IS 456 Table 12/13 Coefficients" loading="lazy"><figcaption>Continuous Beam SFD & BMD + IS 456 Table 12/13 Coefficients</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Hardy Cross Moment Distribution Workflow & Slope-Deflection Portal Sway" loading="lazy"><figcaption>Hardy Cross Moment Distribution Workflow & Slope-Deflection Portal Sway</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
@@ -199,6 +206,9 @@ Basic L/d Ratio:  Cantilever = 7,  Simply Supported = 20,  Continuous = 26  (× 
             <figcaption><strong>Fig 3.1 · Deformed HYSD Reinforcement (Fe 415 / Fe 500)</strong><span>Surface ribs ensure mechanical bond with concrete to develop full anchorage length (L<sub>d</sub>) per IS 456:2000.</span></figcaption>
           </figure>
         </div>
+      <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment" loading="lazy"><figcaption>IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment</figcaption></figure>
+</div>
       </article>
 
         <article class="chapter" id="ch-4">
@@ -225,7 +235,10 @@ Biaxial Bending (Cl. 39.6):  (Mux / Mux1)^αn + (Muy / Muy1)^αn ≤ 1.0   (αn 
               <tr><td>Two-Way (Punching) Shear</td><td>Perimeter <em>b<sub>0</sub></em> at <em>d/2</em> from column face</td><td>τv = Vu2 / (b0 d) ≤ ks · 0.25 √fck,  ks = min(0.5 + βc, 1.0)</td></tr>
             </tbody>
           </table>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-column-footing.png" alt="Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)" loading="lazy"><figcaption>Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
@@ -250,7 +263,11 @@ With water table:     Use submerged γ' = γsat − γw below WT + hydrostatic p
               <tr><td>Bearing &amp; No-Tension</td><td>e = B/2 − (ΣMR − ΣMo) / ΣW</td><td>|e| ≤ B/6  and  q_max = (ΣW/B)(1 + 6e/B) ≤ SBC</td></tr>
             </tbody>
           </table>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure" loading="lazy"><figcaption>Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key" loading="lazy"><figcaption>Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-6">
           <span class="chapter-num">Chapter 06</span>
@@ -287,7 +304,29 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
             <figcaption><strong>Fig 6.1 · Gusset Plate Truss Connection</strong><span>Central steel gusset plate transferring axial member forces across converging chord and diagonal members per IS 800:2007.</span></figcaption>
           </figure>
         </div>
+      <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="IS 800:2007 Rolled Steel Continuous Beam Design & Serviceability Checks" loading="lazy"><figcaption>IS 800:2007 Rolled Steel Continuous Beam Design & Serviceability Checks</figcaption></figure>
+</div>
       </article>
+
+        <article class="chapter" id="ch-7">
+          <span class="chapter-num">Chapter 07</span>
+          <h3>Soil Mechanics, Exploration, Bearing Capacity &amp; Foundations</h3>
+          <p>Aligned with the <strong>AR 5.03</strong> geotechnical syllabus: soil formation, three-phase index properties, IS 1498 soil classification, site exploration (SPT/Plate Load), Terzaghi bearing capacity, and selection of shallow vs. deep foundations.</p>
+          <ul>
+            <li><strong>Soil Formation &amp; Three-Phase System:</strong> Soils form by physical/chemical weathering of parent rock (residual vs. alluvial/aeolian transported soils). The three-phase model relates Void Ratio (<code>e = Vv/Vs</code>), Porosity (<code>n = Vv/V</code>), Degree of Saturation (<code>S = Vw/Vv</code>), Water Content (<code>w = Ww/Ws</code>), Specific Gravity (<code>G</code>), and Bulk/Dry Density (<code>gamma_d = G·gamma_w / (1 + e)</code>; <code>e·S = w·G</code>).</li>
+            <li><strong>Compaction vs. Consolidation:</strong> <em>Compaction</em> is rapid mechanical expulsion of air (Proctor MDD at OMC); <em>Consolidation</em> is slow expulsion of pore water from saturated clays under sustained structural load.</li>
+            <li><strong>IS 1498 Soil Classification:</strong> Coarse-grained soils (&gt; 50% retained on 75 &mu;m sieve: Gravel G, Sand S) classified via gradation coefficients <code>Cu</code> and <code>Cc</code>; fine-grained soils (Silt M, Clay C) classified on Casagrande's Plasticity Chart using Liquid Limit (<code>LL</code>) and Plasticity Index (<code>PI = LL &minus; PL</code>).</li>
+            <li><strong>Soil Exploration (IS 1892 / IS 2131):</strong> Trial pits, rotary boreholes, <strong>Standard Penetration Test (SPT)</strong> (63.5 kg hammer dropping 750 mm; N = blows for 300 mm after 150 mm seating), and Plate Load Tests establish strata profile, ground water table, and liquefaction risk.</li>
+            <li><strong>Bearing Capacity &amp; Foundation Types:</strong> Terzaghi's <code>qu = c·Nc + q·Nq + 0.5·gamma·B·Ngamma</code> gives Ultimate (<code>qu</code>), Net Ultimate (<code>qnu = qu &minus; gamma·Df</code>), and Safe Bearing Capacity (<code>SBC = qnu/FOS + gamma·Df</code>, FOS = 2.5–3). Choose <strong>Shallow Foundations (Df &le; B)</strong>—Isolated, Combined, Strap, or Raft/Mat—when competent strata lie within 1.5–3 m, and <strong>Deep Foundations (Df &gt; B)</strong>—End-Bearing/Friction Piles or Well/Caissons—for weak upper strata or heavy high-rise loads.</li>
+          </ul>
+<div class="plate-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Three-Phase Soil System, Proctor Compaction Curve & IS 1498 Classification" loading="lazy"><figcaption>Three-Phase Soil System, Proctor Compaction Curve & IS 1498 Classification</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Standard Penetration Test (SPT, IS 2131) Rig & Borehole Strata Log" loading="lazy"><figcaption>Standard Penetration Test (SPT, IS 2131) Rig & Borehole Strata Log</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Terzaghi Bearing Capacity Shear Zone & Ultimate vs. Net vs. SBC Definitions" loading="lazy"><figcaption>Terzaghi Bearing Capacity Shear Zone & Ultimate vs. Net vs. SBC Definitions</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Shallow Foundations (Isolated, Combined, Raft) vs. Deep Pile Foundations" loading="lazy"><figcaption>Shallow Foundations (Isolated, Combined, Raft) vs. Deep Pile Foundations</figcaption></figure>
+</div>
+        </article>
       </section>
 
       <!-- ==================== PART II: SOLVED PYQs ==================== -->
@@ -487,7 +526,11 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <tr><td>(d)</td><td>3-Hinged Arch</td><td>r = 4 (2 pins), rr = 1 (crown hinge)</td><td>4 − 3 − 1</td><td><strong>0</strong></td></tr>
 <tr><td>(e)</td><td>Beam-Column Bent</td><td>m = 4, j = 5, r = 8 (3+1+1+3)</td><td>3(4)+8−3(5) = 8−3</td><td><strong>5</strong></td></tr>
 </table></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Redraw each of the 5 figures neatly, label support reaction arrows (3 for fixed, 2 for pin, 1 for roller), and mark internal hinges with hollow circles.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Redraw each of the 5 figures neatly, label support reaction arrows (3 for fixed, 2 for pin, 1 for roller), and mark internal hinges with hollow circles.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Static Indeterminacy (Ds) Formulas for Trusses, Frames & Arches" loading="lazy"><figcaption>Exam Sketch Ref: Static Indeterminacy (Ds) Formulas for Trusses, Frames & Arches</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Ds = m+r-2j</span><span class="key-chip">Ds = 3m+r-3j-rr</span><span class="key-chip">Determinate: Ds=0</span></div>
         </div>
       </article>
@@ -570,17 +613,21 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Compaction is rapid mechanical expulsion of AIR; Consolidation is slow time-dependent expulsion of WATER under sustained load.</div>
           <div class="exam-answer">
-<h3>Principle of Compaction</h3>
-<p>Compaction is the process of densifying soil by applying mechanical energy (rolling, tamping, vibration) so that soil particles pack closer together by expelling <strong>pore air</strong> while keeping water content essentially constant. Water acts as a lubricant up to the <strong>Optimum Moisture Content (OMC)</strong>, achieving <strong>Maximum Dry Density (MDD)</strong>.</p>
-<h3>Compaction vs Consolidation</h3>
+            <h3>1. Principle of Soil Compaction</h3>
+<p><strong>Soil compaction</strong> is the rapid mechanical densification of unsaturated soil by applying dynamic or static energy (rammers, vibratory or sheepsfoot rollers) to expel air from pore voids without changing moisture content. At low water content, capillary tension resists particle rearrangement; adding water lubricates soil grains until <strong>Optimum Moisture Content (OMC)</strong> is reached, yielding <strong>Maximum Dry Density (MDD)</strong>. Beyond OMC, excess water occupies void space and reduces dry density. Compaction increases shear strength, raises bearing capacity, and minimizes post-construction settlement under slabs and roads.</p>
+<h3>2. Compaction vs. Consolidation</h3>
 <table class="exam-table">
-<tr><th>Parameter</th><th>Compaction</th><th>Consolidation</th></tr>
-<tr><td>Process</td><td>Expulsion of <strong>air</strong> from voids</td><td>Expulsion of <strong>pore water</strong> from voids</td></tr>
-<tr><td>Duration</td><td>Rapid / instantaneous (mechanical)</td><td>Slow, time-dependent (months to years)</td></tr>
-<tr><td>Load Type</td><td>Dynamic / impact / vibratory</td><td>Static, sustained overburden / structure load</td></tr>
-<tr><td>Soil State</td><td>Partially saturated</td><td>Fully saturated (especially clays)</td></tr>
-</table></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the Proctor Curve (Dry Density γd vs Moisture Content w%) marking OMC, MDD, and the Zero Air Voids (ZAV) line.</div>
+  <tr><th>Parameter</th><th>Compaction</th><th>Consolidation</th></tr>
+  <tr><td><strong>Mechanism</strong></td><td>Expulsion of <strong>air</strong> from voids via mechanical rollers/rammers.</td><td>Gradual expulsion of <strong>pore water</strong> under sustained static structural load.</td></tr>
+  <tr><td><strong>Time &amp; Soil State</strong></td><td>Instantaneous (hours); applies to <strong>partially saturated</strong> soils.</td><td>Time-dependent (months/years); governs <strong>saturated cohesive clays</strong>.</td></tr>
+  <tr><td><strong>Engineering Role</strong></td><td>Pre-construction ground improvement (subgrades, embankments, plinth filling).</td><td>Long-term settlement prediction of footings/rafts (Terzaghi 1D theory).</td></tr>
+</table>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the Proctor Curve (Dry Density γd vs Moisture Content w%) marking OMC, MDD, and the Zero Air Voids (ZAV) line.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Proctor Compaction Curve (MDD vs. OMC) & Soil Phase Diagram" loading="lazy"><figcaption>Exam Sketch Ref: Proctor Compaction Curve (MDD vs. OMC) & Soil Phase Diagram</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">OMC & MDD</span><span class="key-chip">Air vs Water</span><span class="key-chip">Proctor Test</span></div>
         </div>
       </article>
@@ -652,14 +699,20 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> IS 456:2000 Cl. 26.2.3: Curtail bars where BM drops, extend past theoretical cutoff by max(d, 12φ), and anchor into supports.</div>
           <div class="exam-answer">
-<h3>IS 456:2000 Curtailment Rules (Clause 26.2.3)</h3>
-<ol>
-<li><strong>Extension beyond theoretical cutoff:</strong> Every curtailed bar must extend beyond the point where it is no longer needed to resist bending by at least <code>d</code> (effective depth) or <code>12φ</code>, whichever is greater.</li>
-<li><strong>Positive steel into supports:</strong> At least <strong>1/3</strong> of positive (bottom) reinforcement at simple supports, and <strong>1/4</strong> at continuous supports, must extend along the same face into the support by <code>Ld/3</code>.</li>
-<li><strong>Development Length (Ld):</strong> From any point of maximum stress, bars must have full development length <code>Ld = φ·σs / (4·τbd)</code>.</li>
-</ol>
-<div class="formula-box">Extension ≥ max(d, 12φ)   |   Simple support anchorage ≥ Ld/3</div></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a beam elevation with BMD superimposed, clearly marking the theoretical cutoff point, actual cutoff (+ d or 12φ), and Ld/3 anchorage.</div>
+            <h3>1. Why Bar Curtailment is Done (IS 456:2000 Cl. 26.2.3)</h3>
+<p>Bending moment varies along a beam span, so carrying 100% of peak mid-span or support steel throughout the entire length is uneconomical. <strong>Curtailment</strong> terminates excess bars where the bending moment drops, provided every curtailed bar extends beyond its theoretical cut-off point by at least the greater of effective depth <code>d</code> or <code>12&phi;</code>, and remaining bars are anchored by development length <code>Ld</code>.</p>
+<h3>2. Detailing Rules Across Three Structural Systems</h3>
+<ul>
+  <li><strong>(a) Simply Supported Beam (4M):</strong> Positive sagging BM peaks at mid-span and drops to zero at supports. Curtail up to <strong>50% of bottom tension bars</strong> at ~<code>0.1L</code> from supports, while extending at least 50% (or 1/3) of bottom steel straight into the support by <code>Ld/3</code> beyond the center of support. Provide 2 nominal hanger bars at top to hold 2-legged stirrups.</li>
+  <li><strong>(b) Propped Cantilever Beam (6M):</strong> Fixed end carries peak negative hogging BM (<code>&minus;wL²/8</code>) and mid-span carries sagging BM (<code>+9wL²/128</code>), with point of contraflexure at <code>0.25L</code> from fixed end. Provide top tension bars from fixed face to <code>0.30L</code> (anchored <code>Ld</code> into fixed column/wall) and bottom steel across the sagging span.</li>
+  <li><strong>(c) Cantilever Retaining Wall (10M):</strong> Main tension occurs on the <strong>earth-retaining back face of the stem</strong>, the <strong>top face of the heel</strong>, and the <strong>bottom face of the toe</strong>. Curtail alternate vertical stem bars at <code>H/2</code> and <code>2H/3</code> from base, extending <code>Ld</code> above cut-off; provide temperature/shrinkage distribution steel (<code>0.12%</code>) on the exposed front face.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a beam elevation with BMD superimposed, clearly marking the theoretical cutoff point, actual cutoff (+ d or 12φ), and Ld/3 anchorage.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: IS 456 Bar Curtailment & Anchorage Rules (SS, Propped & Continuous)" loading="lazy"><figcaption>Exam Sketch Ref: IS 456 Bar Curtailment & Anchorage Rules (SS, Propped & Continuous)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">IS 456 Cl. 26.2.3</span><span class="key-chip">max(d, 12φ)</span><span class="key-chip">Ld/3 Anchorage</span></div>
         </div>
       </article>
@@ -727,13 +780,19 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Simply supported beam: max sagging BM at midspan (wL²/8). 50% bottom bars go full length; 50% curtail at 0.1L from supports.</div>
           <div class="exam-answer">
-<h3>Detailing of Simply Supported R.C.C. Beam</h3>
+            <h3>Simply Supported RCC Beam — Curtailment &amp; Detailing (IS 456:2000)</h3>
+<p>In a simply supported beam carrying UDL, bending moment follows a parabola (<code>M_max = wL²/8</code> at mid-span, zero at ends) while shear force peaks at supports (<code>V_max = wL/2</code>).</p>
 <ul>
-<li><strong>Bottom Main Tension Steel:</strong> Maximum BM (+wL²/8) occurs at midspan. Extend at least 50% (minimum 2 bars) full length into supports by <code>Ld/3</code>; curtail remaining 50% at <code>0.1L</code> from center of supports.</li>
-<li><strong>Top Hanger Bars:</strong> 2 bars of 10–12 mm φ provided at top corners to hold stirrups in position.</li>
-<li><strong>Shear Stirrups:</strong> 2-legged vertical stirrups (8 mm φ) spaced closer near supports (where shear = wL/2 is max) and wider at midspan.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw longitudinal elevation + cross-section at midspan showing 4 bottom bars (2 curtailed at 0.1L), 2 top hanger bars, and closer stirrup spacing near supports.</div>
+  <li><strong>Bottom Main Tension Steel:</strong> At least <strong>1/3 (practically 50%)</strong> of positive mid-span steel must continue straight into the support and extend by at least <code>Ld/3</code> past the support centerline (IS 456 Cl. 26.2.3.3). The remaining 50% may be curtailed at <code>0.08L–0.10L</code> from support face (extending <code>max(d, 12&phi;)</code> beyond theoretical cut-off).</li>
+  <li><strong>Top Hanger Bars:</strong> Provide minimum 2 nos. 10–12 mm bars at top corners solely to anchor vertical stirrups.</li>
+  <li><strong>Shear Stirrups:</strong> Place 2-legged vertical stirrups at tighter spacing (e.g., 100–150 mm c/c) near supports where SF is highest, relaxing to <code>min(0.75d, 300 mm)</code> at mid-span.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw longitudinal elevation + cross-section at midspan showing 4 bottom bars (2 curtailed at 0.1L), 2 top hanger bars, and closer stirrup spacing near supports.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Simply Supported RCC Beam Curtailment & Ld/3 Support Anchorage" loading="lazy"><figcaption>Exam Sketch Ref: Simply Supported RCC Beam Curtailment & Ld/3 Support Anchorage</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">0.1L Curtailment</span><span class="key-chip">wL²/8 Sagging</span><span class="key-chip">2L Stirrups</span></div>
         </div>
       </article>
@@ -805,13 +864,19 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Propped cantilever: hogging (-wL²/8) at fixed end, point of contraflexure at 0.25L from fixed end, max sagging (+9wL²/128) at 0.375L from prop.</div>
           <div class="exam-answer">
-<h3>Detailing of Propped Cantilever Beam</h3>
+            <h3>Propped Cantilever RCC Beam — Detailing &amp; Curtailment</h3>
+<p>A propped cantilever (fixed at A, simply supported at B) has static indeterminacy <code>Ds = 1</code>, producing both hogging and sagging moments under UDL:</p>
 <ul>
-<li><strong>Fixed Support (Top Tension):</strong> Hogging moment <code>-wL²/8</code> at fixed end A. Provide top main bars anchored by <code>Ld</code> into the fixed support and curtailed after the point of contraflexure (<code>0.25L + max(d, 12φ)</code>, typically <code>0.35L</code>).</li>
-<li><strong>Span (Bottom Tension):</strong> Sagging moment <code>+9wL²/128</code> peaks at <code>0.375L</code> from prop B. Extend ≥1/3 bottom steel into both supports; curtail extra bottom bars around <code>0.15L</code> from fixed end.</li>
-<li><strong>Shear:</strong> Max shear at fixed support = <code>5wL/8</code>; provide closer stirrup spacing near fixed end A.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the beam elevation directly above its BMD, showing the point of contraflexure (0.25L), top bars anchored Ld at fixed support, and bottom bars.</div>
+  <li><strong>Hogging (Negative) Zone at Fixed Support A:</strong> Peak BM = <code>&minus;wL²/8</code>; point of contraflexure lies at <code>0.25L</code> from A. Place main top tension steel over support A, anchoring full development length <code>Ld</code> into the supporting column/wall and extending at least to <code>0.30L</code> (or <code>0.25L + max(d, 12&phi;)</code>) into the span.</li>
+  <li><strong>Sagging (Positive) Zone (0.25L to B):</strong> Peak positive BM = <code>+9wL²/128</code> at <code>0.375L</code> from prop B. Place bottom tension steel from B past the inflection point; extend &ge; 50% into prop B by <code>Ld/3</code>.</li>
+  <li><strong>Shear Reinforcement:</strong> Reaction at fixed end A is <code>5wL/8</code> (62.5% of total load) vs. <code>3wL/8</code> at B—space vertical stirrups closest near fixed support A.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the beam elevation directly above its BMD, showing the point of contraflexure (0.25L), top bars anchored Ld at fixed support, and bottom bars.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Propped Cantilever Beam Hogging Top Steel & Bottom Curtailment" loading="lazy"><figcaption>Exam Sketch Ref: Propped Cantilever Beam Hogging Top Steel & Bottom Curtailment</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">POC at 0.25L</span><span class="key-chip">-wL²/8 Hogging</span><span class="key-chip">+9wL²/128 Sagging</span></div>
         </div>
       </article>
@@ -885,15 +950,19 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Cantilever retaining wall: Stem bends away from soil (earth face tension); Heel bends down (top tension); Toe bends up (bottom tension).</div>
           <div class="exam-answer">
-<h3>Detailing of Cantilever Retaining Wall</h3>
-<table class="exam-table">
-<tr><th>Element</th><th>Tension Face</th><th>Detailing &amp; Curtailment</th></tr>
-<tr><td><strong>Stem</strong></td><td>Earth (back) face</td><td>Main vertical bars on earth face; curtail in 2 stages at <code>H/3</code> and <code>2H/3</code> from top (since M ∝ y³).</td></tr>
-<tr><td><strong>Heel Slab</strong></td><td>Top face</td><td>Main bars on top face extending into stem/toe by <code>Ld</code>.</td></tr>
-<tr><td><strong>Toe Slab</strong></td><td>Bottom face</td><td>Main bars on bottom face anchored into stem/heel by <code>Ld</code>.</td></tr>
-<tr><td><strong>Distribution</strong></td><td>Front face &amp; transverse</td><td>0.12% Ag temperature/shrinkage steel + weep holes @ 1.5 m c/c.</td></tr>
-</table></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw cross-section of stem, toe, and heel showing exact bar hooks, curtailment levels (H/3, 2H/3) on the stem earth face, and weep holes.</div>
+            <h3>Cantilever Retaining Wall — Complete Reinforcement Detailing</h3>
+<p>Under active backfill thrust, a cantilever retaining wall bends as three distinct cantilevers—<strong>Stem, Toe, and Heel</strong>—so tension steel must always follow the tensile face of each element:</p>
+<ul>
+  <li><strong>1. Vertical Stem:</strong> Bends forward away from backfill; tension occurs on the <strong>earth-contacting back face</strong> with BM proportional to <code>z³</code>. Place primary vertical bars on the rear face anchored <code>Ld</code> into the base heel/toe junction. Curtail 50% of vertical bars at mid-height (<code>H/2</code>) and another batch at <code>2H/3</code> where moment drops sharply. Provide nominal horizontal &amp; vertical shrinkage/temperature bars (<code>0.12%</code> gross area for Fe415/500) on the exposed front face.</li>
+  <li><strong>2. Heel Slab:</strong> Downward backfill weight exceeds upward soil pressure, bending the heel downward—place main tension bars on the <strong>top face of the heel</strong>, anchored into the toe/stem junction.</li>
+  <li><strong>3. Toe Slab:</strong> Upward soil bearing pressure bends the toe upward—place main tension bars on the <strong>bottom face of the toe</strong>, extending <code>Ld</code> past the stem front face. Provide weep holes (75 mm PVC @ 1.5–2 m staggered c/c) with gravel filter to relieve hydrostatic pore pressure.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw cross-section of stem, toe, and heel showing exact bar hooks, curtailment levels (H/3, 2H/3) on the stem earth face, and weep holes.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Cantilever Retaining Wall Reinforcement (Stem Earth-Face, Toe & Heel)" loading="lazy"><figcaption>Exam Sketch Ref: Cantilever Retaining Wall Reinforcement (Stem Earth-Face, Toe & Heel)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Earth Face Tension</span><span class="key-chip">H/3 & 2H/3 Curtailment</span><span class="key-chip">Heel Top / Toe Bot</span></div>
         </div>
       </article>
@@ -967,15 +1036,24 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Stiffness K = moment for unit rotation; Relative stiffness k drops E; Distribution Factor DF = K_i / ΣK (sums to 1.0).</div>
           <div class="exam-answer">
-<h3>1. Absolute Stiffness (K)</h3>
-<p>The bending moment required at the near end of a member to produce a unit rotation (θ = 1 rad) at that end:</p>
-<div class="formula-box">Far end Fixed: K = 4EI / L   |   Far end Hinged/Roller: K = 3EI / L   |   Cantilever: K = 0</div>
-<h3>2. Relative Stiffness (k)</h3>
-<p>When E is constant for all members at a joint, stiffness is expressed proportionally as <code>k = I/L</code> (far end fixed) or <code>k = (3/4)(I/L)</code> (far end hinged).</p>
-<h3>3. Distribution Factor (DF)</h3>
-<p>The fraction of an unbalanced joint moment absorbed by each member meeting at a rigid joint:</p>
-<div class="formula-box">DF_i = K_i / ΣK   (where Σ DF_i = 1.0 at any joint)</div></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a rigid joint B with 3 members (one fixed far end, one pinned far end, one fixed column) showing unit rotation θB = 1 and K formulas.</div>
+            <h3>Moment Distribution Method (Hardy Cross) — Core Constants</h3>
+<ol>
+  <li><strong>Absolute Stiffness (k):</strong> Moment required at one end of a member to produce a unit rotation (<code>&theta; = 1 radian</code>) at that end while the far end is restrained:
+    <ul>
+      <li><strong>Far end Fixed:</strong> <code>k = 4EI / L</code></li>
+      <li><strong>Far end Hinged / Roller (Modified Stiffness):</strong> <code>k = 3EI / L</code> (eliminates carry-over to pin ends)</li>
+    </ul>
+  </li>
+  <li><strong>Relative Stiffness:</strong> Ratio of member stiffness to <code>4E</code> (useful when <code>E</code> is constant across spans): <code>k_rel = I / L</code> (far fixed) or <code>(3/4)·(I / L)</code> (far pinned).</li>
+  <li><strong>Distribution Factor (DF):</strong> Fraction of unbalanced joint moment absorbed by each member meeting at a rigid joint: <code>DF_i = k_i / &Sigma;k</code> (always <code>&Sigma;DF = 1.0</code> at an internal joint; <code>DF = 0</code> at a fixed support; <code>DF = 1.0</code> at a pinned end).</li>
+  <li><strong>Carry-Over Factor (COF):</strong> Ratio of moment induced at the far fixed end to the moment applied at the near end: <code>COF = +1/2 (+0.5)</code> for prismatic beams (0 toward a hinged end).</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a rigid joint B with 3 members (one fixed far end, one pinned far end, one fixed column) showing unit rotation θB = 1 and K formulas.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: Moment Distribution Stiffness (4EI/L, 3EI/L), DF & Carry-Over" loading="lazy"><figcaption>Exam Sketch Ref: Moment Distribution Stiffness (4EI/L, 3EI/L), DF & Carry-Over</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">4EI/L vs 3EI/L</span><span class="key-chip">DF = K/ΣK</span><span class="key-chip">ΣDF = 1.0</span></div>
         </div>
       </article>
@@ -1065,7 +1143,11 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <h3>Step 4: Reactions, SFD &amp; BMD</h3>
 <p><code>VA = 96 + (152−80)/8 = 105 kN</code>; <code>VBL = 96 − 9 = 87 kN</code>; <code>VBR = 12 + 80/9 = 20.89 kN</code>; <code>VC = 24 − 8.89 = 15.11 kN</code> (<code>RB = 107.89 kN</code>).</p>
 <p>Max sagging in AB (at 4.375 m from A) = <code>+77.69 kN·m</code>. Sagging under 36 kN in BC = <code>15.11 × 3 = +45.33 kN·m</code>.</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw beam loading, SFD (+105, -87, +20.89, -15.11 kN), and BMD (-152, +77.69, -80, +45.33, 0 kN·m) aligned vertically.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw beam loading, SFD (+105, -87, +20.89, -15.11 kN), and BMD (-152, +77.69, -80, +45.33, 0 kN·m) aligned vertically.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: MDM Analysis Steps & Continuous Beam SFD/BMD" loading="lazy"><figcaption>Exam Sketch Ref: MDM Analysis Steps & Continuous Beam SFD/BMD</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">MA = -152 kN·m</span><span class="key-chip">MB = 80 kN·m</span><span class="key-chip">RB = 107.89 kN</span></div>
         </div>
       </article>
@@ -1146,7 +1228,11 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <li><strong>Net Sagging Peaks:</strong> <code>+77.69 kN·m</code> in AB; <code>+45.33 kN·m</code> in BC.</li>
 <li><strong>Equilibrium Check:</strong> <code>RA + RB + RC = 105 + 107.89 + 15.11 = 228 kN</code> = <code>24(8) + 36 = 228 kN</code>.</li>
 </ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the superposition BMD with shaded hogging (-152, -80) and sagging (+77.69, +45.33) zones.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the superposition BMD with shaded hogging (-152, -80) and sagging (+77.69, +45.33) zones.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: Continuous Beam ABC (8 m + 9 m) SFD & BMD Shapes" loading="lazy"><figcaption>Exam Sketch Ref: Continuous Beam ABC (8 m + 9 m) SFD & BMD Shapes</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Free BM 192 & 72</span><span class="key-chip">ΣV = 228 kN</span><span class="key-chip">Superposition</span></div>
         </div>
       </article>
@@ -1229,7 +1315,11 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 </ul>
 <h3>Alternative: R.C.C. Section (M25, Fe 500)</h3>
 <p>Provide <code>350 × 750 mm</code> (<code>d = 700 mm</code>): <code>I_gross = 1.23×10¹⁰ mm⁴</code>, <code>Ec = 25,000 MPa</code> → <code>δ = 11.4 mm &lt; 20 mm</code>.</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw continuous beam ABC with BMD (-182.86, -274.29) and a cross-section of ISMB 550 (or 350×750 mm RCC beam).</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw continuous beam ABC with BMD (-182.86, -274.29) and a cross-section of ISMB 550 (or 350×750 mm RCC beam).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="Exam Sketch Ref: IS 800 Continuous Steel Beam Design & Deflection Check" loading="lazy"><figcaption>Exam Sketch Ref: IS 800 Continuous Steel Beam Design & Deflection Check</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">MB = -274.29 kN·m</span><span class="key-chip">δ ≤ 20 mm</span><span class="key-chip">ISMB 550 / RCC</span></div>
         </div>
       </article>
@@ -1299,14 +1389,18 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Symmetric fixed portal frame has NO sway. Effective beam stiffness = 2EI/l; column = 4EI/l. Tension on outer face at top of columns.</div>
           <div class="exam-answer">
-<h3>Qualitative BMD for Fixed-Base Portal Frame</h3>
+            <h3>Qualitative BMD for Swaying Fixed-Base Portal Frame</h3>
+<p>When a symmetric single-bay portal frame with fixed bases (A and D) is subjected to a lateral wind/seismic load <code>P</code> at roof level B:</p>
 <ul>
-<li><strong>Symmetry:</strong> Both geometry (span = height = <em>l</em>) and UDL (<em>w</em>) are symmetric, so there is <strong>no sidesway</strong>.</li>
-<li><strong>Exact Moment Values:</strong> Effective beam stiffness = <code>2EI/l</code>, column = <code>4EI/l</code> → <code>DF_col = 2/3</code>, <code>DF_beam = 1/3</code>.
-<div class="formula-box">Joints B &amp; C: MB = MC = -wl²/18  |  Midspan: +5wl²/72  |  Bases A &amp; D: +wl²/36</div></li>
-<li><strong>Plotting Convention (Tension Side):</strong> Beam has hogging at ends (top tension) and sagging at midspan (bottom tension). Columns have outer-face tension at top and inner-face tension at fixed bases.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the portal frame outline and plot the BMD on the tension side, clearly marking inflection points on the beam and columns.</div>
+  <li><strong>Inflection (Contraflexure) Points:</strong> Both columns (AB and CD) and the roof beam (BC) bend in double curvature (S-shape), creating points of zero moment near mid-height of each column and mid-span of beam BC.</li>
+  <li><strong>Moment Distribution Pattern:</strong> Tension develops on the <strong>windward outer face near base A</strong> and <strong>inner face near joint B</strong>; similarly on leeward column CD, tension is on the outer face near joint C and inner face near base D. Draw BMD on the tension side (or plot linearly across inflection points) showing equal-magnitude opposite end moments at fixed bases and rigid corners.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the portal frame outline and plot the BMD on the tension side, clearly marking inflection points on the beam and columns.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points" loading="lazy"><figcaption>Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">No Sway</span><span class="key-chip">MB = -wl²/18</span><span class="key-chip">Tension Side BMD</span></div>
         </div>
       </article>
@@ -1376,17 +1470,19 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Soil forms by Weathering (Physical + Chemical) of parent rock, followed by Transportation, Deposition, and Upheaval.</div>
           <div class="exam-answer">
-<h3>Formation of Soil from Rocks (Pedogenic Cycle)</h3>
+            <h3>Formation of Soil from Rocks (Geological Weathering Cycle)</h3>
+<p>Soil is formed by the continuous disintegration and decomposition of parent rocks exposed at Earth's crust through two complementary processes:</p>
 <ol>
-<li><strong>Physical (Mechanical) Weathering:</strong> Disintegration of rock into smaller fragments without mineralogical change via thermal expansion/contraction, frost wedging, root pressure, and abrasion. Forms coarse-grained soils (gravel, sand).</li>
-<li><strong>Chemical Weathering:</strong> Decomposition of rock minerals via oxidation, hydration, carbonation, and leaching. Forms fine-grained clay minerals (kaolinite, illite, montmorillonite).</li>
-<li><strong>Transportation &amp; Deposition:</strong>
-  <ul>
-    <li><em>Residual Soils:</em> Remain over parent rock (e.g., laterite, black cotton soil).</li>
-    <li><em>Transported Soils:</em> Moved by water (Alluvial), wind (Aeolian/Loess), gravity (Colluvial), or ice (Glacial till).</li>
-  </ul></li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 4-stage geological cycle flowchart: Parent Rock → Weathering → Transportation → Deposition → Upheaval.</div>
+  <li><strong>Physical (Mechanical) Weathering:</strong> Breaks rock into smaller angular/rounded fragments without altering mineral chemistry. Driven by <em>thermal expansion–contraction</em> (exfoliation in arid regions), <em>frost wedging</em> (water freezing and expanding 9% in rock fissures), <em>abrasion</em> by flowing rivers, glaciers, and wind, and <em>root wedging</em>. Produces coarse-grained <strong>gravels, sands, and rock-flour silts</strong>.</li>
+  <li><strong>Chemical Weathering:</strong> Alters primary silicate minerals (feldspar, mica) into secondary clay minerals via <em>hydrolysis, oxidation, carbonation, and solution</em> in water. Produces fine-grained cohesive <strong>clays (kaolinite, illite, montmorillonite)</strong>.</li>
+  <li><strong>Residual vs. Transported Soils:</strong> Soils remaining over parent bedrock are <em>residual</em> (e.g., laterite, black cotton soil); soils moved by water (<em>alluvial</em>), wind (<em>aeolian/loess</em>), gravity (<em>colluvial</em>), or ice (<em>glacial</em>) form stratified sedimentary deposits.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 4-stage geological cycle flowchart: Parent Rock → Weathering → Transportation → Deposition → Upheaval.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Rock Weathering Cycle & Three-Phase Soil Structure" loading="lazy"><figcaption>Exam Sketch Ref: Rock Weathering Cycle & Three-Phase Soil Structure</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Physical vs Chemical</span><span class="key-chip">Residual vs Transported</span><span class="key-chip">Alluvial / Aeolian</span></div>
         </div>
       </article>
@@ -1458,16 +1554,24 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Soil is a 3-phase matrix: Solids (Vs, Ws), Water (Vw, Ww), and Air (Va, Wa = 0). Total V = Vs + Vv; Total W = Ws + Ww.</div>
           <div class="exam-answer">
-<h3>Three-Phase System of Soil</h3>
-<p>A natural soil mass consists of three distinct phases:</p>
+            <h3>Three-Phase System of Soil</h3>
+<p>Natural soil is a heterogeneous particulate skeleton consisting of three distinct phases—<strong>Solid mineral grains (S)</strong>, <strong>Pore Water (W)</strong>, and <strong>Pore Air (A)</strong>—represented schematically by a unit block phase diagram:</p>
 <ul>
-<li><strong>Solid Phase:</strong> Mineral particles of volume <code>Vs</code> and weight <code>Ws</code>.</li>
-<li><strong>Liquid Phase:</strong> Pore water of volume <code>Vw</code> and weight <code>Ww</code>.</li>
-<li><strong>Gaseous Phase:</strong> Pore air of volume <code>Va</code> and negligible weight (<code>Wa ≈ 0</code>).</li>
+  <li><strong>Volume Split:</strong> Total Volume <code>V = Vs + Vv</code>, where Void Volume <code>Vv = Vw + Va</code>.</li>
+  <li><strong>Weight / Mass Split:</strong> Total Weight <code>W = Ws + Ww</code> (weight of air <code>Wa &approx; 0</code>).</li>
+  <li><strong>Special Two-Phase States:</strong>
+    <ul>
+      <li><strong>Fully Dry Soil (S = 0%):</strong> Voids contain only air (<code>V = Vs + Va</code>).</li>
+      <li><strong>Fully Saturated Soil (S = 100%):</strong> Voids completely filled with water (<code>V = Vs + Vw</code>), critical for consolidation and effective stress (<code>&sigma;' = &sigma; &minus; u</code>).</li>
+    </ul>
+  </li>
 </ul>
-<div class="formula-box">Total Volume: V = Vs + Vw + Va = Vs + Vv   (Vv = volume of voids)<br>Total Weight: W = Ws + Ww   (since Wa = 0)</div>
-<p><strong>Special 2-Phase Cases:</strong> Fully dry soil (Solids + Air, <code>Vw = 0</code>) and Fully saturated soil (Solids + Water, <code>Va = 0</code>).</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the standard rectangular phase block diagram with Solids at bottom, Water in middle, Air on top; label Volumes on left and Weights on right.</div>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the standard rectangular phase block diagram with Solids at bottom, Water in middle, Air on top; label Volumes on left and Weights on right.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Three-Phase Soil Block Diagram (Solids + Water + Air)" loading="lazy"><figcaption>Exam Sketch Ref: Three-Phase Soil Block Diagram (Solids + Water + Air)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">V = Vs + Vw + Va</span><span class="key-chip">W = Ws + Ww</span><span class="key-chip">Vv = Vw + Va</span></div>
         </div>
       </article>
@@ -1539,16 +1643,20 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Memorize the 5 definitions + two master equations: S·e = w·Gs and γ = (Gs + S·e)·γw / (1 + e).</div>
           <div class="exam-answer">
-<h3>Five Fundamental Soil Index Properties</h3>
-<table class="exam-table">
-<tr><th>Property</th><th>Definition</th><th>Formula &amp; Range</th></tr>
-<tr><td><strong>1. Void Ratio (e)</strong></td><td>Ratio of volume of voids to volume of solids</td><td><code>e = Vv / Vs</code> (e &gt; 0, can exceed 1)</td></tr>
-<tr><td><strong>2. Degree of Saturation (Sr)</strong></td><td>Ratio of volume of water to volume of voids</td><td><code>Sr = (Vw / Vv) × 100%</code> (0%–100%)</td></tr>
-<tr><td><strong>3. Water Content (w)</strong></td><td>Ratio of weight of water to weight of dry solids</td><td><code>w = (Ww / Ws) × 100%</code> (w ≥ 0)</td></tr>
-<tr><td><strong>4. Specific Gravity (Gs)</strong></td><td>Ratio of unit weight of soil solids to unit weight of water</td><td><code>Gs = γs / γw</code> (≈ 2.65–2.75)</td></tr>
-<tr><td><strong>5. Bulk Density (γ)</strong></td><td>Total weight of soil mass per unit total volume</td><td><code>γ = W / V = (Gs + Sr·e)·γw / (1 + e)</code></td></tr>
-</table></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a compact 3-phase diagram alongside the master formula box S·e = w·Gs.</div>
+            <h3>Fundamental Soil Index Properties &amp; Phase Relations</h3>
+<ol>
+  <li><strong>Void Ratio (e):</strong> Ratio of volume of voids to volume of solids: <code>e = Vv / Vs</code> (dimensionless; range 0.3–1.5+).</li>
+  <li><strong>Degree of Saturation (S):</strong> Ratio of water volume to total void volume: <code>S = (Vw / Vv) &times; 100%</code> (0% dry to 100% saturated).</li>
+  <li><strong>Water Content (w):</strong> Ratio of weight of pore water to weight of dry solids: <code>w = (Ww / Ws) &times; 100%</code> (oven-dried at 105–110&deg;C for 24 hrs).</li>
+  <li><strong>Specific Gravity of Solids (G):</strong> Ratio of unit weight of soil solids to unit weight of water: <code>G = &gamma;s / &gamma;w</code> (typically 2.60–2.75 for inorganic sands/clays).</li>
+  <li><strong>Bulk Density (&gamma; or &rho;) &amp; Dry Density (&gamma;d):</strong> Bulk density is total weight per unit total volume (<code>&gamma; = W / V</code>, kN/m³); dry density is solids weight per total volume (<code>&gamma;d = Ws / V = &gamma; / (1 + w)</code>). Fundamental identity linking all terms: <code>e·S = w·G</code> and <code>&gamma; = (G + S·e)·&gamma;w / (1 + e)</code>.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a compact 3-phase diagram alongside the master formula box S·e = w·Gs.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Phase Volume-Weight Relations (e, n, S, w, G, gamma)" loading="lazy"><figcaption>Exam Sketch Ref: Phase Volume-Weight Relations (e, n, S, w, G, gamma)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">e = Vv/Vs</span><span class="key-chip">S·e = w·Gs</span><span class="key-chip">γ = W/V</span></div>
         </div>
       </article>
@@ -1619,15 +1727,19 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Choose retaining wall by height H: Gravity (≤ 3m), Cantilever (3–7m), Counterfort (> 7m), Buttress (front ribs).</div>
           <div class="exam-answer">
-<h3>Types of Retaining Walls</h3>
-<ul>
-<li><strong>1. Gravity Wall (H ≤ 3 m):</strong> Plain concrete or stone masonry; relies purely on self-weight for stability.</li>
-<li><strong>2. Semi-Gravity Wall (H ≤ 4 m):</strong> Slimmer than gravity wall with nominal reinforcement on tension face.</li>
-<li><strong>3. Cantilever Wall (H = 3 to 7 m):</strong> RCC T- or L-shaped section (stem, toe, heel); most common in buildings/basements.</li>
-<li><strong>4. Counterfort Wall (H &gt; 7 m):</strong> Thin stem and heel tied by triangular vertical ribs (counterforts) on backfill side at 2–3 m c/c.</li>
-<li><strong>5. Buttress Wall:</strong> Similar to counterfort, but ribs are on the front (toe) side in compression.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 4 neat cross-sections side-by-side: Gravity, Cantilever, Counterfort (backfill rib), and Buttress (front rib) with height ranges.</div>
+            <h3>Types of Retaining Walls &amp; Height Suitability</h3>
+<ol>
+  <li><strong>Gravity Retaining Wall (H &le; 3 m):</strong> Built of plain concrete (PCC) or stone masonry with wide trapezoidal section; relies purely on self-weight to resist active earth pressure without tensile steel.</li>
+  <li><strong>Cantilever RCC Retaining Wall (H = 3–6 m):</strong> Inverted-T or L-shaped reinforced concrete section comprising a vertical <strong>Stem</strong>, front <strong>Toe</strong>, and rear <strong>Heel</strong>. Soil sitting on the heel stabilizes the wall economically.</li>
+  <li><strong>Counterfort Retaining Wall (H &gt; 6 m):</strong> Adds triangular RCC webs (counterforts) every 2.5–3.5 m on the backfill side tying stem and heel together, reducing stem bending moments from cantilever to continuous-slab action.</li>
+  <li><strong>Buttress / Sheet-Pile / Gabion Walls:</strong> Buttress walls place webs on the exposed front; sheet-pile or diaphragm walls support deep urban basement excavations without open cutbacks.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 4 neat cross-sections side-by-side: Gravity, Cantilever, Counterfort (backfill rib), and Buttress (front rib) with height ranges.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Profiles" loading="lazy"><figcaption>Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Profiles</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Gravity ≤3m</span><span class="key-chip">Cantilever 3–7m</span><span class="key-chip">Counterfort >7m</span></div>
         </div>
       </article>
@@ -1698,18 +1810,20 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Four mandatory checks: Overturning (FOS ≥ 1.55), Sliding (FOS ≥ 1.5), Bearing (q_max ≤ SBC), No Tension (e ≤ B/6).</div>
           <div class="exam-answer">
-<h3>Stability Checks for Retaining Walls (IS 456 / IS 14458)</h3>
+            <h3>Mandatory Stability Checks for Retaining Walls</h3>
+<p>Before detailing reinforcement, a retaining wall must satisfy four external geotechnical stability checks per IS 456 / IS 14458:</p>
 <ol>
-<li><strong>Check against Overturning:</strong>
-<div class="formula-box">FOS_overturning = ΣM_R / ΣM_o ≥ 1.55 (granular) or 2.0 (cohesive)</div></li>
-<li><strong>Check against Sliding:</strong>
-<div class="formula-box">FOS_sliding = (μ·ΣW + Pp) / Pa ≥ 1.50   (provide shear key if &lt; 1.5)</div></li>
-<li><strong>Check against Bearing Capacity Failure:</strong>
-<div class="formula-box">q_max = (ΣW / B)·(1 + 6e / B) ≤ SBC_gross</div></li>
-<li><strong>Check against Tension (Middle-Third Rule):</strong>
-<div class="formula-box">e = B/2 − x̄ ≤ B/6   so that q_min ≥ 0 (no uplift under heel)</div></li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a retaining wall showing overturning pivot at toe, sliding friction μΣW at base, and trapezoidal bearing pressure diagram.</div>
+  <li><strong>Overturning Safety (FOS &ge; 1.55 to 2.0):</strong> Restoring moment of wall + heel backfill about the toe must exceed overturning moment of active lateral earth + surcharge pressure: <code>FOS_ot = &Sigma;M_R / &Sigma;M_O &ge; 1.55</code> (1.40–1.55 for factored/working).</li>
+  <li><strong>Sliding Safety (FOS &ge; 1.55):</strong> Base friction (<code>&mu;·&Sigma;W</code>) must resist horizontal thrust: <code>FOS_sl = &mu;·&Sigma;W / &Sigma;Pa &ge; 1.55</code>. If inadequate, provide a downward <strong>shear key</strong> to mobilize passive resistance <code>Pp</code>.</li>
+  <li><strong>No-Tension Middle-Third Rule (<code>e &le; B/6</code>):</strong> Resultant vertical force <code>&Sigma;W</code> must strike within the middle third of base width <code>B</code> so minimum heel pressure <code>q_min &ge; 0</code>.</li>
+  <li><strong>Bearing Capacity Check (<code>q_max &le; SBC</code>):</strong> Maximum toe pressure <code>q_max = (&Sigma;W/B)·(1 + 6e/B)</code> must not exceed soil Safe Bearing Capacity.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a retaining wall showing overturning pivot at toe, sliding friction μΣW at base, and trapezoidal bearing pressure diagram.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Overturning, Sliding & Middle-Third (e <= B/6) Stability Checks" loading="lazy"><figcaption>Exam Sketch Ref: Overturning, Sliding & Middle-Third (e <= B/6) Stability Checks</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">FOS_OT ≥ 1.55</span><span class="key-chip">FOS_slide ≥ 1.5</span><span class="key-chip">e ≤ B/6</span></div>
         </div>
       </article>
@@ -1781,18 +1895,20 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Actions = Active earth pressure Pa + Surcharge + Water; Stabilizing Weights = Stem + Base + Backfill on Heel; Reactions = q_base + Friction + Pp.</div>
           <div class="exam-answer">
-<h3>Forces Acting on a Cantilever Retaining Wall</h3>
+            <h3>Forces Acting on a Cantilever Retaining Wall</h3>
 <ul>
-<li><strong>Destabilizing (Lateral) Forces:</strong>
-  <ol>
-    <li>Active earth pressure: <code>Pa = ½ Ka·γ·H²</code> acting at <code>H/3</code> from base.</li>
-    <li>Surcharge pressure: <code>Ps = Ka·q·H</code> acting at <code>H/2</code> from base.</li>
-    <li>Hydrostatic / seepage pressure (if drainage/weep holes fail).</li>
-  </ol></li>
-<li><strong>Stabilizing (Vertical) Forces:</strong> Self-weight of stem (<code>W1</code>), base slab (<code>W2</code>), and backfill + surcharge resting on heel (<code>W3</code>).</li>
-<li><strong>Soil Reactions:</strong> Upward trapezoidal bearing pressure (<code>q_max</code> at toe, <code>q_min</code> at heel), base friction (<code>F = μ·ΣW</code>), and passive resistance in front of toe (<code>Pp</code>).</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the cantilever wall cross-section with all force vectors (W1, W2, W3, Pa, Ps, Pp, F, and trapezoidal base pressure).</div>
+  <li><strong>1. Active Lateral Earth Pressure (Pa):</strong> Horizontal thrust from retained backfill pushing the wall outward: <code>Pa = 0.5 · Ka · &gamma; · H²</code> acting at <code>H/3</code> above base, where <code>Ka = (1 &minus; sin &phi;) / (1 + sin &phi;)</code>.</li>
+  <li><strong>2. Surcharge Pressure (Ps):</strong> Uniform rectangular lateral thrust from traffic/buildings on backfill surface (<code>q</code> kN/m²): <code>Ps = Ka · q · H</code> acting at <code>H/2</code>.</li>
+  <li><strong>3. Hydrostatic Water Pressure (Pw):</strong> Full triangular water pressure <code>0.5 · &gamma;w · Hw²</code> if weep holes/drainage fail.</li>
+  <li><strong>4. Vertical Stabilizing Weights (&Sigma;W):</strong> Self-weight of RCC stem and base slab (<code>25 kN/m³</code>) plus backfill soil column resting directly on the heel slab (<code>18 kN/m³</code>).</li>
+  <li><strong>5. Base Reactions:</strong> Upward soil bearing pressure trapezoid (<code>q_max</code> at toe, <code>q_min</code> at heel), base friction (<code>&mu;·&Sigma;W</code>), and passive resistance <code>Pp</code> in front of toe/shear key.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the cantilever wall cross-section with all force vectors (W1, W2, W3, Pa, Ps, Pp, F, and trapezoidal base pressure).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Active/Passive Earth Pressure, Surcharge & Vertical Weights" loading="lazy"><figcaption>Exam Sketch Ref: Active/Passive Earth Pressure, Surcharge & Vertical Weights</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Pa = ½KaγH²</span><span class="key-chip">Backfill on Heel</span><span class="key-chip">Trapezoidal q_base</span></div>
         </div>
       </article>
@@ -1872,15 +1988,20 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Soil exploration prevents differential settlement, bearing failure, and foundation overdesign by revealing strata, GWT, and SBC.</div>
           <div class="exam-answer">
-<h3>Need for Soil Exploration</h3>
+            <h3>Need for Soil Exploration on a Project Site</h3>
+<p>Subsurface soil investigation (IS 1892) is mandatory before structural foundation design to prevent differential settlement, shear failure, or costly redesign:</p>
 <ol>
-<li><strong>Determine Safe Bearing Capacity (SBC):</strong> Avoids shear failure or excessive settlement of foundations.</li>
-<li><strong>Select Foundation Type &amp; Depth:</strong> Decides between isolated, raft, or pile foundations and depth of hard stratum.</li>
-<li><strong>Locate Ground Water Table (GWT):</strong> Essential for dewatering, uplift checks, and basement waterproofing.</li>
-<li><strong>Identify Soil Profile &amp; Hazards:</strong> Detects soft clay pockets, expansive black cotton soil, liquefiable sand, or fill.</li>
-<li><strong>Design Retaining Structures &amp; Earthworks:</strong> Supplies <code>c, φ, γ</code> for lateral earth pressure and slope stability.</li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a 4-step workflow: Desk Study → Boreholes & Field Tests (SPT) → Lab Testing → Geotechnical Report (SBC & Foundation Type).</div>
+  <li><strong>Determine Stratigraphy &amp; Depth of Hard Strata:</strong> Identifies thickness, sequence, and dip of topsoil, soft clays, sand lenses, or bedrock across the building footprint.</li>
+  <li><strong>Establish Safe Bearing Capacity (SBC) &amp; Settlement:</strong> Provides field SPT <code>N</code>-values, shear parameters (<code>c, &phi;</code>), and compressibility (<code>Cc</code>) to size isolated footings, rafts, or piles safely.</li>
+  <li><strong>Locate Ground Water Table (GWT):</strong> Determines dewatering needs for basements, uplift pressure on rafts, and sulfate/chloride aggressiveness toward concrete (IS 456 durability).</li>
+  <li><strong>Assess Seismic Liquefaction &amp; Swelling Potential:</strong> Detects loose saturated sands (liquefaction risk) or expansive black cotton clays requiring under-reamed piles.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a 4-step workflow: Desk Study → Boreholes & Field Tests (SPT) → Lab Testing → Geotechnical Report (SBC & Foundation Type).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Site Borehole Log, Water Table & SPT Exploration" loading="lazy"><figcaption>Exam Sketch Ref: Site Borehole Log, Water Table & SPT Exploration</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">SBC & Settlement</span><span class="key-chip">GWT Level</span><span class="key-chip">Foundation Selection</span></div>
         </div>
       </article>
@@ -1946,15 +2067,19 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> qu is gross failure; qnu = qu − γDf; qns = qnu/FOS; SBC (qs) = qns + γDf.</div>
           <div class="exam-answer">
-<h3>Bearing Capacity Definitions (IS 6403)</h3>
+            <h3>Safe Bearing Capacity (SBC) vs. Net Bearing Capacity</h3>
 <ul>
-<li><strong>Ultimate Bearing Capacity (qu):</strong> Maximum gross pressure at the base of the foundation that the soil can support without shear failure.</li>
-<li><strong>Net Ultimate Bearing Capacity (qnu):</strong> Maximum net pressure in excess of existing overburden pressure (<code>γ·Df</code>): <code>qnu = qu − γ·Df</code>.</li>
-<li><strong>Net Safe Bearing Capacity (qns):</strong> <code>qns = qnu / FOS</code> (FOS = 2.5 to 3.0).</li>
-<li><strong>Safe Bearing Capacity (SBC or qs):</strong> Maximum gross pressure soil can safely carry without shear failure:</li>
+  <li><strong>Ultimate Bearing Capacity (qu):</strong> Maximum gross pressure at foundation base that causes shear failure in supporting soil (<code>qu = c·Nc + q·Nq + 0.5·&gamma;·B·N&gamma;</code>).</li>
+  <li><strong>Net Ultimate Bearing Capacity (qnu):</strong> Maximum net pressure <em>in excess of existing overburden pressure</em> (<code>&gamma;·Df</code>) that soil can carry before shear failure: <code>qnu = qu &minus; &gamma;·Df</code>.</li>
+  <li><strong>Net Safe Bearing Capacity (qns):</strong> Net ultimate capacity divided by a Factor of Safety (FOS = 2.5 to 3.0): <code>qns = qnu / FOS</code>.</li>
+  <li><strong>Gross Safe Bearing Capacity (SBC / qs):</strong> Maximum gross pressure safely carried by soil without shear failure: <code>SBC = (qnu / FOS) + &gamma;·Df</code>. Footing plan area is sized using SBC (or Net SBC if footing self-weight/backfill equals excavated soil weight).</li>
 </ul>
-<div class="formula-box">SBC (qs) = (qnu / FOS) + γ·Df = qns + γ·Df</div></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a footing at depth Df below GL showing overburden γDf and gross vs net pressure arrows.</div>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a footing at depth Df below GL showing overburden γDf and gross vs net pressure arrows.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Exam Sketch Ref: Terzaghi Bearing Capacity Zones & SBC vs. Net Bearing Capacity" loading="lazy"><figcaption>Exam Sketch Ref: Terzaghi Bearing Capacity Zones & SBC vs. Net Bearing Capacity</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">qnu = qu - γDf</span><span class="key-chip">SBC = qns + γDf</span><span class="key-chip">FOS = 2.5–3.0</span></div>
         </div>
       </article>
@@ -2023,16 +2148,21 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Common systems: ISCS (IS 1498), USCS, AASHTO, Textural. ISCS splits at 75 μm sieve into Coarse (Cu, Cc) and Fine (A-line).</div>
           <div class="exam-answer">
-<h3>Soil Classification Systems</h3>
-<p>Major systems: <strong>1. Indian Standard Classification System (ISCS, IS 1498)</strong>, <strong>2. Unified Soil Classification System (USCS)</strong>, <strong>3. AASHTO System</strong> (highways), and <strong>4. USDA Textural Classification</strong>.</p>
-<h3>1. ISCS (IS:1498)</h3>
+            <h3>Soil Classification Systems &amp; Explanation of Two Methods</h3>
+<p>Major systems include <strong>IS 1498 (Indian Standard)</strong>, <strong>Unified Soil Classification System (USCS)</strong>, <strong>AASHTO</strong> (highways), and <strong>MIT / Textural</strong> systems.</p>
+<h3>1. IS 1498:1970 (Indian Standard Soil Classification)</h3>
 <ul>
-<li>Splits on <strong>75 μm</strong> sieve: &gt;50% retained = Coarse-grained (Gravel G &gt; 4.75 mm; Sand S 4.75 mm–75 μm), subdivided by <code>Cu = D60/D10</code> and <code>Cc = D30²/(D60·D10)</code> into W (well-graded) or P (poorly-graded).</li>
-<li>≥50% passing = Fine-grained, classified on Casagrande Plasticity Chart using A-line <code>Ip = 0.73(wL − 20)</code> into Clay (C) or Silt (M) with L/I/H compressibility.</li>
+  <li><strong>Coarse-Grained Soils (&gt; 50% retained on 75 &mu;m IS sieve):</strong> Divided into Gravel (<strong>G</strong>, &gt; 50% &gt; 4.75 mm) and Sand (<strong>S</strong>, 75 &mu;m–4.75 mm). Further classified as Well-Graded (<strong>W</strong>) or Poorly-Graded (<strong>P</strong>) using Uniformity Coefficient <code>Cu = D60/D10</code> and Coefficient of Curvature <code>Cc = D30²/(D60·D10)</code>, or Silty (M) / Clayey (C).</li>
+  <li><strong>Fine-Grained Soils (&ge; 50% passing 75 &mu;m):</strong> Classified as Silt (<strong>M</strong>), Clay (<strong>C</strong>), or Organic (<strong>O</strong>) across Low (L, LL &lt; 35%), Intermediate (I, 35–50%), and High (H, LL &gt; 50%) compressibility using Casagrande's A-line: <code>PI = 0.73·(LL &minus; 20)</code>.</li>
 </ul>
-<h3>2. Textural Classification</h3>
-<p>Uses a triangular chart based solely on % Sand (2–0.075 mm), % Silt (0.075–0.002 mm), and % Clay (&lt;0.002 mm).</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the IS:1498 75-micron split tree + Casagrande Plasticity Chart (Ip vs wL with A-line).</div>
+<h3>2. Particle-Size (Textural / MIT) Classification</h3>
+<p>Classifies soils purely by sieve and hydrometer grain-size boundaries (Gravel &gt; 4.75 mm; Sand 0.075–4.75 mm; Silt 0.002–0.075 mm; Clay &lt; 0.002 mm) plotted on a triangular chart—simple for sands/gravels but ignores clay plasticity.</p>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the IS:1498 75-micron split tree + Casagrande Plasticity Chart (Ip vs wL with A-line).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: IS 1498 Soil Classification & Casagrande Plasticity Chart" loading="lazy"><figcaption>Exam Sketch Ref: IS 1498 Soil Classification & Casagrande Plasticity Chart</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">IS:1498 (75 μm)</span><span class="key-chip">Cu & Cc</span><span class="key-chip">Plasticity A-line</span></div>
         </div>
       </article>
@@ -2104,14 +2234,23 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Comprehensive 20M summary covering Indeterminacy, RCC vs Steel, Retaining Wall Forces, Foundation Types, and Bearing Capacities.</div>
           <div class="exam-answer">
-<ul>
-<li><strong>i) Indeterminate Structures:</strong> <em>Advantages:</em> Lower max BM, higher stiffness, redundancy/collapse warning. <em>Disadvantages:</em> Sensitive to support settlement &amp; thermal stresses; complex analysis.</li>
-<li><strong>ii) Concrete vs Steel:</strong> <em>RCC:</em> Moldable, fire-resistant, low maintenance, economical for short/medium spans. <em>Steel:</em> High strength-to-weight, fast erection, ductile, ideal for long spans/tall frames.</li>
-<li><strong>iii) Cantilever Retaining Wall:</strong> Actions = Active thrust <code>Pa</code>, surcharge <code>Ps</code>, water. Reactions = Base soil pressure <code>q</code>, friction <code>μΣW</code>, passive <code>Pp</code>.</li>
-<li><strong>iv) Classification of Foundations:</strong> <em>Shallow (Df ≤ B):</em> Isolated, Combined, Strap, Strip, Raft. <em>Deep (Df &gt; B):</em> Pile, Pier, Caisson.</li>
-<li><strong>v) Bearing Capacity:</strong> <code>qu</code> (gross failure), <code>qnu = qu − γDf</code> (net), <code>SBC = qnu/FOS + γDf</code>.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw mini-icons for each of the 5 parts (portal frame, retaining wall forces, shallow vs deep foundation).</div>
+            <h3>(i) Indeterminate Structures: Advantages vs. Disadvantages</h3>
+<p><strong>Advantages:</strong> Lower peak bending moments (shared continuity), higher stiffness/less deflection, and structural redundancy (alternate load paths prevent sudden collapse). <strong>Disadvantages:</strong> Sensitive to differential support settlement and thermal/shrinkage stresses; requires matrix/MDM analysis.</p>
+<h3>(ii) Concrete (RCC) vs. Structural Steel</h3>
+<p><strong>RCC:</strong> Moldable geometry, monolithic rigidity, fire resistance, low maintenance, economical for G+3 to G+15 frames. <strong>Steel:</strong> High strength-to-weight ratio, rapid dry erection, high ductility, ideal for long-span trusses, bridges, and skyscrapers.</p>
+<h3>(iii) Actions &amp; Reactions on Cantilever Retaining Wall</h3>
+<p><strong>Actions:</strong> Active soil thrust (<code>Pa</code>), surcharge thrust (<code>Ps</code>), water pressure (<code>Pw</code>), and self-weight/heel soil weight (<code>&Sigma;W</code>). <strong>Reactions:</strong> Base soil pressure trapezoid (<code>q_max/q_min</code>), base friction (<code>&mu;&Sigma;W</code>), and passive toe resistance (<code>Pp</code>).</p>
+<h3>(iv) Classification of Foundations</h3>
+<p><strong>Shallow (Df &le; B):</strong> Isolated pad/sloped, Combined, Strap, Strip, Raft/Mat. <strong>Deep (Df &gt; B):</strong> End-bearing &amp; Friction Piles, Under-reamed piles, Piers, Well/Caissons.</p>
+<h3>(v) Bearing Capacity Definitions</h3>
+<p><strong>Ultimate (qu):</strong> Gross shear-failure pressure. <strong>Net Ultimate (qnu):</strong> <code>qu &minus; &gamma;·Df</code>. <strong>SBC (qs):</strong> <code>(qnu / FOS) + &gamma;·Df</code> (FOS = 2.5–3).</p>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw mini-icons for each of the 5 parts (portal frame, retaining wall forces, shallow vs deep foundation).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Indeterminate Structures & Static Redundancy" loading="lazy"><figcaption>Exam Sketch Ref: Indeterminate Structures & Static Redundancy</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Exam Sketch Ref: Foundation Classification & Bearing Capacity" loading="lazy"><figcaption>Exam Sketch Ref: Foundation Classification & Bearing Capacity</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">5-Part Summary</span><span class="key-chip">RCC vs Steel</span><span class="key-chip">Shallow vs Deep</span></div>
         </div>
       </article>
@@ -2193,7 +2332,11 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <li><strong>Shear:</strong> <code>τv = 46,875 / (250 × 6.9) = 27.17 MPa &lt; 0.4 fy (100 MPa)</code>. Safe!</li>
 <li><strong>Deflection:</strong> <code>Iz ≈ 410.5 × 12.5 = 5131 cm⁴</code>. <code>δ = wL⁴/(185 E Iz) = 4.94 mm &lt; L/325 (15.38 mm)</code>. Safe!</li>
 </ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 2-span beam (5m + 5m), BMD (-46.875 kN·m at B), and ISMB 250 cross-section with dimensions.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 2-span beam (5m + 5m), BMD (-46.875 kN·m at B), and ISMB 250 cross-section with dimensions.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="Exam Sketch Ref: 2-Span Continuous Steel Beam (ISMB 250) Bending & Shear Checks" loading="lazy"><figcaption>Exam Sketch Ref: 2-Span Continuous Steel Beam (ISMB 250) Bending & Shear Checks</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">MB = 46.875 kN·m</span><span class="key-chip">Z_req = 312.5 cm³</span><span class="key-chip">ISMB 250</span></div>
         </div>
       </article>
@@ -2268,14 +2411,19 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> 3-span 8m clear continuous beam: assume 350×650 mm (L/12), top extra steel over interior supports (0.3L each side), bottom curtailment.</div>
           <div class="exam-answer">
-<h3>Assumed Section &amp; Reinforcement (8 m Clear Spans)</h3>
+            <h3>Detailing a 3-Span Continuous RCC Beam (8 m Clear Spans)</h3>
+<p>For a 3-span continuous beam (<code>L = 8 m</code> each, typical size <code>300 &times; 650 mm</code>, M25/Fe415) under dead + live UDL, IS 456 Tables 12 &amp; 13 govern moment and shear envelopes:</p>
 <ul>
-<li><strong>Cross-Section:</strong> Depth <code>D ≈ L/12 = 650 mm</code>, Width <code>b = 350 mm</code> (M25, Fe500).</li>
-<li><strong>Top (Hogging) Steel at Interior Supports:</strong> <code>3-20φ</code> through + <code>3-20φ</code> extra extending <code>0.3L = 2.4 m</code> on each side of support.</li>
-<li><strong>Bottom (Sagging) Steel:</strong> <code>3-20φ</code> through + <code>2-16φ</code> curtailed at <code>0.1L (0.8 m)</code> from end supports and <code>0.15L (1.2 m)</code> from interior supports.</li>
-<li><strong>Shear Stirrups:</strong> 2-legged <code>8φ @ 150 mm c/c</code> near supports (<code>0.25L</code>), <code>220 mm c/c</code> in midspan.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw longitudinal elevation of 3 spans (8m each) showing top extra bars (0.3L), bottom curtailed bars, and cross-section at support & midspan.</div>
+  <li><strong>1. Top Negative Steel (Over Interior Supports B &amp; C):</strong> Resists <code>&minus;WL/10</code> (DL) and <code>&minus;WL/9</code> (LL). Extend 100% of support top bars at least <code>0.15L</code> (1.2 m) into adjacent spans, and carry at least <strong>50% to <code>0.30L</code> (2.4 m)</strong> beyond support face to cover points of contraflexure. Provide 2 continuous top hanger bars across the middle zone.</li>
+  <li><strong>2. Bottom Positive Steel (Mid-Span):</strong> Resists <code>+WL/12</code> (end spans) and <code>+WL/16</code> (interior span). Curtail up to 50% of mid-span bottom bars at <code>0.10L</code> (0.8 m) from interior supports and <code>0.08L</code> from end supports, extending remaining bars <code>Ld</code> into supports.</li>
+  <li><strong>3. Shear Stirrups &amp; Side-Face Steel:</strong> Space 2-legged 8–10 mm stirrups closely near outer face of interior supports B/C (where <code>V = 0.6W</code>). Since depth <code>D = 650 mm</code> (or if &gt; 750 mm), provide <code>0.1%</code> web side-face reinforcement if <code>D &gt; 750 mm</code>.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw longitudinal elevation of 3 spans (8m each) showing top extra bars (0.3L), bottom curtailed bars, and cross-section at support & midspan.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: 3-Span Continuous RCC Beam (8 m Spans) Curtailment & Stirrups" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous RCC Beam (8 m Spans) Curtailment & Stirrups</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">350×650 mm</span><span class="key-chip">0.3L Top Extra</span><span class="key-chip">2L-8φ Stirrups</span></div>
         </div>
       </article>
@@ -2351,13 +2499,19 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Under-reinforced = steel yields first (ductile warning). Over-reinforced = concrete crushes suddenly (brittle collapse without warning).</div>
           <div class="exam-answer">
-<h3>Why Under-Reinforced / Balanced Sections are Preferred (IS 456 Cl. 38.1)</h3>
+            <h3>Why Under-Reinforced or Balanced Sections are Preferred in RCC Design</h3>
+<p>IS 456:2000 Limit State Design classifies flexural sections by neutral axis depth <code>xu</code> relative to the limiting neutral axis <code>xu,max</code> (<code>0.48d</code> for Fe415, <code>0.46d</code> for Fe500):</p>
 <ul>
-<li><strong>Under-Reinforced (xu &lt; xu,max):</strong> Tensile steel reaches yield strain before concrete reaches ultimate crushing strain (<code>0.0035</code>). Large deflections and visible cracking give ample <strong>warning before collapse</strong> (ductile failure).</li>
-<li><strong>Balanced (xu = xu,max):</strong> Concrete crushes and steel yields simultaneously; serves as the upper limit for ductile design.</li>
-<li><strong>Over-Reinforced (xu &gt; xu,max):</strong> Concrete crushes suddenly while steel is still elastic → <strong>brittle, explosive failure</strong> with zero warning. Hence avoided by IS 456 (must redesign as doubly reinforced or increase depth).</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 3 strain diagrams side-by-side showing xu < xu,max (ductile), xu = xu,max (balanced), and xu > xu,max (brittle).</div>
+  <li><strong>Under-Reinforced Section (<code>xu &lt; xu,max</code>):</strong> Steel area is lower than balanced steel, so tension steel reaches yield strain (<code>0.002 + 0.87fy/Es</code>) <strong>before concrete crushes</strong> at <code>0.0035</code>. Large visible deflections and wide flexural cracks give clear advance warning (<strong>ductile failure</strong>).</li>
+  <li><strong>Balanced Section (<code>xu = xu,max</code>):</strong> Concrete and steel reach ultimate strains simultaneously; defines maximum singly reinforced moment capacity <code>Mu,lim</code>.</li>
+  <li><strong>Why Over-Reinforced (<code>xu &gt; xu,max</code>) is Avoided:</strong> Concrete crushes explosively at <code>0.0035</code> strain while steel is still elastic—causing sudden, brittle collapse with zero warning. If <code>Mu &gt; Mu,lim</code>, increase depth or design a <strong>doubly reinforced section</strong> instead.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 3 strain diagrams side-by-side showing xu < xu,max (ductile), xu = xu,max (balanced), and xu > xu,max (brittle).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Under-Reinforced vs. Balanced Stress Block (xu <= xu,max)" loading="lazy"><figcaption>Exam Sketch Ref: Under-Reinforced vs. Balanced Stress Block (xu <= xu,max)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">xu < xu,max</span><span class="key-chip">Ductile Warning</span><span class="key-chip">Avoid Brittle Failure</span></div>
         </div>
       </article>
@@ -2426,16 +2580,20 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Classify loads per IS 875 (Parts 1–5) & IS 1893: Dead, Imposed, Wind, Seismic, Earth/Hydrostatic, and Thermal/Creep.</div>
           <div class="exam-answer">
-<h3>Forces Acting on Structures</h3>
+            <h3>Primary Forces Acting on Building Structures (IS 875 &amp; IS 1893)</h3>
 <ol>
-<li><strong>Dead Loads (IS 875 Part 1):</strong> Permanent self-weight of structure, finishes, partitions, fixed equipment.</li>
-<li><strong>Imposed / Live Loads (IS 875 Part 2):</strong> Movable occupancy loads, furniture, people, vehicles.</li>
-<li><strong>Wind Loads (IS 875 Part 3):</strong> Lateral wind pressure/suction on walls and roofs.</li>
-<li><strong>Earthquake / Seismic Loads (IS 1893):</strong> Inertial lateral forces due to ground acceleration.</li>
-<li><strong>Snow Loads (IS 875 Part 4) &amp; Special Loads (Part 5):</strong> Temperature, shrinkage, creep, settlement.</li>
-<li><strong>Earth &amp; Hydrostatic Pressures:</strong> Lateral soil/water loads on retaining walls and basements.</li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a multi-storey building elevation with arrows for DL/LL (vertical), Wind (lateral), Seismic (base shear), and Earth pressure (basement).</div>
+  <li><strong>Dead Loads (DL, IS 875 Part 1):</strong> Permanent gravity weight of structural frame, slabs, walls, finishes, and fixed MEP equipment (RCC = <code>25 kN/m³</code>, Brick = <code>20 kN/m³</code>).</li>
+  <li><strong>Imposed / Live Loads (LL, IS 875 Part 2):</strong> Occupancy weight of people, furniture, and partitions (Residential 2.0 kN/m², Offices 2.5–4.0 kN/m², Assembly 5.0 kN/m²).</li>
+  <li><strong>Wind Loads (WL, IS 875 Part 3):</strong> Dynamic horizontal pressure/suction on facades and uplift on roofs, increasing with height and terrain exposure.</li>
+  <li><strong>Earthquake / Seismic Loads (EL, IS 1893):</strong> Lateral inertial base shear proportional to building seismic weight, zone factor <code>Z</code>, soil type, and response reduction <code>R</code>.</li>
+  <li><strong>Geotechnical, Hydrostatic &amp; Thermal Forces:</strong> Lateral earth pressure on basements/retaining walls, groundwater uplift, snow loads (hill regions), and thermal/shrinkage stresses in long frames.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a multi-storey building elevation with arrows for DL/LL (vertical), Wind (lateral), Seismic (base shear), and Earth pressure (basement).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Dead, Live, Wind, Seismic & Earth Pressure Structural Forces" loading="lazy"><figcaption>Exam Sketch Ref: Dead, Live, Wind, Seismic & Earth Pressure Structural Forces</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">IS 875 Parts 1–5</span><span class="key-chip">IS 1893 Seismic</span><span class="key-chip">DL + LL + WL + EQ</span></div>
         </div>
       </article>
@@ -2512,7 +2670,11 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams + 3 second-floor beams); Joints <code>j = 14</code>.</p>
 <div class="formula-box">Ds = 3m + r - 3j - rr = 3(15) + 13 - 3(14) - rr = 16 - rr</div>
 <p>With 1 release at top-left hinge (<code>2−1=1</code>) and 2–3 releases at the double-circled first-floor joint (<code>rr = 3 or 4</code>), <strong>Ds = 12 (or 13)</strong>.</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Redraw both figures, marking reaction components at each support and circling the internal hinges.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Redraw both figures, marking reaction components at each support and circling the internal hinges.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Fixed Arch with Hinge & Rigid Frame Static Indeterminacy" loading="lazy"><figcaption>Exam Sketch Ref: Fixed Arch with Hinge & Rigid Frame Static Indeterminacy</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Arch Ds = 2</span><span class="key-chip">Frame Ds = 16 - rr</span><span class="key-chip">Hinge Release rr</span></div>
         </div>
       </article>
@@ -2595,7 +2757,11 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <li><code>Ast = 1236 mm²</code> → Provide <strong>4-20φ</strong> (<code>1257 mm²</code>) at top over supports B &amp; C (and 4-20φ at bottom in spans).</li>
 <li><strong>Shear (Tables 19 &amp; 20):</strong> <code>τv = 259.2×10³/(450×550) = 1.05 MPa &lt; τc,max = 3.5 MPa</code>. For <code>pt = 0.51%</code>, <code>τc = 0.50 MPa</code> → <code>Vus = 135.5 kN</code> → Provide <strong>2L-8φ @ 160 mm c/c</strong>.</li>
 </ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam, Table 13 SFD, Table 12 BMD, and 450×600 mm cross-section with 4-20φ and 8φ stirrups.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam, Table 13 SFD, Table 12 BMD, and 450×600 mm cross-section with 4-20φ and 8φ stirrups.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: 3-Span Continuous Beam SFD, BMD & IS 456 Coefficients" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous Beam SFD, BMD & IS 456 Coefficients</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Table 12 & 13</span><span class="key-chip">Mu = -266.4 kN·m</span><span class="key-chip">4-20φ + 8φ@160</span></div>
         </div>
       </article>
@@ -2669,14 +2835,19 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Same core detailing as Q2(c): Stem earth face tension (curtailed H/3, 2H/3), Heel top face, Toe bottom face, weep holes.</div>
           <div class="exam-answer">
-<h3>Typical Detailing of Cantilever Retaining Wall</h3>
+            <h3>Typical Detailing of a Cantilever Retaining Wall</h3>
+<p>A cantilever retaining wall (3–6 m height) requires reinforcement strictly along its tension zones:</p>
 <ul>
-<li><strong>Stem:</strong> Main vertical steel on <strong>earth face</strong>, anchored <code>Ld</code> into base slab, curtailed at <code>H/3</code> and <code>2H/3</code>. Front face gets 0.12% temperature mesh.</li>
-<li><strong>Heel Slab:</strong> Main tension bars on <strong>top face</strong>, anchored into stem/toe.</li>
-<li><strong>Toe Slab:</strong> Main tension bars on <strong>bottom face</strong>, anchored into stem/heel.</li>
-<li><strong>Drainage:</strong> 100 mm PVC weep holes @ 1.5 m c/c + gravel filter pack behind stem.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw cross-section of cantilever retaining wall with all main & distribution bars, cover (50 mm earth side), and weep holes.</div>
+  <li><strong>Stem Vertical Steel:</strong> Main flexural tension bars on the <strong>back (earth) face</strong>, bent 90&deg; at bottom with full <code>Ld</code> anchorage into the base slab; curtail alternate bars at <code>H/2</code> and <code>2H/3</code>. Front face carries nominal temperature/shrinkage mesh (<code>0.12%</code>).</li>
+  <li><strong>Heel &amp; Toe Slabs:</strong> Heel main steel placed at <strong>top face</strong> (resisting downward soil load); toe main steel placed at <strong>bottom face</strong> (resisting upward bearing pressure).</li>
+  <li><strong>Drainage &amp; Joints:</strong> Provide 75 mm weep holes @ 1.5–2 m staggered spacing with graded gravel filter pocket, plus expansion joints every 20–30 m.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw cross-section of cantilever retaining wall with all main & distribution bars, cover (50 mm earth side), and weep holes.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Cantilever Retaining Wall Cross-Sectional Reinforcement" loading="lazy"><figcaption>Exam Sketch Ref: Cantilever Retaining Wall Cross-Sectional Reinforcement</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Stem Earth Face</span><span class="key-chip">Heel Top / Toe Bot</span><span class="key-chip">Weep Holes</span></div>
         </div>
       </article>
@@ -2747,14 +2918,19 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> 4 Safety Checks: Overturning (≥1.55), Sliding (≥1.5), Bearing (q_max ≤ SBC), and No Tension (e ≤ B/6).</div>
           <div class="exam-answer">
-<h3>Safety Checks on Retaining Wall</h3>
+            <h3>Safety Checks Applied on a Retaining Wall</h3>
 <ol>
-<li><strong>Overturning:</strong> <code>FOS = ΣM_R / ΣM_o ≥ 1.55</code> (granular) or <code>2.0</code> (cohesive).</li>
-<li><strong>Sliding:</strong> <code>FOS = (μ·ΣW + Pp) / Pa ≥ 1.50</code>.</li>
-<li><strong>Bearing Capacity:</strong> <code>q_max = (ΣW/B)(1 + 6e/B) ≤ SBC</code>.</li>
-<li><strong>No Tension:</strong> Eccentricity <code>e ≤ B/6</code> so <code>q_min ≥ 0</code>.</li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw base pressure trapezoid with resultant inside middle-third (B/3) and sliding/overturning vectors.</div>
+  <li><strong>Overturning Check:</strong> <code>FOS_ot = &Sigma;M_restoring / &Sigma;M_overturning &ge; 1.55</code> (moments taken about front toe; neglect passive toe resistance for conservatism).</li>
+  <li><strong>Sliding Check:</strong> <code>FOS_sl = (&mu;·&Sigma;W) / &Sigma;Pa &ge; 1.55</code> (<code>&mu; = 0.45–0.55</code> concrete on soil). Provide a base <strong>shear key</strong> if sliding FOS falls short.</li>
+  <li><strong>Base Pressure &amp; Middle-Third Check:</strong> Eccentricity <code>e = B/2 &minus; x_bar &le; B/6</code> so heel pressure <code>q_min &ge; 0</code> (no uplift/tension) and toe pressure <code>q_max = (&Sigma;W/B)·(1 + 6e/B) &le; SBC</code>.</li>
+  <li><strong>Structural Flexure &amp; Shear:</strong> Check stem, toe, and heel slab thickness for factored bending moment and one-way shear (<code>&tau;v &le; &tau;c</code> without stirrups).</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw base pressure trapezoid with resultant inside middle-third (B/3) and sliding/overturning vectors.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Safety Checks (FOS Overturning/Sliding & Base Bearing Pressure)" loading="lazy"><figcaption>Exam Sketch Ref: Safety Checks (FOS Overturning/Sliding & Base Bearing Pressure)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">OT ≥ 1.55</span><span class="key-chip">Slide ≥ 1.5</span><span class="key-chip">q_max ≤ SBC</span></div>
         </div>
       </article>
@@ -2822,13 +2998,18 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Provided when sliding FOS < 1.5. Placed below stem (depth a) to mobilize passive earth resistance Pp ahead of the key.</div>
           <div class="exam-answer">
-<h3>When &amp; How a Shear Key is Provided</h3>
+            <h3>Shear Key in Retaining Walls: When &amp; How Provided</h3>
 <ul>
-<li><strong>When Used:</strong> Whenever the base friction alone cannot resist active earth pressure (i.e., <code>FOS_sliding = μ·ΣW / Pa &lt; 1.50</code>).</li>
-<li><strong>Location &amp; Provision:</strong> Cast monolithically as a downward RCC projection directly <strong>beneath the stem</strong> (or heel) so stem vertical bars extend into it for full anchorage.</li>
-<li><strong>Mechanism:</strong> Forces the sliding failure plane deeper into undisturbed soil, mobilizing additional passive resistance <code>Pp = ½ Kp·γ·(h2² − h1²)</code> so that <code>(μ·ΣW + Pp)/Pa ≥ 1.50</code>.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw retaining wall base with downward shear key under stem, showing stem bars extending into key and passive pressure Pp.</div>
+  <li><strong>When Used:</strong> Provided whenever base friction alone fails the sliding check (<code>&mu;·&Sigma;W / &Sigma;Pa &lt; 1.55</code>), especially on smooth clay foundations, steep surcharges, or narrow base widths where extending the heel is blocked by property lines.</li>
+  <li><strong>How Provided &amp; Mechanics:</strong> Cast a downward monolithic RCC rib (depth <code>300–600 mm</code>, width <code>300–450 mm</code>) projecting into undisturbed soil directly beneath the stem–base junction (extending stem vertical bars down into the key).</li>
+  <li><strong>Sliding Resistance Gain:</strong> Forces the failure slip plane deeper, mobilizing <strong>passive earth pressure</strong> in front of the key: <code>Pp = 0.5 · Kp · &gamma; · (H_key² &minus; Df²)</code> where <code>Kp = (1 + sin &phi;) / (1 &minus; sin &phi;)</code>, restoring sliding FOS &ge; 1.55 cleanly.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw retaining wall base with downward shear key under stem, showing stem bars extending into key and passive pressure Pp.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Shear Key Placement Under Stem & Passive Resistance Pp" loading="lazy"><figcaption>Exam Sketch Ref: Shear Key Placement Under Stem & Passive Resistance Pp</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">FOS_slide < 1.5</span><span class="key-chip">Under Stem</span><span class="key-chip">Mobilizes Pp</span></div>
         </div>
       </article>
@@ -2894,12 +3075,19 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> qu = gross ultimate; qnu = qu − γDf; SBC = qnu/FOS + γDf.</div>
           <div class="exam-answer">
-<ul>
-<li><strong>Ultimate Bearing Capacity (qu):</strong> Gross intensity of loading at footing base causing shear failure of supporting soil.</li>
-<li><strong>Net Bearing Capacity (qnu):</strong> Maximum net pressure above overburden: <code>qnu = qu − γ·Df</code>.</li>
-<li><strong>Safe Bearing Capacity (SBC):</strong> Maximum gross pressure soil can safely sustain without shear failure: <code>SBC = (qnu / FOS) + γ·Df</code>.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw footing at depth Df with γDf overburden and qu, qnu, SBC equations.</div>
+            <h3>Bearing Capacity Definitions (Geotechnical Design)</h3>
+<ol>
+  <li><strong>Ultimate Bearing Capacity (qu):</strong> Gross pressure at footing base causing complete shear failure of supporting soil (Terzaghi: <code>qu = c·Nc + q·Nq + 0.5·&gamma;·B·N&gamma;</code>).</li>
+  <li><strong>Net Ultimate Bearing Capacity (qnu):</strong> Maximum <em>net</em> pressure above original overburden stress (<code>&gamma;·Df</code>) that soil sustains before shear failure: <code>qnu = qu &minus; &gamma;·Df</code>.</li>
+  <li><strong>Net Safe Bearing Capacity (qns):</strong> <code>qnu / FOS</code> (Factor of Safety = 2.5–3.0).</li>
+  <li><strong>Gross Safe Bearing Capacity (SBC / qs):</strong> Maximum total pressure allowed against shear failure: <code>SBC = (qnu / FOS) + &gamma;·Df</code>. (Allowable Bearing Pressure is the lesser of SBC and settlement-limited pressure, typically 25–40 mm max.)</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw footing at depth Df with γDf overburden and qu, qnu, SBC equations.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Exam Sketch Ref: Ultimate (qu), Net Ultimate (qnu) & Safe Bearing Capacity (SBC)" loading="lazy"><figcaption>Exam Sketch Ref: Ultimate (qu), Net Ultimate (qnu) & Safe Bearing Capacity (SBC)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">qu</span><span class="key-chip">qnu = qu - γDf</span><span class="key-chip">SBC = qnu/FOS + γDf</span></div>
         </div>
       </article>
@@ -2971,14 +3159,21 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> 200 hectares = 2 km²! Plan in 3 phases: (1) Desk study & 150–200m broad grid; (2) Building-specific boreholes & SPT/GWT; (3) Geotech zoning map.</div>
           <div class="exam-answer">
-<h3>Need &amp; 3-Phase Investigation Plan for 200-Hectare University Campus</h3>
-<p><strong>Need:</strong> Establish soil profile, SBC, GWT, rock depth, and foundation types across varied campus zones (academic blocks, hostels, stadium, roads).</p>
+            <h3>1. Need for Soil Investigation</h3>
+<p>Soil investigation (IS 1892) determines subsurface stratigraphy, Safe Bearing Capacity (SBC), Ground Water Table (GWT) depth, settlement characteristics, and seismic liquefaction risk—preventing foundation shear failure, cracking, or excessive differential settlement.</p>
+<h3>2. Step-by-Step Soil Investigation Methodology</h3>
 <ol>
-<li><strong>Phase 1 — Reconnaissance &amp; Broad Grid:</strong> Desk study of topo/geological maps + walkover. Execute 50–70 boreholes on a <code>150–200 m</code> grid (depth 10–15 m) + geophysical (ERT/seismic) to map bedrock &amp; soft pockets.</li>
-<li><strong>Phase 2 — Building-Specific Detailed Drilling:</strong> 1 borehole per <code>300–500 m²</code> of building footprint (min 3–5 per major building), depth <code>1.5–2×B</code> or 3 m into hard rock. Conduct SPT @ 1.5 m intervals, UDS sampling in clay, piezometers for GWT.</li>
-<li><strong>Phase 3 — Lab Testing &amp; Zoning Report:</strong> Atterberg limits, Triaxial/Direct Shear, Consolidation, CBR for roads → produce Campus Geotechnical Zoning Map.</li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a 200-ha campus grid map showing Phase 1 grid bores, Phase 2 clustered building bores, and zoning legend.</div>
+  <li><strong>Desk Study &amp; Site Reconnaissance:</strong> Review geological maps, adjoining building foundations, drainage, and past fill history.</li>
+  <li><strong>Subsurface Exploration (Boreholes &amp; Trial Pits):</strong> Excavate trial pits (up to 3 m) and drill auger/rotary boreholes (10–30 m+ deep depending on storey height and 1.5B–2B pressure bulb) at grid corners and center.</li>
+  <li><strong>Field Tests:</strong> Conduct <strong>Standard Penetration Test (SPT, IS 2131)</strong> every 1.5 m for N-values, Cone Penetration Test (CPT), Plate Load Test (PLT) for settlement/SBC, and Vane Shear Test in soft clays.</li>
+  <li><strong>Laboratory Testing &amp; Report:</strong> Test disturbed/undisturbed Shelby-tube samples for grain size (IS 1498), Atterberg limits, triaxial shear (<code>c, &phi;</code>), oedometer consolidation, and water sulfates/chlorides—culminating in a Geotechnical Report recommending foundation type, depth, and SBC.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a 200-ha campus grid map showing Phase 1 grid bores, Phase 2 clustered building bores, and zoning legend.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Soil Investigation Borehole Rig, Trial Pit & Field/Lab Tests" loading="lazy"><figcaption>Exam Sketch Ref: Soil Investigation Borehole Rig, Trial Pit & Field/Lab Tests</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">200 ha = 2 km²</span><span class="key-chip">3-Phase Plan</span><span class="key-chip">150–200m Grid</span></div>
         </div>
       </article>
@@ -3059,15 +3254,25 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Match foundation to SBC & load: Isolated (firm soil), Combined/Strap (close cols/boundary), Raft (low SBC / >50% area), Pile (weak top strata).</div>
           <div class="exam-answer">
-<table class="exam-table">
-<tr><th>Foundation Type</th><th>Suitability / Site Condition</th></tr>
-<tr><td><strong>Isolated Footing</strong></td><td>Individual columns on firm soil with good SBC and moderate loads.</td></tr>
-<tr><td><strong>Combined / Strap</strong></td><td>Closely spaced columns (overlapping pads) or exterior column at property line.</td></tr>
-<tr><td><strong>Strip / Wall Footing</strong></td><td>Load-bearing masonry walls or closely spaced row of columns.</td></tr>
-<tr><td><strong>Raft / Mat</strong></td><td>Low SBC, heavy loads where isolated footings cover &gt;50% of plan area, or basements.</td></tr>
-<tr><td><strong>Pile (Deep)</strong></td><td>Weak/compressible upper strata, high-rise loads, or uplift/lateral loads.</td></tr>
-</table></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw neat elevation sketches of Isolated, Combined, Raft, and Pile foundations.</div>
+            <h3>Types of Foundations &amp; Site Suitability</h3>
+<h3>A. Shallow Foundations (Depth Df &le; Width B; Good Strata &lt; 3 m)</h3>
+<ul>
+  <li><strong>Isolated Footing (Pad / Sloped):</strong> Single column footing; economical when SBC is moderate-to-high (&ge; 120 kN/m²) and columns are well-spaced.</li>
+  <li><strong>Combined / Strap Footing:</strong> Supports 2+ columns when individual footings overlap or a column sits on a property boundary line.</li>
+  <li><strong>Wall / Strip Footing:</strong> Continuous footing beneath load-bearing masonry or basement walls.</li>
+  <li><strong>Raft / Mat Foundation:</strong> Single thick RCC slab spanning the entire footprint; used when total footing area &gt; 50% of building area, SBC is low (&lt; 80 kN/m²), or to bridge soft pockets and resist groundwater uplift in basements.</li>
+</ul>
+<h3>B. Deep Foundations (Df &gt; B; Weak Topsoil / Heavy Loads)</h3>
+<ul>
+  <li><strong>Pile Foundations:</strong> <em>End-bearing piles</em> transfer load through soft strata to hard rock; <em>Friction piles</em> carry load via shaft skin friction in deep clay/sand; <em>Under-reamed piles</em> anchor in expansive black cotton soil.</li>
+  <li><strong>Pier / Well (Caisson) Foundations:</strong> Large-diameter shafts sunk for bridge piers and heavily loaded waterfront towers.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw neat elevation sketches of Isolated, Combined, Raft, and Pile foundations.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Exam Sketch Ref: Shallow (Isolated, Combined, Raft) vs. Deep (Piles, Caissons)" loading="lazy"><figcaption>Exam Sketch Ref: Shallow (Isolated, Combined, Raft) vs. Deep (Piles, Caissons)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Shallow vs Deep</span><span class="key-chip">>50% Area → Raft</span><span class="key-chip">Weak Strata → Pile</span></div>
         </div>
       </article>
@@ -3139,18 +3344,26 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> SPT (IS 2131): 63.5 kg hammer, 750 mm drop, 450 mm drive. Ignore first 150 mm; N = blows for last 300 mm. Apply overburden & dilatancy corrections.</div>
           <div class="exam-answer">
-<h3>Standard Penetration Test (IS 2131)</h3>
-<ul>
-<li><strong>Equipment:</strong> Standard split-spoon sampler (50.8 mm OD, 35 mm ID) driven by a <code>63.5 kg</code> hammer falling freely through <code>750 mm</code>.</li>
-<li><strong>Procedure:</strong> Drive sampler 450 mm in three 150 mm increments. First 150 mm is seating drive (ignored). <strong>N-value</strong> = sum of blows for the last <code>300 mm</code>.</li>
-<li><strong>Corrections:</strong>
-  <ol>
-    <li><em>Overburden Correction:</em> <code>N' = CN · N</code> (for granular soils).</li>
-    <li><em>Dilatancy Correction:</em> For fine sand/silt below GWT when <code>N' &gt; 15</code>: <code>N'' = 15 + 0.5(N' − 15)</code>.</li>
-  </ol></li>
-<li><strong>Applications:</strong> Correlates to relative density <code>Dr</code>, friction angle <code>φ</code>, and SBC.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the SPT hammer-rod-sampler rig showing the 150 mm seating + 300 mm test drive.</div>
+            <h3>Standard Penetration Test (SPT — IS 2131:1981)</h3>
+<p>The <strong>SPT</strong> is India's most widely used in-situ borehole test to determine relative density of sands, consistency of clays, and empirical Safe Bearing Capacity.</p>
+<h3>Apparatus &amp; Test Procedure</h3>
+<ol>
+  <li>Advance a borehole (100–150 mm dia) to the test depth and clean the bottom.</li>
+  <li>Lower a standard <strong>split-spoon sampler</strong> (50.8 mm OD, 35 mm ID) attached to drill rods.</li>
+  <li>Drive the sampler using a <strong>63.5 kg drop hammer</strong> falling freely through <strong>750 mm</strong> onto the anvil:
+    <ul>
+      <li><strong>First 150 mm:</strong> Seating drive (blows ignored due to borehole disturbance).</li>
+      <li><strong>Next 300 mm (two 150 mm stages):</strong> Count total blows required to penetrate 300 mm — this count is the observed <strong>SPT N-value</strong>. (If &gt; 50 blows for 150 mm, record as "Refusal".)</li>
+    </ul>
+  </li>
+  <li><strong>Corrections &amp; Design Use:</strong> Apply overburden pressure correction and dilatancy correction (for fine saturated sand when <code>N &gt; 15</code>). Corrected <code>N</code> yields friction angle <code>&phi;</code>, relative density <code>Dr</code>, and SBC directly from IS 6403 / Teng's charts, while the split-spoon recovers disturbed samples for lab classification.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the SPT hammer-rod-sampler rig showing the 150 mm seating + 300 mm test drive.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Standard Penetration Test (SPT, IS 2131) Split-Spoon Sampler" loading="lazy"><figcaption>Exam Sketch Ref: Standard Penetration Test (SPT, IS 2131) Split-Spoon Sampler</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">63.5 kg / 750 mm</span><span class="key-chip">Last 300 mm = N</span><span class="key-chip">Overburden + Dilatancy</span></div>
         </div>
       </article>
@@ -3221,14 +3434,19 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Gravity (≤3m), Semi-gravity, Cantilever (3–7m), Counterfort (>7m), Buttress.</div>
           <div class="exam-answer">
-<p>See detailed comparison of Gravity, Cantilever, Counterfort, and Buttress retaining walls with height limits and structural action (same core concepts as Dec 2023 Q6a).</p>
-<ul>
-<li><strong>Gravity (H ≤ 3 m):</strong> Self-weight stability.</li>
-<li><strong>Cantilever (H = 3–7 m):</strong> RCC stem, toe, heel bending as cantilevers.</li>
-<li><strong>Counterfort (H &gt; 7 m):</strong> Vertical ribs on backfill side in tension.</li>
-<li><strong>Buttress:</strong> Vertical ribs on front side in compression.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 4 cross-sections: Gravity, Cantilever, Counterfort, Buttress.</div>
+            <h3>Types of Retaining Walls (with Suitability)</h3>
+<ol>
+  <li><strong>Gravity Wall (Up to 3 m):</strong> Plain concrete or stone masonry; relies purely on heavy self-weight to resist lateral earth pressure.</li>
+  <li><strong>Cantilever RCC Wall (3–6 m):</strong> Inverted-T or L-shaped RCC wall (stem + toe + heel); backfill weight on the heel stabilizes overturning economically.</li>
+  <li><strong>Counterfort Wall (&gt; 6 m):</strong> Adds triangular tension ribs (counterforts) on the backfill side every 2.5–3.5 m, turning the stem and heel into continuous slabs.</li>
+  <li><strong>Buttress / Diaphragm / Anchored Sheet-Pile Walls:</strong> Buttress walls place compression ribs on the front; RCC diaphragm walls and soldier-pile lagging support deep urban multi-basement excavations adjacent to existing buildings.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 4 cross-sections: Gravity, Cantilever, Counterfort, Buttress.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Sketches" loading="lazy"><figcaption>Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Sketches</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Gravity ≤3m</span><span class="key-chip">Cantilever 3–7m</span><span class="key-chip">Counterfort >7m</span></div>
         </div>
       </article>
@@ -3300,15 +3518,19 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Basement wall is propped at top by ground floor slab → use at-rest pressure K0 = 1 − sinφ, check uplift/waterproofing, design as propped slab.</div>
           <div class="exam-answer">
-<h3>Design Steps for Basement Cantilever Retaining Wall</h3>
+            <h3>Design Steps for a Basement Cantilever Retaining Wall</h3>
 <ol>
-<li><strong>Fix Geometry &amp; Soil Parameters:</strong> Wall height <code>H</code>, base width <code>B</code>, <code>γ, φ, SBC, GWT</code>. Note: during construction (before ground slab is cast) it acts as a free cantilever (<code>Ka</code>); in service (propped by slab) use at-rest <code>K0 = 1 − sinφ</code>.</li>
-<li><strong>Compute Lateral Loads:</strong> Soil pressure (<code>K0·γ·H</code>), surcharge (traffic/adjacent building), and hydrostatic water pressure.</li>
-<li><strong>Stability Checks:</strong> Overturning, sliding (<code>FOS ≥ 1.5</code>), bearing pressure (<code>q_max ≤ SBC</code>), and base uplift.</li>
-<li><strong>Design Stem:</strong> Bending moment &amp; shear; provide main steel on <strong>inner face</strong> (propped) or earth face (cantilever) + crack control.</li>
-<li><strong>Design Heel &amp; Toe Slabs</strong> + <strong>Waterproofing:</strong> PVC waterstops at joints, sump/perimeter drain.</li>
-</ol></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw basement wall propped by top slab, showing K0 soil + water pressure diagram and reinforcement on tension faces.</div>
+  <li><strong>Geotechnical Data &amp; Preliminary Proportioning:</strong> Gather wall height <code>H</code>, soil unit weight <code>&gamma;</code>, friction angle <code>&phi;</code>, surcharge <code>q</code>, GWT, and SBC. Choose base width <code>B = 0.5H to 0.65H</code>, toe projection <code>~0.25B</code>, and stem/base thickness <code>H/12 to H/10</code>.</li>
+  <li><strong>Compute Lateral Thrusts:</strong> Calculate <code>Ka = (1 &minus; sin &phi;)/(1 + sin &phi;)</code>, active soil thrust <code>Pa = 0.5·Ka·&gamma;·H²</code>, surcharge thrust <code>Ps = Ka·q·H</code>, and water thrust if applicable.</li>
+  <li><strong>External Stability Checks:</strong> Verify Overturning FOS &ge; 1.55, Sliding FOS &ge; 1.55 (add shear key if needed), eccentricity <code>e &le; B/6</code>, and toe pressure <code>q_max &le; SBC</code>.</li>
+  <li><strong>Structural Design (IS 456 Limit State):</strong> Design stem vertical main steel on earth face (<code>Mu = 1.5·M_stem</code>), heel top steel, and toe bottom steel; check one-way shear (<code>&tau;v &le; &tau;c</code>), development length <code>Ld</code>, and waterproofing/waterstop detailing at the raft–wall construction joint.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw basement wall propped by top slab, showing K0 soil + water pressure diagram and reinforcement on tension faces.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Basement Retaining Wall Proportioning & Stability Design Steps" loading="lazy"><figcaption>Exam Sketch Ref: Basement Retaining Wall Proportioning & Stability Design Steps</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">K0 = 1 - sinφ</span><span class="key-chip">Propped vs Free</span><span class="key-chip">Waterstop & Drain</span></div>
         </div>
       </article>
@@ -3381,17 +3603,23 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
           <div class="recall-banner">Active Recall Mode — Try solving or sketching before clicking "Reveal Answer"</div>
           <div class="mental-model"><strong>Mental Model:</strong> Pick any 5 of 7 (8 marks each): Indeterminacy, Beam Types, Soil Investigation, SBC, Foundations, Retaining Walls, MDM Factors.</div>
           <div class="exam-answer">
-<h3>Quick Exam Guide (Any Five × 8 = 40 Marks)</h3>
+            <h3>Complete 5-Part Revision Guide (Any 5 &times; 8 = 40 Marks)</h3>
 <ul>
-<li><strong>a. Indeterminacy:</strong> Structure where equilibrium equations (ΣFx, ΣFy, ΣM) are insufficient. <code>Ds = r − 3</code> (beams), <code>m + r − 2j</code> (trusses).</li>
-<li><strong>b. Beam Types:</strong> Cantilever (Ds=0), Simply Supported (Ds=0), Propped Cantilever (Ds=1), Fixed (Ds=3), Continuous (Ds ≥ 1).</li>
-<li><strong>c. Soil Investigation:</strong> Determines SBC, GWT, strata. Field tests: SPT, CPT, Plate Load. Lab: Sieve, Atterberg, Triaxial, Consolidation.</li>
-<li><strong>d. Bearing Capacity:</strong> <code>qu</code> (gross failure), <code>qnu = qu − γDf</code>, <code>SBC = qnu/FOS + γDf</code>.</li>
-<li><strong>e. Foundations:</strong> Isolated, Combined, Raft (shallow); Pile, Pier, Caisson (deep).</li>
-<li><strong>f. Retaining Walls:</strong> Gravity, Cantilever, Counterfort; fail by Overturning, Sliding, Bearing.</li>
-<li><strong>g. MDM Factors:</strong> Stiffness <code>K = 4EI/L</code> (fixed) or <code>3EI/L</code> (pin); <code>DF = K/ΣK</code>; <code>COF = +1/2</code>.</li>
-</ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 1 small neat diagram for each of the 5 chosen sub-parts.</div>
+  <li><strong>(a) Indeterminate Structures &amp; Degree (Ds):</strong> Structures where static equilibrium equations (<code>&Sigma;Fx=0, &Sigma;Fy=0, &Sigma;M=0</code>) are insufficient to find all reactions/member forces. Trusses: <code>Ds = (m+r)&minus;2j</code>; Rigid frames: <code>Ds = 3m+r&minus;3j&minus;rr</code>.</li>
+  <li><strong>(b) Beam Types:</strong> <em>Cantilever</em> (1 fixed end, Ds=0), <em>Simply Supported</em> (pin+roller, Ds=0), <em>Propped Cantilever</em> (fixed+roller, Ds=1), <em>Fixed Beam</em> (both ends fixed, Ds=3), <em>Continuous Beam</em> (&ge; 3 supports, Ds &ge; 1).</li>
+  <li><strong>(c) Soil Investigation:</strong> Establishes stratigraphy, SBC, GWT, and settlement. <em>Field tests:</em> SPT, CPT, Plate Load, Vane Shear. <em>Lab tests:</em> Sieve/hydrometer, Atterberg limits, Triaxial shear, Consolidation.</li>
+  <li><strong>(d) Bearing Capacity:</strong> <em>Ultimate (qu)</em> = gross shear failure; <em>Net Ultimate (qnu)</em> = <code>qu &minus; &gamma;·Df</code>; <em>Safe (SBC)</em> = <code>(qnu/FOS) + &gamma;·Df</code>; <em>Gross vs Net</em> accounts for excavated overburden.</li>
+  <li><strong>(e) Foundation Types:</strong> <em>Shallow (Df &le; B):</em> Isolated, Combined, Strap, Strip, Raft/Mat (low SBC). <em>Deep (Df &gt; B):</em> End-bearing/Friction/Under-reamed Piles, Well/Caissons.</li>
+  <li><strong>(f) Retaining Walls &amp; Failures:</strong> Gravity (&lt; 3 m), Cantilever (3–6 m), Counterfort (&gt; 6 m). Failure modes: Overturning, Sliding, Bearing failure, and Stem/Heel structural shear/flexure.</li>
+  <li><strong>(g) MDM Factors:</strong> Stiffness <code>k = 4EI/L</code> (far fixed) or <code>3EI/L</code> (far pin); Distribution Factor <code>DF = k/&Sigma;k</code>; Carry-Over Factor <code>COF = +0.5</code>.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 1 small neat diagram for each of the 5 chosen sub-parts.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Indeterminacy & Beam Types (Q37.a–b)" loading="lazy"><figcaption>Exam Sketch Ref: Indeterminacy & Beam Types (Q37.a–b)</figcaption></figure>
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Soil Investigation & Bearing Capacity (Q37.c–d)" loading="lazy"><figcaption>Exam Sketch Ref: Soil Investigation & Bearing Capacity (Q37.c–d)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Any 5 × 8M</span><span class="key-chip">MDM COF = 0.5</span><span class="key-chip">Field vs Lab Tests</span></div>
         </div>
       </article>
@@ -3482,7 +3710,11 @@ Unbalance at B = <code>+52.08 − 24.44 = +27.64 kN·m</code>. Distribute: <code
 <h3>Step 4: Reactions &amp; Peaks</h3>
 <p><code>RA = 67.60 kN</code>, <code>RB = 57.40 + 15.85 = 73.25 kN</code>, <code>RC = 34.15 + 20 = 54.15 kN</code> (<code>ΣV = 195 kN ✓</code>).<br>
 Max sagging in AB = <code>+30.92 kN·m</code>; under 50 kN in BC = <code>+28.30 kN·m</code>.</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw beam ABCD, SFD (+67.6, -57.4, +15.85, -34.15, +20 kN), and BMD (-60.58, +30.92, -35.07, +28.30, -40, 0).</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw beam ABCD, SFD (+67.6, -57.4, +15.85, -34.15, +20 kN), and BMD (-60.58, +30.92, -35.07, +28.30, -40, 0).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: Continuous Beam ABCD with Overhang SFD & BMD" loading="lazy"><figcaption>Exam Sketch Ref: Continuous Beam ABCD with Overhang SFD & BMD</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">MC = -40 kN·m</span><span class="key-chip">MA = -60.58</span><span class="key-chip">MB = -35.07</span></div>
         </div>
       </article>
@@ -3563,7 +3795,11 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <h3>Step 3: Punching Shear &amp; Steel</h3>
 <div class="formula-box">Perimeter b0 = 4(450 + 575) = 4100 mm  |  Vu = 231.48×(3.6² - 1.025²) = 2757 kN<br>τv = 2757×10³ / (4100 × 575) = 1.17 MPa &lt; 0.25√25 (1.25 MPa) ✓</div>
 <p>Provide <strong>16 mm φ @ 130 mm c/c</strong> both ways at bottom (with 50 mm clear cover).</p></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw Plan (3.6×3.6 m with 450×450 column and d/2 punching perimeter) and Section (D = 630 mm, 16φ@130 c/c).</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw Plan (3.6×3.6 m with 450×450 column and d/2 punching perimeter) and Section (D = 630 mm, 16φ@130 c/c).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-column-footing.png" alt="Exam Sketch Ref: 3.6 x 3.6 m Isolated RCC Footing Plan & Section (Critical Shear)" loading="lazy"><figcaption>Exam Sketch Ref: 3.6 x 3.6 m Isolated RCC Footing Plan & Section (Critical Shear)</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">3.6m × 3.6m</span><span class="key-chip">D = 630 mm</span><span class="key-chip">16φ @ 130 c/c</span></div>
         </div>
       </article>
@@ -3642,7 +3878,11 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <li>Top steel at B/C: <code>Ast ≈ 1380 mm²</code> → Provide <strong>4-20φ + 1-16φ</strong> (<code>1458 mm²</code>).</li>
 <li>Shear: <code>τv = 243×10³/(300×550) = 1.47 MPa &lt; 3.1 MPa</code>. Provide <strong>2L-8φ @ 130 mm c/c</strong> near supports.</li>
 </ul></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam BMD/SFD and 300×600 mm cross-section.</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam BMD/SFD and 300×600 mm cross-section.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: 3-Span Continuous RCC Beam (300 x 600 mm) Reinforcement Detail" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous RCC Beam (300 x 600 mm) Reinforcement Detail</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Mu = -243 kN·m</span><span class="key-chip">300×600 mm</span><span class="key-chip">M25 / Fe415</span></div>
         </div>
       </article>
@@ -3724,7 +3964,11 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 </ul>
 <h3>Step 3: Stability &amp; Bearing Pressure Diagram</h3>
 <div class="formula-box">Overturning: FOS = 653.04 / 267.19 = 2.44 &gt; 1.55 (Safe ✓)<br>Sliding: FOS = 0.45×309.02 / 127.42 = 1.09 &lt; 1.50 → Shear Key Required!<br>Bearing: e = 1.70 - 1.249 = 0.451 m &lt; B/6 (0.567 m)<br>q_max = 163.2 kN/m² (&lt; 207 gross SBC ✓)  |  q_min = 18.5 kN/m² (&gt; 0 ✓)</div></div>
-          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 5.5m wall with dimensions, pressure triangles, shear key, and trapezoidal soil bearing diagram (163.2 to 18.5 kN/m²).</div>
+          <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 5.5m wall with dimensions, pressure triangles, shear key, and trapezoidal soil bearing diagram (163.2 to 18.5 kN/m²).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: 5.5 m Cantilever Retaining Wall Stability & Base Pressure Trapezoid" loading="lazy"><figcaption>Exam Sketch Ref: 5.5 m Cantilever Retaining Wall Stability & Base Pressure Trapezoid</figcaption></figure>
+</div>
+          </div>
           <div class="key-chips"><span class="key-chip">Ka = 1/3</span><span class="key-chip">FOS_slide = 1.09 (Key!)</span><span class="key-chip">q_max = 163.2 kN/m²</span></div>
         </div>
       </article>
