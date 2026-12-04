@@ -467,7 +467,7 @@
       "title": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "totalQuestions": 40,
-      "chapterCount": 6,
+      "chapterCount": 8,
       "repeatCount": 19,
       "dec2025Count": 6,
       "sessions": [
@@ -553,24 +553,28 @@
       ],
       "formulas": [
         {
-          "heading": "Solar Geometry, Sun-Path Diagrams &amp; Shading Masks",
-          "body": "Solar Altitude (α): sin α = sin φ · sin δ + cos φ · cos δ · cos ω\nSolar Noon Altitude: α_noon = 90° − |φ − δ|   |   Zenith Angle (θ_z) = 90° − α\nHorizontal Shadow Angle (HSA) = γ_sun − γ_wall   (for vertical fins)\nVertical Shadow Angle (VSA) = arctan( tan α / cos HSA )   (for horizontal overhangs)\nOverhang Depth (D) = Window Height (H) / tan(VSA)"
+          "heading": "Energy Codes, Glazing Physics &amp; Green Ratings (NBC Part 11, ECSBC 2024, ENS, GRIHA, IGBC)",
+          "body": "Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m&sup2;)\nOverall Heat Transfer Coefficient: U = 1 / R_total   [W/m&sup2;&middot;K],   where R_total = R_si + &Sigma;(d/k) + R_so\nShading Coefficient: SC = SHGC / 0.87   (ratio relative to 3 mm clear float glass)\nLight-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG &ge; 1.25&ndash;1.50 for daylight without overheating)"
         },
         {
-          "heading": "Step-by-Step SPV Sizing Workflow",
-          "body": "1. Daily Energy Load (E_AC) = Σ (Wattage × Quantity × Operating Hours)   [Wh/day]\n2. Array Capacity (P_kWp) = E_AC / (PSH × PR)\n   where PSH = Peak Sun Hours (India avg 4.5–5.5 h/day), PR = Performance Ratio (0.75–0.80)\n3. Inverter Rating (kVA) ≥ Connected Peak Load × 1.25   (or ≥ P_kWp / 0.85)\n4. Battery Bank (Ah) = (E_AC × Days of Autonomy) / (V_sys × DoD × η_inv × η_batt)\n   where DoD = Depth of Discharge (0.50 Lead-Acid, 0.80 LiFePO4), η_inv ≈ 0.90, η_batt ≈ 0.85"
+          "heading": "Thermal Comfort, Psychrometrics, Photometry &amp; Electrical Fundamentals",
+          "body": "IMAC Adaptive Comfort (NV): T_op = 0.54 &times; T_rm + 12.83   (or 0.28 &times; T_rm + 17.87 for Mixed-Mode)\nIlluminance: E = &Phi; / A   [lux = lm/m&sup2;]   |   Luminous Efficacy = &Phi; / P   [lm/W]\nPower Triangle: Apparent Power S [kVA] = &radic;(P&sup2; + Q&sup2;)   |   Power Factor: cos &phi; = Real Power (kW) / Apparent Power (kVA)"
         },
         {
-          "heading": "Renewables: Solar Thermal, Wind, Biomass, Geothermal, WtE, CHP &amp; District Cooling",
-          "body": "Solar Water Heating: Q = m · c_p · ΔT   (c_p = 4.186 kJ/kg·°C; 1 kWh = 3,600 kJ)\nMNRE Collector Area Benchmark: ~2.0 m² per 100 LPD (Liters Per Day at 60°C)\nWind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)"
+          "heading": "Solar Geometry, Sun-Path Diagrams &amp; Shading Design",
+          "body": "Solar Altitude (&alpha;): sin &alpha; = sin &phi; &middot; sin &delta; + cos &phi; &middot; cos &delta; &middot; cos &omega;\nSolar Noon Altitude: &alpha;_noon = 90&deg; &minus; |&phi; &minus; &delta;|   |   Zenith Angle (&theta;_z) = 90&deg; &minus; &alpha;\nHorizontal Shadow Angle (HSA) = &gamma;_sun &minus; &gamma;_wall   (plan bearing for vertical fins)\nVertical Shadow Angle (VSA) = arctan( tan &alpha; / cos HSA )   (section angle for horizontal overhangs)\nOverhang Depth (D) = Window Height (H) / tan(VSA)"
         },
         {
-          "heading": "Passive Solar &amp; Bioclimatic Building Design",
-          "body": "Time Lag (φ): Delay (hours) between peak exterior and interior surface temperature (target 8–12 h)\nDecrement Factor (μ): Ratio of interior temperature swing to exterior swing (μ = ΔT_in / ΔT_out)"
+          "heading": "Passive Solar, Climate Analysis &amp; Bioclimatic Building Design",
+          "body": "Time Lag (&phi;): Delay (hours) between peak exterior and interior surface temperature (target 8&ndash;12 h)\nDecrement Factor (&mu;): Ratio of interior temperature swing to exterior swing (&mu; = &Delta;T_in / &Delta;T_out)"
         },
         {
-          "heading": "Energy Conservation: Global Climate Agenda, ECSBC 2024, ENS, GRIHA &amp; Carbon",
-          "body": "Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m²)\nOverall Heat Transfer Coefficient: U = 1 / R_total   [W/m²·K],   where R_total = R_si + Σ(d/k) + R_so\nLight-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG ≥ 1.25 for daylight without overheating)"
+          "heading": "Solar Energy Systems: SPV Sizing, BIPV, Solar Thermal &amp; NZEB Integration",
+          "body": "1. Daily Energy Load (E_AC) = &Sigma;(Wattage &times; Qty &times; Hours) [Wh/day]   |   Array Size: P_kWp = E_AC / (PSH &times; PR)\n   (India PSH = 4.5&ndash;5.5 h/day, Performance Ratio PR = 0.75&ndash;0.80, 1 kWp &approx; 5.5&ndash;6.5 m&sup2; Mono-Si or ~100 SqFt gross)\n2. Inverter Rating (kVA) &ge; Connected Peak Load &times; 1.25   |   Battery Bank (Ah) = (E_AC &times; Autonomy) / (V_sys &times; DoD &times; &eta;_inv &times; &eta;_batt)\n3. Inter-Row Shading Spacing: d = H_module / tan(&alpha;_winter_noon)   (prevents Dec 21 row shadowing)\n4. Simple Payback (Years) = Net Capital Cost / Annual Electricity Savings   |   SWH: Q = m &middot; c_p &middot; &Delta;T (~2.0 m&sup2; / 100 LPD)"
+        },
+        {
+          "heading": "Wind, Geothermal, Biomass / WtE, CHP &amp; District Cooling Systems",
+          "body": "Wind Power: P = 0.5 &middot; &rho; &middot; A &middot; v&sup3; &middot; C_p   (&rho; &approx; 1.225 kg/m&sup3;, Betz Limit C_p,max = 16/27 &approx; 59.3%)\nCHP / CCHP Fuel Efficiency: 75&ndash;85% overall fuel utilization (vs. ~35% conventional grid power)\nDistrict Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C return   |   Central Chiller: 0.55&ndash;0.65 kW/TR"
         }
       ]
     },
