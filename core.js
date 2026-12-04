@@ -66,54 +66,19 @@
     } catch (_) {}
   }
 
-  function getConfMap(slug) {
+  function getWeakSet(slug) {
     try {
-      const raw = localStorage.getItem('pyq_conf_' + slug);
-      return raw ? JSON.parse(raw) : {};
+      const raw = localStorage.getItem('pyq_weak_' + slug);
+      return new Set(raw ? JSON.parse(raw) : []);
     } catch (_) {
-      return {};
+      return new Set();
     }
   }
 
-  function saveConfMap(slug, map) {
+  function saveWeakSet(slug, set) {
     try {
-      localStorage.setItem('pyq_conf_' + slug, JSON.stringify(map));
+      localStorage.setItem('pyq_weak_' + slug, JSON.stringify(Array.from(set)));
     } catch (_) {}
-  }
-
-  function playChime(freq, dur) {
-    try {
-      const Ctx = window.AudioContext || window.webkitAudioContext;
-      if (!Ctx) return;
-      const ctx = new Ctx();
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.value = freq || 587.33;
-      gain.gain.setValueAtTime(0.06, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + (dur || 0.14));
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start();
-      osc.stop(ctx.currentTime + (dur || 0.14));
-    } catch (_) {}
-  }
-
-  function animateCounter(el, target, suffix) {
-    if (!el) return;
-    if (prefersReducedMotion()) {
-      el.textContent = String(target) + (suffix || '');
-      return;
-    }
-    const start = performance.now();
-    const dur = 520;
-    function tick(now) {
-      const p = Math.min(1, (now - start) / dur);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(target * eased)) + (suffix || '');
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
   }
 
   function getSubjectProgress(slug, total) {
@@ -170,9 +135,8 @@
     const cards = Array.from(document.querySelectorAll('.q-card[data-qid]'));
     const chapters = Array.from(document.querySelectorAll('.chapter[id]'));
     const revisedSet = getRevisedSet(slug);
-    const confMap = getConfMap(slug);
+    const weakSet = getWeakSet(slug);
     const reduce = prefersReducedMotion();
-    let sfxEnabled = false;
     let weakOnly = false;
     let focusIndex = 0;
 
@@ -185,7 +149,7 @@
       const lbl = document.createElement('label');
       lbl.className = 'toggle-row';
       lbl.style.cssText = 'display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-muted);cursor:pointer;';
-      lbl.innerHTML = '<input type="checkbox" id="weakOnly"><span>Weak / Review</span>';
+      lbl.innerHTML = '<input type="checkbox" id="weakOnly"><span>Weak Only</span>';
       repeatCheck.parentNode.insertAdjacentElement('afterend', lbl);
       weakCheck = lbl.querySelector('#weakOnly');
     }
@@ -270,14 +234,14 @@
         const cType = card.dataset.type || '';
         const cRep = card.dataset.repeated === 'true';
         const qid = card.dataset.qid;
-        const cConf = confMap[qid] || '';
+        const isWeak = weakSet.has(qid);
         const text = card.textContent.toLowerCase();
 
         const okSession = activeSession === 'all' || sessions.includes(activeSession.toLowerCase());
         const okTopic = topic === 'all' || cTopic === topic;
         const okType = qtype === 'all' || cType === qtype;
         const okRep = !repOnly || cRep || sessions.includes('dec 2025');
-        const okWeak = !weakOnly || (cConf === 'weak' || cConf === 'review');
+        const okWeak = !weakOnly || isWeak;
         const okSearch = !q || text.includes(q);
 
         const show = okSession && okTopic && okType && okRep && okWeak && okSearch;
@@ -390,44 +354,25 @@
         });
       }
 
-      // Confidence Mastery Pills (Weak / Review / Got It)
-      if (actions && !actions.querySelector('.conf-group')) {
-        const cg = document.createElement('div');
-        cg.className = 'conf-group';
-        cg.innerHTML = `
-          <button type="button" class="conf-btn conf-weak" data-conf="weak" title="Needs study (1)">Weak</button>
-          <button type="button" class="conf-btn conf-review" data-conf="review" title="Review again (2)">Review</button>
-          <button type="button" class="conf-btn conf-gotit" data-conf="gotit" title="Mastered (3)">Got It</button>`;
-        const syncConfUI = () => {
-          const cur = confMap[qid] || '';
-          cg.querySelectorAll('.conf-btn').forEach((b) => {
-            b.classList.toggle('active', b.dataset.conf === cur);
-          });
+      // Single Quiet Weak Flag Toggle
+      if (actions && !actions.querySelector('.btn-weak')) {
+        const wBtn = document.createElement('button');
+        wBtn.type = 'button';
+        wBtn.className = 'btn btn-sm btn-weak';
+        const syncWeakUI = () => {
+          const isW = weakSet.has(qid);
+          wBtn.classList.toggle('is-weak', isW);
+          wBtn.textContent = isW ? 'Weak ✓' : 'Flag Weak';
         };
-        cg.querySelectorAll('.conf-btn').forEach((b) => {
-          b.addEventListener('click', () => {
-            const val = b.dataset.conf;
-            if (confMap[qid] === val) {
-              delete confMap[qid];
-            } else {
-              confMap[qid] = val;
-              if (val === 'gotit') {
-                revisedSet.add(qid);
-                saveRevisedSet(slug, revisedSet);
-                if (sfxEnabled) playChime(659.25, 0.14);
-              } else if (val === 'weak' || val === 'review') {
-                revisedSet.delete(qid);
-                saveRevisedSet(slug, revisedSet);
-              }
-            }
-            saveConfMap(slug, confMap);
-            syncConfUI();
-            updateProgressUI();
-            if (weakOnly) applyFilters();
-          });
+        wBtn.addEventListener('click', () => {
+          if (weakSet.has(qid)) weakSet.delete(qid);
+          else weakSet.add(qid);
+          saveWeakSet(slug, weakSet);
+          syncWeakUI();
+          if (weakOnly) applyFilters();
         });
-        syncConfUI();
-        actions.appendChild(cg);
+        syncWeakUI();
+        actions.appendChild(wBtn);
       }
     });
 
@@ -724,15 +669,15 @@
       panel.className = 'intel-panel';
       panel.innerHTML = `
         <div class="intel-head">
-          <span class="intel-title">Exam Topic Weightage (${cards.length} PYQs)</span>
-          <span class="intel-sub">Click any topic bar to filter questions &amp; Focus Deck</span>
+          <span class="intel-title">Topic Breakdown (${cards.length} PYQs)</span>
+          <span class="intel-sub">Select a topic to filter</span>
         </div>
         <div class="intel-bars"></div>`;
       const barsWrap = panel.querySelector('.intel-bars');
 
       sortedTopics.forEach(([key, cnt]) => {
         const pct = Math.round((cnt / cards.length) * 100);
-        const rel = Math.max(12, Math.round((cnt / maxC) * 100));
+        const rel = Math.max(0.12, cnt / maxC);
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'intel-bar-row';
@@ -743,7 +688,7 @@
             <span>${label}</span>
             <span class="intel-bar-count">${cnt} Qs · ${pct}%</span>
           </div>
-          <div class="intel-bar-track"><span class="intel-bar-fill" style="width:${rel}%"></span></div>`;
+          <div class="intel-bar-track"><span class="intel-bar-fill" style="transform:scaleX(${rel.toFixed(3)})"></span></div>`;
         btn.addEventListener('click', () => {
           if (!topicSelect) return;
           topicSelect.value = topicSelect.value === key ? 'all' : key;
@@ -821,15 +766,12 @@
       fbar.innerHTML = `
         <div class="focus-story-track"><span class="focus-story-fill" id="focusStoryFill"></span></div>
         <div class="focus-bar-row">
-          <span class="focus-counter" id="focusCounter">Card 1 of ${cards.length}</span>
-          <div class="focus-nav">
+          <div class="focus-bar-left">
             <button type="button" class="btn btn-sm" id="focusPrev">&larr; Prev</button>
-            <button type="button" class="btn btn-sm" id="focusFlip">Flip Answer</button>
+            <span class="focus-counter" id="focusCounter">1 / ${cards.length}</span>
             <button type="button" class="btn btn-sm" id="focusNext">Next &rarr;</button>
-            <button type="button" class="btn btn-sm" id="focusSfx">SFX: Off</button>
-            <button type="button" class="btn btn-sm" id="focusExit">Exit Focus</button>
           </div>
-          <span class="focus-kbd-hint">Keys: &larr;/&rarr; nav · Space flip · 1/2/3 mastery · F formulas · Esc exit</span>
+          <button type="button" class="btn btn-sm" id="focusFlip">Flip Answer</button>
         </div>`;
       pyqBank.insertAdjacentElement('afterbegin', fbar);
 
@@ -846,7 +788,7 @@
         const cntEl = document.getElementById('focusCounter');
         const fillEl = document.getElementById('focusStoryFill');
         const qid = active.dataset.qid || '';
-        if (cntEl) cntEl.textContent = `Card ${focusIndex + 1} of ${vis.length} (${qid})`;
+        if (cntEl) cntEl.textContent = `${focusIndex + 1} / ${vis.length} · ${qid}`;
         if (fillEl) fillEl.style.transform = `scaleX(${((focusIndex + 1) / vis.length).toFixed(4)})`;
       };
 
@@ -861,29 +803,18 @@
           window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
         } else {
           cards.forEach((c) => c.classList.remove('is-focus-active'));
+          setViewMode('all');
         }
       };
 
       focusBtn.addEventListener('click', () => setFocusMode(!document.body.classList.contains('is-focus-mode')));
-      fbar.querySelector('#focusExit').addEventListener('click', () => setFocusMode(false));
       fbar.querySelector('#focusPrev').addEventListener('click', () => { focusIndex--; syncFocusDeck(); });
-      fbar.querySelector('#focusNext').addEventListener('click', () => {
-        const vis = getVisibleCards();
-        if (focusIndex >= vis.length - 1 && sfxEnabled) playChime(783.99, 0.22);
-        focusIndex++;
-        syncFocusDeck();
-      });
+      fbar.querySelector('#focusNext').addEventListener('click', () => { focusIndex++; syncFocusDeck(); });
       fbar.querySelector('#focusFlip').addEventListener('click', () => {
         const vis = getVisibleCards();
         const active = vis[focusIndex];
         const rec = active && active.querySelector('.btn-recall');
         if (rec) rec.click();
-      });
-      const sfxBtn = fbar.querySelector('#focusSfx');
-      sfxBtn.addEventListener('click', () => {
-        sfxEnabled = !sfxEnabled;
-        sfxBtn.textContent = sfxEnabled ? 'SFX: On' : 'SFX: Off';
-        if (sfxEnabled) playChime(523.25, 0.12);
       });
 
       document.addEventListener('keydown', (e) => {
@@ -908,12 +839,6 @@
         } else if (e.key === ' ') {
           e.preventDefault();
           fbar.querySelector('#focusFlip').click();
-        } else if (e.key === '1' || e.key === '2' || e.key === '3') {
-          const vis = getVisibleCards();
-          const active = vis[focusIndex];
-          const map = { '1': 'weak', '2': 'review', '3': 'gotit' };
-          const btn = active && active.querySelector(`.conf-btn[data-conf="${map[e.key]}"]`);
-          if (btn) btn.click();
         }
       });
 
@@ -948,38 +873,27 @@
         if (!intel || !intel.subjects) return;
         let totalQ = 0;
         let totalRev = 0;
-        let totalWeak = 0;
 
         Object.values(intel.subjects).forEach((sub) => {
           totalQ += sub.totalQuestions;
           const rev = getRevisedSet(sub.slug).size;
-          const conf = getConfMap(sub.slug);
-          const weak = Object.values(conf).filter((v) => v === 'weak' || v === 'review').length;
           totalRev += rev;
-          totalWeak += weak;
 
           const card = grid.querySelector(`[data-subject-slug="${sub.slug}"]`);
           if (!card) return;
 
           const progWrap = card.querySelector('.flash-progress');
           if (progWrap) {
-            const pct = sub.totalQuestions ? Math.round((rev / sub.totalQuestions) * 100) : 0;
+            const ratio = sub.totalQuestions ? rev / sub.totalQuestions : 0;
+            const pct = Math.round(ratio * 100);
             progWrap.innerHTML = `
-              <div class="flash-progress-meta"><span>Mastery: ${rev}/${sub.totalQuestions}</span><span>${pct}%</span></div>
-              <div class="flash-progress-track"><span class="flash-progress-fill" style="width:${pct}%"></span></div>`;
-          }
-          const topWrap = card.querySelector('.flash-topics');
-          if (topWrap && Array.isArray(sub.topTopics)) {
-            topWrap.innerHTML = sub.topTopics
-              .map((t) => `<span class="flash-topic-chip">${t}</span>`)
-              .join('');
+              <div class="flash-progress-meta"><span>Revised ${rev}/${sub.totalQuestions}</span><span>${pct}%</span></div>
+              <div class="flash-progress-track"><span class="flash-progress-fill" style="transform:scaleX(${ratio.toFixed(4)})"></span></div>`;
           }
         });
 
-        animateCounter(document.getElementById('hubTotalQs'), totalQ, '');
-        animateCounter(document.getElementById('hubMastered'), totalRev, '');
-        animateCounter(document.getElementById('hubReadiness'), totalQ ? Math.round((totalRev / totalQ) * 100) : 0, '%');
-        animateCounter(document.getElementById('hubWeak'), totalWeak, '');
+        const line = document.getElementById('hubProgressLine');
+        if (line) line.textContent = `${totalQ} solved questions · ${totalRev} revised`;
       })
       .catch(() => {});
   }
