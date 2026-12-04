@@ -44,7 +44,7 @@
         <div id="guideToc" class="jump-list"></div>
       </div>
       <div class="toc-group">
-        <span class="toc-heading">Part II · 49 Solved PYQs</span>
+        <span class="toc-heading">Part II · 55 Solved PYQs</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
     </aside>
@@ -53,7 +53,7 @@
       <section class="subject-banner">
         <span class="subject-kicker">AR 5.04 · Building Services III</span>
         <h1>HVAC, Mech. Mobility &amp; Fire Safety</h1>
-        <p>Complete syllabus monograph &amp; 49 solved PYQs (Dec 2019 – Dec 2024) covering psychrometrics, cooling load &amp; chiller plants, NBC-2016 lift &amp; escalator planning, and Part 4 fire &amp; life safety.</p>
+        <p>Complete syllabus monograph &amp; 55 solved PYQs (Dec 2018 – Dec 2025) covering psychrometrics, cooling load &amp; chiller plants, NBC-2016 lift &amp; escalator planning, and Part 4 fire &amp; life safety.</p>
       </section>
 
       <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
@@ -125,7 +125,23 @@ Sensible Heat Factor (SHF) = Sensible Heat (Q<sub>s</sub>) / Total Heat (Q<sub>s
               </tr>
             </tbody>
           </table>
-        <div class="plate-grid">
+        <!-- HVAC-NOTES-START:ch1-absorption -->
+        <h4>1.3 LiBr–H<sub>2</sub>O Vapour Absorption Chiller — Deep-Vacuum Working Principle (Faculty Video Ref.)</h4>
+        <p>Supplementing the VCRS vs. VAM comparison above (<em>Faculty Video Reference: <a href="https://www.youtube.com/watch?v=Ic5a9E2ykjo" target="_blank" rel="noopener">Absorption Chiller Working Principle — The Engineering Mindset</a></em>), a <strong>Lithium Bromide (LiBr)–Water</strong> absorption chiller replaces the electricity-intensive mechanical compressor with thermal energy and chemical affinity:</p>
+        <ul>
+          <li><strong>Deep Vacuum &amp; Working Pair:</strong> At standard atmospheric pressure water boils at 100 &deg;C, but under a <strong>deep vacuum</strong> inside the lower shell it boils at just <strong>4–5 &deg;C</strong>. Here, <strong>Pure Water (H<sub>2</sub>O)</strong> is the refrigerant and highly hygroscopic <strong>LiBr salt solution</strong> is the absorbent.</li>
+          <li><strong>Two-Shell Architecture:</strong> <em>Lower Shell</em> (Evaporator + Absorber under deep vacuum) and <em>Upper Shell</em> (Generator + Condenser at higher pressure/temperature), connected by a <strong>Solution Pump</strong> and a <strong>Solution Heat Exchanger</strong>.</li>
+          <li><strong>4-Step Thermodynamic Cycle:</strong>
+            <ol>
+              <li><strong>Evaporator (Chilling):</strong> Pure water is sprayed over tube bundles carrying building return chilled water (~12 &deg;C). Under deep vacuum it flashes to vapour at 4–5 &deg;C, absorbing latent heat and chilling building supply water to ~6–7 &deg;C.</li>
+              <li><strong>Absorber (Chemical Vacuum):</strong> Strong (concentrated) LiBr solution is sprayed in the adjacent chamber, aggressively absorbing the water vapour to sustain the vacuum. The diluted ("weak") LiBr releases heat of mixing, rejected by cooling-tower water.</li>
+              <li><strong>Generator (Thermal Separation):</strong> A small solution pump sends weak LiBr up to the Generator (pre-heated via the Solution Heat Exchanger). Steam, hot water, or waste heat boils water vapour out of the solution, regenerating strong LiBr.</li>
+              <li><strong>Condenser &amp; Heat Recovery:</strong> High-pressure water vapour condenses against cooling-tower water and is throttled back to the Evaporator, while hot strong LiBr returns to the Absorber via the Solution Heat Exchanger to pre-heat incoming weak solution.</li>
+            </ol>
+          </li>
+        </ul>
+<!-- HVAC-NOTES-END:ch1-absorption -->
+<div class="plate-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-psychrometric-processes.png" alt="Psychrometric Chart: Sensible Heating/Cooling, Dehumidification & Comfort Zone" loading="lazy"><figcaption>Psychrometric Chart: Sensible Heating/Cooling, Dehumidification & Comfort Zone</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-vcr-vs-vam.png" alt="Vapor Compression (VCR) vs. Vapor Absorption (VAM) Refrigeration Cycles" loading="lazy"><figcaption>Vapor Compression (VCR) vs. Vapor Absorption (VAM) Refrigeration Cycles</figcaption></figure>
 </div>
@@ -198,10 +214,78 @@ Plant Capacity (TR) = Grand Total Heat (kW) / 3.517 &nbsp;|&nbsp; Typical thumb 
           <li><strong>AHU Room &amp; Duct Plenum:</strong> Allocate <strong>3–5% of floor area</strong> per floor for AHU rooms near vertical risers, plus 450–600 mm false-ceiling void for insulated supply/return ducts (~400 CFM/TR).</li>
           <li><strong>Natural Ventilation &amp; Mixed-Mode Integration:</strong> Use enthalpy economizers (100% outside air when ambient DBT &lt; 22&deg;C), night-purge louvers, and earth-air tunnels to cut mechanical cooling hours by 25–40%.</li>
         </ul>
+<!-- HVAC-NOTES-START:ch2-nptel-l35 -->
+        <h4>2.4 Heating vs. Cooling Loads, Balance Point &amp; Rules of Thumb (NPTEL Lesson 35)</h4>
+        <ul>
+          <li><strong>Heating vs. Cooling Assumptions:</strong> Heating load uses <strong>steady-state</strong> analysis at pre-sunrise peak outdoor conditions and neglects solar &amp; internal heat gains (conservative). Cooling load uses <strong>unsteady-state</strong> analysis because daytime solar and internal gains add directly to heat transfer.</li>
+          <li><strong>Externally vs. Internally Loaded Buildings:</strong> <em>Externally loaded</em> (e.g., residences) show wide load variation with outdoor weather; <em>Internally loaded</em> (e.g., auditoriums, deep-plan offices) stay fairly constant year-round.</li>
+          <li><strong>Balance Point Temperature (T<sub>out,bal</sub>):</strong> The outdoor temperature at which building heat loss equals sensible solar + internal gains (zero HVAC load). Typical values: <strong>10–18 &deg;C</strong> (residential) down to <strong>2 &deg;C</strong> (commercial). Increasing envelope insulation reduces <em>UA</em>, which <strong>lowers T<sub>out,bal</sub></strong> — shortening the heating season and lengthening the cooling season.</li>
+          <li><strong>Three Load Estimation Methods:</strong> (1) <em>Rules of Thumb</em> (quick preliminary sizing; major drawback: ignores building envelope/design quality), (2) <em>ASHRAE CLTD/CLF &amp; SHGF</em> (standard manual engineering method), (3) <em>Transfer Function Method (TFM)</em> (computer-based hourly simulation).</li>
+        </ul>
+
+        <div class="formula-box">Balance Point Temp: T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub> + Q<sub>int</sub>)<sub>sensible</sub> / (UA)
+If T<sub>out</sub> &gt; T<sub>out,bal</sub> &rarr; Cooling Required &nbsp;|&nbsp; If T<sub>out</sub> &lt; T<sub>out,bal</sub> &rarr; Heating Required</div>
+
+        <table class="ref-table">
+          <caption>Table 35.1 · Rules-of-Thumb Cooling Capacities (Croome &amp; Roberts, 1981 — TR per 1000 ft&sup2; unless noted)</caption>
+          <thead>
+            <tr><th>Building / Zone Type</th><th>Required Capacity</th><th>Building / Zone Type</th><th>Required Capacity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Office Exterior (25% / 50% / 75% glass)</td><td><strong>3.5 / 4.5 / 5.0 TR</strong> / 1000 ft&sup2;</td><td>Restaurants</td><td><strong>5.0 – 9.0 TR</strong> / 1000 ft&sup2;</td></tr>
+            <tr><td>Office Interior Zones</td><td><strong>2.8 TR</strong> / 1000 ft&sup2;</td><td>Dept. Stores (Basement &amp; GF / Upper)</td><td><strong>4.5–5.0 / 3.5–4.5 TR</strong> / 1000 ft&sup2;</td></tr>
+            <tr><td>Computer Rooms</td><td><strong>6.0 – 12.0 TR</strong> / 1000 ft&sup2;</td><td>Shops / Banks</td><td><strong>5.0 / 4.5–5.5 TR</strong> / 1000 ft&sup2;</td></tr>
+            <tr><td>Hotel Guest Rooms (Single / Double)</td><td><strong>0.6 / 1.0 TR</strong> per room</td><td>Theatres &amp; Auditoriums</td><td><strong>0.07 TR per seat</strong></td></tr>
+          </tbody>
+        </table>
+
+        <h4>2.5 External, Internal &amp; Coil Load Equations (CLTD/CLF/SHGF &amp; Non-Zero Bypass Factor)</h4>
+        <div class="formula-box"><strong>External Room Loads:</strong>
+&bull; Opaque Wall/Roof/Floor: Q<sub>opaque</sub> = U &middot; A &middot; CLTD
+&bull; Fenestration Solar Transmission: Q<sub>trans</sub> = A<sub>unshaded</sub> &middot; SHGF<sub>max</sub> &middot; SC &middot; CLF &nbsp; (0 &le; CLF &le; 1; radiative lag &amp; decrement)
+&bull; Infiltration (Building Load): Q<sub>s,inf</sub> = &#7745;<sub>o</sub> &middot; c<sub>p,m</sub> &middot; (T<sub>o</sub> &minus; T<sub>i</sub>) &nbsp;|&nbsp; Q<sub>l,inf</sub> = &#7745;<sub>o</sub> &middot; h<sub>fg</sub> &middot; (W<sub>o</sub> &minus; W<sub>i</sub>)
+&bull; Air Change Method: V<sub>o</sub> = (ACH &middot; V) / 3600 (m&sup3;/s) &nbsp; [0.2–0.5 tight to 2.0 loose]
+&bull; Crack Method: V<sub>o</sub> = A &middot; C &middot; (&Delta;P)<sup>n</sup> &nbsp; (0.4 &le; n &le; 1.0; &Delta;P = &Delta;P<sub>wind</sub> + &Delta;P<sub>stack</sub> + &Delta;P<sub>bld</sub>)
+
+<strong>Internal Room Loads:</strong>
+&bull; Occupants: Q<sub>s,occ</sub> = N &middot; SHG &middot; CLF &nbsp;|&nbsp; Q<sub>l,occ</sub> = N &middot; LHG &nbsp; (Latent CLF = 1.0)
+&bull; Lighting: Q<sub>s,light</sub> = W<sub>installed</sub> &middot; UF &middot; BF &middot; CLF &nbsp; (Ballast Factor BF = 1.25 fluorescent, 1.0 incandescent)
+&bull; Appliances: Q<sub>s,app</sub> = W &middot; UF &middot; CLF &nbsp;|&nbsp; Q<sub>l,app</sub> = W &middot; LHF &nbsp; (Coffee brewer 330 W, Toaster 1882 W, Food warmer 2300 W/m&sup2;)
+
+<strong>Cooling Coil Capacity (Non-Zero Bypass Factor X):</strong>
+&bull; By-passed Ventilation (V<sub>vent</sub> &middot; X) enters <em>Room Load</em>; contacted air (1 &minus; X) enters <em>Coil Load</em>:
+  Q<sub>s,vent</sub> = &#7745;<sub>vent</sub>(1 &minus; X) c<sub>p,m</sub> (T<sub>o</sub> &minus; T<sub>i</sub>) &nbsp;|&nbsp; Q<sub>l,vent</sub> = &#7745;<sub>vent</sub>(1 &minus; X) h<sub>fg</sub> (W<sub>o</sub> &minus; W<sub>i</sub>)
+&bull; Supply Duct &amp; Supply Fan (~5% of room sensible) &rarr; <em>Room/Building Load</em>; Return Duct Q<sub>s,ret</sub> = U<sub>ins</sub> &middot; A<sub>exp</sub> &middot; (T<sub>o</sub> &minus; T<sub>i</sub>) &rarr; <em>Coil Load</em>
+&bull; Total Coil Load: Q<sub>s,c</sub> = Q<sub>s,r</sub> + Q<sub>s,vent</sub> + Q<sub>s,ret</sub> &nbsp;|&nbsp; Q<sub>l,c</sub> = Q<sub>l,r</sub> + Q<sub>l,vent</sub> + Q<sub>l,ret</sub> &nbsp;|&nbsp; Q<sub>t,c</sub> = Q<sub>s,c</sub> + Q<sub>l,c</sub></div>
+
+        <table class="ref-table">
+          <caption>Table 35.3 · Occupant Heat Gain &amp; Sensible Heat Fraction (ASHRAE / NPTEL Lesson 35)</caption>
+          <thead>
+            <tr><th>Activity</th><th>Total Heat (W)</th><th>Sensible Fraction</th><th>Activity</th><th>Total Heat (W)</th><th>Sensible Fraction</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Sleeping</td><td>70</td><td>0.75</td><td>Office Work</td><td>150</td><td>0.55</td></tr>
+            <tr><td>Seated, Quiet</td><td>100</td><td>0.60</td><td>Teaching</td><td>175</td><td>0.50</td></tr>
+            <tr><td>Standing</td><td>150</td><td>0.50</td><td>Walking (3.5 km/h)</td><td>305</td><td>0.35</td></tr>
+            <tr><td>Industrial Work</td><td>300 – 600</td><td>0.35</td><td><em>Note:</em> Latent CLF</td><td>Always 1.0</td><td>(Instantaneous load)</td></tr>
+          </tbody>
+        </table>
+
+        <h4>2.6 Solved NPTEL Exam Numericals &amp; Conceptual Takeaways</h4>
+        <ul>
+          <li><strong>Worked Numerical 1 (Balance Point Shift — Q9):</strong> A building has A = 384 m&sup2;, Q<sub>solar</sub> = 2 kW, Q<sub>int</sub> = 1.2 kW, T<sub>in</sub> = 25 &deg;C, T<sub>ext</sub> = 3 &deg;C. Originally U = 0.5 W/m&sup2;K &rarr; T<sub>out,bal</sub> = 25 &minus; (3200 / (0.5 &times; 384)) = <strong>8.33 &deg;C</strong> (&gt; 3 &deg;C &rarr; <em>Heating needed</em>). After retrofitting insulation to U = 0.36 W/m&sup2;K &rarr; T<sub>out,bal</sub> = 25 &minus; (3200 / (0.36 &times; 384)) = <strong>1.85 &deg;C</strong> (&lt; 3 &deg;C &rarr; <em>Cooling needed</em>).</li>
+          <li><strong>Worked Numerical 2 (Full Room Cooling Load — Q10):</strong> Room 3 &times; 3 &times; 6 m over ventilated basement; West wall + 1.5 &times; 1.5 m DGU; Indoor 25 &deg;C / 50% RH vs. Outdoor 43 &deg;C DB / 24 &deg;C WB; 4 occupants, 33 W/m&sup2; lighting, 600 W sensible + 300 W latent appliances, 0.5 ACH infiltration. Summing envelope conduction, solar DGU transmission, infiltration, occupants, lighting, and appliances yields <strong>Q<sub>s</sub> = 3,811.68 W</strong>, <strong>Q<sub>l</sub> = 476.4 W</strong>, <strong>Q<sub>total</sub> = 4,288.08 W</strong>, <strong>RSHF = 0.889</strong>. With 25% safety factor: <strong>5,360.1 W &approx; 1.5 TR</strong>.</li>
+          <li><strong>High-Yield MCQ Rules:</strong> CLF applies <em>only</em> to radiative sensible loads (never latent); RSHF determines room conditioning line slope while CSHF determines coil Apparatus Dew Point (ADP).</li>
+        </ul>
+<!-- HVAC-NOTES-END:ch2-nptel-l35 -->
 <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-chiller-ahu-plant.png" alt="Central Chiller Plant, Cooling Tower, AHU Room & Conditioned Zone Loop" loading="lazy"><figcaption>Central Chiller Plant, Cooling Tower, AHU Room & Conditioned Zone Loop</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-hvac-systems-compare.png" alt="HVAC System Selection Matrix & Mixed-Mode Natural Ventilation" loading="lazy"><figcaption>HVAC System Selection Matrix & Mixed-Mode Natural Ventilation</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="External & Internal Cooling Load Components + Passive Reduction" loading="lazy"><figcaption>External & Internal Cooling Load Components + Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:ch2-nptel-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Building Cooling Load Components (Solar, Conduction, Infiltration, Internal)" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components — External &amp; Internal Sources</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-2.png" alt="NPTEL Fig. 35.2: Summer AC System with Non-Zero Bypass Factor (X) & Duct Losses" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.2: Summer AC Coil Load, Bypass Factor (X) &amp; Duct Losses</figcaption></figure>
+<!-- HVAC-NOTES-END:ch2-nptel-plates -->
 </div>
       </article>
 
@@ -380,7 +464,7 @@ Practical Capacity ≈ 60–75% of Theoretical Capacity (due to hesitation &amp;
             <li><strong>Risers:</strong> <em>Dry Riser</em> (empty 100 mm pipe charged by fire tender; buildings 15–30 m) vs <em>Wet Riser</em> (permanently pressurized 100–150 mm pipe with landing valves every floor; buildings &gt; 30 m).</li>
             <li><strong>Sprinklers:</strong> Automatic quartzoid-bulb heads (68 °C Red for ordinary rooms, 79 °C Yellow, 93 °C Green) covering 9–12 m²/head; extends permissible travel distance by 50%.</li>
             <li><strong>Water Storage &amp; Pumps:</strong> Static underground tank (50,000–200,000 L) + Terrace tank (10,000–25,000 L) + Main electric pump, Standby diesel pump, and Jockey pump (maintains line pressure).</li>
-            <li><strong>Smoke Control &amp; Pressurization:</strong> Mechanical smoke extraction (6–12 ACH in basements/atriums) + Staircase &amp; lift-lobby pressurization (25–50 Pa positive pressure) to keep escape stairs smoke-free.</li>
+            <li><strong>Smoke Control &amp; Pressurization:</strong> Mechanical smoke extraction (<strong>30 ACH</strong> in basements per NBC; 6–12 ACH normal ventilation) + Staircase &amp; lift-lobby pressurization (25–50 Pa positive pressure) to keep escape stairs smoke-free.</li>
           </ul>
 
           <div class="formula-box">Occupant Load = Gross Floor Area (m²) / Occupant Load Factor (m²/person)
@@ -442,11 +526,98 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <li><strong>Fire-Retardant Materials &amp; FRR:</strong> Structural elements carry 60–240 min Fire Resistance Ratings (Stability, Integrity, Insulation) via RCC cover, intumescent paint on structural steel, calcium silicate/gypsum boards, mineral wool firestops, and Class-1 flame-spread interior finishes.</li>
           <li><strong>Architectural Fire-Safety Drawings:</strong> Clearly mark 2-hr fire walls (red dashed), exit travel paths &amp; travel distances, pressurized fire stairs, refuge areas, Fire Hose Cabinets (FHC), detectors (S/H), sprinkler grids, MCPs, and 6 m fire tender perimeter access with 9 m turning radii.</li>
         </ul>
+<!-- HVAC-NOTES-START:ch5-faculty-fire -->
+        <h4>5.5 Automatic Sprinkler Systems &amp; Hydraulic Design (IS 15105 : 2002 &amp; Faculty Slides)</h4>
+        <p>Fire suppression acts via four mechanisms: <strong>Cooling</strong> (water), <strong>Smothering</strong> (foam, CO<sub>2</sub>, inert gases N<sub>2</sub>/Ar/Inergen/Argonite), <strong>Fuel Removal</strong>, and <strong>Chain-Reaction Disruption</strong> (chemical powders, Halon 1301). Fire classes: <strong>Class A</strong> (wood/paper/textiles), <strong>Class B</strong> (flammable liquids/grease), <strong>Class C</strong> (energized electrical), <strong>Class D</strong> (combustible metals).</p>
+
+        <table class="ref-table">
+          <caption>IS 15105 : 2002 Master Design Table — Hazard Classes, Density, AMAO, Spacing &amp; K-Factor</caption>
+          <thead>
+            <tr><th>Parameter</th><th>Light Hazard</th><th>Moderate (Ordinary) Hazard</th><th>High Hazard</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Design Density</strong> (Table 3)</td><td>2.25 L/min/m&sup2;</td><td>5.00 L/min/m&sup2;</td><td>9.00 – 10.00 L/min/m&sup2;</td></tr>
+            <tr><td><strong>AMAO</strong> (Assumed Max Area of Operation)</td><td>84 m&sup2;</td><td>360 m&sup2;</td><td>260 m&sup2;</td></tr>
+            <tr><td><strong>Reservoir Duration / Min Vol.</strong> (Table 2)</td><td>20 min or 35 m&sup3;</td><td>1 hr or 200 m&sup3;</td><td>2 hr (&ge; 225 m&sup3; split in 2 compartments)</td></tr>
+            <tr><td><strong>Max Coverage / Head</strong> (§11.2)</td><td>21 m&sup2; (17 m&sup2; Sidewall)</td><td>12 m&sup2; (9 m&sup2; Sidewall)</td><td>9 m&sup2; (No Sidewall)</td></tr>
+            <tr><td><strong>Max Spacing (S)</strong></td><td>4.5 m</td><td>4.0 m std (4.6 &times; 4.0 m staggered; 3.4 m SW)</td><td>3.7 m (No staggered)</td></tr>
+            <tr><td><strong>Orifice &amp; K-Factor</strong> (Tables 34–35)</td><td>10 mm &rarr; K = 57</td><td>15 mm &rarr; K = 80</td><td>20 mm &rarr; K = 115</td></tr>
+            <tr><td><strong>Max Heads / Installation</strong></td><td>500 heads</td><td>1,000 heads</td><td>1,000 heads</td></tr>
+          </tbody>
+        </table>
+
+        <ul>
+          <li><strong>Clearances, Piping &amp; Alarms (IS 15105):</strong> Min spacing <strong>2.0 m</strong>; boundary distance <strong>&le; 0.5S</strong> (<strong>&le; 1.5 m</strong> for combustible walls); clear space below deflector <strong>0.5 m</strong> (<strong>1.0 m</strong> storage); ceiling-to-deflector <strong>75–150 mm</strong> (preferred 150 mm); concealed spaces <strong>&gt; 0.8 m</strong> deep and ducts <strong>&gt; 1.0 m</strong> wide (or &gt; 0.8 m within 150 mm of wall) require sprinklers below. Arrays: <em>End-Side</em> &amp; <em>End-Centre</em>; min pipe bore <strong>25 mm</strong>, max <strong>6 heads/range</strong>; Low-rise (&le; 45 m) vs. High-rise (&gt; 45 m). Water Motor Alarm Gong <strong>&ge; 85 dB</strong> (&le; 6 m above valve), <strong>15 mm</strong> test valve, <strong>40/50 mm</strong> drain valve.</li>
+          <li><strong>Pumps &amp; Exceptions (§6.2, §9, Table 38):</strong> Fire pumps deliver <strong>150% capacity at &ge; 65% head</strong> (electric + diesel standby + <strong>3–10%</strong> jockey pump); pump room 6 m clear or 100 mm RCC roof + party wall; run <strong>5 min daily</strong>, flush piping annually/2 yrs. <em>Obligatory exceptions:</em> silos, kilns, salt baths, frying ranges. <em>Optional exceptions:</em> stairs, lift wells, toilets, electrical/transformer rooms enclosed by 225 mm brick or 100 mm RCC + 1-hr fire door.</li>
+          <li><strong>IS 962 Drawing Conventions (§4.2):</strong> Layout <code>1:500 / 1:1000</code>, installation <code>&ge; 1:100</code>; Party walls <code>P.P.W.</code>/<code>T</code>, Fire doors <code>S.F.D.</code>/<code>D.F.D.</code>, Skylights <code>S.L.</code>, Sprinkler mains in <strong>blue</strong>, Fire pump cables in <strong>green</strong>, Sprinklered block <code>S</code>, Alarm bell <code>F.A.B.</code>.</li>
+          <li><strong>System &amp; Head Types:</strong> <em>Wet Pipe</em> (fastest); <em>Dry Pipe</em> (pressurized air + alarm &amp; low/high supervisory pressure switches); <em>Deluge</em> (open heads + separate detector); <em>Pre-Action</em> (closed heads + separate detector for EDP/museums); <em>Recycling</em>. Heads: Upright (SSU), Pendent (SSP), Horizontal Sidewall, Quick Response, Extended Coverage, Large Drop, ESFR, Institutional, In-Rack.</li>
+        </ul>
+
+        <table class="ref-table">
+          <caption>IS 15105 Tables 36–37 · Glass Bulb Temperature Ratings (&ge; 30 &deg;C above max ambient; 79–100 &deg;C under glazed roofs)</caption>
+          <thead>
+            <tr><th>Bulb Colour</th><th>Orange</th><th>Red</th><th>Yellow</th><th>Green</th><th>Blue</th><th>Mauve</th><th>Black</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Nominal Rating</strong></td><td>57 &deg;C</td><td><strong>68 &deg;C</strong> (Std)</td><td>79 &deg;C</td><td>93 &deg;C</td><td>141 &deg;C</td><td>182 &deg;C</td><td>204 / 260 &deg;C</td></tr>
+          </tbody>
+        </table>
+
+        <div class="formula-box"><strong>5-Step Sprinkler Sizing &amp; Hydraulics (Lecture Slides + IS 15105 §13.2):</strong>
+1. Classify Occupancy Hazard &rarr; 2. Total Water Demand = Design Density &times; AMAO &rarr; 3. Operating Heads = AMAO / Coverage per Head
+4. Remote Head Flow: Q = Max Coverage &times; Density &rarr; 5. Required Pressure: P = (Q / K)<sup>2</sup>
+&bull; K-Factor Conversion: K<sub>metric</sub> (Lpm/bar<sup>0.5</sup>) = 14.4 &times; K<sub>imperial</sub> (gpm/psi<sup>0.5</sup>) &nbsp;|&nbsp; Static Head: &beta; = 0.1 h (bar)
+&bull; Hazen-Williams Friction Loss: p = [6.05 &times; 10<sup>5</sup> / (C<sup>1.85</sup> &middot; d<sup>4.87</sup>)] &middot; L &middot; Q<sup>1.85</sup> &nbsp; (C = 100 CI, 120 MS/GI)</div>
+
+        <h4>5.6 Fire Detection &amp; Alarm Systems (BS 5839 &amp; Faculty Slides)</h4>
+        <p>Built around the <strong>Detection Triangle</strong> (Heat, Light, Smoke) to (1) detect early, (2) alert &amp; evacuate, (3) summon fire brigade, (4) trigger smoke control / lift homing, and (5) guide firefighters. <strong>BS 5839 Categories:</strong> <code>M</code> (Manual), <code>L1–L5</code> (Life protection), <code>P1–P2</code> (Property). Manual Call Points (MCP) at <strong>1.4 m &plusmn; 200 mm</strong>; beacons <strong>&ge; 2.1 m</strong>; sounders <strong>&ge; 65 dB(A)</strong> (60 dB(A) in rooms &lt; 60 m&sup2;).</p>
+
+        <table class="ref-table">
+          <caption>Conventional Zone vs. Addressable Loop vs. Hybrid Fire Alarm Systems</caption>
+          <thead>
+            <tr><th>Feature</th><th>Conventional (Radial Zones)</th><th>Addressable (Loops)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Wiring &amp; Topology</strong></td><td>Radial zone circuits + End-of-Line (EOL) device</td><td>Closed loop (min 2 loops, <strong>&le; 128 devices/loop</strong>) + short-circuit isolators</td></tr>
+            <tr><td><strong>Zone / Search Limits</strong></td><td>Max <strong>2,000 m&sup2;/zone</strong>; max <strong>60 m</strong> search; max <strong>45 m</strong> to MCP; 1 floor (unless &lt; 300 m&sup2;)</td><td>Unique device address pinpoints exact room; status: Healthy / Alarm / Fault + pre-alarm</td></tr>
+            <tr><td><strong>Best Application</strong></td><td>Small/simple buildings; low upfront cost; higher cabling</td><td>Large/complex/high-rise buildings; minimal cabling; Hybrid mixes both</td></tr>
+          </tbody>
+        </table>
+
+        <table class="ref-table">
+          <caption>BS 5839 Detector Types, Coverage Radii &amp; Positioning Rules</caption>
+          <thead>
+            <tr><th>Detector Family</th><th>Types &amp; Trigger</th><th>Flat Ceiling Coverage</th><th>Max Height &amp; Special Rules</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Smoke</strong> (responds to 1/10th fire size of heat)</td><td>Ionization (flaming), Optical/Photoelectric (smoldering), Aspirating (EDP), Optical Beam (100 m run)</td><td><strong>7.5 m radius</strong> (10.6&times;10.6 m = 112 m&sup2;; rule: <strong>10 m</strong> spacing, <strong>5 m</strong> wall)</td><td>Point smoke max <strong>10.5 m</strong>; Beam max <strong>25 m</strong>; Corridor &lt; 2 m wide: <strong>15 m</strong> spacing / 7.5 m wall; Apex within <strong>600 mm</strong></td></tr>
+            <tr><td><strong>Heat</strong> (&ge; 29 &deg;C above max ambient)</td><td>Fixed (58 / 78 &deg;C), Rate-of-Rise (8–11 &deg;C/min), Rate-Compensating</td><td><strong>5.3 m radius</strong> (7.5&times;7.5 m = 56.3 m&sup2;; rule: <strong>7 m</strong> spacing, <strong>3.5 m</strong> wall)</td><td>Max height <strong>9 m</strong> (Class A1) / <strong>6 m</strong> (Class B); No heat in narrow corridors; Apex within <strong>150 mm</strong></td></tr>
+            <tr><td><strong>Flame &amp; Clearances</strong></td><td>IR / UV optical flame detectors</td><td>Pitched roof: +1% spacing/deg up to 25%</td><td>Beams &gt; 10% ceiling ht = separate room; <strong>500 mm</strong> clear below; <strong>&ge; 1 m</strong> from AHU diffuser; voids &gt; 800 mm need AFD</td></tr>
+          </tbody>
+        </table>
+
+        <h4>5.7 NBC Fire &amp; Life Safety: Construction Types, HVAC/Basement Rules &amp; Refuge (Faculty NBC Slides)</h4>
+        <ul>
+          <li><strong>3 Pillars &amp; Construction Types (Types 1–4):</strong> Fire Prevention, Life Safety, Fire Protection. Height caps: barred <strong>&gt; 15 m</strong> (A1/A2/G3/H/J), <strong>&gt; 18 m</strong> (G1/G2), <strong>&gt; 30 m</strong> (B/C/D/F), <strong>&gt; 60 m</strong> (A3/A4); unlimited for Type 1 in A5/A6/E.</li>
+          <li><strong>Fire Tender Access (&gt; 30 m):</strong> Abutting road <strong>&ge; 12 m</strong>, no dead ends (except residential &le; 30 m), <strong>6 m</strong> hard-surface perimeter for <strong>45-tonne</strong> tender, <strong>9 m</strong> turning radius.</li>
+          <li><strong>Shafts &amp; Plant Rooms:</strong> Service shafts <strong>&ge; 2 h</strong> FRR (electrical door &ge; 2 h, others &ge; 1 h). Transformers in 1st basement (<strong>4 h</strong> room, <strong>2 h</strong> door; no oil-filled above GF). Boilers in basement periphery (<strong>4 h</strong> room, direct air &amp; exhaust).</li>
+          <li><strong>NBC HVAC, Compartmentation &amp; Basements:</strong> Zero return-air in escape routes; separate AHU/ducts per floor or gravity-closing automatic fire dampers (switches off AHU). Floor compartmentation <strong>&le; 750 m&sup2;</strong> (2 h wall, +50% sprinklered, max 40 m; <strong>500 m&sup2;</strong> basements/shopping). Basement vents <strong>&ge; 2.5%</strong> floor area, <strong>30 ACH mechanical smoke extract</strong>, separate smoke outlet per basement, peripheral 2 h stair via 1 h open-air lobby. <strong>Fire Control Room</strong> mandatory for &ge; 15 m buildings (<strong>16–20 m&sup2;</strong> on GF, AC + emergency light + PA + indicator board).</li>
+          <li><strong>Egress, Refuge &amp; Emergency Lighting:</strong> Min 2 stairs (&gt; 15 m or &gt; 500 m&sup2;/floor); doorway &ge; 1000 &times; 2000 mm (2000 mm assembly); corridor ht &ge; 2.4 m; tread 250/300 mm, riser &le; 190/150 mm, max 15/flight, handrail 1000 mm, headroom &ge; 2.2 m. <strong>Refuge Area (&gt; 24 m):</strong> 15 m&sup2; or 0.3 m&sup2;/person for 2 floors, peripheral/cantilever open on &ge; 1 side, at <strong>24 m, 39 m, then every 15 m</strong>. <strong>Emergency Lighting:</strong> independent supply, <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime, mounted &ge; 2 m.</li>
+        </ul>
+<!-- HVAC-NOTES-END:ch5-faculty-fire -->
 <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-growth-curve.png" alt="ISO 834 Fire Growth–Decay Curve (Flashover ~600°C) & Fire-Retardant Specs" loading="lazy"><figcaption>ISO 834 Fire Growth–Decay Curve (Flashover ~600°C) & Fire-Retardant Specs</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png" alt="NBC Part 4 Fire Compartmentation, Pressurized Stairs, Egress & Refuge Area" loading="lazy"><figcaption>NBC Part 4 Fire Compartmentation, Pressurized Stairs, Egress & Refuge Area</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png" alt="Active Fire Fighting: Wet Riser, Static Tank, Pumps & 6 m Fire Tender Access" loading="lazy"><figcaption>Active Fire Fighting: Wet Riser, Static Tank, Pumps & 6 m Fire Tender Access</figcaption></figure>
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-detectors-sprinklers.png" alt="Detectors, Sprinkler Bulb Ratings (68°C/79°C/93°C) & Drawing Symbols" loading="lazy"><figcaption>Detectors, Sprinkler Bulb Ratings (68°C/79°C/93°C) & Drawing Symbols</figcaption></figure>
+<!-- HVAC-NOTES-START:ch5-faculty-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig1.png" alt="IS 15105 Fig. 1: Main Elements of a Sprinkler Installation" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 1: Main Elements of a Sprinkler Installation</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig17.png" alt="IS 15105 Fig. 17: Standard & Staggered Ceiling Sprinkler Spacing" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 17: Standard (17A) &amp; Staggered (17B) Ceiling Spacing</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig29.png" alt="IS 15105 Fig. 29: Sprinkler Installation Valve Assembly" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 29: Installation Control &amp; Alarm Valve Assembly</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig30.png" alt="IS 15105 Fig. 30: Upright, Pendent & Sidewall Sprinkler Spray Patterns" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 30: Conventional, Spray &amp; Sidewall Sprinkler Patterns</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-fire-loops.png" alt="Conventional Radial Zone vs. Addressable Loop Fire Detection" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>Fire Detection: Conventional Zone vs. Addressable Loop Wiring</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-detector-spacing.png" alt="BS 5839 Detector Coverage Radii & Pitched Roof Apex Rules" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>BS 5839 Positioning: Smoke 7.5 m / Heat 5.3 m &amp; Pitched Roof Apex</figcaption></figure>
+<!-- HVAC-NOTES-END:ch5-faculty-plates -->
 </div>
       </article>
       </section>
@@ -456,13 +627,14 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
         <div class="part-header">
           <div>
             <span class="part-label">Part II · Exam Bank</span>
-            <h2>49 Solved PYQs (Dec 2019 – Dec 2024)</h2>
+            <h2>55 Solved PYQs (Dec 2018 – Dec 2025)</h2>
           </div>
         </div>
 
         <div class="pyq-controls">
           <div class="chip-row">
             <button class="filter-chip active" type="button" data-filter-session="all">All</button>
+            <button class="filter-chip" type="button" data-filter-session="Dec 2025">Dec 2025</button>
             <button class="filter-chip" type="button" data-filter-session="Dec 2024">Dec 2024</button>
             <button class="filter-chip" type="button" data-filter-session="Dec 2023">Dec 2023</button>
             <button class="filter-chip" type="button" data-filter-session="Dec 2022">Dec 2022</button>
@@ -488,7 +660,19 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </label>
         </div>
 
-        <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or selecting "All".</div>
+        <!-- HVAC-NOTES-START:hvac-exam-predictor -->
+        <div class="mental-model" style="margin-bottom:18px;border-left:4px solid var(--accent);">
+          <strong>2026 Exam Predictor &amp; High-Frequency Themes (Dec 2018 – Dec 2025):</strong>
+          Across 6 past papers, 5 blocks appear almost every year:
+          (1) <strong>NBC Part 4 Fire &amp; Life Safety + Refuge/Egress/Control Room</strong> (2025 Q1–Q2, 2024, 2023 Q5–Q6, 2022, 2019, 2018);
+          (2) <strong>HVAC Cooling Load Numerical</strong> (U&middot;A&middot;&Delta;T + infiltration + internal gains + 15% SF &rarr; TR: 2025 Q4, 2024, 2022, 2019);
+          (3) <strong>VCR / Chiller Plant / VRF</strong> (2025 Q5, 2024, 2023, 2018 Q2–Q3);
+          (4) <strong>Sprinklers (IS 15105) &amp; Smoke Detectors (BS 5839)</strong> (2023 Q5, 2022, 2019, 2018 Q4b);
+          (5) <strong>Lift Pit / Machine Room / Travellator / Dumb Waiter / Traction vs. Hydraulic</strong> (2025 Q3 &amp; Q6, 2024, 2018 Q1/Q6–Q7).
+          <em>Dec 2018 bonus short-note checks:</em> Pressurized vs. Cartridge fire extinguishers, Lift Bay &amp; Lobby design, Architect-to-Lift-Consultant data, and Fire NOC document list.
+        </div>
+<!-- HVAC-NOTES-END:hvac-exam-predictor -->
+<div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or selecting "All".</div>
 
       <article class="q-card" id="HVAC-Q01" data-qid="HVAC-Q01" data-session="Dec 2023" data-topic="hvac-systems" data-type="theory" data-repeated="true">
         <div class="q-head">
@@ -713,7 +897,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>Expansion Valve:</strong> Throttles liquid refrigerant, dropping pressure and temperature sharply before re-entering the evaporator.</li>
 </ol>
 <p><strong>Architectural Note:</strong> In a <em>Vapor Absorption Machine (VAM)</em>, the electric compressor is replaced by a thermal generator + absorber (using LiBr–H2O and solar/CHP heat), slashing peak electrical demand.</p>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q02-vam-note -->
+<p><strong>Faculty Chiller Note (LiBr–H<sub>2</sub>O VAM):</strong> Under deep vacuum in the lower shell, pure water boils at <strong>4–5 &deg;C</strong> in the Evaporator while hygroscopic LiBr in the Absorber captures vapour to sustain vacuum; waste heat/steam in the Generator separates water back to the Condenser (see Ch. 1.3 &amp; <a href="https://www.youtube.com/watch?v=Ic5a9E2ykjo" target="_blank" rel="noopener">video ref</a>).</p>
+<!-- HVAC-NOTES-END:hvac-q02-vam-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a neat 4-quadrant rectangular loop: Compressor on left, Condenser at top (heat out arrow), Expansion Valve on right, Evaporator at bottom (heat in arrow), with High-P / Low-P divider line.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-vcr-vs-vam.png" alt="Exam Sketch Ref: Vapor Compression (VCR) vs. Absorption (VAM) Cycle" loading="lazy"><figcaption>Exam Sketch Ref: Vapor Compression (VCR) vs. Absorption (VAM) Cycle</figcaption></figure>
@@ -836,7 +1023,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 <tr><td><strong>3. Refrigerant Loop</strong></td><td>R-134a / R-1234ze</td><td>Evap ~2°C / Cond ~38°C</td><td>Compressor, Condenser, EXV, Evap</td></tr>
 <tr><td><strong>4. Condenser Water Loop</strong></td><td>Water</td><td>35°C to Tower / 30°C Return</td><td>CW Pump, Cooling Tower</td></tr>
 </table>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q03-vam-note -->
+<p><strong>Faculty Chiller Note (LiBr–H<sub>2</sub>O VAM):</strong> Under deep vacuum in the lower shell, pure water boils at <strong>4–5 &deg;C</strong> in the Evaporator while hygroscopic LiBr in the Absorber captures vapour to sustain vacuum; waste heat/steam in the Generator separates water back to the Condenser (see Ch. 1.3 &amp; <a href="https://www.youtube.com/watch?v=Ic5a9E2ykjo" target="_blank" rel="noopener">video ref</a>).</p>
+<!-- HVAC-NOTES-END:hvac-q03-vam-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw 3 interlocking loops side-by-side: AHU (Air) ↔ Chiller Evaporator (CHW 7°/12°C) ↔ Chiller Compressor/Condenser (Refrigerant) ↔ Cooling Tower (CW 30°/35°C).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-chiller-ahu-plant.png" alt="Exam Sketch Ref: Central Chiller Plant, Cooling Tower & AHU Loop" loading="lazy"><figcaption>Exam Sketch Ref: Central Chiller Plant, Cooling Tower & AHU Loop</figcaption></figure>
@@ -960,10 +1150,16 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 • Peak Instantaneous Load = 1,033.76 + 300 + 805.56 = <strong>2,139.32 W ≈ 2.14 kW ≈ 0.61 TR</strong><br/>
 • With 15% Safety Factor (1 TR = 3.517 kW): <strong>~0.70 TR (select 1.0 TR unit)</strong>
 </div>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q04-nptel-note -->
+<p><strong>NPTEL Lesson 35 Reference:</strong> <code>T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub>+Q<sub>int</sub>)/UA</code>; Opaque <code>U&middot;A&middot;CLTD</code>; Solar <code>A&middot;SHGF<sub>max</sub>&middot;SC&middot;CLF</code>; Infiltration <code>ACH&middot;V/3600</code>; Non-zero Coil Bypass Factor <code>X</code> splits ventilation between room (<code>X</code>) &amp; coil (<code>1&minus;X</code>). Worked 3&times;3&times;6 m room = 4,288 W &rarr; <strong>1.5 TR</strong> (Ch. 2.4–2.6).</p>
+<!-- HVAC-NOTES-END:hvac-q04-nptel-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 6m×5m×4m insulated box showing 30°C outside, 10°C ground, 1°C inside, 3 ceiling lamps, and open door infiltration arrow.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction" loading="lazy"><figcaption>Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q04-nptel-plate -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q04-nptel-plate -->
 </div>
           </div>
           <div class="key-chips">
@@ -2035,7 +2231,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   (Note: Minimum statutory floor-percentage check = 4% of 3,000 m² = 120 m²; 630 m² governs. Top 28th floor serving 4 floors 29–32 = 1,200 × 0.3 = <strong>360 m²</strong>).<br/>
 • Total Refuge Area across 4 levels ≈ 630 × 3 + 360 = <strong>2,250 m²</strong>.
 </div>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q15-nbc-note -->
+<p><strong>NBC Faculty-Slide Quick Check:</strong> Refuge at <strong>24 m, 39 m, then every 15 m</strong> (15 m&sup2; or 0.3 m&sup2;/person for 2 floors); <strong>Fire Control Room</strong> 16–20 m&sup2; on GF (&ge; 15 m buildings); Transformers/Boilers <strong>4-hr</strong> enclosure; Basement vents &ge; 2.5% + <strong>30 ACH</strong> smoke extract; Emergency lighting <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime (Ch. 5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q15-nbc-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 32-storey tower section marking 24m (7th), 14th, 21st, and 28th refuge floors, with a plan inset showing 2-hr fire wall, open facade, and stair link.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png" alt="Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area" loading="lazy"><figcaption>Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area</figcaption></figure>
@@ -2128,7 +2327,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
         </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <div class="mental-model"><strong>Mental Model:</strong> 4 sprinkler systems (Wet, Dry, Pre-action, Deluge) + 3 pipe layouts (Tree, Loop, Grid). Head spacing: Light Hazard ≤ 4.6 m (21 m²), Ordinary Hazard ≤ 4.0 m (12 m²), High Hazard ≤ 3.0 m (9 m²).</div>
+          <div class="mental-model"><strong>Mental Model:</strong> 4 sprinkler systems (Wet, Dry, Pre-action, Deluge) + 3 pipe layouts (Tree, Loop, Grid). Head spacing (IS 15105): Light ≤ 4.5 m (21 m²), Moderate ≤ 4.0 m [4.6×4.0 m staggered] (12 m²), High ≤ 3.7 m (9 m²); min 2.0 m.</div>
           <div class="exam-answer">
             <h3>1. Working of an Automatic Sprinkler System</h3>
 <p>Pressurized water (maintained by Jockey + Main Electric + Diesel pumps) sits in overhead branch pipes up to each sprinkler head. A heat-sensitive <strong>quartzoid glass bulb</strong> (commonly Red = 68°C) holds a plug shut. When fire raises ceiling temperature to 68°C, the liquid expands, shatters the bulb, and water sprays onto the deflector plate, dousing only the fire zone while a flow switch triggers the Fire Alarm Control Panel (FACP).</p>
@@ -2140,14 +2339,21 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 <h3>3. Sprinkler Head Spacing (NBC / IS 15105)</h3>
 <table class="exam-table">
 <tr><th>Hazard Class</th><th>Max Area / Head</th><th>Max Spacing</th><th>Wall Distance</th></tr>
-<tr><td>Light (Offices, Hotels)</td><td>21 m²</td><td>4.6 m</td><td>≤ 2.3 m</td></tr>
-<tr><td>Ordinary (Malls, Parking)</td><td>12 m²</td><td>4.0 m</td><td>≤ 2.0 m</td></tr>
-<tr><td>High (Storage, Factories)</td><td>9 m²</td><td>3.0 m</td><td>≤ 1.5 m</td></tr>
+<tr><td>Light (Offices, Hotels)</td><td>21 m² (17 SW)</td><td>4.5 m</td><td>≤ 2.25 m (0.5S)</td></tr>
+<tr><td>Moderate / Ordinary</td><td>12 m² (9 SW)</td><td>4.0 m (4.6×4.0 stag.)</td><td>≤ 2.0 m (0.5S)</td></tr>
+<tr><td>High (Storage, Factories)</td><td>9 m²</td><td>3.7 m</td><td>≤ 1.85 m (≤ 1.5 m comb.)</td></tr>
 </table>
-          </div>
+          <!-- HVAC-NOTES-START:q16-is15105-sizing -->
+<p><strong>IS 15105 5-Step Hydraulic Sizing:</strong> (1) Hazard Class (Light/Moderate/High) &rarr; (2) Water Demand = <code>Density &times; AMAO</code> (2.25&times;84 / 5.0&times;360 / 10.0&times;260 L/min) &rarr; (3) Operating Heads = <code>AMAO / Coverage</code> &rarr; (4) Remote Head Flow <code>Q = Max Coverage &times; Density</code> &rarr; (5) Pressure <code>P = (Q / K)<sup>2</sup></code> (K = 57 / 80 / 115 metric; K<sub>metric</sub> = 14.4 &times; K<sub>imp</sub>).</p>
+<!-- HVAC-NOTES-END:q16-is15105-sizing -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a sprinkler riser → ICV → branch grid with 3.6m head spacing and an enlarged detail of a 68°C glass bulb + deflector plate.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-detectors-sprinklers.png" alt="Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols" loading="lazy"><figcaption>Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols</figcaption></figure>
+<!-- HVAC-NOTES-START:q16-is15105-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig1.png" alt="IS 15105 Fig. 1: Sprinkler Installation" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 1: Sprinkler Installation Elements</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig17.png" alt="IS 15105 Fig. 17: Ceiling Sprinkler Spacing" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 17: Standard &amp; Staggered Spacing</figcaption></figure>
+<!-- HVAC-NOTES-END:q16-is15105-plates -->
 </div>
           </div>
           <div class="key-chips">
@@ -2687,7 +2893,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="exam-answer">
             <h3>Fire Tender Access (NBC 2016 Part 4)</h3>
 <p>Unobstructed perimeter vehicular path enabling fire engines to reach building facades and aerial ladders: minimum <strong>6.0 m clear driveway width</strong>, <strong>9.0 m inner turning radius</strong>, <strong>5.0 m clear overhead gate/arch height</strong>, zero soft-landscape obstructions, and structural slab/paver capacity rated for a <strong>45-ton fire tender</strong>.</p>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q22-nbc-note -->
+<p><strong>NBC Faculty-Slide Quick Check:</strong> Refuge at <strong>24 m, 39 m, then every 15 m</strong> (15 m&sup2; or 0.3 m&sup2;/person for 2 floors); <strong>Fire Control Room</strong> 16–20 m&sup2; on GF (&ge; 15 m buildings); Transformers/Boilers <strong>4-hr</strong> enclosure; Basement vents &ge; 2.5% + <strong>30 ACH</strong> smoke extract; Emergency lighting <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime (Ch. 5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q22-nbc-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a site plan showing building footprint surrounded by a 6.0 m continuous driveway, 9.0 m corner turning radius, and 6.0 m entry gate.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png" alt="Exam Sketch Ref: Wet Riser, FHC, Yard Hydrants & 6 m Fire Tender Access" loading="lazy"><figcaption>Exam Sketch Ref: Wet Riser, FHC, Yard Hydrants & 6 m Fire Tender Access</figcaption></figure>
@@ -2878,10 +3087,17 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>Disadvantages:</strong> Higher capital/maintenance cost (needs both detection network and air compressor); slight delay if detection fails.</li>
   <li><strong>Applications:</strong> Server/data centers, museums, rare-book libraries, archives, and electrical switchrooms.</li>
 </ul>
-          </div>
+          <!-- HVAC-NOTES-START:q24-is15105-note -->
+<p><strong>IS 15105 &amp; Valve Supervision:</strong> Dry-pipe/pre-action risers use an <em>alarm pressure switch</em> plus <em>low/high supervisory air pressure switches</em>; main valve assembly pairs Stop Valve + Alarm Valve + 85 dB Water Motor Gong + Gauges B/C + 15 mm Test &amp; 40/50 mm Drain valves (Ch. 5.5).</p>
+<!-- HVAC-NOTES-END:q24-is15105-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (1) Pre-action valve + smoke detector + dry pipe grid; (2) Building section showing 2-hr fire walls, fire-stopped shafts, and self-closing fire doors.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-detectors-sprinklers.png" alt="Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols" loading="lazy"><figcaption>Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols</figcaption></figure>
+<!-- HVAC-NOTES-START:q24-is15105-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig29.png" alt="IS 15105 Fig. 29: Valve Assembly" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 29: Valve Assembly</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig30.png" alt="IS 15105 Fig. 30: Sprinkler Types" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 30: Sprinkler Spray Types</figcaption></figure>
+<!-- HVAC-NOTES-END:q24-is15105-plates -->
 </div>
           </div>
           <div class="key-chips">
@@ -2976,10 +3192,17 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>(a) Fire Hydrant System:</strong> Pressurized 150 mm wet riser + external yard ring main fed by static UG tank (1–2 lakh L) and terrace tank via Electric, Diesel, and Jockey pumps. Landing valves and 30 m first-aid hose reels inside FHCs at every stair landing allow firefighters immediate high-pressure knock-down.</li>
   <li><strong>(b) Smoke Detectors:</strong> Early-warning ceiling sensors covering ~50–80 m² each (max 7.5–9 m spacing). <em>Ionization detectors</em> respond fast to invisible flaming-fire particles; <em>Photoelectric (optical) detectors</em> excel at slow smoldering fires (low false alarms). Linked to Fire Alarm Control Panel (FACP) to trigger hooters, AHU shutdown, and staircase pressurization.</li>
 </ul>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q25-bs5839-note -->
+<p><strong>BS 5839 &amp; NBC Faculty Check:</strong> Conventional zones (&le; 2,000 m&sup2;/zone, 60 m search) vs. Addressable loops (&le; 128 devices/loop, isolators). Flat ceiling: Smoke <strong>7.5 m radius</strong> (10 m rule / 5 m wall; 15 m in corridors &lt; 2 m), Heat <strong>5.3 m radius</strong> (7 m rule / 3.5 m wall). Basement mechanical smoke extract = <strong>30 ACH</strong> (Ch. 5.6–5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q25-bs5839-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the Fire Triangle (Heat/Fuel/O₂), a ceiling smoke detector, a wall-mounted sidewall sprinkler with spray arc, and an FHC hydrant.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-detectors-sprinklers.png" alt="Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols" loading="lazy"><figcaption>Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q25-bs5839-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-fire-loops.png" alt="Conventional Zone vs Addressable Loop Wiring" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>Conventional vs. Addressable Loop Wiring</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-detector-spacing.png" alt="BS 5839 Detector Radii & Apex Rules" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>BS 5839 Coverage Radii &amp; Apex Rules</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q25-bs5839-plates -->
 </div>
           </div>
           <div class="key-chips">
@@ -3428,10 +3651,16 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 • Daily Total = 188,116.99 + 6,912 + 125,280 = <strong>320,308.99 kJ/day</strong> (3.71 kW avg)<br/>
 • Peak Load = 2,177.28 + 320 + 1,450 = <strong>3,947.28 W ≈ 3.95 kW ≈ 1.12 TR</strong> (with 15% safety: ~1.3 TR)
 </div>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q29-nptel-note -->
+<p><strong>NPTEL Lesson 35 Reference:</strong> <code>T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub>+Q<sub>int</sub>)/UA</code>; Opaque <code>U&middot;A&middot;CLTD</code>; Solar <code>A&middot;SHGF<sub>max</sub>&middot;SC&middot;CLF</code>; Infiltration <code>ACH&middot;V/3600</code>; Non-zero Coil Bypass Factor <code>X</code> splits ventilation between room (<code>X</code>) &amp; coil (<code>1&minus;X</code>). Worked 3&times;3&times;6 m room = 4,288 W &rarr; <strong>1.5 TR</strong> (Ch. 2.4–2.6).</p>
+<!-- HVAC-NOTES-END:hvac-q29-nptel-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw 12m×9m×3m insulated chamber with 33°C outside, 10°C ground, 3°C inside, 4 ceiling lamps, and door infiltration.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction" loading="lazy"><figcaption>Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q29-nptel-plate -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q29-nptel-plate -->
 </div>
           </div>
           <div class="key-chips">
@@ -3639,10 +3868,17 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>External Envelope Loads:</strong> (1) <em>Solar Radiation</em> transmitted through glazing (<code>A &times; SHGC &times; SC &times; CLF</code>—largest daytime spike); (2) <em>Conduction</em> through sunlit roofs and walls (<code>U &times; A &times; CLTD</code>); (3) <em>Ventilation &amp; Infiltration</em> outside fresh air (sensible + latent moisture load).</li>
   <li><strong>Internal Heat Gains:</strong> (1) <em>Occupants</em> (~75 W sensible + 55 W latent/person); (2) <em>Lighting</em> (LPD W/m²); (3) <em>Equipment &amp; Plug Loads</em> (computers, printers, kitchen appliances).</li>
 </ul>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q31-nptel-note -->
+<p><strong>NPTEL Lesson 35 Reference:</strong> <code>T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub>+Q<sub>int</sub>)/UA</code>; Opaque <code>U&middot;A&middot;CLTD</code>; Solar <code>A&middot;SHGF<sub>max</sub>&middot;SC&middot;CLF</code>; Infiltration <code>ACH&middot;V/3600</code>; Non-zero Coil Bypass Factor <code>X</code> splits ventilation between room (<code>X</code>) &amp; coil (<code>1&minus;X</code>). Worked 3&times;3&times;6 m room = 4,288 W &rarr; <strong>1.5 TR</strong> (Ch. 2.4–2.6).</p>
+<!-- HVAC-NOTES-END:hvac-q31-nptel-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a room section tagging External arrows (Sun, Roof/Wall conduction, Outdoor air) and Internal sources (People, Lights, Computers).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction" loading="lazy"><figcaption>Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q31-nptel-plate -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-2.png" alt="NPTEL Fig. 35.2: Coil Bypass Factor & Duct Losses" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.2: Coil Bypass Factor (X) &amp; Duct Losses</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q31-nptel-plate -->
 </div>
           </div>
           <div class="key-chips">
@@ -3753,10 +3989,17 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>Tonnage &amp; Airflow Sizing:</strong> Convert total peak load to Tonnage (<code>1 TR = 3.517 kW</code>) and size AHU supply airflow (<code>~400 CFM/TR</code>).</li>
   <li><strong>Equipment &amp; Space Selection:</strong> Select DX/VRF (&lt; 250 TR) or Water-Cooled Chiller + AHU (&gt; 250 TR), and allocate chiller plant room, cooling tower yard, AHU rooms (3–5% area), and duct plenums.</li>
 </ol>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q32-nptel-note -->
+<p><strong>NPTEL Lesson 35 Reference:</strong> <code>T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub>+Q<sub>int</sub>)/UA</code>; Opaque <code>U&middot;A&middot;CLTD</code>; Solar <code>A&middot;SHGF<sub>max</sub>&middot;SC&middot;CLF</code>; Infiltration <code>ACH&middot;V/3600</code>; Non-zero Coil Bypass Factor <code>X</code> splits ventilation between room (<code>X</code>) &amp; coil (<code>1&minus;X</code>). Worked 3&times;3&times;6 m room = 4,288 W &rarr; <strong>1.5 TR</strong> (Ch. 2.4–2.6).</p>
+<!-- HVAC-NOTES-END:hvac-q32-nptel-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 6-box horizontal flowchart: Weather/Indoor → Envelope/Zones → Load Calc → TR &amp; CFM → Safety/Diversity → Equipment &amp; Ducts.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction" loading="lazy"><figcaption>Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q32-nptel-plate -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-2.png" alt="NPTEL Fig. 35.2: Coil Bypass Factor & Duct Losses" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.2: Coil Bypass Factor (X) &amp; Duct Losses</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q32-nptel-plate -->
 </div>
           </div>
           <div class="key-chips">
@@ -3949,7 +4192,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>3. Egress &amp; Refuge Design:</strong> Compute occupant load, size &ge; 2 remote staircases (1.5–2.0 m wide), cap travel distance (22.5–30 m), and insert refuge area at 24 m + every 15 m.</li>
   <li><strong>4. Detection, Alarm &amp; Suppression:</strong> Install smoke/heat detectors, FACP/MCPs, wet riser + FHC, automatic sprinklers (68&deg;C), and static tanks + 3-pump room.</li>
 </ol>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q34-nbc-note -->
+<p><strong>NBC Faculty-Slide Quick Check:</strong> Refuge at <strong>24 m, 39 m, then every 15 m</strong> (15 m&sup2; or 0.3 m&sup2;/person for 2 floors); <strong>Fire Control Room</strong> 16–20 m&sup2; on GF (&ge; 15 m buildings); Transformers/Boilers <strong>4-hr</strong> enclosure; Basement vents &ge; 2.5% + <strong>30 ACH</strong> smoke extract; Emergency lighting <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime (Ch. 5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q34-nbc-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 4-column vertical/horizontal flowchart: Classify → Passive (Setback + Compartments) → Egress (Stairs + Refuge) → Active (Sprinkler + Hydrant + Alarm).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png" alt="Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area" loading="lazy"><figcaption>Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area</figcaption></figure>
@@ -4146,7 +4392,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>Required Exit Width:</strong> Divide floor occupant load by Staircase Capacity Factor (typically <strong>50 persons per 500 mm width</strong> for Business/Institutional; 25 for Residential/Assembly) to determine total required width, split across &ge; 2 remote staircases (min 1.5 m public, 2.0 m assembly).</li>
   <li><strong>Detailing Check:</strong> Max 15 risers/flight, min tread 300 mm (public), max riser 150 mm, 2-hr fire enclosure with self-closing fire doors swinging in direction of travel.</li>
 </ol>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q36-nbc-note -->
+<p><strong>NBC Faculty-Slide Quick Check:</strong> Refuge at <strong>24 m, 39 m, then every 15 m</strong> (15 m&sup2; or 0.3 m&sup2;/person for 2 floors); <strong>Fire Control Room</strong> 16–20 m&sup2; on GF (&ge; 15 m buildings); Transformers/Boilers <strong>4-hr</strong> enclosure; Basement vents &ge; 2.5% + <strong>30 ACH</strong> smoke extract; Emergency lighting <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime (Ch. 5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q36-nbc-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a staircase plan &amp; section labelling Clear Width (1.5 m), Tread (300 mm), Riser (150 mm), Landing (≥ width), and 2-hr Fire Door.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png" alt="Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area" loading="lazy"><figcaption>Exam Sketch Ref: NBC Part 4 Egress, Travel Distance, Stairs & Refuge Area</figcaption></figure>
@@ -4480,10 +4729,17 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 <li><strong>vi. Direct Evaporative Cooling:</strong> Hot-dry outdoor air passes through wetted cellulose pads; sensible heat converts to latent humidity (low energy, fails in humid climates).</li>
 <li><strong>vii. Smoke Extraction Systems:</strong> High-temperature rated (250°C/2h) exhaust fans + fire-rated ducts extract toxic smoke from basements (6–12 ACH), atria, and corridors during fire while make-up air maintains clear escape visibility.</li>
 </ul>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q39-bs5839-note -->
+<p><strong>BS 5839 &amp; NBC Faculty Check:</strong> Conventional zones (&le; 2,000 m&sup2;/zone, 60 m search) vs. Addressable loops (&le; 128 devices/loop, isolators). Flat ceiling: Smoke <strong>7.5 m radius</strong> (10 m rule / 5 m wall; 15 m in corridors &lt; 2 m), Heat <strong>5.3 m radius</strong> (7 m rule / 3.5 m wall). Basement mechanical smoke extract = <strong>30 ACH</strong> (Ch. 5.6–5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q39-bs5839-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw mini schematics for Split DX, Water-Cooled Chiller + Tower, Radiant Slab + DOAS, and Basement Smoke Exhaust + Make-Up Air.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-chiller-ahu-plant.png" alt="Exam Sketch Ref: Chiller Plant, Cooling Tower & AHU Low-Side Schematic" loading="lazy"><figcaption>Exam Sketch Ref: Chiller Plant, Cooling Tower & AHU Low-Side Schematic</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q39-bs5839-plates -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-fire-loops.png" alt="Conventional Zone vs Addressable Loop Wiring" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>Conventional vs. Addressable Loop Wiring</figcaption></figure>
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-detector-spacing.png" alt="BS 5839 Detector Radii & Apex Rules" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>BS 5839 Coverage Radii &amp; Apex Rules</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q39-bs5839-plates -->
 </div>
           </div>
           <div class="key-chips">
@@ -5003,10 +5259,16 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
   <li><strong>Internal Heat Gains:</strong> Sensible + latent heat emitted by occupants, lighting fixtures (LPD), and IT/plug equipment.</li>
   <li><strong>Ventilation &amp; Infiltration Load:</strong> Outdoor fresh air (CFM per ASHRAE 62.1) and door/crack leakage requiring both sensible cooling and latent dehumidification.</li>
 </ol>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q44-nptel-note -->
+<p><strong>NPTEL Lesson 35 Reference:</strong> <code>T<sub>out,bal</sub> = T<sub>in</sub> &minus; (Q<sub>solar</sub>+Q<sub>int</sub>)/UA</code>; Opaque <code>U&middot;A&middot;CLTD</code>; Solar <code>A&middot;SHGF<sub>max</sub>&middot;SC&middot;CLF</code>; Infiltration <code>ACH&middot;V/3600</code>; Non-zero Coil Bypass Factor <code>X</code> splits ventilation between room (<code>X</code>) &amp; coil (<code>1&minus;X</code>). Worked 3&times;3&times;6 m room = 4,288 W &rarr; <strong>1.5 TR</strong> (Ch. 2.4–2.6).</p>
+<!-- HVAC-NOTES-END:hvac-q44-nptel-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 3-bucket pie/flow diagram feeding into Total Cooling Load (Sensible + Latent) → Tonnage (TR).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction" loading="lazy"><figcaption>Exam Sketch Ref: External/Internal Cooling Loads & Passive Reduction</figcaption></figure>
+<!-- HVAC-NOTES-START:hvac-q44-nptel-plate -->
+<figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
+<!-- HVAC-NOTES-END:hvac-q44-nptel-plate -->
 </div>
           </div>
           <div class="key-chips">
@@ -5322,7 +5584,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 <li><strong>iv. Fire Containment Science:</strong> Limits fire to room of origin via 2-hr fire walls/slabs, self-closing fire doors, intumescent shaft fire-stops, and HVAC fire dampers.</li>
 <li><strong>v. Fire Tender Path &amp; Building Controls:</strong> 6.0 m unobstructed setback/driveway (9 m turning radius, 5 m headroom, 45 T load) dictates site setbacks, podium strength, and gate geometry.</li>
 </ul>
-          </div>
+          <!-- HVAC-NOTES-START:hvac-q47-nbc-note -->
+<p><strong>NBC Faculty-Slide Quick Check:</strong> Refuge at <strong>24 m, 39 m, then every 15 m</strong> (15 m&sup2; or 0.3 m&sup2;/person for 2 floors); <strong>Fire Control Room</strong> 16–20 m&sup2; on GF (&ge; 15 m buildings); Transformers/Boilers <strong>4-hr</strong> enclosure; Basement vents &ge; 2.5% + <strong>30 ACH</strong> smoke extract; Emergency lighting <strong>&lt; 1 s</strong> switch-on, <strong>&ge; 1.5 hr</strong> runtime (Ch. 5.7).</p>
+<!-- HVAC-NOTES-END:hvac-q47-nbc-note -->
+</div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a side-by-side plan of Fire Staircase vs Fire Tower (with open-air vestibule) and a site setback showing 6m Fire Tender Path.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-detectors-sprinklers.png" alt="Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols" loading="lazy"><figcaption>Exam Sketch Ref: Smoke/Heat Detectors, Sprinklers & Fire Symbols</figcaption></figure>
@@ -5516,7 +5781,275 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         </div>
       </article>
-      </section>
+      <!-- HVAC-NOTES-START:hvac-dec2025-cards -->
+
+      <!-- ==================== DECEMBER 2025 PYQs (HVAC-Q50 – HVAC-Q55) ==================== -->
+      <article class="q-card" id="HVAC-Q50" data-qid="HVAC-Q50" data-session="Dec 2025" data-topic="fire-safety" data-type="theory" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q50</span>
+            <span class="badge badge-session">Dec 2025 · Q1</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">NBC Part 4 Fire &amp; Life Safety</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">Discuss the <em>National Building Code of India (NBC 2016 Part 4)</em> requirements for fire and life safety in buildings.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall the 3 pillars, Occupancy A–J, Construction Types 1–4, Egress, Compartmentation, Refuge &amp; Active Systems before revealing.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> NBC Part 4 rests on 3 pillars — <strong>Fire Prevention</strong> (passive design, Types 1–4, compartmentation), <strong>Life Safety</strong> (egress, travel distance, stairs, refuge, emergency lighting), and <strong>Fire Protection</strong> (detectors, risers, sprinklers, tanks, pumps, Fire Control Room).</div>
+          <div class="exam-answer">
+            <h3>1. Three Pillars, Occupancy &amp; Construction Types</h3>
+            <ul>
+              <li><strong>Occupancy Groups (A–J):</strong> A Residential, B Educational, C Institutional, D Assembly, E Business, F Mercantile, G Industrial, H Storage, J Hazardous.</li>
+              <li><strong>Construction Types (1–4):</strong> Ranked by structural Fire Resistance Rating (4-hr Type 1 down to Type 4); Type 1 is mandatory for high-rises (&gt; 15 m / &gt; 30 m depending on group).</li>
+            </ul>
+            <h3>2. Fire Prevention &amp; Compartmentation</h3>
+            <ul>
+              <li><strong>Compartmentation:</strong> Fire-rated walls/slabs (&le; 750 m&sup2; standard, +50% sprinklered; &le; 500 m&sup2; basements/shopping) + 1–2 hr fire doors + gravity-closing automatic fire dampers in HVAC ducts.</li>
+              <li><strong>Service Shafts &amp; Plant Rooms:</strong> Shafts &ge; 2 hr FRR; Transformers (1st basement) &amp; Boilers (basement periphery) in <strong>4-hr</strong> rooms with 2-hr fire doors.</li>
+            </ul>
+            <h3>3. Life Safety &amp; Means of Egress</h3>
+            <ul>
+              <li><strong>Exits:</strong> Min 2 independent enclosed staircases for buildings &gt; 15 m or &gt; 500 m&sup2;/floor; stair widths 1.0 m (Res), 1.5 m (Edu/Bus), 2.0 m (Assembly/Hosp); max travel distance 22.5–30 m (+50% sprinklered).</li>
+              <li><strong>Refuge &amp; Emergency Lighting:</strong> Refuge area mandatory &gt; 24 m (15 m&sup2; or 0.3 m&sup2;/person at 24 m, 39 m, then every 15 m). Emergency lighting switches on in &lt; 1 s for &ge; 1.5 hr.</li>
+            </ul>
+            <h3>4. Active Protection &amp; Access</h3>
+            <ul>
+              <li><strong>Detection &amp; Suppression:</strong> Smoke/heat detectors + MCPs + Wet/Dry risers (&ge; 15 m / &gt; 30 m) + IS 15105 sprinklers + Underground &amp; Terrace tanks + Electric/Diesel/Jockey pumps.</li>
+              <li><strong>Fire Control Room &amp; Tender Access:</strong> 16–20 m&sup2; GF Fire Control Room (&ge; 15 m buildings); 6 m hard perimeter road + 9 m turning radius for 45-tonne fire tender (&gt; 30 m); basement 30 ACH mechanical smoke extract.</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a 4-quadrant NBC Part 4 mind-map diagram or high-rise section marking 2-hr compartments, pressurized stairs, refuge floor, wet riser, and 6 m tender road.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png" alt="NBC Part 4 Active Fire Fighting & 6 m Fire Tender Access" loading="lazy"><figcaption>NBC Part 4 Active Fire Fighting &amp; Tender Access</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Groups A–J &amp; Types 1–4</span>
+            <span class="key-chip">750 m&sup2; Compartmentation</span>
+            <span class="key-chip">Refuge &gt; 24 m</span>
+            <span class="key-chip">30 ACH Basement Extract</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="HVAC-Q51" data-qid="HVAC-Q51" data-session="Dec 2025" data-topic="fire-safety" data-type="diagram" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q51</span>
+            <span class="badge badge-session">Dec 2025 · Q2</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">High-Rise Mixed-Use Fire Plan</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">For a high-rise mixed-use tower (residential + commercial), prepare a schematic plan showing: (a) Means of Egress (staircases, corridors, refuge areas, etc.) and (b) Location of hydrant shafts, sprinkler systems, and fire control room / centre.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — sketch the central/split core separating commercial podium and residential tower with dual pressurized stairs, FHC, sprinkler mains &amp; GF Fire Control Room.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Separate commercial (Group E/F) and residential (Group A) egress &amp; risers by <strong>2-hr fire-rated compartment walls</strong>; keep 2 remote stairs (&ge; 1.5–2.0 m), pressurized lift lobby + Fireman's Lift, 16–20 m&sup2; GF Fire Control Room near main entry, and 6 m perimeter fire tender driveway.</div>
+          <div class="exam-answer">
+            <h3>(a) Means of Egress &amp; Refuge Layout</h3>
+            <ul>
+              <li><strong>Dual Enclosed Pressurized Staircases:</strong> Placed at opposite ends of the core (never dead-end &gt; 6 m) with 2-hr enclosures and 1-hr self-closing fire doors opening into the direction of travel; widths 1.5–2.0 m (commercial) and 1.25–1.5 m (residential).</li>
+              <li><strong>Corridors &amp; Travel Distance:</strong> Unobstructed corridors (&ge; 2.4 m height, &ge; 1.5–2.0 m width) leading directly to exit stairs within 22.5 m (residential) / 30 m (commercial), extended by 50% when fully sprinklered.</li>
+              <li><strong>Refuge Areas:</strong> Cantilevered/peripheral open-sided refuge terraces at <strong>24 m, 39 m, and every 15 m</strong> above (min 15 m&sup2; or 0.3 m&sup2;/person for 2 floors) accessed directly from the common corridor.</li>
+            </ul>
+            <h3>(b) Hydrant Shafts, Sprinklers &amp; Fire Control Room</h3>
+            <ul>
+              <li><strong>Wet Riser / Hydrant Shafts:</strong> 100–150 mm pressurized wet riser adjacent to each staircase lobby with landing valve + Fire Hose Cabinet (FHC: 2 &times; 15 m, 63 mm hose + branch pipe + first-aid hose reel) covering every point within 30 m hose + 10 m jet.</li>
+              <li><strong>Automatic Sprinkler Grid (IS 15105):</strong> Dedicated sprinkler riser + Installation Control Valve set (Alarm Valve + Gong + Gauges B/C) feeding Moderate Hazard (12 m&sup2;/head, &le; 4.0 m) in commercial floors/basements and Light Hazard (21 m&sup2;/head, &le; 4.5 m) in residential/lobbies.</li>
+              <li><strong>Fire Control Room (Ground Floor):</strong> <strong>16–20 m&sup2;</strong> room at main vehicular entrance housing FACP, repeater panel, PA microphone, HVAC/damper override, lift homing controls, and emergency backup power.</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a schematic typical floor plan + ground-floor podium plan clearly labelling Stairs 1 &amp; 2, Fireman's Lift, Wet Riser Shaft, FHC, Sprinkler Zone Grid, Refuge Balcony, 16–20 m&sup2; Fire Control Room, and 6 m Fire Tender Driveway (9 m turning radius).
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png" alt="NBC Part 4 Fire Compartmentation, Egress & Refuge" loading="lazy"><figcaption>NBC Part 4 Compartmentation, Egress &amp; Refuge</figcaption></figure>
+              <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-is15105-fig1.png" alt="IS 15105 Fig. 1 Sprinkler Riser & Array" loading="lazy" style="background:#fff;object-fit:contain;"><figcaption>IS 15105 Fig. 1: Sprinkler Riser &amp; Array</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">2 Pressurized Stairs</span>
+            <span class="key-chip">Wet Riser + FHC</span>
+            <span class="key-chip">GF Fire Control Room (16–20 m&sup2;)</span>
+            <span class="key-chip">Refuge 24 / 39 / +15 m</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="HVAC-Q52" data-qid="HVAC-Q52" data-session="Dec 2025" data-topic="mobility-lifts" data-type="short-note" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q52</span>
+            <span class="badge badge-session">Dec 2025 · Q3</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">Lift Pit, Machine Room, Travellator, Dumb Waiter</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">Write illustrated short notes on any two of the following: (a) Lift Pit, (b) Machine Room, (c) Travellator, (d) Dumb waiter's lift.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall NBC Part 8 dimensions for Lift Pit depth (1.5–1.8 m), Machine Room headroom (2.0–2.4 m), Travellator slope (&le; 12&deg;), and Dumb Waiter load/height.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> All 4 are NBC Part 8 mobility staples: Pit = safety buffer + waterproofing at shaft bottom; Machine Room = ventilated hoist/controller room at shaft top; Travellator = &le; 12&deg; moving walkway for trolleys; Dumb Waiter = small service lift (&le; 100–250 kg, cab &le; 1.2 m height) prohibited for passengers.</div>
+          <div class="exam-answer">
+            <h3>(a) Lift Pit</h3>
+            <p>The recessed shaft base below the lowest landing sill housing <strong>spring/oil buffers</strong>, pit ladder, stop switch, sump/waterproofing, and compensating sheave. Typical NBC depth: <strong>1.4–1.6 m</strong> (for speeds &le; 1.0–1.5 m/s) up to <strong>2.0–2.5 m</strong> (high-speed &ge; 2.5 m/s). Must have 100% tanking waterproofing, 200 lx lighting, and a drain/sump pump (never connected directly to storm sewer without oil/backflow trap).</p>
+            <h3>(b) Machine Room (LMR)</h3>
+            <p>Located directly above the hoistway (unless Machine-Room-Less / MRL) containing the traction motor/sheave, VVVF drive controller, overspeed governor, and main electrical isolator. NBC requirements: min clear headroom <strong>2.0–2.4 m</strong>, structural slab supporting 2&times; static + dynamic load, ventilation/cooling to keep ambient <strong>5–40 &deg;C</strong>, fire-rated lockable door, and trapdoor/lifting beam hook above the motor.</p>
+            <h3>(c) Travellator (Moving Walk)</h3>
+            <p>A continuous flat or gently inclined pallet/belt conveyor for horizontal or shallow-slope travel in airports, malls, and metro stations. Inclination <strong>0&deg; to 12&deg; max</strong> (allows shopping trolleys and wheelchairs with wheel-locking cleats); pallet width <strong>800–1400 mm</strong>; speed <strong>0.5–0.75 m/s</strong>; requires 900–1200 mm pit recess at ends and 4–6 m queuing zones.</p>
+            <h3>(d) Dumb Waiter's Lift</h3>
+            <p>A miniature freight elevator used exclusively for food, linen, files, or medicines in hotels, restaurants, and hospitals (passenger entry strictly prohibited). Capacity <strong>50–250 kg</strong>; car floor area <strong>&le; 1.0 m&sup2;</strong>, internal height <strong>&le; 1.2 m</strong>; served via waist-height bi-parting vertical sliding doors (interlocked) at 750–900 mm counter height.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (a)+(b) in one vertical lift-shaft section showing Pit (1.5 m), Buffers, Car, Counterweight, Overhead (4.2 m), and Machine Room (2.4 m); draw (c) a 10&deg; Travellator truss with pit ends; draw (d) a Dumb Waiter shaft with waist-height counter doors.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="Elevator Shaft Section: Pit, Car, Overhead & Machine Room" loading="lazy"><figcaption>Lift Shaft Section: Pit, Overhead &amp; Machine Room</figcaption></figure>
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-escalator-travellator.png" alt="Escalator & Travellator Geometry" loading="lazy"><figcaption>Escalator &amp; Travellator Geometry (&le; 12&deg;)</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Pit 1.5–1.8 m</span>
+            <span class="key-chip">LMR 2.0–2.4 m</span>
+            <span class="key-chip">Travellator &le; 12&deg;</span>
+            <span class="key-chip">Dumb Waiter &le; 1.2 m Ht</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="HVAC-Q53" data-qid="HVAC-Q53" data-session="Dec 2025" data-topic="loads-comfort" data-type="numerical" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q53</span>
+            <span class="badge badge-session">Dec 2025 · Q4</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">HVAC Load Numerical</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">Calculate the HVAC load by summing the transmission, lighting, and infiltration loads using: Room 10.0 m &times; 8.0 m &times; 3.2 m (V = 256 m&sup3;); Ambient 35 &deg;C; Indoor 24 &deg;C, outdoor peak 35 &deg;C; Window 1.5 m &times; 1.2 m = 1.80 m&sup2;; Door 1.2 m &times; 2.1 m = 2.52 m&sup2;; Walls, floor PU cumulative U = 0.25 W/m&sup2;K and roof PU cumulative U = 0.23 W/m&sup2;K; Infiltration 10 ACH/day; Internal gains 2 persons (75 W each); Volumetric heat capacity of incoming air = 2.2 kJ/m&sup3;&deg;C; Outdoor infiltration temp 32 &deg;C &amp; indoor 4 &deg;C. (Assume &amp; mention missing data.)</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — compute surface areas, envelope Q = U&middot;A&middot;&Delta;T, lighting, occupants, infiltration (kJ/day &divide; 86,400 = kW), sum + 15% safety factor &rarr; TR.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Note the paper gives two temperature pairs (<code>35 &deg;C / 24 &deg;C</code> for comfort envelope &amp; <code>32 &deg;C / 4 &deg;C</code> under infiltration — identical to a cold-storage/comfort hybrid paper). Always state assumed U-values for window/door and lighting W/m&sup2; explicitly before summing!</div>
+          <div class="exam-answer">
+            <h3>1. Geometry &amp; Stated Assumptions</h3>
+            <ul>
+              <li><strong>Areas:</strong> Floor = Roof = 10 &times; 8 = <strong>80.0 m&sup2;</strong>. Gross Wall = 2(10 + 8) &times; 3.2 = <strong>115.20 m&sup2;</strong>. Window = <strong>1.80 m&sup2;</strong>; Door = <strong>2.52 m&sup2;</strong>. Net Wall = 115.20 &minus; (1.80 + 2.52) = <strong>110.88 m&sup2;</strong>.</li>
+              <li><strong>Assumed Missing Data:</strong> Double-glazed Window U<sub>win</sub> = <strong>3.0 W/m&sup2;K</strong>; Insulated Door U<sub>door</sub> = <strong>2.0 W/m&sup2;K</strong>; LED Lighting Load Density = <strong>10 W/m&sup2;</strong> (ASHRAE/ECBC office); Safety Factor = <strong>15%</strong>.</li>
+            </ul>
+            <h3>2. Step-by-Step Load Summation</h3>
+            <table class="exam-table">
+              <tr><th>Load Component</th><th>Formula &amp; Substitution</th><th>Load (W)</th></tr>
+              <tr><td>Net Walls (&Delta;T = 35&minus;24 = 11 &deg;C)</td><td>0.25 &times; 110.88 &times; 11</td><td>304.92 W</td></tr>
+              <tr><td>Floor (&Delta;T = 11 &deg;C)</td><td>0.25 &times; 80.0 &times; 11</td><td>220.00 W</td></tr>
+              <tr><td>Roof (&Delta;T = 11 &deg;C)</td><td>0.23 &times; 80.0 &times; 11</td><td>202.40 W</td></tr>
+              <tr><td>Window (assumed U = 3.0)</td><td>3.0 &times; 1.80 &times; 11</td><td>59.40 W</td></tr>
+              <tr><td>Door (assumed U = 2.0)</td><td>2.0 &times; 2.52 &times; 11</td><td>55.44 W</td></tr>
+              <tr><td><strong>Subtotal Transmission</strong></td><td>Sum of envelope surfaces</td><td><strong>842.16 W</strong></td></tr>
+              <tr><td>Lighting (assumed 10 W/m&sup2;)</td><td>10 W/m&sup2; &times; 80 m&sup2;</td><td>800.00 W</td></tr>
+              <tr><td>Occupants (Internal Gain)</td><td>2 persons &times; 75 W</td><td>150.00 W</td></tr>
+              <tr><td>Infiltration (10 ACH/day, &Delta;T = 32&minus;4 = 28 &deg;C)</td><td>10 &times; 256 m&sup3; &times; 2.2 kJ/m&sup3;&deg;C &times; 28 &deg;C = 157,696 kJ/day &divide; 86,400 s/day</td><td>1,825.19 W</td></tr>
+              <tr><td><strong>Grand Total Base Load</strong></td><td>842.16 + 800.00 + 150.00 + 1,825.19</td><td><strong>3,617.35 W (3.62 kW)</strong></td></tr>
+              <tr><td><strong>Design Capacity (+15% SF)</strong></td><td>3.617 kW &times; 1.15 = <strong>4.16 kW</strong> &divide; 3.517 kW/TR</td><td><strong>1.18 TR (&approx; 1.2 TR)</strong></td></tr>
+            </table>
+            <p><em>Exam Note:</em> If your examiner treats the entire enclosure as a 4 &deg;C cold room (&Delta;T = 35 &minus; 4 = 31 &deg;C on transmission too), state that assumption explicitly: transmission becomes ~2,373 W and total design load ~1.47 TR.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the 10 &times; 8 &times; 3.2 m room axonometric showing Window (1.80 m&sup2;), Door (2.52 m&sup2;), PU-insulated walls/roof/floor, 2 occupants, lighting, and 10 ACH infiltration arrows.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png" alt="Cooling Load Components & Envelope Transfer" loading="lazy"><figcaption>Cooling Load Components &amp; Envelope Transfer</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Net Wall 110.88 m&sup2;</span>
+            <span class="key-chip">157,696 kJ/day = 1.825 kW</span>
+            <span class="key-chip">4.16 kW (+15% SF)</span>
+            <span class="key-chip">1.18 TR</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="HVAC-Q54" data-qid="HVAC-Q54" data-session="Dec 2025" data-topic="hvac-systems" data-type="diagram" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q54</span>
+            <span class="badge badge-session">Dec 2025 · Q5</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">VCR Cycle Phase &amp; P–T Changes</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">Describe the vapor-compression refrigeration (VCR) cycle used in HVAC systems, explaining how each component (compressor, condenser, expansion device, evaporator) alters the refrigerant's pressure, temperature, and phase to enable heat removal from a building.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — trace Pressure, Temperature &amp; Phase across all 4 VCR components before revealing.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> High-Pressure side = Compressor discharge &rarr; Condenser (heat rejection). Low-Pressure side = Expansion valve outlet &rarr; Evaporator (heat absorption). Phase flips twice: Liquid&rarr;Vapour in Evaporator, Vapour&rarr;Liquid in Condenser.</div>
+          <div class="exam-answer">
+            <h3>Four-Stage VCR Cycle (Pressure, Temperature &amp; Phase Table)</h3>
+            <table class="exam-table">
+              <tr><th>Component</th><th>Process</th><th>Pressure &amp; Temp Change</th><th>Phase Change &amp; HVAC Role</th></tr>
+              <tr><td><strong>1. Compressor</strong></td><td>Isentropic compression (work input)</td><td>Low P &rarr; <strong>High P</strong>; Low T &rarr; <strong>High T</strong> (superheated)</td><td>Remains <strong>Vapour</strong>; raises saturation temp above outdoor air/tower water so heat can reject.</td></tr>
+              <tr><td><strong>2. Condenser</strong></td><td>Isobaric heat rejection</td><td><strong>High P</strong> (constant); High T &rarr; <strong>Warm Liquid T</strong></td><td><strong>Vapour &rarr; Subcooled Liquid</strong>; rejects room + compressor heat to outdoor air or cooling tower.</td></tr>
+              <tr><td><strong>3. Expansion Device</strong></td><td>Isenthalpic throttling</td><td>High P &rarr; <strong>Low P</strong>; Warm T &rarr; <strong>Cold T</strong> (~2–5 &deg;C)</td><td><strong>Liquid &rarr; Wet Flash Mixture</strong> (~80% liquid / 20% vapour); drops boiling point below room/CHW temp.</td></tr>
+              <tr><td><strong>4. Evaporator</strong></td><td>Isobaric heat absorption</td><td><strong>Low P</strong> (constant); Cold T &rarr; slight superheat</td><td><strong>Liquid &rarr; Dry Vapour</strong>; absorbs latent heat from building air (DX) or 12 &deg;C &rarr; 7 &deg;C chilled water.</td></tr>
+            </table>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the 4-component VCR closed loop with a horizontal dashed line dividing High-Pressure (top) and Low-Pressure (bottom), labelling P, T, and Phase at every pipe segment.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-vcr-vs-vam.png" alt="VCR vs VAM Refrigeration Cycle" loading="lazy"><figcaption>VCR Cycle: P, T &amp; Phase Changes</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Compressor: Low&rarr;High P/T</span>
+            <span class="key-chip">Condenser: Vapour&rarr;Liquid</span>
+            <span class="key-chip">Expansion: Throttling Drop</span>
+            <span class="key-chip">Evaporator: Liquid&rarr;Vapour</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="HVAC-Q55" data-qid="HVAC-Q55" data-session="Dec 2025" data-topic="mobility-lifts" data-type="theory" data-repeated="false">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">HVAC-Q55</span>
+            <span class="badge badge-session">Dec 2025 · Q6</span>
+            <span class="badge badge-marks">12.5 Marks</span>
+            <span class="badge badge-topic">Traction vs. Hydraulic Elevators</span>
+          </div>
+          <button class="reveal-btn" type="button">Reveal Answer</button>
+        </div>
+        <div class="q-text">Describe the difference between Traction and Hydraulic elevators including their advantages and limitations.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — compare Traction (ropes + counterweight + overhead drive) vs. Hydraulic (ram/piston + oil pump) across height, speed, energy &amp; pit/LMR.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> <strong>Traction</strong> = ropes + counterweight + electric motor (fast, high-rise, low power); <strong>Hydraulic</strong> = oil pump + piston ram pushing from below (slow, &le; 6 floors, zero overhead LMR needed).</div>
+          <div class="exam-answer">
+            <h3>Traction vs. Hydraulic Elevators Comparison</h3>
+            <table class="exam-table">
+              <tr><th>Parameter</th><th>Traction Elevator (Geared / Gearless / MRL)</th><th>Hydraulic Elevator (Holeless / Holed)</th></tr>
+              <tr><td><strong>Mechanism</strong></td><td>Steel ropes/belts pass over a motor-driven traction sheave balancing car &amp; counterweight.</td><td>Electric pump forces pressurized hydraulic oil into a cylinder/ram that pushes the cab upward; gravity lowers it.</td></tr>
+              <tr><td><strong>Max Travel &amp; Speed</strong></td><td>Mid-rise to supertall (10–100+ floors); <strong>1.0 – 10.0+ m/s</strong>.</td><td>Low-rise only (<strong>&le; 5–6 floors / 18–21 m</strong>); <strong>0.25 – 1.0 m/s</strong>.</td></tr>
+              <tr><td><strong>Machine Room &amp; Shaft</strong></td><td>Overhead LMR (or MRL inside shaft); load carried by top shaft/structural frame; deeper pit for high speed.</td><td>No overhead LMR (pump room adjacent at lowest floor); structural load carried by pit floor; shallow pit/overhead.</td></tr>
+              <tr><td><strong>Energy &amp; Ride</strong></td><td>High efficiency (counterweight offsets 40–50% load; regenerative braking); smooth ride.</td><td>High power draw on up-stroke (no counterweight); oil heating/viscosity &amp; leak risk.</td></tr>
+              <tr><td><strong>Advantages</strong></td><td>Fast, energy-efficient, unlimited rise, ideal for offices/high-rise apartments.</td><td>Lower upfront cost for 2–5 floors, heavy freight loads, minimal top headroom/roof impact.</td></tr>
+              <tr><td><strong>Limitations</strong></td><td>Higher initial cost, overhead structural/LMR requirement (unless MRL).</td><td>Limited height, slow speed, high energy use, hydraulic oil disposal/soil contamination risk.</td></tr>
+            </table>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw side-by-side section diagrams: Traction (top sheave + counterweight + ropes) vs. Hydraulic (bottom ram/piston + adjacent ground-level oil pump tank).
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="Elevator Shaft Section & Drive Comparison" loading="lazy"><figcaption>Elevator Shaft Section &amp; Drive Comparison</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Counterweight vs. Oil Ram</span>
+            <span class="key-chip">High-Rise vs. &le; 6 Floors</span>
+            <span class="key-chip">Top LMR/MRL vs. Ground Pump</span>
+          </div>
+        </div>
+      </article>
+<!-- HVAC-NOTES-END:hvac-dec2025-cards -->
+</section>
     </main>
   </div>
 
