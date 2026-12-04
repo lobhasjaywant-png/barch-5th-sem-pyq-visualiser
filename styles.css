@@ -886,6 +886,207 @@ a:hover { text-decoration: underline; }
     transform: translateX(-50%);
     transition: opacity var(--dur-ui) ease;
   }
+  .photo-lightbox,
+  .photo-lightbox-inner {
+    transition: opacity var(--dur-ui) ease;
+    transform: none !important;
+  }
+}
+
+/* ==================== TOPIC / SUBTOPIC HIERARCHY ==================== */
+.topic-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  scroll-margin-top: 84px;
+}
+.topic-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  flex-wrap: wrap;
+}
+.topic-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 4px;
+}
+.topic-header h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.topic-header p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+}
+.topic-status-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.topic-status-pill.is-ready {
+  background: var(--ok-soft);
+  color: var(--ok);
+  border-color: var(--ok);
+}
+
+.subtopic-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.subtopic-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--teal);
+  text-transform: uppercase;
+}
+
+/* ==================== REAL ARCHITECTURAL PHOTO GALLERY ==================== */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.photo-card {
+  margin: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+  background: var(--bg-subtle);
+  transition: opacity var(--dur-ui) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .photo-card img:hover { opacity: 0.9; }
+}
+.photo-card figcaption {
+  padding: 9px 12px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink);
+  border-top: 1px solid var(--border);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.photo-card figcaption strong {
+  color: var(--accent);
+  font-size: 13px;
+}
+.photo-credit {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-faint);
+  margin-top: auto;
+}
+
+.photo-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(14, 17, 22, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-ui) var(--ease-out);
+}
+.photo-lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.photo-lightbox-inner {
+  max-width: 920px;
+  width: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transform: scale(0.96);
+  transition: transform var(--dur-panel) var(--ease-out);
+}
+.photo-lightbox.is-open .photo-lightbox-inner {
+  transform: scale(1);
+}
+.photo-lightbox-inner img {
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  display: block;
+  background: #0e1116;
+}
+.photo-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  font-size: 13.5px;
+}
+
+/* ==================== PLAIN-ENGLISH & FULL EXAM ESSAY ==================== */
+.simple-explain {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--teal-soft);
+  border-left: 4px solid var(--teal);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.simple-explain strong { color: var(--teal); }
+
+.exam-essay p {
+  margin: 0 0 10px;
+  line-height: 1.68;
+}
+.exam-essay h4 {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 700;
 }
 
 @media (max-width: 960px) {

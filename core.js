@@ -524,6 +524,48 @@
       }
     }
 
+    // Photo Lightbox for real architectural photographs
+    const photoImgs = Array.from(document.querySelectorAll('.photo-card img'));
+    if (photoImgs.length > 0) {
+      let lb = document.getElementById('pyqLightbox');
+      if (!lb) {
+        lb = document.createElement('div');
+        lb.id = 'pyqLightbox';
+        lb.className = 'photo-lightbox';
+        lb.setAttribute('role', 'dialog');
+        lb.setAttribute('aria-modal', 'true');
+        lb.innerHTML = `
+          <div class="photo-lightbox-inner">
+            <img id="pyqLbImg" alt="">
+            <div class="photo-lightbox-bar">
+              <div id="pyqLbCap"></div>
+              <button type="button" class="btn btn-sm" id="pyqLbClose">Close (Esc)</button>
+            </div>
+          </div>`;
+        document.body.appendChild(lb);
+        const closeLb = () => lb.classList.remove('is-open');
+        lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+        lb.querySelector('#pyqLbClose').addEventListener('click', closeLb);
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
+        });
+      }
+      photoImgs.forEach((img) => {
+        img.addEventListener('click', () => {
+          const lbImg = document.getElementById('pyqLbImg');
+          const lbCap = document.getElementById('pyqLbCap');
+          const fig = img.closest('figure');
+          const cap = fig ? fig.querySelector('figcaption') : null;
+          if (lbImg) {
+            lbImg.src = img.dataset.full || img.src;
+            lbImg.alt = img.alt || '';
+          }
+          if (lbCap) lbCap.innerHTML = cap ? cap.innerHTML : (img.alt || '');
+          lb.classList.add('is-open');
+        });
+      });
+    }
+
     updateProgressUI();
     applyFilters();
   }
