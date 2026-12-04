@@ -694,7 +694,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -745,71 +745,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <h2>What do you mean by Refrigeration Cycle? Elaborate the working with neat sketches?</h2>
           
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
-          <div class="vis-toolbar">
-            <div class="vis-title">Interactive Visualiser — Vapour Compression Refrigeration Cycle (VCRS)</div>
-            <div class="vis-controls">
-              <button class="btn btn-sm" type="button" data-vis-prev>Prev</button>
-              <button class="btn btn-sm" type="button" data-vis-play>Pause</button>
-              <button class="btn btn-sm" type="button" data-vis-next>Next</button>
-              <button class="btn btn-sm" type="button" data-vis-reset>Reset</button>
-              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
-            </div>
-          </div>
-          <div class="vis-canvas-wrap">
-            <svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hvac-q02-title hvac-q02-desc">
-              <title id="hvac-q02-title">What do you mean by Refrigeration Cycle? Elaborate the wo...</title>
-              <desc id="hvac-q02-desc">Interactive Visualiser — Vapour Compression Refrigeration Cycle (VCRS) for What do you mean by Refrigeration Cycle? Elaborate the working with neat sketches?</desc>
-<defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink)"/>
-  </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--teal)"/>
-  </marker>
-  <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
-  </marker>
-  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blue)"/>
-  </marker>
-</defs>
-  <rect x="8" y="8" width="744" height="294" rx="10" fill="var(--bg)" stroke="var(--border)"/>
-  <text x="380" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Vapour Compression Refrigeration Cycle (VCRS)</text>
-  <!-- Step 1: Compressor -->
-  <g data-step="1" data-hotspot="compressor" data-title="1. Compressor (Low-P Vapour → High-P, High-T Vapour)" data-desc="Draws low-pressure cold refrigerant vapour from evaporator and compresses it isentropically to high pressure &amp; temperature (e.g. 70–90°C) using electrical work.">
-    <circle cx="140" cy="160" r="38" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.5" class="anim-pulse"/>
-    <text x="140" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">COMPRESSOR</text>
-    <text x="140" y="172" text-anchor="middle" font-size="10" fill="var(--ink-muted)">W_in (High P, T)</text>
-  </g>
-  <!-- Step 2: Condenser -->
-  <g data-step="2" data-hotspot="condenser" data-title="2. Condenser (Heat Rejection Q_out)" data-desc="High-pressure hot vapour rejects latent heat to ambient air or cooling water, condensing into high-pressure liquid.">
-    <rect x="280" y="54" width="200" height="58" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.5"/>
-    <path d="M295,83 L465,83" stroke="var(--amber)" stroke-width="2" class="anim-flow"/>
-    <text x="380" y="77" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">CONDENSER</text>
-    <text x="380" y="96" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Heat Rejected (Q_H) → Ambient</text>
-    <path d="M140,122 L140,83 L276,83" fill="none" stroke="var(--accent)" stroke-width="3" class="anim-flow" marker-end="url(#arr-accent)"/>
-  </g>
-  <!-- Step 3: Expansion Valve -->
-  <g data-step="3" data-hotspot="expansion" data-title="3. Expansion Valve / Capillary (Throttling)" data-desc="Isenthalpic pressure drop: high-pressure liquid flashes into a cold, low-pressure liquid-vapour mixture.">
-    <polygon points="600,136 644,136 622,160 644,184 600,184 622,160" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2.5"/>
-    <text x="622" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">EXPANSION VALVE</text>
-    <text x="622" y="218" text-anchor="middle" font-size="10" fill="var(--ink-muted)">h = const, P↓ T↓</text>
-    <path d="M480,83 L622,83 L622,132" fill="none" stroke="var(--amber)" stroke-width="3" class="anim-flow" marker-end="url(#arr-ink)"/>
-  </g>
-  <!-- Step 4: Evaporator -->
-  <g data-step="4" data-hotspot="evaporator" data-title="4. Evaporator (Cooling Effect Q_L)" data-desc="Cold low-pressure refrigerant absorbs latent heat from indoor air or chilled water, boiling into low-pressure vapour.">
-    <rect x="280" y="218" width="200" height="58" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2.5"/>
-    <path d="M465,247 L295,247" stroke="var(--blue)" stroke-width="2" class="anim-flow"/>
-    <text x="380" y="241" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">EVAPORATOR</text>
-    <text x="380" y="260" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Heat Absorbed (Q_L) ← Space</text>
-    <path d="M622,186 L622,247 L484,247" fill="none" stroke="var(--blue)" stroke-width="3" class="anim-flow" marker-end="url(#arr-blue)"/>
-    <path d="M280,247 L140,247 L140,202" fill="none" stroke="var(--teal)" stroke-width="3" class="anim-flow" marker-end="url(#arr-teal)"/>
-  </g>
-</svg>
-          </div>
-          <div class="vis-hotspot-info"><strong>Tip:</strong> Click any highlighted component in the diagram to inspect its exam function &amp; code specs.</div>
-        </div>
+        <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-vcr-cycle.png" alt="Vapour-Compression Refrigeration (VCR) Cycle: High-P vs. Low-P" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Vapour-Compression Refrigeration (VCR) Cycle: High-P vs. Low-P</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning Unit Heat Rejection &amp; Cooling Loop" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Air-Conditioning Unit Heat Rejection &amp; Cooling Loop</figcaption></figure>
+</div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
           <div class="mental-model"><strong>Mental Model:</strong> 4 components in a closed loop: Compressor (adds work, P↑ T↑) → Condenser (rejects heat out) → Expansion Valve (drops P↓ T↓) → Evaporator (absorbs heat from room).</div>
@@ -860,7 +799,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/chiller-plant.jpg" alt="Central Chiller Plant Room" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Central Chiller Plant Room</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-absorption-chiller.png" alt="Chiller &amp; Absorption Cycle Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Chiller &amp; Absorption Cycle Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/photos/cooling-tower.jpg" alt="Induced-Draft HVAC Cooling Towers" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Induced-Draft HVAC Cooling Towers</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -922,7 +861,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -992,7 +931,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/automated-parking-lift.jpg" alt="Mechanized Multi-Level Parking System" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Mechanized Multi-Level Parking System</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="Mechanical Lift &amp; Pit Clearance Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Mechanical Lift &amp; Pit Clearance Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="Vertical Lift & Pit Clearance" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Vertical Lift & Pit Clearance</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -1046,7 +985,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -1092,7 +1031,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -1134,7 +1073,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1175,7 +1114,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1217,7 +1156,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1258,7 +1197,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1299,7 +1238,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1340,7 +1279,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1381,7 +1320,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1482,7 +1421,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/fire-sprinkler-head.jpg" alt="Automatic Ceiling Sprinkler Head" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Automatic Ceiling Sprinkler Head</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-sprinkler-cutaway.png" alt="Automatic Ceiling Sprinkler Head" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Automatic Ceiling Sprinkler Head</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -1666,7 +1605,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2110,75 +2049,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <h2>Define a refrigeration cycle and analyze its key components, including diagrams for clarity. Also define a chiller plant and describe its principles, including detailed sketches of its units.</h2>
           
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
-          <div class="vis-toolbar">
-            <div class="vis-title">Interactive Visualiser — Refrigeration Cycle &amp; Chiller Plant Units</div>
-            <div class="vis-controls">
-              <button class="btn btn-sm" type="button" data-vis-prev>Prev</button>
-              <button class="btn btn-sm" type="button" data-vis-play>Pause</button>
-              <button class="btn btn-sm" type="button" data-vis-next>Next</button>
-              <button class="btn btn-sm" type="button" data-vis-reset>Reset</button>
-              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
-            </div>
-          </div>
-          <div class="vis-canvas-wrap">
-            <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hvac-q28-title hvac-q28-desc">
-              <title id="hvac-q28-title">Define a refrigeration cycle and analyze its key componen...</title>
-              <desc id="hvac-q28-desc">Interactive Visualiser — Refrigeration Cycle &amp; Chiller Plant Units for Define a refrigeration cycle and analyze its key components, including diagrams for clarity. Also define a...</desc>
-<defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink)"/>
-  </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--teal)"/>
-  </marker>
-  <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
-  </marker>
-  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blue)"/>
-  </marker>
-</defs>
-  <rect x="8" y="8" width="744" height="304" rx="10" fill="var(--bg)" stroke="var(--border)"/>
-  <text x="380" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Water-Cooled Chiller Plant — 4 Simultaneous Loops</text>
-  <!-- Step 1: Chiller & Refrigerant Loop -->
-  <g data-step="1" data-hotspot="chiller" data-title="1. Refrigeration Loop (Chiller Barrel)" data-desc="Evaporator cools chilled water (12°C → 7°C); compressor &amp; condenser transfer heat to condenser water (30°C → 35°C).">
-    <rect x="275" y="110" width="210" height="100" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2"/>
-    <text x="380" y="142" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">CHILLER PLANT</text>
-    <text x="380" y="160" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Evaporator | Compressor | Condenser</text>
-    <rect x="305" y="172" width="150" height="24" rx="4" fill="var(--bg-elevated)" stroke="var(--border)"/>
-    <text x="380" y="188" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">Refrigerant Loop (VCRS)</text>
-  </g>
-  <!-- Step 2: Condenser Water Loop + Cooling Tower -->
-  <g data-step="2" data-hotspot="cooling-tower" data-title="2. Condenser Water Loop &amp; Cooling Tower" data-desc="Condenser pump sends 35°C water to Cooling Tower; evaporative cooling rejects heat to atmosphere and returns 30°C water.">
-    <rect x="555" y="60" width="160" height="90" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="635" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">COOLING TOWER</text>
-    <text x="635" y="112" text-anchor="middle" font-size="10" fill="var(--ink-muted)">35°C in → 30°C out</text>
-    <text x="635" y="128" text-anchor="middle" font-size="10" fill="var(--amber)">Evaporative Heat Rejection</text>
-    <path d="M485,130 L551,105" fill="none" stroke="var(--amber)" stroke-width="2.5" class="anim-flow" marker-end="url(#arr-ink)"/>
-    <path d="M555,135 L489,160" fill="none" stroke="var(--teal)" stroke-width="2.5" class="anim-flow" marker-end="url(#arr-teal)"/>
-  </g>
-  <!-- Step 3: Chilled Water Loop -->
-  <g data-step="3" data-hotspot="chw-loop" data-title="3. Chilled Water (CHW) Loop (Primary/Secondary)" data-desc="CHW pump circulates 7°C supply water to AHU cooling coils; returns at 12°C (ΔT = 5°C).">
-    <rect x="45" y="110" width="165" height="95" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2.2"/>
-    <text x="127" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">AHU COIL</text>
-    <text x="127" y="162" text-anchor="middle" font-size="10" fill="var(--blue)">CHW Supply: 7°C</text>
-    <text x="127" y="178" text-anchor="middle" font-size="10" fill="var(--ink-muted)">CHW Return: 12°C</text>
-    <path d="M275,135 L214,135" fill="none" stroke="var(--blue)" stroke-width="2.8" class="anim-flow" marker-end="url(#arr-blue)"/>
-    <path d="M210,180 L271,180" fill="none" stroke="var(--teal)" stroke-width="2.8" class="anim-flow" marker-end="url(#arr-teal)"/>
-  </g>
-  <!-- Step 4: Conditioned Air Loop -->
-  <g data-step="4" data-hotspot="air-loop" data-title="4. Conditioned Air Loop (Low Side)" data-desc="AHU blower pushes 13–14°C supply air through insulated ducts to occupied zone (24°C, 50% RH) and pulls return air back.">
-    <rect x="45" y="232" width="670" height="58" rx="8" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
-    <text x="380" y="256" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">OCCUPIED CONDITIONED SPACE (24°C DBT, 50% RH)</text>
-    <text x="380" y="274" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Supply Air Duct (13°C) → Diffusers → Room Heat Gain → Return Air Grilles (25°C) → AHU</text>
-    <path d="M95,205 L95,228" fill="none" stroke="var(--blue)" stroke-width="2.5" class="anim-flow" marker-end="url(#arr-blue)"/>
-    <path d="M165,232 L165,209" fill="none" stroke="var(--amber)" stroke-width="2.5" class="anim-flow" marker-end="url(#arr-ink)"/>
-  </g>
-</svg>
-          </div>
-          <div class="vis-hotspot-info"><strong>Tip:</strong> Click any highlighted component in the diagram to inspect its exam function &amp; code specs.</div>
-        </div>
+        <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-vcr-cycle.png" alt="VCR Thermodynamic Cycle (Compressor, Condenser, Expansion, Evaporator)" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>VCR Thermodynamic Cycle (Compressor, Condenser, Expansion, Evaporator)</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-absorption-chiller.png" alt="Vapour Absorption Refrigeration Cycle Schematic" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Vapour Absorption Refrigeration Cycle Schematic</figcaption></figure>
+</div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
           <div class="mental-model"><strong>Mental Model:</strong> Combine VCRS (Compressor → Condenser → Expansion Valve → Evaporator) with the Central Chiller Plant (Chiller + CHW Pump + CW Pump + Cooling Tower + AHU).</div>
@@ -2219,7 +2093,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -2286,7 +2160,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2336,7 +2210,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -2387,7 +2261,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -2441,7 +2315,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2634,7 +2508,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2682,7 +2556,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2785,7 +2659,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="q-data-box"><strong>Paper Data / Diagram Note:</strong> 3-column by 6-row table containing 18 candidate parameters: Height, Qualification, Clothing Factor, Metabolic Rate, Wind Velocity, Undergarments, Weight, Wind Direction, Gender, Dry Bulb Temperature, Relative Humidity, Mean Radiant Temperature, Age, Company one keeps, Psychology, Hairstyle, Cosmetics, Water-Intake.</div>
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2828,7 +2702,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="q-data-box"><strong>Paper Data / Diagram Note:</strong> Schematic diagram of the &#x27;Low-Side&#x27; of an HVAC system showing exhaust air duct, fresh air intake, dampers, AHU (filter, coils, fan, valve, VSD box), supply duct, VAV boxes, return grilles, and sensors with blank callout boxes, accompanied by a 3x6 table of 18 component names.</div>
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2871,7 +2745,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png" alt="NPTEL Fig. 35.1: Cooling Load Components" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NPTEL Fig. 35.1: Cooling Load Components</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -2918,66 +2792,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <h2>Fill in the labels in the following diagram. Also, write-down what parameters are used in HVAC sizing for various components (e.g. for which components do we take U-Value, which component do we take PF, SC/SHGC, etc.)</h2>
           <div class="q-data-box"><strong>Paper Data / Diagram Note:</strong> Diagram titled &#x27;Sources of Cooling Load&#x27; showing a room with solar radiation through a window, ceiling lights, a computer/equipment on a desk, a standing occupant, &#x27;hot air&#x27; entering near the bottom, and 5 blank label boxes.</div>
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
-          <div class="vis-toolbar">
-            <div class="vis-title">Interactive Visualiser — Sources of Cooling Load &amp; Sizing Parameters</div>
-            <div class="vis-controls">
-              <button class="btn btn-sm" type="button" data-vis-prev>Prev</button>
-              <button class="btn btn-sm" type="button" data-vis-play>Pause</button>
-              <button class="btn btn-sm" type="button" data-vis-next>Next</button>
-              <button class="btn btn-sm" type="button" data-vis-reset>Reset</button>
-              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
-            </div>
-          </div>
-          <div class="vis-canvas-wrap">
-            <svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hvac-q43-title hvac-q43-desc">
-              <title id="hvac-q43-title">Fill in the labels in the following diagram. Also, write-...</title>
-              <desc id="hvac-q43-desc">Interactive Visualiser — Sources of Cooling Load &amp; Sizing Parameters for Fill in the labels in the following diagram. Also, write-down what parameters are used in HVAC sizing fo...</desc>
-<defs>
-  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink)"/>
-  </marker>
-  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--teal)"/>
-  </marker>
-  <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
-  </marker>
-  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--blue)"/>
-  </marker>
-</defs>
-  <rect x="8" y="8" width="744" height="294" rx="10" fill="var(--bg)" stroke="var(--border)"/>
-  <text x="380" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Sources of Cooling Load &amp; Sizing Parameters (U-Value, SHGC, PF, W/m², ACH)</text>
-  <rect x="140" y="64" width="480" height="210" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="2.5"/>
-  <!-- Window on left -->
-  <rect x="134" y="110" width="12" height="86" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"/>
-  <g data-step="1" data-hotspot="solar" data-title="1. Solar Radiation through Glass (SHGC, SC, PF)" data-desc="Uses Glass Area, Solar Heat Gain Coefficient (SHGC) / Shading Coefficient (SC), and Projection Factor (PF) of overhangs.">
-    <path d="M35,120 L130,148" stroke="var(--amber)" stroke-width="3" class="anim-flow" marker-end="url(#arr-ink)"/>
-    <path d="M35,155 L130,175" stroke="var(--amber)" stroke-width="3" class="anim-flow" marker-end="url(#arr-ink)"/>
-    <text x="72" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--amber)">Solar (SHGC/PF)</text>
-  </g>
-  <g data-step="2" data-hotspot="envelope-cond" data-title="2. Envelope Conduction (Walls &amp; Roof — U-Value)" data-desc="Uses U-value (W/m²K), Area (A), and CLTD (Cooling Load Temp Difference) for roof &amp; walls.">
-    <path d="M380,36 L380,62" stroke="var(--accent)" stroke-width="3" class="anim-flow" marker-end="url(#arr-accent)"/>
-    <text x="455" y="52" font-size="10.5" font-weight="700" fill="var(--accent)">Conduction (U-Value)</text>
-  </g>
-  <g data-step="3" data-hotspot="internal" data-title="3. Internal Loads (Lights, Equipment, Occupants)" data-desc="Lights (LPD W/m²), Equipment (W), Occupants (Sensible + Latent W/person × CLF).">
-    <rect x="330" y="68" width="100" height="12" rx="3" fill="var(--amber)" class="anim-pulse"/>
-    <text x="380" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--amber)">Lights (W/m²)</text>
-    <rect x="260" y="182" width="76" height="44" rx="5" fill="var(--blue-soft)" stroke="var(--blue)"/>
-    <text x="298" y="208" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Equipment</text>
-    <circle cx="445" cy="176" r="14" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
-    <rect x="431" y="192" width="28" height="44" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
-    <text x="445" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="var(--teal)">Occupants (S+L)</text>
-  </g>
-  <g data-step="4" data-hotspot="infilt" data-title="4. Infiltration / Ventilation (Hot Air Entry)" data-desc="Outside air leakage (ACH / CFM) brings both Sensible (ΔT) and Latent (ΔW) heat load.">
-    <path d="M690,235 L624,235" stroke="var(--accent)" stroke-width="3" class="anim-flow" marker-end="url(#arr-accent)"/>
-    <text x="684" y="218" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">Hot Air (ACH)</text>
-  </g>
-</svg>
-          </div>
-          <div class="vis-hotspot-info"><strong>Tip:</strong> Click any highlighted component in the diagram to inspect its exam function &amp; code specs.</div>
-        </div>
+        <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-psychrometric-chart.png" alt="Psychrometric Chart (SI Units — DBT, WBT, RH, Enthalpy, ω)" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Psychrometric Chart (SI Units — DBT, WBT, RH, Enthalpy, ω)</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-psychrometric-processes.png" alt="Psychrometric Processes &amp; Comfort Zone" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Psychrometric Processes &amp; Comfort Zone</figcaption></figure>
+</div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
           <div class="mental-model"><strong>Mental Model:</strong> Map each of the 5 diagram labels to its sizing parameter: (1) Solar/Window → SHGC, SC, PF; (2) Walls/Roof → U-Value, CLTD; (3) Lights → W/m², CLF; (4) Equipment → Wattage; (5) Occupants → Sensible/Latent W/person; (6) Hot Air → ACH/CFM.</div>
@@ -3018,7 +2836,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/ahu-ductwork.jpg" alt="AHU & Insulated GI Supply Ductwork" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>AHU & Insulated GI Supply Ductwork</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/diagrams/hvac-diag-ahu-schematic.png" alt="Air-Conditioning / AHU Operating Schematic" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Air-Conditioning / AHU Operating Schematic</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
@@ -3069,7 +2887,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
   <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png" alt="NBC Part 8 Lift Shaft, Pit & LMR Section" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>NBC Part 8 Lift Shaft, Pit & LMR Section</figcaption></figure>
 </div>
         <div class="answer-panel">
@@ -3112,7 +2930,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <div class="q-data-box"><strong>Paper Data / Diagram Note:</strong> References attached NBC-2016 tables (Table I and Table II) on page 37.</div>
         </div>
         <div class="plate-grid vis-photo-grid" style="margin:12px 0 16px;">
-  <figure class="plate"><img src="./assets/img/hvac/photos/elevator-machine-room.jpg" alt="Traction Elevator Machine Room & Drive" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Traction Elevator Machine Room & Drive</figcaption></figure>
+  <figure class="plate"><img src="./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png" alt="Elevator Core &amp; Round-Trip Time Diagram" loading="lazy" style="object-fit:cover;max-height:300px;width:100%;"><figcaption>Elevator Core &amp; Round-Trip Time Diagram</figcaption></figure>
 </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
