@@ -9,11 +9,11 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 EXPECTED_SUBJECTS = {
     'building-construction.html': 28,
-    'theory-of-structures.html': 41,
+    'theory-of-structures.html': 49,
     'hvac-mobility-fire.html': 55,
     'energy-systems-renewables.html': 40,
-    'estimating-costing.html': 71,
-    'history-of-architecture.html': 20,
+    'estimating-costing.html': 75,
+    'history-of-architecture.html': 26,
 }
 
 REQUIRED_FILES = [

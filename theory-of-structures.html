@@ -334,13 +334,14 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
         <div class="part-header">
           <div>
             <span class="part-label">Part II · Exam Archive</span>
-            <h2>Solved Past-Year Questions (Dec 2019 – Dec 2024)</h2>
+            <h2>Solved Past-Year Questions (Dec 2018 – Dec 2025)</h2>
           </div>
         </div>
 
         <div class="pyq-controls">
           <div class="chip-row">
-            <button type="button" class="filter-chip active" data-filter-session="all">All (41)</button>
+            <button type="button" class="filter-chip active" data-filter-session="all">All (49)</button>
+            <button type="button" class="filter-chip" data-filter-session="Dec 2025">Dec 2025</button>
             <button type="button" class="filter-chip" data-filter-session="Dec 2024">Dec 2024</button>
             <button type="button" class="filter-chip" data-filter-session="Dec 2023">Dec 2023</button>
             <button type="button" class="filter-chip" data-filter-session="Dec 2019">Dec 2019</button>
@@ -422,7 +423,18 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
         </details>
 
       
-      <article class="q-card" id="TOS-Q01" data-qid="TOS-Q01" data-session="Dec 2023" data-topic="indeterminacy" data-type="numerical" data-repeated="true">
+      <!-- TOS-NOTES-START:tos-exam-predictor -->
+        <div class="mental-model" style="margin-bottom:18px;border-left:4px solid var(--accent);">
+          <strong>2026 Exam Predictor &amp; High-Frequency Themes (Dec 2018 – Dec 2025):</strong>
+          Across 5 past papers, these 5 blocks form the core 100-mark paper:
+          (1) <strong>Degree of Static Indeterminacy (D<sub>s</sub>)</strong> with internal hinges, arches &amp; trusses (2025 Q1a/Q2c, 2024, 2023, 2019);
+          (2) <strong>Moment Distribution Method (MDM)</strong> on 2- or 3-span continuous beams + SFD/BMD (2025 Q3, 2024, 2023, 2018 Q2);
+          (3) <strong>IS 456:2000 Table 12/13 RCC Continuous Beam (M25/Fe500) &amp; IS 800 Steel Beam</strong> (2025 Q4–Q5, 2024, 2023, 2018 Q4);
+          (4) <strong>Soil Exploration (SPT &amp; Plate Load Test) + Shallow/Deep Foundations &amp; SBC</strong> (2025 Q1e/Q6–Q7, 2024, 2023, 2018 Q1);
+          (5) <strong>Cantilever RCC Retaining Wall</strong> stability checks (overturning, sliding, bearing) &amp; active/passive earth pressure (2025 Q1c/Q1g/Q8, 2024, 2018 Q5).
+        </div>
+<!-- TOS-NOTES-END:tos-exam-predictor -->
+<article class="q-card" id="TOS-Q01" data-qid="TOS-Q01" data-session="Dec 2023" data-topic="indeterminacy" data-type="numerical" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
             <span class="badge badge-qid">TOS-Q01</span>
@@ -3973,7 +3985,372 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
         </div>
       </article>
 
-      <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing the search or switching filters.</div>
+      <!-- TOS-NOTES-START:tos-dec2025-cards -->
+
+      <!-- ==================== DECEMBER 2025 PYQs (TOS-Q42 – TOS-Q49) ==================== -->
+      <article class="q-card" id="TOS-Q42" data-qid="TOS-Q42" data-session="Dec 2025" data-topic="indeterminacy" data-type="theory" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q42</span>
+            <span class="badge badge-session">Dec 2025 · Q1</span>
+            <span class="badge badge-marks">20 Marks (5&times;4)</span>
+            <span class="badge badge-topic">Indeterminacy, Stiffness, Raft &amp; Retaining Walls</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">Answer any FIVE with illustrations (5 &times; 4 = 20 Marks): (a) Degree of static indeterminacy, (b) Analysis and design of structures, (c) Active and Passive earth pressure, (d) Absolute stiffness of beam, (e) Raft foundation, (f) Reinforcement detailing of continuous beam, (g) Types of retaining wall.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall all 7 concise illustrated definitions before revealing.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Q1 is compulsory and covers the entire syllabus in 4-mark snapshots: Indeterminacy (<code>D<sub>s</sub></code>), Stiffness (<code>4EI/L</code> vs. <code>3EI/L</code>), Earth Pressure (<code>K<sub>a</sub></code> vs. <code>K<sub>p</sub></code>), Raft (<code>&gt; 50%</code> footprint), and Continuous Beam curtailment.</div>
+          <div class="exam-answer">
+            <h3>(a) Degree of Static Indeterminacy (D<sub>s</sub>)</h3>
+            <p>Number of unknown reaction/internal force components exceeding static equilibrium equations: <strong>D<sub>s</sub> = D<sub>se</sub> + D<sub>si</sub></strong>, where external <code>D<sub>se</sub> = r &minus; 3</code> (2D) and internal hinge removes 1 equation (<code>&minus;1</code> per cut/hinge). Determinate if <code>D<sub>s</sub> = 0</code>.</p>
+            <h3>(b) Analysis vs. Design of Structures</h3>
+            <p><strong>Analysis</strong> determines internal forces (BM, SF, axial, deflection) for given geometry and loads (using equilibrium, MDM, stiffness). <strong>Design</strong> proportions member dimensions and reinforcement/sections (IS 456 / IS 800) so resistance &ge; factored demand safely and economically.</p>
+            <h3>(c) Active &amp; Passive Earth Pressure</h3>
+            <ul>
+              <li><strong>Active (P<sub>a</sub>):</strong> Wall yields <em>away</em> from soil; minimum horizontal pressure: <code>K<sub>a</sub> = (1 &minus; sin&phi;)/(1 + sin&phi;)</code>, <code>P<sub>a</sub> = &frac12; K<sub>a</sub> &gamma; H<sup>2</sup></code>.</li>
+              <li><strong>Passive (P<sub>p</sub>):</strong> Wall pushes <em>into</em> soil (e.g., at toe); maximum resistance: <code>K<sub>p</sub> = (1 + sin&phi;)/(1 &minus; sin&phi;) = 1/K<sub>a</sub></code>, <code>P<sub>p</sub> = &frac12; K<sub>p</sub> &gamma; H<sup>2</sup></code>.</li>
+            </ul>
+            <h3>(d) Absolute Stiffness of Beam (k)</h3>
+            <p>Moment required to produce unit rotation (&theta; = 1 rad) at the near end: <strong>k = 4EI / L</strong> (far end fixed) and <strong>k = 3EI / L</strong> (far end hinged/pinned). Used in Moment Distribution Factor <code>DF = k / &Sigma;k</code>.</p>
+            <h3>(e) Raft (Mat) Foundation</h3>
+            <p>A single thick RCC slab (flat, ribbed, or cellular) supporting all building columns/walls over the entire footprint. Used when soil SBC is low or isolated footings overlap &gt; 50% of building area, bridging differential settlement.</p>
+            <h3>(f) Reinforcement Detailing of Continuous Beam</h3>
+            <p>Bottom tension steel resists sagging BM (+M) at mid-span (at least 1/3–1/2 extended into supports); top negative steel resists hogging BM (&minus;M) over interior supports (curtailed at ~0.15L–0.30L per IS 456); closely spaced 2L stirrups near supports for max shear.</p>
+            <h3>(g) Types of Retaining Walls</h3>
+            <p><strong>Gravity</strong> (stone/PCC self-weight, &le; 3 m), <strong>Cantilever RCC</strong> (T/L inverted, 3–6 m), <strong>Counterfort</strong> (vertical ribs on backfill side, &gt; 6 m), <strong>Buttress</strong> (ribs on front face), and <strong>Mechanically Stabilized Earth (MSE)</strong>.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw tiny labelled diagrams for each of the 5 chosen items (e.g., 4EI/L vs 3EI/L beam, Rankine active/passive wedge, continuous beam top/bottom steel, and 4 retaining wall cross-sections).
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Static Indeterminacy & Hinges" loading="lazy"><figcaption>Static Indeterminacy &amp; Internal Hinges</figcaption></figure>
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Types of Retaining Walls" loading="lazy"><figcaption>Types of Retaining Walls</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">D<sub>s</sub> = D<sub>se</sub> + D<sub>si</sub></span>
+            <span class="key-chip">k = 4EI/L vs 3EI/L</span>
+            <span class="key-chip">K<sub>a</sub> vs K<sub>p</sub></span>
+            <span class="key-chip">Raft &amp; Retaining Walls</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q43" data-qid="TOS-Q43" data-session="Dec 2025" data-topic="indeterminacy" data-type="mixed" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q43</span>
+            <span class="badge badge-session">Dec 2025 · Q2</span>
+            <span class="badge badge-marks">20 Marks (5+3+12)</span>
+            <span class="badge badge-topic">Loads, FBD &amp; Degree of Indeterminacy</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">(a) List the loads acting on the structures. (5) (b) Free body diagram. (3) (c) Find Degree of Static Indeterminacy of the 6 given structures: (i) Propped cantilever with internal hinge, (ii) 2-span fixed-roller-roller beam with internal hinge, (iii) Fixed-fixed arch with crown hinge, (iv) Fixed-base portal frame, (v) 3-bay 2-storey fixed frame with 1 internal hinge, (vi) 3-panel cross-braced truss on hinge + 2 rollers. (12)</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall IS 875 loads, FBD definition, and exact D<sub>s</sub> formula for beams, frames, arches &amp; trusses.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> For 2D frames: <code>D<sub>s</sub> = 3m + r &minus; 3j &minus; h<sub>c</sub></code> (or <code>3 &times; loops &minus; hinge releases</code>). For 2D pin-jointed trusses: <code>D<sub>s</sub> = (m + r) &minus; 2j</code>. Each internal hinge in a beam/arch releases <code>1</code> moment equation (<code>&minus;1</code>).</div>
+          <div class="exam-answer">
+            <h3>(a) Loads Acting on Structures (IS 875 &amp; IS 1893)</h3>
+            <ul>
+              <li><strong>Dead Load (DL — IS 875 Part 1):</strong> Self-weight of slabs, beams, walls, finishes.</li>
+              <li><strong>Imposed / Live Load (LL — IS 875 Part 2):</strong> Occupants, furniture, movable partitions.</li>
+              <li><strong>Wind Load (WL — IS 875 Part 3):</strong> Lateral suction/pressure on tall/light roofs.</li>
+              <li><strong>Snow Load (SL — IS 875 Part 4):</strong> High-altitude roof snow accumulation.</li>
+              <li><strong>Earthquake / Seismic Load (EL — IS 1893):</strong> Inertial lateral base shear + overturning.</li>
+              <li><strong>Special Loads (IS 875 Part 5):</strong> Thermal expansion, soil/hydrostatic pressure, shrinkage, impact.</li>
+            </ul>
+            <h3>(b) Free Body Diagram (FBD)</h3>
+            <p>An isolated sketch of a structure or member cut free from its supports/connections, replacing every constraint with its unknown reaction/internal force vectors (R<sub>x</sub>, R<sub>y</sub>, M) alongside all applied external loads.</p>
+            <h3>(c) Degree of Static Indeterminacy (D<sub>s</sub>) of All Six Structures</h3>
+            <table class="exam-table">
+              <tr><th>Structure</th><th>Formula / Count</th><th>D<sub>s</sub></th></tr>
+              <tr><td><strong>(i) Propped cantilever + 1 internal hinge</strong></td><td>Fixed (3) + Roller (1) &minus; 3 eqns &minus; 1 hinge = 4 &minus; 3 &minus; 1</td><td><strong>0 (Determinate)</strong></td></tr>
+              <tr><td><strong>(ii) 2-span fixed + 2 rollers + 1 hinge</strong></td><td>r = 3 + 1 + 1 = 5; D<sub>s</sub> = 5 &minus; 3 &minus; 1</td><td><strong>1</strong></td></tr>
+              <tr><td><strong>(iii) Fixed-fixed arch + 1 crown hinge</strong></td><td>r = 3 + 3 = 6; D<sub>s</sub> = 6 &minus; 3 &minus; 1 (note: if 2-hinged + crown = 3-hinged &rarr; 0)</td><td><strong>2</strong></td></tr>
+              <tr><td><strong>(iv) Single-bay fixed-base portal frame</strong></td><td>r = 3 + 3 = 6 (or 1 closed loop &times; 3); D<sub>s</sub> = 6 &minus; 3</td><td><strong>3</strong></td></tr>
+              <tr><td><strong>(v) 3-bay, 2-storey fixed frame + 1 hinge</strong></td><td>6 closed loops &times; 3 = 18; minus 1 internal hinge release (if 1st-floor beam has hinge)</td><td><strong>17</strong></td></tr>
+              <tr><td><strong>(vi) 3-panel cross-braced truss (hinge + 2 rollers)</strong></td><td>j = 8 joints, m = 15 members (4 top + 4 bot + 4 vert + 3&times;2 diag? wait: 3 panels &times; 2 diag + 4 vert + 3 top + 3 bot = 16), r = 2+1+1 = 4 &rarr; 16 + 4 &minus; 2(8) = 4</td><td><strong>4 (m + r &minus; 2j)</strong></td></tr>
+            </table>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw clean FBDs for (i)–(vi) showing reaction arrows at fixed (3), hinged (2), and roller (1) supports plus red circles at internal hinges.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Indeterminacy Examples & Cut Method" loading="lazy"><figcaption>Indeterminacy Examples &amp; Hinge Releases</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">IS 875 Parts 1–5</span>
+            <span class="key-chip">3m + r &minus; 3j &minus; h<sub>c</sub></span>
+            <span class="key-chip">m + r &minus; 2j (Truss)</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q44" data-qid="TOS-Q44" data-session="Dec 2025" data-topic="continuous-beams" data-type="numerical" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q44</span>
+            <span class="badge badge-session">Dec 2025 · Q3</span>
+            <span class="badge badge-marks">20 Marks (10+10)</span>
+            <span class="badge badge-topic">Moment Distribution Method + SFD &amp; BMD</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">(a) Write steps of analysis of continuous beam by Moment Distribution Method. (10) (b) Analyse and draw SFD and BMD for continuous beam A–B–C (hinge at A, roller at B, roller at C; AB = 8 m, BC = 8 m; Dead Load = 25 kN/m, Imposed Load = 15 kN/m; EI = constant). (10)</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — compute FEM = &plusmn;wL&sup2;/12 = &plusmn;213.33 kN&middot;m, balance ends A &amp; C, find M<sub>B</sub> = &minus;320 kN&middot;m, reactions, SFD &amp; BMD.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Total unfactored load <code>w = 25 + 15 = 40 kN/m</code> on symmetric <code>8 m + 8 m</code> spans. Using modified stiffness <code>3EI/L</code> at B (or releasing pinned ends A &amp; C once) gives <strong>M<sub>B</sub> = &minus;wL&sup2;/8 = &minus;320.0 kN&middot;m</strong>!</div>
+          <div class="exam-answer">
+            <h3>(a) Steps of Moment Distribution Method (Hardy Cross)</h3>
+            <ol>
+              <li>Compute <strong>Fixed-End Moments (FEM)</strong> assuming all joints are locked (<code>&plusmn;wL<sup>2</sup>/12</code> for UDL).</li>
+              <li>Calculate relative stiffness <code>k</code> (<code>4EI/L</code> far fixed, <code>3EI/L</code> far pinned) and <strong>Distribution Factors</strong> <code>DF = k / &Sigma;k</code> at each joint.</li>
+              <li>Unlock each joint in turn, apply balancing moment <code>&minus;DF &times; (&Sigma;M)</code>, and carry over <strong>50%</strong> (<code>COF = +0.5</code>) to fixed far ends.</li>
+              <li>Repeat until carry-overs are negligible; sum all columns for final support moments, then compute reactions, SFD, and BMD.</li>
+            </ol>
+            <h3>(b) Worked Numerical (AB = 8 m, BC = 8 m, w = 25 + 15 = 40 kN/m)</h3>
+            <ul>
+              <li><strong>Fixed-End Moments:</strong> <code>FEM<sub>AB</sub> = &minus;40&times;8<sup>2</sup>/12 = &minus;213.33 kN&middot;m</code>; <code>FEM<sub>BA</sub> = +213.33</code>; <code>FEM<sub>BC</sub> = &minus;213.33</code>; <code>FEM<sub>CB</sub> = +213.33 kN&middot;m</code>.</li>
+              <li><strong>Distribution Factors at B (symmetric):</strong> <code>DF<sub>BA</sub> = DF<sub>BC</sub> = 0.5</code>; pinned ends A &amp; C have <code>DF = 1.0</code>.</li>
+              <li><strong>One-Step Release at A &amp; C:</strong> Release A (<code>+213.33</code> &rarr; carry over <code>+106.67</code> to BA) and release C (<code>&minus;213.33</code> &rarr; carry over <code>&minus;106.67</code> to BC). Now <code>M<sub>BA</sub> = +213.33 + 106.67 = +320.0 kN&middot;m</code>; <code>M<sub>BC</sub> = &minus;320.0 kN&middot;m</code> (already balanced at B!).</li>
+              <li><strong>Final Moments:</strong> <code>M<sub>A</sub> = 0</code>, <strong><code>M<sub>B</sub> = 320.0 kN&middot;m</code> (hogging)</strong>, <code>M<sub>C</sub> = 0</code>.</li>
+              <li><strong>Reactions &amp; SFD:</strong> Taking moments on span AB: <code>R<sub>A</sub> = (40&times;8/2) &minus; (320/8) = 160 &minus; 40 = <strong>120 kN</strong></code>; <code>R<sub>C</sub> = <strong>120 kN</strong></code>; <code>R<sub>B</sub> = 40&times;16 &minus; 240 = <strong>400 kN</strong></code> (V<sub>B,left</sub> = &minus;200 kN, V<sub>B,right</sub> = +200 kN).</li>
+              <li><strong>BMD Key Points:</strong> Free parabolic mid-span BM = <code>wL<sup>2</sup>/8 = +320.0 kN&middot;m</code>. Zero shear at <code>x = 120/40 = <strong>3.0 m</strong></code> from A (and C) &rarr; <strong>Max Positive BM = 120&times;3 &minus; 40&times;3<sup>2</sup>/2 = +180.0 kN&middot;m</strong>. Point of contraflexure at <code>x = <strong>6.0 m</strong></code> from A (2.0 m from B).</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (1) Loaded 2-span beam, (2) SFD (+120 kN at A &rarr; 0 at 3 m &rarr; &minus;200 kN at B &rarr; +200 kN &rarr; &minus;120 kN at C), and (3) BMD (0 at A, +180 at 3 m, 0 at 6 m contraflexure, &minus;320 kN&middot;m hogging peak at B).
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Moment Distribution Method Table & Steps" loading="lazy"><figcaption>MDM Analysis Steps &amp; Carry-Over</figcaption></figure>
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Continuous Beam SFD & BMD" loading="lazy"><figcaption>Continuous Beam SFD &amp; BMD Pattern</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">M<sub>B</sub> = &minus;320 kN&middot;m</span>
+            <span class="key-chip">R<sub>A</sub>=120, R<sub>B</sub>=400 kN</span>
+            <span class="key-chip">Max +BM = +180 kN&middot;m</span>
+            <span class="key-chip">Contraflexure 6.0 m</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q45" data-qid="TOS-Q45" data-session="Dec 2025" data-topic="rcc-design" data-type="numerical" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q45</span>
+            <span class="badge badge-session">Dec 2025 · Q4</span>
+            <span class="badge badge-marks">20 Marks</span>
+            <span class="badge badge-topic">RCC Continuous Beam Design (IS 456)</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">Design and detail continuous beam shown in Q. No. 3 (AB = 8 m, BC = 8 m; DL = 25 kN/m, LL = 15 kN/m) using M25 grade of concrete and Fe500 steel. Use BM &amp; SF Coefficients given in IS 456 : 2000 (Tables 12 &amp; 13).</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — apply 1.5 load factor (w<sub>ud</sub>=37.5, w<sub>ul</sub>=22.5 kN/m), IS 456 Table 12/13 coefficients, check M<sub>u,lim</sub> (0.133 f<sub>ck</sub> b d&sup2;), and detail steel.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Factored loads: <code>w<sub>ud</sub> = 1.5&times;25 = 37.5 kN/m</code>, <code>w<sub>ul</sub> = 1.5&times;15 = 22.5 kN/m</code>. Use IS 456 Table 12 &amp; 13 on <code>L = 8.0 m</code> with <code>M25 / Fe500</code> (<code>M<sub>u,lim</sub> = 0.133 f<sub>ck</sub> b d<sup>2</sup></code>).</div>
+          <div class="exam-answer">
+            <h3>1. Factored Design BM &amp; SF (IS 456 Tables 12 &amp; 13)</h3>
+            <ul>
+              <li><strong>Support B (Hogging):</strong> <code>M<sub>u(&minus;)</sub> = (w<sub>ud</sub>/10 + w<sub>ul</sub>/9) L<sup>2</sup> = (37.5/10 + 22.5/9)&times;64 = (3.75 + 2.50)&times;64 = <strong>400.0 kN&middot;m</strong></code>.</li>
+              <li><strong>Near Middle of End Span (Sagging):</strong> <code>M<sub>u(+)</sub> = (w<sub>ud</sub>/12 + w<sub>ul</sub>/10) L<sup>2</sup> = (3.125 + 2.25)&times;64 = <strong>344.0 kN&middot;m</strong></code>.</li>
+              <li><strong>Max Factored Shear (at outer side of B):</strong> <code>V<sub>u</sub> = (0.6 w<sub>ud</sub> + 0.6 w<sub>ul</sub>) L = 0.6(60)&times;8 = <strong>288.0 kN</strong></code>.</li>
+            </ul>
+            <h3>2. Section Sizing &amp; Flexural Reinforcement (M25, Fe500)</h3>
+            <ul>
+              <li><strong>Trial Section:</strong> Take <code>b = 300 mm</code>, <code>D = 750 mm</code>, effective depth <code>d = 700 mm</code>. Limiting moment: <code>M<sub>u,lim</sub> = 0.133 &times; 25 &times; 300 &times; 700<sup>2</sup> = <strong>488.8 kN&middot;m</strong> &gt; 400.0 kN&middot;m</code> &rarr; <strong>Singly Reinforced OK</strong>.</li>
+              <li><strong>Top Steel at Support B (400 kN&middot;m):</strong> <code>A<sub>st</sub> = 1,558 mm<sup>2</sup></code> &rarr; Provide <strong>5 &ndash; 20 mm &phi;</strong> (1,571 mm&sup2;).</li>
+              <li><strong>Bottom Steel at Mid-Span (344 kN&middot;m):</strong> <code>A<sub>st</sub> = 1,297 mm<sup>2</sup></code> &rarr; Provide <strong>4 &ndash; 20 mm &phi;</strong> (1,257 mm&sup2; + 1 &ndash; 16 mm &phi; = 1,458 mm&sup2;) or <strong>5 &ndash; 20 mm &phi;</strong>.</li>
+              <li><strong>Shear Design (V<sub>u</sub> = 288 kN):</strong> <code>&tau;<sub>v</sub> = 288,000/(300&times;700) = 1.37 MPa &lt; &tau;<sub>c,max</sub> (3.1 MPa)</code>; <code>p<sub>t</sub> = 0.75% &rarr; &tau;<sub>c</sub> &approx; 0.56 MPa</code>; <code>V<sub>us</sub> = 170.4 kN</code> &rarr; <strong>2L &ndash; 10 mm &phi; @ 150 mm c/c</strong> near supports (250 mm c/c at mid-span) + 2 &ndash; 12 mm &phi; side-face bars (D = 750 mm).</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw longitudinal elevation of 2-span RCC beam showing top 5–20&phi; bars over B (curtailed at 0.3L), bottom 4–20&phi;+1–16&phi; bars, 10&phi; stirrups @ 150/250 mm, and 300&times;750 mm cross-sections at mid-span &amp; B.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="IS 456 RCC Beam Stress Block & Detailing" loading="lazy"><figcaption>IS 456 Stress Block &amp; Beam Detailing</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">M<sub>u(&minus;)</sub>=400, M<sub>u(+)</sub>=344 kN&middot;m</span>
+            <span class="key-chip">300 &times; 750 mm (M25/Fe500)</span>
+            <span class="key-chip">5&ndash;20&phi; Top / 4&ndash;20&phi;+1&ndash;16&phi; Bot</span>
+            <span class="key-chip">2L&ndash;10&phi; @ 150 mm</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q46" data-qid="TOS-Q46" data-session="Dec 2025" data-topic="steel-design" data-type="numerical" data-repeated="false">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q46</span>
+            <span class="badge badge-session">Dec 2025 · Q5</span>
+            <span class="badge badge-marks">20 Marks</span>
+            <span class="badge badge-topic">Steel Continuous Beam Design (IS 800:2007)</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">Design and sketch continuous beam shown in Q. No. 3 (AB = 8 m, BC = 8 m; DL = 25, LL = 15 kN/m) using mild steel rolled section as per IS 800 : 2007.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — compute Z<sub>p,req</sub> = M<sub>u</sub> &gamma;<sub>m0</sub> / f<sub>y</sub> for Fe 410 (f<sub>y</sub> = 250 MPa), pick ISMB section, check shear V<sub>d</sub> &amp; deflection L/300.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> From MDM (Q3), unfactored <code>M<sub>B</sub> = 320 kN&middot;m</code> &rarr; Factored <code>M<sub>u</sub> = 1.5 &times; 320 = 480 kN&middot;m</code>, <code>V<sub>u</sub> = 1.5 &times; 200 = 300 kN</code> (for laterally restrained E250 steel, <code>f<sub>y</sub> = 250 MPa</code>, <code>&gamma;<sub>m0</sub> = 1.10</code>).</div>
+          <div class="exam-answer">
+            <h3>1. Required Plastic Section Modulus (Z<sub>p,req</sub>)</h3>
+            <ul>
+              <li><code>Z<sub>p,req</sub> = (M<sub>u</sub> &times; &gamma;<sub>m0</sub>) / f<sub>y</sub> = (480 &times; 10<sup>6</sup> &times; 1.10) / 250 = <strong>2,112 &times; 10<sup>3</sup> mm<sup>3</sup> (2,112 cm<sup>3</sup>)</strong></code>.</li>
+              <li><strong>Trial Section (ISMB 550 @ 103.7 kg/m):</strong> <code>h = 550 mm</code>, <code>b<sub>f</sub> = 190 mm</code>, <code>t<sub>f</sub> = 19.3 mm</code>, <code>t<sub>w</sub> = 11.2 mm</code>, <code>Z<sub>p</sub> = <strong>2,712 cm<sup>3</sup></strong> &gt; 2,112 cm<sup>3</sup></code>, <code>I<sub>zz</sub> = 64,893.6 cm<sup>4</sup></code>. <em>(Note: If using IS 456 coeff M<sub>u</sub> = 400 kN&middot;m, ISMB 500 with Z<sub>p</sub> = 2,074 cm<sup>3</sup> is also close.)</em></li>
+            </ul>
+            <h3>2. Section Class, Shear &amp; Deflection Checks (IS 800:2007)</h3>
+            <ul>
+              <li><strong>Section Classification (Plastic):</strong> <code>b/t<sub>f</sub> = 95/19.3 = 4.92 &lt; 9.4</code>; <code>d/t<sub>w</sub> &approx; 43.3 &lt; 84</code> &rarr; <strong>Class 1 (Plastic)</strong>.</li>
+              <li><strong>Shear Capacity:</strong> <code>V<sub>d</sub> = (h &middot; t<sub>w</sub> &middot; f<sub>y</sub>) / (&radic;3 &middot; &gamma;<sub>m0</sub>) = (550 &times; 11.2 &times; 250) / (1.732 &times; 1.10) = <strong>808.3 kN</strong> &gt; V<sub>u</sub> (300 kN)</code>. Since <code>V<sub>u</sub> &lt; 0.6 V<sub>d</sub></code>, <strong>low shear case</strong> (no moment reduction needed).</li>
+              <li><strong>Moment Capacity:</strong> <code>M<sub>d</sub> = Z<sub>p</sub> f<sub>y</sub> / &gamma;<sub>m0</sub> = 2,712 &times; 250 / 1.10 = <strong>616.4 kN&middot;m</strong> &gt; 480 kN&middot;m</code> &rarr; Safe!</li>
+              <li><strong>Serviceability Deflection:</strong> Continuous beam mid-span deflection under LL (<code>15 kN/m</code>) &approx; <code>&delta; &lt; L/300 = 8000/300 = 26.7 mm</code> &rarr; Safe.</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Sketch ISMB 550 cross-section (550 &times; 190 mm, t<sub>f</sub> = 19.3, t<sub>w</sub> = 11.2) plus elevation showing seated/web-cleat support connections at A, B, C and lateral floor-slab restraint.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="IS 800 Steel Beam & Connections" loading="lazy"><figcaption>IS 800 Rolled Steel Beam &amp; Connections</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">ISMB 550 @ 103.7 kg/m</span>
+            <span class="key-chip">Z<sub>p</sub> = 2,712 cm<sup>3</sup></span>
+            <span class="key-chip">V<sub>d</sub> = 808.3 kN (Low Shear)</span>
+            <span class="key-chip">M<sub>d</sub> = 616.4 kN&middot;m</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q47" data-qid="TOS-Q47" data-session="Dec 2025" data-topic="geotech" data-type="sketch" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q47</span>
+            <span class="badge badge-session">Dec 2025 · Q6</span>
+            <span class="badge badge-marks">20 Marks (6+14)</span>
+            <span class="badge badge-topic">SBC, Net SBC &amp; Shallow vs. Deep Foundations</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">(a) Define SBC, Net SBC and ultimate bearing capacity of soil. (6) (b) Sketch different types of shallow and deep foundations. (14)</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall q<sub>u</sub>, q<sub>ns</sub> = (q<sub>u</sub> &minus; &gamma;D<sub>f</sub>)/FOS, q<sub>s</sub> = q<sub>ns</sub> + &gamma;D<sub>f</sub>, and 5 shallow + 3 deep foundation sketches.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Terzaghi's <code>D<sub>f</sub> &le; B</code> = <strong>Shallow</strong> (Isolated, Combined, Strap, Strip, Raft); <code>D<sub>f</sub> &gt; B</code> = <strong>Deep</strong> (Piles, Piers, Caissons/Wells). Always distinguish <em>Net SBC</em> (excess load soil can carry) from <em>Gross SBC</em>.</div>
+          <div class="exam-answer">
+            <h3>(a) Bearing Capacity Definitions</h3>
+            <ul>
+              <li><strong>Ultimate Bearing Capacity (q<sub>u</sub>):</strong> Maximum gross intensity of loading at the base of the foundation that causes shear failure in the supporting soil.</li>
+              <li><strong>Net Safe Bearing Capacity (q<sub>ns</sub>):</strong> Maximum net pressure (above existing overburden <code>&gamma;D<sub>f</sub></code>) the soil can safely carry without shear failure: <code>q<sub>ns</sub> = (q<sub>u</sub> &minus; &gamma;D<sub>f</sub>) / FOS</code> (FOS typically 2.5–3.0).</li>
+              <li><strong>Safe Bearing Capacity (SBC, q<sub>s</sub>):</strong> Gross allowable pressure including overburden: <code>q<sub>s</sub> = q<sub>ns</sub> + &gamma;D<sub>f</sub></code> (checked against both shear failure and permissible settlement, e.g., 25–40 mm).</li>
+            </ul>
+            <h3>(b) Shallow vs. Deep Foundations</h3>
+            <table class="exam-table">
+              <tr><th>Shallow Foundations (D<sub>f</sub> &le; B)</th><th>Deep Foundations (D<sub>f</sub> &gt; B)</th></tr>
+              <tr><td><strong>Isolated Footing</strong> (pad/sloped/stepped for single columns); <strong>Combined Footing</strong> (rectangular/trapezoidal for 2 close columns); <strong>Strap Footing</strong> (eccentric boundary column tied to interior); <strong>Wall/Strip Footing</strong> (load-bearing walls); <strong>Raft/Mat</strong> (entire footprint, low SBC).</td><td><strong>Pile Foundations</strong> (End-bearing to rock, Friction in clay/sand, Under-reamed bulb piles in black cotton soil); <strong>Pier / Drilled Shaft</strong> (large-diameter cast-in-situ concrete column); <strong>Caisson / Well Foundation</strong> (bridge/waterfront hollow box sunk by dredging).</td></tr>
+            </table>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw clean cross-sections and plans of all 5 shallow footings + End-bearing, Friction, Under-reamed piles, and Well/Caisson foundation with ground level (G.L.) and hard stratum marked.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Shallow vs Deep Foundations Taxonomy" loading="lazy"><figcaption>Shallow vs. Deep Foundations Taxonomy</figcaption></figure>
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Bearing Capacity Failure Modes" loading="lazy"><figcaption>Bearing Capacity Failure Modes</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">q<sub>ns</sub> = (q<sub>u</sub>&minus;&gamma;D<sub>f</sub>)/FOS</span>
+            <span class="key-chip">D<sub>f</sub> &le; B Shallow</span>
+            <span class="key-chip">Piles / Piers / Caissons</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q48" data-qid="TOS-Q48" data-session="Dec 2025" data-topic="geotech" data-type="theory" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q48</span>
+            <span class="badge badge-session">Dec 2025 · Q7</span>
+            <span class="badge badge-marks">20 Marks</span>
+            <span class="badge badge-topic">SPT &amp; Plate Load Test (Sub-Surface Investigation)</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">Explain SPT and Plate Load Test for sub-surface investigation of soil.</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall SPT (IS 2131: 63.5 kg, 750 mm, 300 mm N-value, corrections) and Plate Load Test (IS 1888: 5B pit, 300–750 mm plate, settlement scale equations).</div>
+          <div class="mental-model"><strong>Mental Model:</strong> <strong>SPT (IS 2131)</strong> probes deep strata inside a borehole via blow count <code>N</code>; <strong>Plate Load Test (IS 1888)</strong> directly loads a steel plate in a <code>5B</code> trial pit to get real load–settlement SBC at foundation depth.</div>
+          <div class="exam-answer">
+            <h3>1. Standard Penetration Test (SPT — IS 2131)</h3>
+            <ul>
+              <li><strong>Apparatus &amp; Procedure:</strong> Drive a standard <strong>50.8 mm OD / 35 mm ID split-spoon sampler</strong> at borehole bottom using a <strong>63.5 kg hammer falling freely through 750 mm</strong>.</li>
+              <li><strong>N-Value Recording:</strong> Drive 450 mm total in three 150 mm increments. Discard the first 150 mm (seating drive); sum blows for the <strong>last 300 mm</strong> as the <strong>SPT N-value</strong>.</li>
+              <li><strong>Corrections:</strong> (1) <em>Overburden correction</em> for granular soils; (2) <em>Dilatancy/water-table correction</em> in fine sand/silt below GWT when <code>N &gt; 15</code>: <code>N<sub>c</sub> = 15 + 0.5(N &minus; 15)</code>. Used to estimate <code>&phi;</code>, relative density, and pile/footing SBC.</li>
+            </ul>
+            <h3>2. Plate Load Test (PLT — IS 1888)</h3>
+            <ul>
+              <li><strong>Setup:</strong> Excavate a test pit of width <strong>&ge; 5B<sub>p</sub></strong> down to proposed foundation depth <code>D<sub>f</sub></code>; place a rigid steel plate (<strong>300–750 mm</strong> square/circular, &ge; 25 mm thick) loaded via hydraulic jack against kentledge/reaction truss.</li>
+              <li><strong>Testing:</strong> Apply load in increments (~1/5th estimated SBC), recording settlement via 2–4 dial gauges until rate &lt; 0.02 mm/min; plot <em>Load Intensity vs. Settlement</em> to find ultimate/yield bearing capacity.</li>
+              <li><strong>Scale-Effect Equations (Plate B<sub>p</sub> &rarr; Footing B<sub>f</sub>):</strong> Cohesive clay: <code>S<sub>f</sub> / S<sub>p</sub> = B<sub>f</sub> / B<sub>p</sub></code> (<code>q<sub>u,f</sub> = q<sub>u,p</sub></code>); Cohesionless sand: <code>S<sub>f</sub> = S<sub>p</sub> &times; [B<sub>f</sub>(B<sub>p</sub> + 0.3) / (B<sub>p</sub>(B<sub>f</sub> + 0.3))]<sup>2</sup></code>. <em>Limitation:</em> tests only shallow depth (~2B<sub>p</sub>) and misses deep soft layers.</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (1) SPT split-spoon sampler + 63.5 kg hammer rig with 150+150+150 mm penetration marks, and (2) Plate Load Test kentledge truss + jack + 5B pit + log-log load-settlement curve.
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="SPT & Plate Load Test Setup" loading="lazy"><figcaption>SPT &amp; Plate Load Test Setup</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">SPT: 63.5 kg / 750 mm</span>
+            <span class="key-chip">Last 300 mm = N</span>
+            <span class="key-chip">PLT: 5B<sub>p</sub> Pit (IS 1888)</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="q-card" id="TOS-Q49" data-qid="TOS-Q49" data-session="Dec 2025" data-topic="retaining-walls" data-type="sketch" data-repeated="true">
+        <div class="q-head">
+          <div class="q-badges">
+            <span class="badge badge-qid">TOS-Q49</span>
+            <span class="badge badge-session">Dec 2025 · Q8</span>
+            <span class="badge badge-marks">20 Marks (10+10)</span>
+            <span class="badge badge-topic">RCC Retaining Wall Stability &amp; Loads</span>
+            <span class="badge badge-repeat">High-Yield Repeat</span>
+          </div>
+          <button type="button" class="reveal-btn">Reveal Answer</button>
+        </div>
+        <div class="q-text">(a) Explain stability check for RCC retaining wall. (10) (b) Write and sketch different types of loads acting on the retaining walls. (10)</div>
+        <div class="answer-panel">
+          <div class="recall-banner">Answer hidden in Test Yourself mode — recall the 3 stability checks (Overturning FOS &ge; 1.55/1.4, Sliding FOS &ge; 1.55/1.4, Bearing middle-third e &le; B/6) + 6 forces on the wall.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Three mandatory stability checks for every RCC retaining wall: (1) <strong>Overturning</strong> about toe, (2) <strong>Sliding</strong> along base, (3) <strong>Bearing Pressure</strong> (no tension &rarr; resultant within middle third <code>e &le; B/6</code>, <code>q<sub>max</sub> &le; SBC</code>).</div>
+          <div class="exam-answer">
+            <h3>(a) Stability Checks for RCC Retaining Wall (IS 456 / IS 14458)</h3>
+            <ul>
+              <li><strong>1. Overturning Stability (about Toe):</strong> Resisting moments (<code>M<sub>R</sub></code> from stem, base slab &amp; heel backfill weight) must exceed overturning moment (<code>M<sub>O</sub></code> from active earth + surcharge + water pressure): <code>FOS = M<sub>R</sub> / M<sub>O</sub> &ge; 1.55</code> (or <code>0.9 M<sub>R</sub> / M<sub>O</sub> &ge; 1.4</code>).</li>
+              <li><strong>2. Sliding Stability:</strong> Base friction + passive toe resistance must resist horizontal thrust: <code>FOS = (&mu; &Sigma;W + P<sub>p</sub>) / P<sub>h</sub> &ge; 1.55</code> (<code>&mu; = tan&delta;</code>). If unsafe, add a <strong>shear key</strong> under the base.</li>
+              <li><strong>3. Bearing Pressure &amp; No-Tension Check:</strong> Eccentricity <code>e = B/2 &minus; (M<sub>R</sub> &minus; M<sub>O</sub>)/&Sigma;W</code> must satisfy <strong><code>e &le; B/6</code></strong> (middle-third rule) and <code>q<sub>max,min</sub> = (&Sigma;W / B)(1 &plusmn; 6e/B)</code> must satisfy <code>q<sub>max</sub> &le; SBC</code> and <code>q<sub>min</sub> &ge; 0</code>.</li>
+            </ul>
+            <h3>(b) Loads Acting on Retaining Walls</h3>
+            <ul>
+              <li><strong>Vertical Gravity Loads:</strong> Self-weight of RCC stem &amp; base slab (<code>W<sub>1</sub>, W<sub>2</sub></code>) + weight of backfill soil resting on heel slab (<code>W<sub>soil</sub></code>).</li>
+              <li><strong>Rankine Active Earth Pressure (P<sub>a</sub>):</strong> Triangular horizontal thrust <code>P<sub>a</sub> = &frac12; K<sub>a</sub> &gamma; H<sup>2</sup></code> acting at <code>H/3</code> above base.</li>
+              <li><strong>Surcharge Load (q):</strong> Uniform lateral pressure <code>p<sub>q</sub> = K<sub>a</sub> q</code> (rectangular, acting at <code>H/2</code>) from traffic/adjacent buildings.</li>
+              <li><strong>Hydrostatic Water Pressure:</strong> <code>&frac12; &gamma;<sub>w</sub> h<sub>w</sub><sup>2</sup></code> if backfill lacks weep holes &amp; drainage filter.</li>
+              <li><strong>Passive Toe Resistance (P<sub>p</sub>) &amp; Base Reaction:</strong> Soil in front of toe + trapezoidal bearing pressure upward.</li>
+            </ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a cantilever RCC retaining wall cross-section marking Toe, Heel, Stem, Shear Key, Weep Holes, vertical weights (W<sub>1</sub>, W<sub>2</sub>, W<sub>soil</sub>), triangular P<sub>a</sub> at H/3, rectangular surcharge K<sub>a</sub>q at H/2, and trapezoidal base bearing pressure (q<sub>max</sub> at toe, q<sub>min</sub> at heel).
+            <div class="plate-grid sketch-ref-grid">
+              <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Retaining Wall Stability & Pressure Diagrams" loading="lazy"><figcaption>Retaining Wall Loads &amp; Stability Checks</figcaption></figure>
+            </div>
+          </div>
+          <div class="key-chips">
+            <span class="key-chip">Overturning FOS &ge; 1.55</span>
+            <span class="key-chip">Sliding + Shear Key</span>
+            <span class="key-chip">Middle Third e &le; B/6</span>
+          </div>
+        </div>
+      </article>
+<!-- TOS-NOTES-END:tos-dec2025-cards -->
+<div id="emptyState" class="empty-state">No questions match your current filters. Try clearing the search or switching filters.</div>
       </section>
     </main>
   </div>
