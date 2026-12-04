@@ -119,7 +119,23 @@
             <li><strong>Plastering &amp; pointing (IS 1200 Part 12):</strong> No deduction for openings up to 0.50 m&sup2; (nothing added for jambs/soffits). For openings 0.50 m&sup2; to 3.00 m&sup2;, deduct 50% of the opening area (covers one face and compensates jambs/sills). Above 3.00 m&sup2;, deduct 100% and add jambs, soffits, and sills separately.</li>
             <li><strong>Painting &amp; distempering:</strong> Multipliers convert flat elevation area to equivalent painted surface (e.g., fully panelled door = 1.30 per side or 2.25&ndash;2.60 both sides combined; fully glazed = 0.50&ndash;0.80 per side; collapsible gate = 1.50; corrugated sheets = 1.14).</li>
           </ul>
-        </article>
+        
+        <h4>1.3 Building Area Definitions (IS 3861 / CPWD PAR)</h4>
+        <table class="ref-table">
+          <thead><tr><th>Area Type</th><th>Definition</th><th>Typical Share / Role</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Plinth Area (PA)</strong></td><td>Built-up area measured at floor level at outer-to-outer wall faces (includes walls, internal shafts &le; 2 m²).</td><td>100% base for Preliminary PAR Estimate</td></tr>
+            <tr><td><strong>Floor Area (FA)</strong></td><td><code>Plinth Area &minus; Wall Area</code> (usually walls = 10–15% of PA).</td><td>85–90% of PA</td></tr>
+            <tr><td><strong>Carpet Area (CA)</strong></td><td>Net usable floor space inside rooms (excludes walls, corridors, lobbies, stairs, lifts, verandahs).</td><td>50–75% of PA (RERA / rentable norm)</td></tr>
+            <tr><td><strong>Circulation Area</strong></td><td>Horizontal (corridors, passages, balconies: 10–15% PA) + Vertical (stairs, lifts: 4–5% PA).</td><td>14–20% of PA total</td></tr>
+          </tbody>
+        </table>
+<div class="plate-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Plinth Area, Floor Area, Carpet Area & Circulation Area Definitions" loading="lazy"><figcaption>Plinth Area, Floor Area, Carpet Area & Circulation Area Definitions</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation" loading="lazy"><figcaption>Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="IS 1200 Modes of Measurement & Opening Deduction Thresholds" loading="lazy"><figcaption>IS 1200 Modes of Measurement & Opening Deduction Thresholds</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
@@ -162,7 +178,18 @@
               </tr>
             </tbody>
           </table>
-        </article>
+        
+        <h4>2.3 Manual vs. BIM Take-Off &amp; BOQ vs. BOM (AR 5.06 Official Syllabus)</h4>
+        <ul>
+          <li><strong>Manual vs. 5D BIM Quantity Extraction:</strong> Manual take-off uses Long-Wall/Short-Wall or Centre-Line tables from 2D CAD drawings; BIM software (Revit/Navisworks) automatically extracts live wall, slab, column, and finish quantities directly from parametric 3D elements and updates the BOQ instantly on design revisions.</li>
+          <li><strong>BOQ vs. BOM:</strong> A <em>Bill of Quantities (BOQ)</em> lists finished work items in measurement units (m³, m², Rmt) for contractor tendering and interim billing; a <em>Bill of Materials (BOM)</em> converts BOQ items into raw procurement quantities (cement bags, steel MT, bricks) for site store ordering.</li>
+        </ul>
+<div class="plate-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Long-Wall / Short-Wall vs. Centre-Line T-Junction Method" loading="lazy"><figcaption>Long-Wall / Short-Wall vs. Centre-Line T-Junction Method</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Load-Bearing Wall Section Take-Off Sequence" loading="lazy"><figcaption>Load-Bearing Wall Section Take-Off Sequence</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off" loading="lazy"><figcaption>BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
@@ -210,7 +237,17 @@
               </tr>
             </tbody>
           </table>
-        </article>
+        
+        <h4>3.2 CPWD DSR Scheduled vs. Non-Scheduled &amp; Market Rate Analysis</h4>
+        <ul>
+          <li><strong>Scheduled Items (CPWD DSR):</strong> Pre-analyzed standard items published in the Delhi Schedule of Rates, updated to project date and city using the <strong>Building Cost Index (BCI)</strong>: <code>Updated Rate = DSR Rate &times; (BCI_current / BCI_base)</code>.</li>
+          <li><strong>Non-Scheduled (NS) / Market-Rate Items:</strong> Specialized architectural items absent from DSR are derived from first principles: verified market material quotes (inclusive of carriage/loading) + skilled/unskilled labour output + T&amp;P + 1.5% water charges + 15% contractor's profit &amp; overheads.</li>
+        </ul>
+<div class="plate-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification" loading="lazy"><figcaption>Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)" loading="lazy"><figcaption>CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-4">
           <span class="chapter-num">Chapter 04</span>
@@ -269,7 +306,10 @@
               </tr>
             </tbody>
           </table>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162" loading="lazy"><figcaption>Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
@@ -318,7 +358,10 @@
               </tr>
             </tbody>
           </table>
-        </article>
+        <div class="plate-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund" loading="lazy"><figcaption>Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund</figcaption></figure>
+</div>
+      </article>
 
         <article class="chapter" id="ch-6">
           <span class="chapter-num">Chapter 06</span>
@@ -521,22 +564,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Every detailed estimate flows in two steps: <strong>Measurement Sheet</strong> (<code>No. × L × B × D = Qty</code>) followed by <strong>Abstract of Cost</strong> (<code>Qty × Item Rate = Amount</code>).</div>
-    <div class="exam-answer"><h3>1. Given Item Rates (Dec 2023)</h3>
-            <table class="exam-table">
-              <tr><th>S.No.</th><th>Item of Work</th><th>Unit</th><th>Rate (₹)</th></tr>
-              <tr><td>1</td><td>Raj Nagar Plain Marble Stone Flooring</td><td>Sqm</td><td>1,993.00</td></tr>
-              <tr><td>2</td><td>Brick Work</td><td>Cum</td><td>6,882.00</td></tr>
-              <tr><td>3</td><td>Plaster Work (Fine Sand)</td><td>Sqm</td><td>295.00</td></tr>
-              <tr><td>4</td><td>RCC Work upto Plinth</td><td>Cum</td><td>8,000.00</td></tr>
-              <tr><td>5</td><td>RCC Work above Plinth</td><td>Cum</td><td>10,000.00</td></tr>
-            </table>
-            <h3>2. Key Drawing Dimensions (Page 10)</h3>
-            <ul>
-              <li><strong>Store Room:</strong> 2.50m × 2.50m internal; <strong>Panel Room:</strong> 2.50m × 3.30m internal.</li>
-              <li><strong>Walls &amp; Columns:</strong> 250mm (0.25m) brick walls; 6 RCC columns (250×250mm).</li>
-              <li><strong>Outer Plan:</strong> 3.00m × 6.55m; Clear height to beam soffit = 3.10m (3.60m to slab).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (3.00m × 6.55m) with 6 corner/junction columns and Section XX' showing 450mm plinth beam, 3.10m wall, 600mm beam, and 100mm slab.</div>
+    <div class="exam-answer">
+            <h3>1. Item-Rate Cost Estimation Framework (Dec 2023 Drawing &amp; Table)</h3>
+<p>Given rates: (1) Raj Nagar Plain Marble Flooring = <strong>₹1,993/m²</strong>, (2) Brickwork = <strong>₹6,882/m³</strong>, (3) Plaster Work (Fine Sand) = <strong>₹295/m²</strong>, (4) RCC up to Plinth = <strong>₹8,000/m³</strong>, (5) RCC above Plinth = <strong>₹10,000/m³</strong>.</p>
+<ul>
+  <li><strong>Take-Off Sequence:</strong> Compute room-wise net floor areas for marble flooring (m²); deduct door/window openings &gt; 0.1 m² from brickwork volume (m³); deduct openings per IS 1200 Part 12 for 12 mm plaster (m²); compute RCC footings/plinth beams (₹8,000/m³) separately from columns/lintels/roof slab above plinth (₹10,000/m³).</li>
+  <li><strong>Abstract of Cost:</strong> Multiply each net quantity by its given item rate, sum the total, and add 3–5% contingencies + 1.5–2% work-charged establishment.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (3.00m × 6.55m) with 6 corner/junction columns and Section XX' showing 450mm plinth beam, 3.10m wall, 600mm beam, and 100mm slab.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Measurement Sheet</span><span class="key-chip">Abstract of Cost</span><span class="key-chip">6 Columns 250×250</span><span class="key-chip">250mm Wall</span></div>
   </div>
 </article><article class="q-card" id="EST-Q02" data-qid="EST-Q02" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -648,17 +688,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Flooring is measured in <strong>Sqm</strong> using internal room dimensions plus door/opening sill areas.</div>
-    <div class="exam-answer"><h3>Measurement Sheet — Flooring Work</h3>
-            <table class="exam-table">
-              <tr><th>S.No.</th><th>Description</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>Qty (Sqm)</th></tr>
-              <tr><td>1</td><td>Store Room (2.5 × 2.5)</td><td>1</td><td>2.50</td><td>2.50</td><td>6.25</td></tr>
-              <tr><td>2</td><td>Panel Room (2.5 × 3.3)</td><td>1</td><td>2.50</td><td>3.30</td><td>8.25</td></tr>
-              <tr><td>3</td><td>Door/Opening Sills (1.0 + 1.5 + 2.7) × 0.25</td><td>1</td><td>5.20</td><td>0.25</td><td>1.30</td></tr>
-              <tr><th colspan="5">Total Flooring Area</th><th>15.80 Sqm</th></tr>
-            </table>
-            <h3>Abstract of Cost</h3>
-            <p>15.80 Sqm × ₹1,993.00/Sqm = <strong>₹31,489.40</strong> (excluding sills: 14.50 × 1,993 = ₹28,898.50).</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Shade the internal floor rectangles of Store Room (6.25 Sqm) and Panel Room (8.25 Sqm) and mark sill strips.</div>
+    <div class="exam-answer">
+            <h3>Flooring Work Quantity Take-Off (Raj Nagar Marble @ ₹1,993/m²)</h3>
+<p>Per <strong>IS 1200 Part 11</strong>, stone/marble flooring is measured in <strong>square meters (m²)</strong> between internal finished wall faces (clear room length &times; clear breadth), excluding wall thicknesses.</p>
+<ul>
+  <li><strong>Door Sill Additions:</strong> Add marble threshold sills inside door openings (<code>Door Width &times; Wall Thickness</code>) for flush continuity across rooms.</li>
+  <li><strong>Skirting:</strong> Measured separately in <strong>running meters (Rmt)</strong> (usually 100–150 mm high) around room perimeters deducting door widths.</li>
+  <li><strong>Cost Formula:</strong> <code>Flooring Cost = Net Clear Area (m²) &times; ₹1,993/m²</code> (includes 20 mm CM 1:4 bedding mortar and mirror polishing).</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Shade the internal floor rectangles of Store Room (6.25 Sqm) and Panel Room (8.25 Sqm) and mark sill strips.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Flooring in Sqm</span><span class="key-chip">₹1,993 / Sqm</span><span class="key-chip">14.50–15.80 Sqm</span></div>
   </div>
 </article><article class="q-card" id="EST-Q03" data-qid="EST-Q03" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -770,20 +813,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> In framed structures, measure <strong>clear brick wall length between RCC columns</strong>, then deduct doors, windows, and lintels.</div>
-    <div class="exam-answer"><h3>Measurement Sheet — Brick Work in Superstructure</h3>
-            <table class="exam-table">
-              <tr><th>S.No.</th><th>Description</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>D/H (m)</th><th>Qty (Cum)</th></tr>
-              <tr><td>1</td><td>Long Walls (clear between cols: 2.50 + 3.30)</td><td>2</td><td>5.80</td><td>0.25</td><td>3.10</td><td>8.990</td></tr>
-              <tr><td>2</td><td>Cross Walls (top, mid, bottom clear)</td><td>3</td><td>2.50</td><td>0.25</td><td>3.10</td><td>5.813</td></tr>
-              <tr><th colspan="6">Gross Brickwork</th><th>14.803</th></tr>
-              <tr><td>(-)</td><td>Store Door (1.0 × 2.1) + Opening (1.5 × 2.1)</td><td>1+1</td><td>2.50</td><td>0.25</td><td>2.10</td><td>-1.313</td></tr>
-              <tr><td>(-)</td><td>Panel Room Wide Opening (2.70 × 2.10)</td><td>1</td><td>2.70</td><td>0.25</td><td>2.10</td><td>-1.418</td></tr>
-              <tr><td>(-)</td><td>Lintel Band over Openings (5.20 × 0.25 × 0.15)</td><td>1</td><td>5.20</td><td>0.25</td><td>0.15</td><td>-0.195</td></tr>
-              <tr><th colspan="6">Net Brickwork in Superstructure</th><th>11.877 Cum</th></tr>
-            </table>
-            <h3>Abstract of Cost</h3>
-            <p>11.877 Cum × ₹6,882.00/Cum = <strong>₹81,737.51</strong>.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Show clear wall bays between 250×250 columns and hatch the 2.10m high door/opening deductions.</div>
+    <div class="exam-answer">
+            <h3>Brickwork in Superstructure Take-Off (@ ₹6,882/m³)</h3>
+<p>Superstructure masonry above plinth level is measured in <strong>cubic meters (m³)</strong> using either Centre-Line (<code>L_net = L_c &minus; 0.5·n·B</code>) or Long-Wall/Short-Wall (<code>L_out = L_c + B</code>, <code>L_in = L_c &minus; B</code>).</p>
+<ul>
+  <li><strong>Deductions (IS 1200 Part 3):</strong> Deduct full rectangular volume (<code>L &times; H &times; wall thickness</code>) of all doors, windows, ventilators &gt; 0.1 m², plus RCC lintels/chajja bearings and RCC column overlaps.</li>
+  <li><strong>Material Check (per 1 m³):</strong> Requires 500 modular bricks (190&times;90&times;90 mm) and ~0.30 m³ dry CM (1:6) mortar.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Show clear wall bays between 250×250 columns and hatch the 2.10m high door/opening deductions.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Clear Wall Length</span><span class="key-chip">250mm Thick</span><span class="key-chip">₹6,882 / Cum</span><span class="key-chip">Net 11.88 Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q04" data-qid="EST-Q04" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -895,19 +937,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Inside plaster = <code>Internal Perimeter × Clear Height</code>, deducting 100% of one face for large openings (> 3 Sqm) and 50% for 0.5–3 Sqm.</div>
-    <div class="exam-answer"><h3>Measurement Sheet — 12mm Inside Wall Plaster</h3>
-            <table class="exam-table">
-              <tr><th>S.No.</th><th>Description</th><th>No.</th><th>L (m)</th><th>H (m)</th><th>Qty (Sqm)</th></tr>
-              <tr><td>1</td><td>Store Room Internal Walls: 2×(2.50 + 2.50)</td><td>1</td><td>10.00</td><td>3.60</td><td>36.00</td></tr>
-              <tr><td>2</td><td>Panel Room Internal Walls: 2×(2.50 + 3.30)</td><td>1</td><td>11.60</td><td>3.60</td><td>41.76</td></tr>
-              <tr><th colspan="5">Gross Inside Plaster</th><th>77.76</th></tr>
-              <tr><td>(-)</td><td>Store Door (1.0×2.1) + Opening (1.5×2.1)</td><td>1</td><td>2.50</td><td>2.10</td><td>-5.25</td></tr>
-              <tr><td>(-)</td><td>Panel Room Opening (2.70×2.10)</td><td>1</td><td>2.70</td><td>2.10</td><td>-5.67</td></tr>
-              <tr><th colspan="5">Net Plaster Area</th><th>66.84 Sqm</th></tr>
-            </table>
-            <h3>Abstract of Cost</h3>
-            <p>66.84 Sqm × ₹295.00/Sqm = <strong>₹19,717.80</strong>.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Trace the inner perimeter of both rooms (10.0m + 11.6m = 21.6m) and mark opening deductions.</div>
+    <div class="exam-answer">
+            <h3>12 mm Internal Cement Plaster Take-Off (@ ₹295/m²)</h3>
+<p>Per <strong>IS 1200 Part 12</strong>, internal plastering is measured in <strong>m²</strong> as <code>Perimeter of Room &times; Clear Floor-to-Ceiling Height</code>.</p>
+<ul>
+  <li><strong>Opening Deductions:</strong> Openings &le; 0.5 m²: no deduction. Openings 0.5–3.0 m²: deduct <strong>one face only</strong> (leave opposite face un-deducted to cover jambs, soffit, and sill plastering). Openings &gt; 3.0 m²: deduct both faces and add reveals separately.</li>
+  <li><strong>Dry Mortar:</strong> 100 m² of 12 mm plaster needs ~2.0 m³ dry mortar (accounting for 30% frog/joint filling + 1.33 dry factor).</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Trace the inner perimeter of both rooms (10.0m + 11.6m = 21.6m) and mark opening deductions.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Perimeter × Height</span><span class="key-chip">₹295 / Sqm</span><span class="key-chip">IS 1200 Deductions</span></div>
   </div>
 </article><article class="q-card" id="EST-Q05" data-qid="EST-Q05" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -1019,21 +1061,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Split RCC into <strong>Sub-structure (₹8,000/Cum)</strong> up to plinth top and <strong>Super-structure (₹10,000/Cum)</strong> above plinth.</div>
-    <div class="exam-answer"><h3>Measurement Sheet — RCC Work</h3>
-            <table class="exam-table">
-              <tr><th>Part</th><th>Item Description</th><th>No.</th><th>L×B×H / Formula</th><th>Qty (Cum)</th></tr>
-              <tr><td>Sub</td><td>Footing Base Pad (1.80 × 1.80 × 0.15)</td><td>6</td><td>6 × 1.80 × 1.80 × 0.15</td><td>2.916</td></tr>
-              <tr><td>Sub</td><td>Tapered Frustum (h=0.45, A1=3.24, A2=0.0625)</td><td>6</td><td>6 × (0.45/3)(3.24+0.0625+0.45)</td><td>3.377</td></tr>
-              <tr><td>Sub</td><td>Column Neck below Plinth (0.25×0.25×0.90)</td><td>6</td><td>6 × 0.25 × 0.25 × 0.90</td><td>0.338</td></tr>
-              <tr><td>Sub</td><td>Plinth Beam (Net C/L 19.10m × 0.25 × 0.45)</td><td>1</td><td>19.10 × 0.25 × 0.45</td><td>2.149</td></tr>
-              <tr><th colspan="4">Total RCC Sub-structure (@ ₹8,000/Cum = ₹70,240)</th><th>8.780 Cum</th></tr>
-              <tr><td>Super</td><td>Columns above Plinth (0.25×0.25×3.10)</td><td>6</td><td>6 × 0.25 × 0.25 × 3.10</td><td>1.163</td></tr>
-              <tr><td>Super</td><td>Roof Beams (19.10 × 0.25 × 0.60)</td><td>1</td><td>19.10 × 0.25 × 0.60</td><td>2.865</td></tr>
-              <tr><td>Super</td><td>Roof Slab (3.00 × 6.55 × 0.10)</td><td>1</td><td>3.00 × 6.55 × 0.10</td><td>1.965</td></tr>
-              <tr><th colspan="4">Total RCC Super-structure (@ ₹10,000/Cum = ₹59,930)</th><th>5.993 Cum</th></tr>
-            </table>
-            <p><strong>Combined RCC Cost:</strong> ₹70,240 + ₹59,930 = <strong>₹1,30,170.00</strong>.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the tapered footing frustum (1.8×1.8 base, 0.25×0.25 col) and label Sub vs Super levels at Plinth.</div>
+    <div class="exam-answer">
+            <h3>RCC Work in Columns &amp; Slabs (Sub- &amp; Super-Structure)</h3>
+<p>RCC is priced separately below plinth (<strong>₹8,000/m³</strong>) and above plinth (<strong>₹10,000/m³</strong> due to scaffolding/staging height):</p>
+<ul>
+  <li><strong>Sub-Structure:</strong> Footing pad/trapezoidal frustum volume + column pedestals up to plinth top + plinth beams.</li>
+  <li><strong>Super-Structure:</strong> Columns from plinth top to slab top + roof beams (measured below slab soffit) + roof slab (<code>Outer Length &times; Outer Breadth &times; Thickness</code>).</li>
+  <li><strong>Formwork &amp; Steel:</strong> Measured separately under IS 1200 (shuttering in m²; reinforcement steel in kg/MT via BBS @ ~115–130 kg/m³ for columns/beams).</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the tapered footing frustum (1.8×1.8 base, 0.25×0.25 col) and label Sub vs Super levels at Plinth.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight" loading="lazy"><figcaption>Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Frustum V=(h/3)(A1+A2+√A1A2)</span><span class="key-chip">Sub ₹8,000</span><span class="key-chip">Super ₹10,000</span></div>
   </div>
 </article><article class="q-card" id="EST-Q06" data-qid="EST-Q06" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -1127,7 +1168,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q07" data-qid="EST-Q07" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -1221,7 +1266,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q08" data-qid="EST-Q08" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -1315,7 +1364,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q09" data-qid="EST-Q09" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -1409,7 +1462,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q10" data-qid="EST-Q10" data-session="Dec 2023" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -1494,17 +1551,16 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rate Analysis</strong> = determining the unit rate (₹/Cum or ₹/Sqm) of an item by summing Materials + Labour + T&amp;P + 1.5% Water + 10–15% Contractor's Profit &amp; Overheads.</div>
-    <div class="exam-answer"><h3>Definition &amp; Importance</h3>
-            <ul>
-              <li>Determines the actual cost per unit of work (e.g., 1 Cum brickwork or 1 Sqm plaster).</li>
-              <li>Helps check contractor tenders, justify extra/substituted items, and compare DSR vs local market rates.</li>
-            </ul>
-            <h3>Factors Affecting Rate Analysis</h3>
-            <ul>
-              <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
-              <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="exam-answer">
+            <h3>Rate Analysis: Definition &amp; Importance</h3>
+<p><strong>Rate Analysis</strong> is the systematic derivation of the unit cost of a single item of construction work (per m³, m², or Rmt) by summing quantities and market prices of materials, labour wages, carriage, tools &amp; plants (T&amp;P), <strong>1.5% water charges</strong>, and <strong>15% contractor profit &amp; overheads</strong>.</p>
+<p><strong>Importance:</strong> (1) Fixes fair departmental/tender rates; (2) Evaluates non-scheduled (NS) extra items; (3) Prevents contractor overpricing or abnormally low bids; (4) Enables quick cost updates when cement, steel, or labour rates fluctuate.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q11" data-qid="EST-Q11" data-session="Dec 2023" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -1589,17 +1645,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rate Analysis</strong> = determining the unit rate (₹/Cum or ₹/Sqm) of an item by summing Materials + Labour + T&amp;P + 1.5% Water + 10–15% Contractor's Profit &amp; Overheads.</div>
-    <div class="exam-answer"><h3>Definition &amp; Importance</h3>
-            <ul>
-              <li>Determines the actual cost per unit of work (e.g., 1 Cum brickwork or 1 Sqm plaster).</li>
-              <li>Helps check contractor tenders, justify extra/substituted items, and compare DSR vs local market rates.</li>
-            </ul>
-            <h3>Factors Affecting Rate Analysis</h3>
-            <ul>
-              <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
-              <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="exam-answer">
+            <h3>Factors Affecting the Rate of an Item of Work</h3>
+<ol>
+  <li><strong>Material Specifications &amp; Quality:</strong> Grade of cement/concrete (M20 vs. M30), brick class (7.5 vs. 10), and timber/stone finish directly govern material cost.</li>
+  <li><strong>Site Location, Lead &amp; Lift:</strong> Distance from quarries/kilns (carriage cost), hilly/congested urban access, and vertical hoisting height above plinth.</li>
+  <li><strong>Labour Wages &amp; Productivity:</strong> Local skilled/unskilled daily wage rates and regional mason output norms.</li>
+  <li><strong>Scale of Project &amp; Market Conditions:</strong> Bulk procurement discounts on large campuses vs. seasonal monsoon/inflation spikes and contractor overhead margins.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q12" data-qid="EST-Q12" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -1693,7 +1752,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q13" data-qid="EST-Q13" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -1772,15 +1835,16 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Building Cost Index (BCI) &amp; Inter-City Variation</h3>
+<p><strong>Cost Index (BCI)</strong> is a dimensionless percentage ratio comparing current weighted construction cost against a fixed Base Year (= 100): <code>BCI = (Current Weighted Cost / Base-Year Cost) &times; 100</code>. Multiplying standard CPWD Plinth Area Rates (PAR) by <code>BCI_city / 100</code> updates base rates to any date and place.</p>
+<p><strong>Why BCI Differs Across Cities:</strong> Local quarry haulage for sand/coarse aggregate, kiln availability for bricks, regional minimum labour wages, municipal octroi/taxes, and terrain difficulty (e.g., Shimla/Gangtok hill carriage vs. Delhi plains) create distinct city indices.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q14" data-qid="EST-Q14" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -1859,15 +1923,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Impact of Building Typology on Cost Index (BCI)</h3>
+<p><strong>Yes—typology strongly affects real cost escalation beyond a single flat BCI.</strong> CPWD calculates BCI using fixed weightages tailored for standard low/mid-rise residential/office buildings (brickwork, ordinary PCC/RCC, standard cement/steel).</p>
+<ul>
+  <li><strong>High-Rise Commercial / IT Towers:</strong> Heavy structural steel, post-tensioned slabs, curtain-wall DGU glazing, high-speed lifts, and central chillers dominate cost—so steel/aluminum/MEP inflation moves their actual index far faster than brick-heavy residential BCI.</li>
+  <li><strong>Hospitals / Laboratories:</strong> Medical gas, clean-room HVAC, and radiation shielding skew MEP shares to 40–50% of total project cost.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q15" data-qid="EST-Q15" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -1946,15 +2014,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Drawbacks of Standard CPWD Cost Index (BCI)</h3>
+<ol>
+  <li><strong>Rigid Fixed Weightages:</strong> Assumes fixed percentages of bricks, cement, steel, timber, and labour—unrealistic for modern AAC, glass-facade, or steel buildings.</li>
+  <li><strong>Excludes MEP &amp; Smart Systems:</strong> Omits price volatility in chillers, VRF, elevators, BMS, and solar PV.</li>
+  <li><strong>Outdated Base Year Distortion:</strong> Over long periods without rebasing, construction technology shifts make the base basket unrepresentative.</li>
+  <li><strong>Regional Averaging:</strong> A single city index masks micro-site constraints (deep dewatering, rock excavation, congested inner-city night haulage).</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q16" data-qid="EST-Q16" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -2048,7 +2121,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Exam Sketch Ref: Depreciation, Sinking Fund & Valuation" loading="lazy"><figcaption>Exam Sketch Ref: Depreciation, Sinking Fund & Valuation</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q17" data-qid="EST-Q17" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -2123,15 +2200,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Plinth Area (IS 3861)</h3>
+<p><strong>Plinth Area</strong> is the built-up covered area measured at floor level along the <strong>outer-to-outer dimensions of external walls</strong>. It includes all internal/external walls, internal shafts &le; 2 m², and covered porches/balconies (50–100% as per CPWD PAR norms), while excluding open courtyards, lofts, and architectural projections/chajjas. Used directly as the multiplier in Preliminary Plinth Area Estimates.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q18" data-qid="EST-Q18" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -2206,15 +2283,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Floor Area</h3>
+<p><strong>Floor Area</strong> is the net usable plus circulation area inside a building obtained by subtracting the horizontal area of all external and internal walls from Plinth Area: <code>Floor Area = Plinth Area &minus; Wall Area</code>. Typically, walls occupy 10–15% of plinth area, leaving Floor Area at 85–90% of Plinth Area. Includes rooms, corridors, verandahs, staircases, and toilets.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q19" data-qid="EST-Q19" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -2289,15 +2366,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Carpet Area (RERA &amp; Architectural Norm)</h3>
+<p><strong>Carpet Area</strong> is the net usable floor area within an apartment or office where a carpet can actually be laid (bedrooms, living/dining, kitchen, toilets, internal passages). It excludes external/internal walls, balconies, common corridors, lift lobbies, and staircases. Typically equals <strong>50–75% of Plinth Area</strong> (residential ~65–70%; commercial ~70–75%).</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q20" data-qid="EST-Q20" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -2372,15 +2449,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Circulation Area (Horizontal &amp; Vertical)</h3>
+<p><strong>Circulation Area</strong> is the floor space dedicated strictly to movement within a building, divided into: (1) <strong>Horizontal Circulation</strong> (corridors, foyers, passages, verandahs: typically <strong>10–15%</strong> of Plinth Area) and (2) <strong>Vertical Circulation</strong> (staircases, lift shafts, escalators, ramps: typically <strong>4–5%</strong> of Plinth Area). Minimizing wasted circulation boosts Carpet-to-Plinth efficiency.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q21" data-qid="EST-Q21" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -2474,7 +2551,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q22" data-qid="EST-Q22" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -2568,7 +2649,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q23" data-qid="EST-Q23" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
@@ -2662,7 +2747,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q24" data-qid="EST-Q24" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
@@ -2756,7 +2845,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison" loading="lazy"><figcaption>Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q25" data-qid="EST-Q25" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
@@ -2831,15 +2924,18 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Built-up Area vs. Super Built-up Area</h3>
+<ul>
+  <li><strong>Built-up Area (BUA / Plinth Area):</strong> Carpet area + area of external/internal walls + exclusive balconies/utility shafts belonging solely to one unit (typically ~15–20% above Carpet Area).</li>
+  <li><strong>Super Built-up Area (Saleable Area):</strong> Built-up Area + proportionate share of common amenities (lift lobbies, staircases, corridors, clubhouse, guard room, pump room), typically adding a <strong>20–35% loading factor</strong> over Carpet Area.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q26" data-qid="EST-Q26" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
@@ -2933,7 +3029,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q27" data-qid="EST-Q27" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3001,8 +3101,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> Verify with formula</div>
-    <div class="exam-answer"><p>Attempt any <strong>5 out of 7</strong> MCQs (Q7a–Q7g). Show quick 1-line working for numericals (a, b, c) to secure full marks.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>MCQ Section Strategy (Attempt Any 5 &times; 2 = 10 Marks)</h3>
+<p>Solve the 5 quickest objective items cleanly: state the selected option letter/number AND write the 1-line formula or CPWD/IS 1200 rule underneath (e.g., <code>Dry Concrete = 1.54 &times; Wet</code>, <code>Dry Mortar = 1.33 &times; Wet</code>) to guarantee full 2/2 marks per item.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q28" data-qid="EST-Q28" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3070,8 +3177,18 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> (0.2 / 1.0) × 100 = 20%</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (i) 20%</strong></p><div class='formula-box'>% Increase = ((1.20 − 1.00) / 1.00) × 100 = 20%</div></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (i) 20%</h3>
+<div class="formula-box">Original Estimate = ₹1.00 Crore | Actual Cost = ₹1.20 Crore
+Cost Overrun = ₹1.20 &minus; ₹1.00 = ₹0.20 Crore
+Percentage Increase = (0.20 / 1.00) &times; 100 = <strong>20%</strong></div>
+<p><em>CPWD Note:</em> Since excess exceeds <strong>5%</strong> of the sanctioned estimate, a formal <strong>Revised Estimate</strong> must be submitted for fresh Technical Sanction.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q29" data-qid="EST-Q29" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3139,8 +3256,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> Dry 152 Cum ÷ 7 × ₹30,000</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (i) ₹6,50,000</strong></p><div class='formula-box'>Dry Vol ≈ 100 × 1.52 = 152 Cum; Sum = 1+2+4 = 7<br>Cost = (152/7) × [10,000 + 2(5,000) + 4(2,500)] = (152/7) × 30,000 = ₹6,51,429 ≈ ₹6,50,000</div></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (i) ₹6,50,000</h3>
+<div class="formula-box">Wet Concrete = 100 m³ | Dry Volume (1.52–1.54 factor) = 100 &times; 1.52 = 152 m³
+Mix 1:2:4 (Sum = 7):
+  Cement = 152/7 = 21.71 m³ &times; ₹10,000 = ₹2,17,143
+  Sand   = 2 &times; 21.71 = 43.43 m³ &times; ₹5,000 = ₹2,17,143
+  Agg.   = 4 &times; 21.71 = 86.86 m³ &times; ₹2,500 = ₹2,17,143
+Total Material Cost = ₹6,51,429 &approx; <strong>₹6,50,000</strong></div>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q30" data-qid="EST-Q30" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3208,8 +3337,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> Dry 30×1.33 ≈ 40 Cum ÷ 4</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (iv) ₹3,00,000</strong></p><div class='formula-box'>Dry Vol = 30 × 1.33 = 39.9 ≈ 40 Cum; Sum = 1+3 = 4<br>Cement = 10 Cum × ₹12,000 = ₹1,20,000; Sand = 30 Cum × ₹6,000 = ₹1,80,000 → Total = ₹3,00,000</div></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (iv) ₹3,00,000</h3>
+<div class="formula-box">Wet Mortar = 30 m³ | Dry Volume (1.33 factor) = 30 &times; 1.33 = 39.9 &approx; 40 m³
+Mix 1:3 (Sum = 4):
+  Cement = (1/4) &times; 40 = 10 m³ &times; ₹12,000/m³ = ₹1,20,000
+  Sand   = (3/4) &times; 40 = 30 m³ &times; ₹6,000/m³  = ₹1,80,000
+Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></div>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q31" data-qid="EST-Q31" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3277,8 +3417,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> All 3 limitations apply</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (iv) All of the above</strong> — Cost indexes can be difficult to interpret, lag real-time market spikes, and are location/typology specific.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (iv) All of the above</h3>
+<p>Cost indices can be complex to interpret across differing base years, are not universally standardized across private/state agencies (each uses different material baskets), and lag behind rapid spot-market inflation—so all three listed challenges apply.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q32" data-qid="EST-Q32" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3346,8 +3493,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> All 3 benefits apply</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (iv) All of the above</strong> — Cost indexes aid budgeting, track inflation over time, and enable inter-city cost comparison.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (iv) All of the above</h3>
+<p>Building Cost Indices (BCI) enable informed preliminary budgeting across cities, help track material/labour cost escalation over project timelines, and assist owners in evaluating tender reasonableness against historical baselines.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q33" data-qid="EST-Q33" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3415,8 +3569,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> All 3 factors apply</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (iv) All of the above</strong> — Location, project size/complexity, and material/labour rates all govern construction cost.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (iv) All of the above</h3>
+<p>Construction cost depends simultaneously on geographic location (haulage, local wages, seismic/soil zone), building size/scale (economies of bulk procurement vs. vertical hoisting), and material/finish specifications.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q34" data-qid="EST-Q34" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -3484,8 +3645,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> All 3 purposes apply</div>
-    <div class="exam-answer"><p><strong>Correct Answer: (iv) All of the above</strong> — Rate analysis breaks down unit costs, identifies cost drivers, and improves estimate accuracy.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="exam-answer">
+            <h3>Correct Answer: (iv) All of the above</h3>
+<p>Rate analysis establishes a transparent unit-rate breakdown (materials + labour + T&amp;P + 15% CP&amp;OH), prevents contractor overcharging during tendering, and provides an objective basis for settling extra/non-scheduled items.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q35" data-qid="EST-Q35" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
@@ -3606,7 +3774,11 @@
               <li><strong>Section XX':</strong> 100mm RCC slab, 600mm roof beam, 3100mm clear wall height to beam soffit (3600mm to slab), 150mm lintel, 2100mm door height, 450mm plinth beam.</li>
               <li><strong>Typ. Sec. of RCC Column:</strong> 1500mm foundation depth below ±00 NGL; 100mm PCC (1:3:6) bed; 600mm tapered footing (150mm vertical edge); Zone-A (H/4 no-lapping) &amp; Zone-B (H/2 lapping).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Annotate Plan, Section XX', and Column Section with NGL, Plinth, and Beam soffit levels.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Annotate Plan, Section XX', and Column Section with NGL, Plinth, and Beam soffit levels.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Sheet 3/3</span><span class="key-chip">Section XX'</span><span class="key-chip">PCC 1:3:6</span><span class="key-chip">Zone A &amp; B</span></div>
   </div>
 </article><article class="q-card" id="EST-Q36" data-qid="EST-Q36" data-session="Dec 2024" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -3727,7 +3899,12 @@
               <li><strong>Centre-line:</strong> Very fast for uniform walls; requires careful <code>B/2</code> deduction at T-junctions; tricky when footing widths vary.</li>
               <li><strong>Long-Wall Short-Wall:</strong> Slightly longer, but zero junction confusion even with varying wall/footing widths.</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-room plan with red centre-lines and circle the 6 T-junctions.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-room plan with red centre-lines and circle the 6 T-junctions.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Raw C/L 53.70m</span><span class="key-chip">6 T-Junctions</span><span class="key-chip">Net Super 42.912 Cum</span><span class="key-chip">Total ₹5,11,236</span></div>
   </div>
 </article><article class="q-card" id="EST-Q37" data-qid="EST-Q37" data-session="Dec 2024" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
@@ -3839,7 +4016,11 @@
               <tr><td>Plinth Wall</td><td>300</td><td>450</td><td>Includes 40mm DPC &amp; 40mm floor finish</td></tr>
               <tr><td>Superstructure Wall</td><td>300</td><td>3000</td><td>Plinth top to 150mm RCC slab soffit</td></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch the stepped brick footing with exact 150mm offsets and NGL/Plinth datum lines.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch the stepped brick footing with exact 150mm offsets and NGL/Plinth datum lines.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">PCC 1100×100</span><span class="key-chip">DPC 40mm</span><span class="key-chip">Plinth +450</span><span class="key-chip">Wall 3000mm</span></div>
   </div>
 </article><article class="q-card" id="EST-Q38" data-qid="EST-Q38" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -3934,7 +4115,11 @@
               <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
               <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q39" data-qid="EST-Q39" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -4029,7 +4214,11 @@
               <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
               <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q40" data-qid="EST-Q40" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -4124,7 +4313,11 @@
               <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
               <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q41" data-qid="EST-Q41" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -4207,7 +4400,11 @@
               <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
               <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q42" data-qid="EST-Q42" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -4290,7 +4487,11 @@
             <p>BCI is a statistical index tracking percentage changes in material and labour costs relative to a base year (BCI = 100). It converts standard PAR/DSR rates to current local market conditions.</p>
             <h3>2. Numerical Calculation</h3>
             <div class="formula-box">Total Budgetary Increase = 22% × 7% = 0.22 × 7% = <strong>1.54%</strong></div></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the weighted basket diagram showing 22% slice growing by 7% → +1.54% overall.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the weighted basket diagram showing 22% slice growing by 7% → +1.54% overall.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">BCI = 100 Base</span><span class="key-chip">22% × 7% = 1.54%</span><span class="key-chip">Budget Escalation</span></div>
   </div>
 </article><article class="q-card" id="EST-Q43" data-qid="EST-Q43" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -4374,7 +4575,11 @@
               <tr><th colspan="2">Total Cost (with height extra ₹25,600/Sqm)</th><th>₹96,00,00,000 (₹96.00 Cr)</th></tr>
             </table>
             <p><em>Exam Note:</em> Mention both ₹93.75 Cr (if ₹25,000 already includes 3.9m) and ₹96.00 Cr (adding ₹600/Sqm for 400mm above 3.5m).</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch a 15-floor stack (2,500 Sqm each) with 3.9m floor-to-floor height.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch a 15-floor stack (2,500 Sqm each) with 3.9m floor-to-floor height.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">37,500 Sqm</span><span class="key-chip">PAR ₹25,000</span><span class="key-chip">₹93.75–96.00 Cr</span></div>
   </div>
 </article><article class="q-card" id="EST-Q44" data-qid="EST-Q44" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -4449,10 +4654,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Slab Concrete Volume = <code>Slab Area × Slab Thickness = 2,500 Sqm × 0.15 m = 375 Cum per floor</code>.</div>
-    <div class="exam-answer"><h3>Worked Calculation</h3>
-            <div class="formula-box">Volume per floor = 2,500 m² × (150 / 1000) m = <strong>375 Cum / floor</strong></div>
-            <p>For all 15 floors: <code>15 × 375 = <strong>5,625 Cum</strong></code>.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw one 2,500 Sqm slab plate of 0.15m thickness = 375 Cum.</div>
+    <div class="exam-answer">
+            <h3>RCC Slab Concrete Volume Calculation (15-Storey SPA Building)</h3>
+<div class="formula-box">Slab Area per Floor = Plinth Area = 2,500 m²
+Slab Thickness = 150 mm = 0.15 m
+Concrete Volume per Floor = 2,500 m² &times; 0.15 m = <strong>375 m³ / floor</strong>
+Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></div>
+<p><em>Dry Material Note:</em> Using 1.54 dry factor, 5,625 m³ wet concrete requires ~8,662.5 m³ dry ingredients (approx. 50,000+ bags cement in M25).</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw one 2,500 Sqm slab plate of 0.15m thickness = 375 Cum.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">2500 × 0.15</span><span class="key-chip">375 Cum/floor</span><span class="key-chip">5,625 Cum Total</span></div>
   </div>
 </article><article class="q-card" id="EST-Q45" data-qid="EST-Q45" data-session="Dec 2022" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -4552,7 +4766,12 @@
               <tr><td>(e)</td><td>1st Class Brickwork up to Plinth CM(1:6) (Stepped wall foundation)</td><td>~15.80 Cum</td><td>4,646.50</td><td>73,414.70</td></tr>
             </table>
             <p><em>Exam Tip:</em> Attempt any two (e.g., (a) Excavation + (b) Superstructure Brickwork) with full No.×L×B×D rows.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (7.69m × 6.46m) and show Sec A-A (stepped wall) & Sec B-B (sloped col footing).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (7.69m × 6.46m) and show Sec A-A (stepped wall) & Sec B-B (sloped col footing).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">2 Rooms 3×6 &amp; 4×6</span><span class="key-chip">6 Cols 300×300</span><span class="key-chip">Steel 115 kg/Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q46" data-qid="EST-Q46" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -4647,7 +4866,11 @@
               <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
               <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q47" data-qid="EST-Q47" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -4742,7 +4965,11 @@
               <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
               <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q48" data-qid="EST-Q48" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Numerical / Drawing" data-repeated="false">
@@ -4840,7 +5067,11 @@
               <tr><td>Add 15% Contractor's Profit &amp; Overheads</td><td>15%</td><td>—</td><td>5,127.94</td></tr>
               <tr><th colspan="3">Total for 10 Cum → Rate per 1 Cum</th><th>₹39,827.02 → ₹3,982.70/Cum</th></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box cost stack: Materials (78%) → Labour (22%) → +1.5% Water → +15% CP&OH.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box cost stack: Materials (78%) → Labour (22%) → +1.5% Water → +15% CP&OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">500 Bricks/Cum</span><span class="key-chip">CM 1:4</span><span class="key-chip">Sheet 3/4 Rates</span><span class="key-chip">₹3,982.70/Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q49" data-qid="EST-Q49" data-session="Dec 2022" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -4915,15 +5146,21 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Building Areas Relevant to Architects &amp; Estimators</h3>
+<ol>
+  <li><strong>Plinth Area (PA):</strong> Built-up area at floor level measured outer-to-outer of walls; primary base for Preliminary Cost Estimates.</li>
+  <li><strong>Floor Area (FA):</strong> <code>PA &minus; Wall Area</code> (85–90% of PA).</li>
+  <li><strong>Carpet Area (CA):</strong> Net usable floor area inside habitable rooms (50–75% of PA); measures spatial efficiency.</li>
+  <li><strong>Circulation Area:</strong> Horizontal (corridors 10–15% PA) + Vertical (stairs/lifts 4–5% PA).</li>
+  <li><strong>Super Built-up Area:</strong> BUA + proportionate share of common amenities.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q50" data-qid="EST-Q50" data-session="Dec 2022" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -5029,7 +5266,11 @@
               <tr><td>Contingencies (3%)</td><td>0.03 × 8,22,626.28</td><td>24,678.79</td></tr>
               <tr><th colspan="2">Grand Total Preliminary Estimate</th><th>₹8,47,305.07</th></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch the 2-room rectangle, label 7.69m × 6.46m outer and 3×6 / 4×6 inner.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch the 2-room rectangle, label 7.69m × 6.46m outer and 3×6 / 4×6 inner.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth 49.68 Sqm</span><span class="key-chip">Carpet 42.00 Sqm</span><span class="key-chip">Total ₹8,47,305</span></div>
   </div>
 </article><article class="q-card" id="EST-Q51" data-qid="EST-Q51" data-session="Dec 2022" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -5123,7 +5364,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q52" data-qid="EST-Q52" data-session="Dec 2022" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -5210,7 +5455,11 @@
               <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
               <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q53" data-qid="EST-Q53" data-session="Dec 2022" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
@@ -5291,7 +5540,11 @@
               <tr><td>ix</td><td><strong>(b) different for every successive floor</strong></td><td>DSR adds floor-wise extra height/lift charges</td></tr>
               <tr><td>x</td><td><strong>(a) 1:4 (1 cement : 4 coarse sand)</strong></td><td>Standard external cement plaster specification</td></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q54" data-qid="EST-Q54" data-session="Dec 2022" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
@@ -5411,7 +5664,11 @@
               <li><strong>Composite Rates:</strong> Excavation ₹146.50/Cum | PCC 1:4:8 ₹3,920.65/Cum | Brickwork Sub ₹4,646.50/Cum | Brickwork Super ₹6,107.15/Cum | RCC M25 (1:1.5:3) ₹7,000/Cum | Steel ₹64.05/kg.</li>
               <li><strong>Basic Rates for Rate Analysis:</strong> Bricks ₹3,800/1000 (+₹284.39 carriage) | Cement ₹5,240/t (+₹94.80) | Coarse Sand ₹1,120/Cum (+₹106.64) | Mason ₹377/day | Beldar ₹297/day | Bhisti ₹328/day.</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Group Sheet 3/4 into Composite Item Rates (left) and Basic Input Rates (right).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Group Sheet 3/4 into Composite Item Rates (left) and Basic Input Rates (right).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Sheet 3/4</span><span class="key-chip">CPWD Rates</span><span class="key-chip">Carriage Included</span></div>
   </div>
 </article><article class="q-card" id="EST-Q55" data-qid="EST-Q55" data-session="Dec 2019" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
@@ -5517,7 +5774,12 @@
               <tr><th colspan="3">Grand Total Estimate</th><th>₹1,88,798.12</th></tr>
             </table>
             <p><em>Note:</em> For Option (a) Sub-structure, measure plinth (0.60m) + 3 foundation steps (0.40, 0.50, 0.60 × 0.30m) at ₹4,230.77/Cum + 5% contingencies.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 5-room plan + Section A-B showing 0.70m parapet, 3.10m wall, 0.60m plinth, and 3 foundation steps.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 5-room plan + Section A-B showing 0.70m parapet, 3.10m wall, 0.60m plinth, and 3 foundation steps.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">DSR ₹4,000</span><span class="key-chip">BCI 104→110</span><span class="key-chip">₹4,230.77/Cum</span><span class="key-chip">5% Contingencies</span></div>
   </div>
 </article><article class="q-card" id="EST-Q56" data-qid="EST-Q56" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
@@ -5592,15 +5854,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> Remember the nesting: <strong>Super Built-up &gt; Plinth/Built-up &gt; Floor Area &gt; Carpet Area</strong>.</div>
-    <div class="exam-answer"><h3>Standard Area Definitions</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> Built-up covered area at floor level including external &amp; internal walls (used for Preliminary Estimates).</li>
-              <li><strong>Floor Area:</strong> Plinth Area minus Wall Area (total usable floor space inside walls).</li>
-              <li><strong>Carpet Area:</strong> Net usable floor area where a carpet can be laid (excludes external walls, balconies, common shafts; ~65–75% of Plinth Area).</li>
-              <li><strong>Circulation Area:</strong> Horizontal (corridors, lobbies) + Vertical (stairs, lifts) movement space (~10–15% of Plinth Area).</li>
-              <li><strong>Super Built-up Area:</strong> Built-up Area + proportionate common areas (saleable area).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).</div>
+    <div class="exam-answer">
+            <h3>Types of Building Areas (Architectural Efficiency &amp; Costing)</h3>
+<p>Architects track four primary area metrics (IS 3861) to balance spatial efficiency against cost: <strong>Plinth Area</strong> (outer-to-outer covered area at floor level, used for PAR costing), <strong>Floor Area</strong> (Plinth Area minus 10–15% wall area), <strong>Carpet Area</strong> (net usable room area, 50–75% of PA), and <strong>Circulation Area</strong> (10–15% horizontal corridors + 4–5% vertical stairs/lifts). High carpet-to-plinth ratio (&ge; 70%) lowers cost per usable square meter.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q57" data-qid="EST-Q57" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -5719,7 +5981,11 @@
               <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
               <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q58" data-qid="EST-Q58" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -5838,7 +6104,11 @@
               <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
               <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q59" data-qid="EST-Q59" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
@@ -5957,7 +6227,11 @@
               <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
               <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q60" data-qid="EST-Q60" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -6051,7 +6325,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q61" data-qid="EST-Q61" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -6145,7 +6423,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q62" data-qid="EST-Q62" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
@@ -6239,7 +6521,11 @@
           <li><strong>DSR vs DAR:</strong> Delhi Schedule of Rates (final unit rates) vs Delhi Analysis of Rates (detailed breakdown of materials &amp; labour).</li>
           <li><strong>Contractor's Profit vs Departmental Charges:</strong> 10% profit paid to contractor vs 5–10% establishment/supervision charges by executing department (e.g. CPWD).</li>
         </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box project lifecycle: Preliminary → Detailed → Revised (&gt;5%) / Supplementary (New Scope).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q63" data-qid="EST-Q63" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -6318,15 +6604,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>What is a Building Cost Index (BCI) &amp; What Does It Indicate?</h3>
+<p><strong>Building Cost Index (BCI)</strong> is a weighted price-relative index published periodically by CPWD comparing the current cost of a standard basket of materials and labour in a specific city against a chosen Base Year (= 100): <code>BCI = (Current Basket Cost / Base-Year Cost) &times; 100</code>. It indicates percentage inflation/escalation over time and regional cost disparity across Indian cities.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q64" data-qid="EST-Q64" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -6405,15 +6691,19 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Criteria for Choosing a Base Year for BCI</h3>
+<ol>
+  <li><strong>Economic &amp; Price Stability:</strong> Must be a normal year free from wars, pandemics, hyperinflation, or supply shocks.</li>
+  <li><strong>Reliable Market Data:</strong> Accurate, verified wholesale/DSR prices for cement, steel, bricks, sand, timber, and labour must be documented.</li>
+  <li><strong>Recent Relevance:</strong> Not too old (typically rebased every 10–15 years) so material weightages still reflect contemporary construction practice.</li>
+</ol>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q65" data-qid="EST-Q65" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -6492,15 +6782,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Drawbacks of CPWD Cost Index (BCI) Calculation</h3>
+<p>CPWD BCI relies on fixed basket weightages calibrated for conventional low/mid-rise masonry-and-RCC buildings. Consequently, it (1) ignores cost swings in modern aluminum/glass curtain walls, AAC blocks, and MEP/HVAC/lift packages; (2) uses a single city index that misses local site anomalies (rock/dewatering); and (3) lags behind sudden spot-price spikes in steel or sand.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q66" data-qid="EST-Q66" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -6579,15 +6869,17 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Applying Standard CPWD PAR to a Specific Date &amp; Place</h3>
+<p>Standard CPWD Plinth Area Rates (PAR) are published for Delhi at a specific base BCI (e.g., Base 100 in 2012/2021). To update them for any target city and construction year:</p>
+<div class="formula-box">Updated PAR Rate = Base PAR Rate &times; (BCI_target_city_date / BCI_base_PAR)
+Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) + Contingencies (3–5%)</div>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q67" data-qid="EST-Q67" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -6672,17 +6964,15 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rate Analysis</strong> = determining the unit rate (₹/Cum or ₹/Sqm) of an item by summing Materials + Labour + T&amp;P + 1.5% Water + 10–15% Contractor's Profit &amp; Overheads.</div>
-    <div class="exam-answer"><h3>Definition &amp; Importance</h3>
-            <ul>
-              <li>Determines the actual cost per unit of work (e.g., 1 Cum brickwork or 1 Sqm plaster).</li>
-              <li>Helps check contractor tenders, justify extra/substituted items, and compare DSR vs local market rates.</li>
-            </ul>
-            <h3>Factors Affecting Rate Analysis</h3>
-            <ul>
-              <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
-              <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="exam-answer">
+            <h3>Rate Analysis: Definition &amp; Purpose (10 Marks)</h3>
+<p><strong>Rate Analysis</strong> breaks down a unit construction item (e.g., 1 m³ RCC or brickwork) into exact material quantities, carriage, skilled/unskilled labour output, T&amp;P, <strong>1.5% water charges</strong>, and <strong>15% contractor profit &amp; overheads</strong>. <strong>Purpose:</strong> (1) Prepares accurate departmental estimates; (2) Benchmarks contractor tenders against fair cost; (3) Derives rates for non-scheduled (NS) items; (4) Assesses impact of wage/material inflation.</p>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q68" data-qid="EST-Q68" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
@@ -6767,17 +7057,20 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>Rate Analysis</strong> = determining the unit rate (₹/Cum or ₹/Sqm) of an item by summing Materials + Labour + T&amp;P + 1.5% Water + 10–15% Contractor's Profit &amp; Overheads.</div>
-    <div class="exam-answer"><h3>Definition &amp; Importance</h3>
-            <ul>
-              <li>Determines the actual cost per unit of work (e.g., 1 Cum brickwork or 1 Sqm plaster).</li>
-              <li>Helps check contractor tenders, justify extra/substituted items, and compare DSR vs local market rates.</li>
-            </ul>
-            <h3>Factors Affecting Rate Analysis</h3>
-            <ul>
-              <li><strong>Major Factors:</strong> Material prices &amp; specifications, Labour wages &amp; outturn, Lead/Carriage distance, Site location &amp; floor height.</li>
-              <li><strong>Minor Factors:</strong> Tools &amp; Plants (T&amp;P), Scaffolding, Water charges (1.5%), Sundries, Contractor's Profit (10%) &amp; Overheads (5%).</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.</div>
+    <div class="exam-answer">
+            <h3>Factors Affecting Analysis of Rates (10 Marks)</h3>
+<ul>
+  <li><strong>Specifications &amp; Proportions:</strong> Concrete mix (1:2:4 vs. 1:1.5:3), brick class, and plaster thickness.</li>
+  <li><strong>Material Lead &amp; Carriage:</strong> Distance from quarry/kiln/depot and loading/unloading handling.</li>
+  <li><strong>Labour Wages &amp; Skill Output:</strong> Regional daily wages for masons, carpenters, and beldars, plus site productivity.</li>
+  <li><strong>Site Conditions &amp; Height:</strong> Vertical lift above 1st floor, dewatering, congested urban access, and contractor overhead/profit margins (15%).</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q69" data-qid="EST-Q69" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Numerical / Drawing" data-repeated="false">
@@ -6860,7 +7153,11 @@
               <tr><td>Sand (Fine Agg.)</td><td>1 / 4 × 23.10</td><td><strong>5.775 Cum</strong></td><td>5.78 Cum</td></tr>
               <tr><td>Coarse Aggregate</td><td>2 / 4 × 23.10</td><td><strong>11.550 Cum</strong></td><td>11.55 Cum</td></tr>
             </table></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Wet Cube (15) → ×1.54 → Dry Cube (23.10) → Split 1:1:2.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Wet Cube (15) → ×1.54 → Dry Cube (23.10) → Split 1:1:2.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Dry Factor 1.54</span><span class="key-chip">167 Bags Cement</span><span class="key-chip">5.775 Cum Sand</span><span class="key-chip">11.55 Cum Agg</span></div>
   </div>
 </article><article class="q-card" id="EST-Q70" data-qid="EST-Q70" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
@@ -6939,15 +7236,21 @@
   <div class="answer-panel">
     <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
     <div class="mental-model"><strong>Mental Model:</strong> <strong>BCI</strong> = weighted index over Base 100 (e.g., Delhi 01/10/2012) used to update PAR/DSR rates across <strong>time and location</strong>.</div>
-    <div class="exam-answer"><h3>Key Exam Points</h3>
-            <ul>
-              <li><strong>What is BCI?</strong> A ratio (over Base 100) reflecting price changes in key materials (cement, steel, bricks, sand, timber) and labour.</li>
-              <li><strong>City Variation:</strong> Different cities have different transport leads, local wages, taxes, and material availability.</li>
-              <li><strong>Base Year Criterion:</strong> Must be a normal, economically stable year free from war, pandemic, or abnormal price spikes.</li>
-              <li><strong>Typology Impact (EWS vs Premium):</strong> Standard BCI uses a fixed material basket; EWS housing is brick/mortar-heavy while Premium housing has high finishes/MEP/glazing, so a single BCI distorts typology costs.</li>
-              <li><strong>CPWD Drawbacks:</strong> Lagging publication, single-basket weightage, ignores regional specification differences.</li>
-            </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).</div>
+    <div class="exam-answer">
+            <h3>Short Notes (Any 4 &times; 2.5 = 10 Marks)</h3>
+<ul>
+  <li><strong>(i) FAR vs. PAR:</strong> <em>FAR (Floor Area Ratio)</em> is a zoning control (<code>Total BUA / Plot Area</code>); <em>PAR (Plinth Area Rate)</em> is CPWD's unit cost benchmark (₹/m²) for preliminary estimates.</li>
+  <li><strong>(ii) Contractor's Profit &amp; Overheads:</strong> Standard <strong>15%</strong> allowance added in CPWD rate analysis covering site supervision, office overheads, tools, and net profit (~10% profit + ~5% overheads).</li>
+  <li><strong>(iii) Contingencies &amp; Work-Charged Establishment:</strong> <em>Contingencies (3–5%)</em> cover minor unforeseen site variations; <em>Work-Charged Est. (1.5–2%)</em> pays temporary site supervisors/watchmen.</li>
+  <li><strong>(iv) Sinking Fund &amp; Depreciation:</strong> <em>Depreciation</em> measures loss of building value with age; <em>Sinking Fund</em> accumulates an annual installment <code>I = S·i/((1+i)^n &minus; 1)</code> to replace the asset at end of life.</li>
+  <li><strong>(v) Technical vs. Administrative Sanction:</strong> <em>Administrative Approval</em> is client/owner's formal acceptance of need &amp; preliminary cost; <em>Technical Sanction</em> is Chief Engineer's approval of detailed drawings, BOQ, and rate analysis prior to tendering.</li>
+</ul>
+          </div>
+          <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Exam Sketch Ref: Depreciation, Sinking Fund & Valuation" loading="lazy"><figcaption>Exam Sketch Ref: Depreciation, Sinking Fund & Valuation</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q71" data-qid="EST-Q71" data-session="Dec 2019" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
@@ -7049,7 +7352,12 @@
               <li><strong>Openings:</strong> D (1.2×2.1m), D1 (0.9×2.0m), W (1.5×1.4m with 0.50m chhaja), V (0.6×0.45m).</li>
               <li><strong>Section A-B:</strong> 0.70m parapet, 0.15m slab, 3.10m wall (0.70 sill + 1.40 W + 0.20 lintel + 0.80 above), 0.60m plinth, 3 foundation steps + 0.20m PCC.</li>
             </ul></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch Section A-B vertically from 0.20m PCC base up to 0.70m terrace parapet.</div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch Section A-B vertically from 0.20m PCC base up to 0.70m terrace parapet.
+          <div class="plate-grid sketch-ref-grid">
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
+<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
+</div>
+          </div>
     <div class="key-chips"><span class="key-chip">5 Rooms</span><span class="key-chip">Wall 0.30m</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">Chhaja 0.50m</span></div>
   </div>
 </article>
