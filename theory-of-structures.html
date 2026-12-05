@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261205b">
+  <link rel="stylesheet" href="./styles.css?v=20261205c">
 </head>
 <body data-subject="theory-of-structures">
   
@@ -127,7 +127,24 @@
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches" loading="lazy"><figcaption>Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked Static &amp; Kinematic Indeterminacy Quick Table</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Structure Type</th><th>Static Indeterminacy (D<sub>s</sub>)</th><th>Kinematic Indeterminacy (D<sub>k</sub>, neglecting axial)</th><th>Worked Example</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Continuous Beam</strong></td><td>D<sub>s</sub> = R &minus; 3 (or number of redundant reactions)</td><td>D<sub>k</sub> = &theta; at roller/hinge supports</td><td>3-span propped beam (fixed A, rollers B, C, D): R=5 &rarr; D<sub>s</sub>=2; D<sub>k</sub>=3 (&theta;<sub>B</sub>, &theta;<sub>C</sub>, &theta;<sub>D</sub>)</td></tr>
+              <tr><td><strong>2D Portal Frame</strong></td><td>D<sub>s</sub> = 3m + R &minus; 3j &minus; r<sub>c</sub></td><td>D<sub>k</sub> = 3j &minus; R (with axial) or &theta;<sub>joints</sub> + sway &Delta;</td><td>Fixed-base portal: D<sub>s</sub> = 3; D<sub>k</sub> = 2 rotations + 1 horizontal sway = 3</td></tr>
+              <tr><td><strong>2D Pin-Jointed Truss</strong></td><td>D<sub>s</sub> = (m + R) &minus; 2j</td><td>D<sub>k</sub> = 2j &minus; R</td><td>m=11, j=6, R=4 &rarr; D<sub>s</sub> = 15 &minus; 12 = 3 (1 external + 2 internal)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Static Indeterminacy (Ds) and Kinematic Indeterminacy (Dk)?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Ds is the number of unknown redundant forces exceeding equilibrium equations; Dk is the number of independent joint displacements/rotations.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why do we prefer Force Method (Ds) vs. Displacement Method (Dk) on a fixed-base portal frame?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Both Ds = 3 and Dk = 3 here, but in multi-bay frames Dk is usually smaller and directly automated by stiffness/MDM.</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
@@ -166,7 +183,24 @@ Overhang / Cantilever: k = 0  (balances with its own static cantilever moment; D
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Continuous Beam SFD & BMD + IS 456 Table 12/13 Coefficients" loading="lazy"><figcaption>Continuous Beam SFD & BMD + IS 456 Table 12/13 Coefficients</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Hardy Cross Moment Distribution Workflow & Slope-Deflection Portal Sway" loading="lazy"><figcaption>Hardy Cross Moment Distribution Workflow & Slope-Deflection Portal Sway</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked 2-Span Moment Distribution Table (MDM Template)</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Step</th><th>Expression / Rule</th><th>Worked Check (Equal 4 m Spans, UDL w = 12 kN/m)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1. Fixed-End Moments</strong></td><td>FEM = &mp; wL&sup2; / 12 (UDL); &mp; PL / 8 (mid-point)</td><td>FEM<sub>AB</sub> = &minus;16, FEM<sub>BA</sub> = +16, FEM<sub>BC</sub> = &minus;16, FEM<sub>CB</sub> = +16 kN&middot;m</td></tr>
+              <tr><td><strong>2. Stiffness &amp; DF</strong></td><td>Far fixed: k = 4EI/L; Far hinged: k = 3EI/L; DF = k / &Sigma;k</td><td>At interior support B (fixed outer ends): k<sub>BA</sub> = k<sub>BC</sub> &rarr; DF<sub>BA</sub> = 0.5, DF<sub>BC</sub> = 0.5</td></tr>
+              <tr><td><strong>3. Balance &amp; Carry-Over</strong></td><td>Balance = &minus;(&Sigma;FEM) &times; DF; CO = 0.5 &times; Balance to far end</td><td>Joint B already balanced (&Sigma;=0); M<sub>B</sub> = &minus;16 kN&middot;m (sagging midspan = 24 &minus; 8 = 16 kN&middot;m)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the Carry-Over Factor (COF) for a prismatic member when the far end is fixed?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">0.5 (half of the applied balancing moment carries over with the same sign to the far fixed support).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the relative stiffness of a prismatic span when its far end is pinned/roller instead of fixed?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">3EI/L (or 3/4 of the fixed-far-end stiffness 4EI/L).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
@@ -209,7 +243,25 @@ Basic L/d Ratio:  Cantilever = 7,  Simply Supported = 20,  Continuous = 26  (× 
       <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment" loading="lazy"><figcaption>IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>IS 456:2000 Limit State Beam &amp; Slab Check Table</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Check (IS 456:2000)</th><th>Fe 415</th><th>Fe 500</th><th>Code Limit / Clause</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Limiting Neutral Axis (x<sub>u,max</sub>/d)</strong></td><td>0.48</td><td>0.46</td><td>Cl. 38.1 (Fe 250 = 0.53); keeps section under-reinforced (ductile)</td></tr>
+              <tr><td><strong>Limiting Moment (M<sub>u,lim</sub>)</strong></td><td>0.138 f<sub>ck</sub> b d&sup2;</td><td>0.133 f<sub>ck</sub> b d&sup2;</td><td>If M<sub>u</sub> &gt; M<sub>u,lim</sub>, deepen section or design doubly reinforced</td></tr>
+              <tr><td><strong>Min &amp; Max Tension Steel</strong></td><td>A<sub>st,min</sub> = 0.85bd/f<sub>y</sub></td><td>Max 0.04 bD (4%)</td><td>Cl. 26.5.1.1; Slabs min 0.12% (HYSD) / 0.15% (mild)</td></tr>
+              <tr><td><strong>Shear &amp; Deflection</strong></td><td>&tau;<sub>v</sub> = V<sub>u</sub> / bd &le; &tau;<sub>c,max</sub></td><td>L/d &le; 20 (SS), 26 (Cont.), 7 (Cant.)</td><td>Modify L/d by tension-steel factor k<sub>t</sub> (Cl. 23.2.1)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why does IS 456 cap xu/d at 0.48 (Fe 415) or 0.46 (Fe 500)?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">To ensure ductile under-reinforced failure where steel yields with warning cracks before concrete crushes.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the basic span-to-effective-depth (L/d) limit for a simply supported vs. continuous beam?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">20 for simply supported, 26 for continuous, and 7 for cantilever (spans ≤ 10 m).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-4">
           <span class="chapter-num">Chapter 04</span>
@@ -238,7 +290,24 @@ Biaxial Bending (Cl. 39.6):  (Mux / Mux1)^αn + (Muy / Muy1)^αn ≤ 1.0   (αn 
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-column-footing.png" alt="Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)" loading="lazy"><figcaption>Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>IS 456:2000 Short Column &amp; Isolated Footing Checks</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Element / Check</th><th>Governing Formula / Limit</th><th>Detailing Rule (IS 456)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Short Column (l<sub>eff</sub>/D &lt; 12)</strong></td><td>P<sub>u</sub> = 0.4 f<sub>ck</sub> A<sub>c</sub> + 0.67 f<sub>y</sub> A<sub>sc</sub></td><td>Min steel 0.8%, Max 6% (4% practical); min 4 bars (rect.) / 6 (circ.), &ge; 12 mm</td></tr>
+              <tr><td><strong>Lateral Ties Pitch</strong></td><td>Least of: b, 16&phi;<sub>main</sub>, or 300 mm</td><td>Tie diameter &ge; max(&phi;<sub>main</sub>/4, 6 mm)</td></tr>
+              <tr><td><strong>Footing Area &amp; Shear</strong></td><td>A<sub>req</sub> = (1.1 &times; P<sub>service</sub>) / SBC</td><td>Check one-way shear at d from column face &amp; two-way punching shear at d/2</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What are the minimum and maximum longitudinal steel percentages in an RCC column?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Minimum 0.8% and maximum 6% of gross cross-sectional area (4% practical where bars lap).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>At what critical sections are one-way and two-way shear checked in an isolated footing?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">One-way shear at distance d from the column face; two-way (punching) shear at d/2 around the column perimeter.</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
@@ -267,7 +336,25 @@ With water table:     Use submerged γ' = γsat − γw below WT + hydrostatic p
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure" loading="lazy"><figcaption>Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key" loading="lazy"><figcaption>Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Retaining Wall: Rankine Earth Pressure &amp; 4 Safety Checks</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Stability Check</th><th>Formula / Criterion</th><th>Required Factor of Safety / Limit</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Active Earth Pressure</strong></td><td>K<sub>a</sub> = (1 &minus; sin &phi;) / (1 + sin &phi;);  P<sub>a</sub> = 0.5 K<sub>a</sub> &gamma; H&sup2;</td><td>Acts horizontally at H/3 above base for level cohesionless backfill</td></tr>
+              <tr><td><strong>1. Overturning</strong></td><td>FOS<sub>OT</sub> = &Sigma;M<sub>stabilizing</sub> / &Sigma;M<sub>overturning</sub> (about toe)</td><td>FOS &ge; 1.55 (or 1.40 / 0.90 load factors per IS 456)</td></tr>
+              <tr><td><strong>2. Sliding</strong></td><td>FOS<sub>SL</sub> = (&mu; &middot; &Sigma;W) / P<sub>a</sub>  (&mu; = tan &delta;)</td><td>FOS &ge; 1.55; if short, provide a <strong>Shear Key</strong> beneath stem/heel</td></tr>
+              <tr><td><strong>3. Tension &amp; 4. Bearing</strong></td><td>e = |B/2 &minus; x&#772;| &le; B/6;  q<sub>max,min</sub> = (&Sigma;W/B)(1 &plusmn; 6e/B)</td><td>No tension (q<sub>min</sub> &ge; 0) and q<sub>max</sub> &le; SBC</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What does the 'middle-third rule' (e ≤ B/6) prevent under a retaining wall base?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">It prevents uplift/tension on the heel side so the entire base remains in positive compression.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>When and where do you provide a shear key in a cantilever retaining wall?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">When the factor of safety against sliding (< 1.55) is inadequate; placed directly beneath the stem to mobilize passive earth resistance.</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-6">
           <span class="chapter-num">Chapter 06</span>
@@ -307,7 +394,23 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
       <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="IS 800:2007 Rolled Steel Continuous Beam Design & Serviceability Checks" loading="lazy"><figcaption>IS 800:2007 Rolled Steel Continuous Beam Design & Serviceability Checks</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>IS 800:2007 Bolted &amp; Welded Steel Connections</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Connection Type</th><th>Key Strength Formula (IS 800:2007)</th><th>Detailing Rule</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bearing Bolts</strong></td><td>V<sub>dsb</sub> = V<sub>nsb</sub> / 1.25 (shear); V<sub>dpb</sub> = 2.5 k<sub>b</sub> d t f<sub>u</sub> / 1.25</td><td>Min pitch 2.5d; min edge/end distance 1.5d<sub>0</sub> (machine) / 1.7d<sub>0</sub> (hand)</td></tr>
+              <tr><td><strong>Fillet Weld</strong></td><td>f<sub>wd</sub> = f<sub>u</sub> / (&radic;3 &middot; &gamma;<sub>mw</sub>),  &gamma;<sub>mw</sub> = 1.25 (shop) / 1.50 (site)</td><td>Effective throat t<sub>t</sub> = 0.7 &times; s (for 90&deg;); min size 3 mm; end return 2s</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the effective throat thickness of a 90° fillet weld of leg size s?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">tt = 0.7 × s (IS 800:2007 Cl. 10.5.3).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the minimum pitch and edge distance for bolts under IS 800:2007?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Minimum pitch = 2.5d (nominal bolt dia); minimum edge distance = 1.5d0 (machine-cut) or 1.7d0 (hand-cut).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-7">
           <span class="chapter-num">Chapter 07</span>
@@ -326,7 +429,24 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Terzaghi Bearing Capacity Shear Zone & Ultimate vs. Net vs. SBC Definitions" loading="lazy"><figcaption>Terzaghi Bearing Capacity Shear Zone & Ultimate vs. Net vs. SBC Definitions</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Shallow Foundations (Isolated, Combined, Raft) vs. Deep Pile Foundations" loading="lazy"><figcaption>Shallow Foundations (Isolated, Combined, Raft) vs. Deep Pile Foundations</figcaption></figure>
 </div>
-        </article>
+        
+          <h4>Soil Three-Phase Relations, Exploration &amp; Foundation Selection</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Parameter / Test</th><th>Formula / Purpose</th><th>Design Use</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Phase Relations</strong></td><td>e = V<sub>v</sub>/V<sub>s</sub>;  n = e/(1+e);  S &middot; e = w &middot; G<sub>s</sub>;  &gamma;<sub>d</sub> = &gamma;/(1+w)</td><td>Computes void ratio, saturation, and dry density for compaction control</td></tr>
+              <tr><td><strong>SPT &amp; Plate Load</strong></td><td>SPT N-value = blows for last 300 mm of 450 mm split-spoon drive</td><td>Estimates &phi;, relative density, and settlement/SBC (IS 1888 / IS 2131)</td></tr>
+              <tr><td><strong>Terzaghi Bearing Capacity</strong></td><td>q<sub>u</sub> = c N<sub>c</sub> + q N<sub>q</sub> + 0.5 &gamma; B N<sub>&gamma;</sub>;  q<sub>safe</sub> = q<sub>nu</sub>/FOS + &gamma;D<sub>f</sub></td><td>FOS = 2.5&ndash;3.0; switch to Mat/Raft (&gt;50% area) or Piles (weak top strata)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Write the fundamental soil phase identity linking S, e, w, and Gs.</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">S · e = w · Gs (Degree of Saturation × Void Ratio = Water Content × Specific Gravity).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>When does a designer switch from isolated footings to a Raft/Mat or Pile foundation?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Raft when isolated footing area exceeds ~50% of building footprint or differential settlement is high; Piles when competent bearing stratum lies deep below weak/compressible soil.</div></div>
+          </div>
+</article>
       </section>
 
       <!-- ==================== PART II: SOLVED PYQs ==================== -->
@@ -543,6 +663,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Static Indeterminacy (Ds) Formulas for Trusses, Frames & Arches" loading="lazy"><figcaption>Exam Sketch Ref: Static Indeterminacy (Ds) Formulas for Trusses, Frames & Arches</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">Ds = m+r-2j</span><span class="key-chip">Ds = 3m+r-3j-rr</span><span class="key-chip">Determinate: Ds=0</span></div>
         </div>
       </article>
@@ -591,6 +714,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Proctor Compaction Curve (MDD vs. OMC) & Soil Phase Diagram" loading="lazy"><figcaption>Exam Sketch Ref: Proctor Compaction Curve (MDD vs. OMC) & Soil Phase Diagram</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">OMC & MDD</span><span class="key-chip">Air vs Water</span><span class="key-chip">Proctor Test</span></div>
         </div>
       </article>
@@ -637,6 +763,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: IS 456 Bar Curtailment & Anchorage Rules (SS, Propped & Continuous)" loading="lazy"><figcaption>Exam Sketch Ref: IS 456 Bar Curtailment & Anchorage Rules (SS, Propped & Continuous)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">IS 456 Cl. 26.2.3</span><span class="key-chip">max(d, 12φ)</span><span class="key-chip">Ld/3 Anchorage</span></div>
         </div>
       </article>
@@ -682,6 +811,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Simply Supported RCC Beam Curtailment & Ld/3 Support Anchorage" loading="lazy"><figcaption>Exam Sketch Ref: Simply Supported RCC Beam Curtailment & Ld/3 Support Anchorage</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">0.1L Curtailment</span><span class="key-chip">wL²/8 Sagging</span><span class="key-chip">2L Stirrups</span></div>
         </div>
       </article>
@@ -727,6 +859,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Propped Cantilever Beam Hogging Top Steel & Bottom Curtailment" loading="lazy"><figcaption>Exam Sketch Ref: Propped Cantilever Beam Hogging Top Steel & Bottom Curtailment</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">POC at 0.25L</span><span class="key-chip">-wL²/8 Hogging</span><span class="key-chip">+9wL²/128 Sagging</span></div>
         </div>
       </article>
@@ -773,6 +908,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Cantilever Retaining Wall Reinforcement (Stem Earth-Face, Toe & Heel)" loading="lazy"><figcaption>Exam Sketch Ref: Cantilever Retaining Wall Reinforcement (Stem Earth-Face, Toe & Heel)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Earth Face Tension</span><span class="key-chip">H/3 & 2H/3 Curtailment</span><span class="key-chip">Heel Top / Toe Bot</span></div>
         </div>
       </article>
@@ -864,6 +1002,9 @@ Shear (Beam):  Vd = Av fy / (√3 γm0)   [Av = D tw for rolled I-sections]</div
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: Moment Distribution Stiffness (4EI/L, 3EI/L), DF & Carry-Over" loading="lazy"><figcaption>Exam Sketch Ref: Moment Distribution Stiffness (4EI/L, 3EI/L), DF & Carry-Over</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">4EI/L vs 3EI/L</span><span class="key-chip">DF = K/ΣK</span><span class="key-chip">ΣDF = 1.0</span></div>
         </div>
       </article>
@@ -958,6 +1099,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: MDM Analysis Steps & Continuous Beam SFD/BMD" loading="lazy"><figcaption>Exam Sketch Ref: MDM Analysis Steps & Continuous Beam SFD/BMD</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">MA = -152 kN·m</span><span class="key-chip">MB = 80 kN·m</span><span class="key-chip">RB = 107.89 kN</span></div>
         </div>
       </article>
@@ -1043,6 +1187,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: Continuous Beam ABC (8 m + 9 m) SFD & BMD Shapes" loading="lazy"><figcaption>Exam Sketch Ref: Continuous Beam ABC (8 m + 9 m) SFD & BMD Shapes</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">Free BM 192 & 72</span><span class="key-chip">ΣV = 228 kN</span><span class="key-chip">Superposition</span></div>
         </div>
       </article>
@@ -1125,11 +1272,15 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 </ul>
 <h3>Alternative: R.C.C. Section (M25, Fe 500)</h3>
 <p>Provide <code>350 × 750 mm</code> (<code>d = 700 mm</code>): <code>I_gross = 1.23×10¹⁰ mm⁴</code>, <code>Ec = 25,000 MPa</code> → <code>δ = 11.4 mm &lt; 20 mm</code>.</p></div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Portal Frame Indeterminacy Check (Fixed-Base Single Bay)</th></tr><tr><td><strong>Given</strong></td><td>Members m = 3 (2 columns + 1 beam); Joints j = 4; Fixed base reactions R = 3 + 3 = 6.</td></tr><tr><td><strong>Formula</strong></td><td>D<sub>s</sub> = 3m + R &minus; 3j = 3(3) + 6 &minus; 3(4) = <strong>3</strong>;  D<sub>k</sub> (no axial) = 2 rotations + 1 sway = <strong>3</strong>.</td></tr><tr><td><strong>Sanity Check</strong></td><td>Cutting the beam leaves two stable cantilevers with 3 internal stress resultants (M, V, N) &rarr; D<sub>s</sub> = 3 confirmed.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw continuous beam ABC with BMD (-182.86, -274.29) and a cross-section of ISMB 550 (or 350×750 mm RCC beam).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="Exam Sketch Ref: IS 800 Continuous Steel Beam Design & Deflection Check" loading="lazy"><figcaption>Exam Sketch Ref: IS 800 Continuous Steel Beam Design & Deflection Check</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Using nominal bolt area instead of net tensile area (Anb &approx; 0.78 A), or forgetting throat thickness tt = 0.7s in fillet welds.</div>
+          <div class="code-source">Source: IS 800:2007 (General Construction in Steel &mdash; Limit State Method)</div>
           <div class="key-chips"><span class="key-chip">MB = -274.29 kN·m</span><span class="key-chip">δ ≤ 20 mm</span><span class="key-chip">ISMB 550 / RCC</span></div>
         </div>
       </article>
@@ -1211,6 +1362,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points" loading="lazy"><figcaption>Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">No Sway</span><span class="key-chip">MB = -wl²/18</span><span class="key-chip">Tension Side BMD</span></div>
         </div>
       </article>
@@ -1257,6 +1411,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Rock Weathering Cycle & Three-Phase Soil Structure" loading="lazy"><figcaption>Exam Sketch Ref: Rock Weathering Cycle & Three-Phase Soil Structure</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">Physical vs Chemical</span><span class="key-chip">Residual vs Transported</span><span class="key-chip">Alluvial / Aeolian</span></div>
         </div>
       </article>
@@ -1308,6 +1465,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Three-Phase Soil Block Diagram (Solids + Water + Air)" loading="lazy"><figcaption>Exam Sketch Ref: Three-Phase Soil Block Diagram (Solids + Water + Air)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">V = Vs + Vw + Va</span><span class="key-chip">W = Ws + Ww</span><span class="key-chip">Vv = Vw + Va</span></div>
         </div>
       </article>
@@ -1355,6 +1515,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: Phase Volume-Weight Relations (e, n, S, w, G, gamma)" loading="lazy"><figcaption>Exam Sketch Ref: Phase Volume-Weight Relations (e, n, S, w, G, gamma)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">e = Vv/Vs</span><span class="key-chip">S·e = w·Gs</span><span class="key-chip">γ = W/V</span></div>
         </div>
       </article>
@@ -1401,6 +1564,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Profiles" loading="lazy"><figcaption>Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Profiles</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Gravity ≤3m</span><span class="key-chip">Cantilever 3–7m</span><span class="key-chip">Counterfort >7m</span></div>
         </div>
       </article>
@@ -1447,6 +1613,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Overturning, Sliding & Middle-Third (e <= B/6) Stability Checks" loading="lazy"><figcaption>Exam Sketch Ref: Overturning, Sliding & Middle-Third (e <= B/6) Stability Checks</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">FOS_OT ≥ 1.55</span><span class="key-chip">FOS_slide ≥ 1.5</span><span class="key-chip">e ≤ B/6</span></div>
         </div>
       </article>
@@ -1494,6 +1663,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Active/Passive Earth Pressure, Surcharge & Vertical Weights" loading="lazy"><figcaption>Exam Sketch Ref: Active/Passive Earth Pressure, Surcharge & Vertical Weights</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Pa = ½KaγH²</span><span class="key-chip">Backfill on Heel</span><span class="key-chip">Trapezoidal q_base</span></div>
         </div>
       </article>
@@ -1540,6 +1712,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Site Borehole Log, Water Table & SPT Exploration" loading="lazy"><figcaption>Exam Sketch Ref: Site Borehole Log, Water Table & SPT Exploration</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">SBC & Settlement</span><span class="key-chip">GWT Level</span><span class="key-chip">Foundation Selection</span></div>
         </div>
       </article>
@@ -1585,6 +1760,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Exam Sketch Ref: Terzaghi Bearing Capacity Zones & SBC vs. Net Bearing Capacity" loading="lazy"><figcaption>Exam Sketch Ref: Terzaghi Bearing Capacity Zones & SBC vs. Net Bearing Capacity</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">qnu = qu - γDf</span><span class="key-chip">SBC = qns + γDf</span><span class="key-chip">FOS = 2.5–3.0</span></div>
         </div>
       </article>
@@ -1633,6 +1811,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png" alt="Exam Sketch Ref: IS 1498 Soil Classification & Casagrande Plasticity Chart" loading="lazy"><figcaption>Exam Sketch Ref: IS 1498 Soil Classification & Casagrande Plasticity Chart</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">IS:1498 (75 μm)</span><span class="key-chip">Cu & Cc</span><span class="key-chip">Plasticity A-line</span></div>
         </div>
       </article>
@@ -1677,12 +1858,16 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <h3>(v) Bearing Capacity Definitions</h3>
 <p><strong>Ultimate (qu):</strong> Gross shear-failure pressure. <strong>Net Ultimate (qnu):</strong> <code>qu &minus; &gamma;·Df</code>. <strong>SBC (qs):</strong> <code>(qnu / FOS) + &gamma;·Df</code> (FOS = 2.5–3).</p>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Doubly vs. Singly Reinforced Beam Check (IS 456:2000)</th></tr><tr><td><strong>Given</strong></td><td>b = 250 mm, d = 450 mm, M20 concrete, Fe 415 steel, factored moment M<sub>u</sub> = 180 kN&middot;m.</td></tr><tr><td><strong>Formula</strong></td><td>M<sub>u,lim</sub> = 0.138 f<sub>ck</sub> b d&sup2; = 0.138 &times; 20 &times; 250 &times; 450&sup2; / 10<sup>6</sup> = <strong>139.7 kN&middot;m</strong>.</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>Since M<sub>u</sub> (180) &gt; M<sub>u,lim</sub> (139.7), a <strong>doubly reinforced section</strong> (or deeper beam d &ge; 511 mm) is mandatory; M<sub>u2</sub> = 40.3 kN&middot;m carried by A<sub>sc</sub>.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw mini-icons for each of the 5 parts (portal frame, retaining wall forces, shallow vs deep foundation).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Indeterminate Structures & Static Redundancy" loading="lazy"><figcaption>Exam Sketch Ref: Indeterminate Structures & Static Redundancy</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Exam Sketch Ref: Foundation Classification & Bearing Capacity" loading="lazy"><figcaption>Exam Sketch Ref: Foundation Classification & Bearing Capacity</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">5-Part Summary</span><span class="key-chip">RCC vs Steel</span><span class="key-chip">Shallow vs Deep</span></div>
         </div>
       </article>
@@ -1764,11 +1949,15 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <li><strong>Shear:</strong> <code>τv = 46,875 / (250 × 6.9) = 27.17 MPa &lt; 0.4 fy (100 MPa)</code>. Safe!</li>
 <li><strong>Deflection:</strong> <code>Iz ≈ 410.5 × 12.5 = 5131 cm⁴</code>. <code>δ = wL⁴/(185 E Iz) = 4.94 mm &lt; L/325 (15.38 mm)</code>. Safe!</li>
 </ul></div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Short Column Axial Load Check (300&times;450 mm, M20, Fe 415)</th></tr><tr><td><strong>Given</strong></td><td>A<sub>g</sub> = 135,000 mm&sup2;; 6&ndash;20 mm &phi; bars &rarr; A<sub>sc</sub> = 1,885 mm&sup2; (1.40% &isin; 0.8&ndash;6%); A<sub>c</sub> = 133,115 mm&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>P<sub>u</sub> = 0.4 f<sub>ck</sub> A<sub>c</sub> + 0.67 f<sub>y</sub> A<sub>sc</sub>  (IS 456 Cl. 39.3)</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>P<sub>u</sub> = (0.4&times;20&times;133,115 + 0.67&times;415&times;1,885)/1000 = 1,064.9 + 524.1 = <strong>1,589 kN</strong> (Service load &approx; 1,059 kN).</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 2-span beam (5m + 5m), BMD (-46.875 kN·m at B), and ISMB 250 cross-section with dimensions.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="Exam Sketch Ref: 2-Span Continuous Steel Beam (ISMB 250) Bending & Shear Checks" loading="lazy"><figcaption>Exam Sketch Ref: 2-Span Continuous Steel Beam (ISMB 250) Bending & Shear Checks</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Using nominal bolt area instead of net tensile area (Anb &approx; 0.78 A), or forgetting throat thickness tt = 0.7s in fillet welds.</div>
+          <div class="code-source">Source: IS 800:2007 (General Construction in Steel &mdash; Limit State Method)</div>
           <div class="key-chips"><span class="key-chip">MB = 46.875 kN·m</span><span class="key-chip">Z_req = 312.5 cm³</span><span class="key-chip">ISMB 250</span></div>
         </div>
       </article>
@@ -1814,6 +2003,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: 3-Span Continuous RCC Beam (8 m Spans) Curtailment & Stirrups" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous RCC Beam (8 m Spans) Curtailment & Stirrups</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">350×650 mm</span><span class="key-chip">0.3L Top Extra</span><span class="key-chip">2L-8φ Stirrups</span></div>
         </div>
       </article>
@@ -1859,6 +2051,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: Under-Reinforced vs. Balanced Stress Block (xu <= xu,max)" loading="lazy"><figcaption>Exam Sketch Ref: Under-Reinforced vs. Balanced Stress Block (xu <= xu,max)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">xu < xu,max</span><span class="key-chip">Ductile Warning</span><span class="key-chip">Avoid Brittle Failure</span></div>
         </div>
       </article>
@@ -1941,6 +2136,9 @@ Unbalance at B = <code>+128 - 48 = +80 kN·m</code>. Distribute: <code>ΔM_BA = 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Dead, Live, Wind, Seismic & Earth Pressure Structural Forces" loading="lazy"><figcaption>Exam Sketch Ref: Dead, Live, Wind, Seismic & Earth Pressure Structural Forces</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">IS 875 Parts 1–5</span><span class="key-chip">IS 1893 Seismic</span><span class="key-chip">DL + LL + WL + EQ</span></div>
         </div>
       </article>
@@ -2022,6 +2220,9 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Fixed Arch with Hinge & Rigid Frame Static Indeterminacy" loading="lazy"><figcaption>Exam Sketch Ref: Fixed Arch with Hinge & Rigid Frame Static Indeterminacy</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">Arch Ds = 2</span><span class="key-chip">Frame Ds = 16 - rr</span><span class="key-chip">Hinge Release rr</span></div>
         </div>
       </article>
@@ -2104,11 +2305,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <li><code>Ast = 1236 mm²</code> → Provide <strong>4-20φ</strong> (<code>1257 mm²</code>) at top over supports B &amp; C (and 4-20φ at bottom in spans).</li>
 <li><strong>Shear (Tables 19 &amp; 20):</strong> <code>τv = 259.2×10³/(450×550) = 1.05 MPa &lt; τc,max = 3.5 MPa</code>. For <code>pt = 0.51%</code>, <code>τc = 0.50 MPa</code> → <code>Vus = 135.5 kN</code> → Provide <strong>2L-8φ @ 160 mm c/c</strong>.</li>
 </ul></div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Two-Way Slab Steel &amp; Deflection Check (IS 456 Annex D)</th></tr><tr><td><strong>Given</strong></td><td>4.0 m &times; 5.0 m room (l<sub>y</sub>/l<sub>x</sub> = 1.25 &lt; 2 &rarr; Two-Way); D = 150 mm, d = 125 mm; w<sub>u</sub> = 12 kN/m&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>M<sub>x</sub> = &alpha;<sub>x</sub> w<sub>u</sub> l<sub>x</sub>&sup2;;  M<sub>y</sub> = &alpha;<sub>y</sub> w<sub>u</sub> l<sub>x</sub>&sup2;  (Table 26 IS 456);  Check l<sub>x</sub>/d = 4000/125 = 32.</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>Ensure modified L/d &le; 26 &times; k<sub>t</sub> (e.g., 26 &times; 1.35 = 35.1 &ge; 32) and provide torsion reinforcement at corners (3/4 A<sub>st,max</sub> over l<sub>x</sub>/5).</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam, Table 13 SFD, Table 12 BMD, and 450×600 mm cross-section with 4-20φ and 8φ stirrups.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: 3-Span Continuous Beam SFD, BMD & IS 456 Coefficients" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous Beam SFD, BMD & IS 456 Coefficients</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">Table 12 & 13</span><span class="key-chip">Mu = -266.4 kN·m</span><span class="key-chip">4-20φ + 8φ@160</span></div>
         </div>
       </article>
@@ -2155,6 +2360,9 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Cantilever Retaining Wall Cross-Sectional Reinforcement" loading="lazy"><figcaption>Exam Sketch Ref: Cantilever Retaining Wall Cross-Sectional Reinforcement</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Stem Earth Face</span><span class="key-chip">Heel Top / Toe Bot</span><span class="key-chip">Weep Holes</span></div>
         </div>
       </article>
@@ -2195,11 +2403,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>Structural Flexure &amp; Shear:</strong> Check stem, toe, and heel slab thickness for factored bending moment and one-way shear (<code>&tau;v &le; &tau;c</code> without stirrups).</li>
 </ol>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Retaining Wall Safety Checks (H = 4.5 m, &phi; = 30&deg;, &gamma; = 18 kN/m&sup3;)</th></tr><tr><td><strong>Given</strong></td><td>K<sub>a</sub> = (1 &minus; 0.5)/(1 + 0.5) = 1/3;  P<sub>a</sub> = 0.5 &times; (1/3) &times; 18 &times; 4.5&sup2; = <strong>60.75 kN/m</strong> at 1.5 m above base.</td></tr><tr><td><strong>Check Limits</strong></td><td>Overturning M<sub>o</sub> = 60.75 &times; 1.5 = 91.1 kN&middot;m/m &rarr; need M<sub>R</sub> &ge; 1.55 &times; 91.1 = 141.2 kN&middot;m/m; Sliding &mu;&Sigma;W &ge; 1.55 &times; 60.75 = 94.2 kN/m; e &le; B/6; q<sub>max</sub> &le; SBC.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw base pressure trapezoid with resultant inside middle-third (B/3) and sliding/overturning vectors.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Safety Checks (FOS Overturning/Sliding & Base Bearing Pressure)" loading="lazy"><figcaption>Exam Sketch Ref: Safety Checks (FOS Overturning/Sliding & Base Bearing Pressure)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">OT ≥ 1.55</span><span class="key-chip">Slide ≥ 1.5</span><span class="key-chip">q_max ≤ SBC</span></div>
         </div>
       </article>
@@ -2239,11 +2451,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>Sliding Resistance Gain:</strong> Forces the failure slip plane deeper, mobilizing <strong>passive earth pressure</strong> in front of the key: <code>Pp = 0.5 · Kp · &gamma; · (H_key² &minus; Df²)</code> where <code>Kp = (1 + sin &phi;) / (1 &minus; sin &phi;)</code>, restoring sliding FOS &ge; 1.55 cleanly.</li>
 </ul>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Shear Key Passive Resistance Check</th></tr><tr><td><strong>Given</strong></td><td>Base sliding driving force P<sub>a</sub> = 75 kN/m; base friction resistance &mu;&Sigma;W = 90 kN/m (&rarr; FOS = 1.20 &lt; 1.55).</td></tr><tr><td><strong>Formula</strong></td><td>Deficit Force = 1.55(75) &minus; 90 = 26.25 kN/m; Passive Resistance P<sub>p</sub> = 0.5 K<sub>p</sub> &gamma; d<sub>key</sub>&sup2; (K<sub>p</sub> = 3.0).</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>With d<sub>key</sub> = 0.75 m beneath stem: 0.5 &times; 3 &times; 18 &times; (0.75)&sup2; = 15.2 kN/m (+ soil block ahead) restores FOS<sub>SL</sub> &ge; 1.55.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw retaining wall base with downward shear key under stem, showing stem bars extending into key and passive pressure Pp.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Shear Key Placement Under Stem & Passive Resistance Pp" loading="lazy"><figcaption>Exam Sketch Ref: Shear Key Placement Under Stem & Passive Resistance Pp</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">FOS_slide < 1.5</span><span class="key-chip">Under Stem</span><span class="key-chip">Mobilizes Pp</span></div>
         </div>
       </article>
@@ -2289,6 +2505,9 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Exam Sketch Ref: Ultimate (qu), Net Ultimate (qnu) & Safe Bearing Capacity (SBC)" loading="lazy"><figcaption>Exam Sketch Ref: Ultimate (qu), Net Ultimate (qnu) & Safe Bearing Capacity (SBC)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">qu</span><span class="key-chip">qnu = qu - γDf</span><span class="key-chip">SBC = qnu/FOS + γDf</span></div>
         </div>
       </article>
@@ -2331,11 +2550,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>Laboratory Testing &amp; Report:</strong> Test disturbed/undisturbed Shelby-tube samples for grain size (IS 1498), Atterberg limits, triaxial shear (<code>c, &phi;</code>), oedometer consolidation, and water sulfates/chlorides—culminating in a Geotechnical Report recommending foundation type, depth, and SBC.</li>
 </ol>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Bearing Capacity &amp; Footing Sizing Check (1,200 kN Column, SBC = 150 kN/m&sup2;)</th></tr><tr><td><strong>Given</strong></td><td>Service Column Load P = 1,200 kN; add 10% self-weight = 1,320 kN; SBC = 150 kN/m&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>Required Plan Area A<sub>req</sub> = (1.1 &times; P) / SBC</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>A<sub>req</sub> = 1,320 / 150 = <strong>8.80 m&sup2;</strong> &rarr; Adopt <strong>3.0 m &times; 3.0 m</strong> square footing (9.00 m&sup2; &ge; 8.80 m&sup2;; net upward pressure = 1.5 &times; 1,200 / 9 = 200 kN/m&sup2; factored).</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a 200-ha campus grid map showing Phase 1 grid bores, Phase 2 clustered building bores, and zoning legend.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Soil Investigation Borehole Rig, Trial Pit & Field/Lab Tests" loading="lazy"><figcaption>Exam Sketch Ref: Soil Investigation Borehole Rig, Trial Pit & Field/Lab Tests</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">200 ha = 2 km²</span><span class="key-chip">3-Phase Plan</span><span class="key-chip">150–200m Grid</span></div>
         </div>
       </article>
@@ -2388,6 +2611,9 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png" alt="Exam Sketch Ref: Shallow (Isolated, Combined, Raft) vs. Deep (Piles, Caissons)" loading="lazy"><figcaption>Exam Sketch Ref: Shallow (Isolated, Combined, Raft) vs. Deep (Piles, Caissons)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">Shallow vs Deep</span><span class="key-chip">>50% Area → Raft</span><span class="key-chip">Weak Strata → Pile</span></div>
         </div>
       </article>
@@ -2440,6 +2666,9 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Standard Penetration Test (SPT, IS 2131) Split-Spoon Sampler" loading="lazy"><figcaption>Exam Sketch Ref: Standard Penetration Test (SPT, IS 2131) Split-Spoon Sampler</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips"><span class="key-chip">63.5 kg / 750 mm</span><span class="key-chip">Last 300 mm = N</span><span class="key-chip">Overburden + Dilatancy</span></div>
         </div>
       </article>
@@ -2481,11 +2710,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>Buttress / Diaphragm / Anchored Sheet-Pile Walls:</strong> Buttress walls place compression ribs on the front; RCC diaphragm walls and soldier-pile lagging support deep urban multi-basement excavations adjacent to existing buildings.</li>
 </ol>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Comparison</th><th>Gravity Wall</th><th>Cantilever RCC Wall</th><th>Counterfort Wall</th></tr><tr><td><strong>Height Range</strong></td><td>Up to 3 m (masonry/PCC)</td><td>3&ndash;6 m (RCC stem + toe + heel)</td><td>&gt; 6&ndash;8 m (counterfort ribs spaced ~2.5&ndash;3.5 m)</td></tr><tr><td><strong>Stability Action</strong></td><td>Self-weight resists overturning</td><td>Backfill weight on heel stabilizes wall</td><td>Counterforts tie stem to heel in tension</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 4 cross-sections: Gravity, Cantilever, Counterfort, Buttress.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Sketches" loading="lazy"><figcaption>Exam Sketch Ref: Gravity, Cantilever & Counterfort Retaining Wall Sketches</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Gravity ≤3m</span><span class="key-chip">Cantilever 3–7m</span><span class="key-chip">Counterfort >7m</span></div>
         </div>
       </article>
@@ -2526,11 +2759,15 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>Structural Design (IS 456 Limit State):</strong> Design stem vertical main steel on earth face (<code>Mu = 1.5·M_stem</code>), heel top steel, and toe bottom steel; check one-way shear (<code>&tau;v &le; &tau;c</code>), development length <code>Ld</code>, and waterproofing/waterstop detailing at the raft–wall construction joint.</li>
 </ol>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Bolted Lap Joint Check (IS 800:2007, 16 mm Bolts Grade 4.6)</th></tr><tr><td><strong>Given</strong></td><td>16 mm bolts (d<sub>0</sub> = 18 mm, A<sub>nb</sub> = 157 mm&sup2;, f<sub>ub</sub> = 400 MPa), 8 mm Fe 410 plate (f<sub>u</sub> = 410 MPa).</td></tr><tr><td><strong>Formula</strong></td><td>Shear V<sub>dsb</sub> = f<sub>ub</sub> &middot; A<sub>nb</sub> / (&radic;3 &middot; 1.25);  Bearing V<sub>dpb</sub> = 2.5 k<sub>b</sub> d t f<sub>u</sub> / 1.25 (k<sub>b</sub> &approx; 0.5)</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>V<sub>dsb</sub> = 400&times;157/(1.732&times;1.25&times;1000) = <strong>29.0 kN/bolt</strong>; V<sub>dpb</sub> = 2.5&times;0.5&times;16&times;8&times;410/1250 = 52.5 kN &rarr; Bolt value = <strong>29.0 kN</strong>.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw basement wall propped by top slab, showing K0 soil + water pressure diagram and reinforcement on tension faces.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: Basement Retaining Wall Proportioning & Stability Design Steps" loading="lazy"><figcaption>Exam Sketch Ref: Basement Retaining Wall Proportioning & Stability Design Steps</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">K0 = 1 - sinφ</span><span class="key-chip">Propped vs Free</span><span class="key-chip">Waterstop & Drain</span></div>
         </div>
       </article>
@@ -2614,12 +2851,16 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
   <li><strong>(g) MDM Factors:</strong> Stiffness <code>k = 4EI/L</code> (far fixed) or <code>3EI/L</code> (far pin); Distribution Factor <code>DF = k/&Sigma;k</code>; Carry-Over Factor <code>COF = +0.5</code>.</li>
 </ul>
           </div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Section</th><th>Part I Strategy (40 Marks = 4 &times; 10M)</th></tr><tr><td><strong>Priority Order</strong></td><td>Attempt 10M short-notes with neat labelled diagrams first (1.5&ndash;2 pages + table + code values = 8&ndash;9/10 in 12&ndash;14 min each).</td></tr><tr><td><strong>Time Split</strong></td><td>55 min total for Q1 (4 parts), leaving 125 min for Q2&ndash;Q4 full RCC/Retaining Wall/MDM design problems.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 1 small neat diagram for each of the 5 chosen sub-parts.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Indeterminacy & Beam Types (Q37.a–b)" loading="lazy"><figcaption>Exam Sketch Ref: Indeterminacy & Beam Types (Q37.a–b)</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="Exam Sketch Ref: Soil Investigation & Bearing Capacity (Q37.c–d)" loading="lazy"><figcaption>Exam Sketch Ref: Soil Investigation & Bearing Capacity (Q37.c–d)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">Any 5 × 8M</span><span class="key-chip">MDM COF = 0.5</span><span class="key-chip">Field vs Lab Tests</span></div>
         </div>
       </article>
@@ -2710,11 +2951,15 @@ Unbalance at B = <code>+52.08 − 24.44 = +27.64 kN·m</code>. Distribute: <code
 <h3>Step 4: Reactions &amp; Peaks</h3>
 <p><code>RA = 67.60 kN</code>, <code>RB = 57.40 + 15.85 = 73.25 kN</code>, <code>RC = 34.15 + 20 = 54.15 kN</code> (<code>ΣV = 195 kN ✓</code>).<br>
 Max sagging in AB = <code>+30.92 kN·m</code>; under 50 kN in BC = <code>+28.30 kN·m</code>.</p></div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Moment Distribution / Continuous Beam Check</th></tr><tr><td><strong>Given</strong></td><td>2-span continuous beam ABC (AB = BC = 5 m, UDL w = 20 kN/m, pinned outer ends A &amp; C).</td></tr><tr><td><strong>Formula</strong></td><td>FEM = &mp;20&times;25/12 = &mp;41.67 kN&middot;m; Modified stiffness (pinned far end) = 3EI/L &rarr; DF<sub>BA</sub> = DF<sub>BC</sub> = 0.5.</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>Releasing A &amp; C (+20.83 CO to B) gives support moment M<sub>B</sub> = &minus;wL&sup2;/8 = <strong>&minus;62.5 kN&middot;m</strong> (exact classical check).</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw beam ABCD, SFD (+67.6, -57.4, +15.85, -34.15, +20 kN), and BMD (-60.58, +30.92, -35.07, +28.30, -40, 0).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Exam Sketch Ref: Continuous Beam ABCD with Overhang SFD & BMD" loading="lazy"><figcaption>Exam Sketch Ref: Continuous Beam ABCD with Overhang SFD & BMD</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips"><span class="key-chip">MC = -40 kN·m</span><span class="key-chip">MA = -60.58</span><span class="key-chip">MB = -35.07</span></div>
         </div>
       </article>
@@ -2800,6 +3045,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-column-footing.png" alt="Exam Sketch Ref: 3.6 x 3.6 m Isolated RCC Footing Plan & Section (Critical Shear)" loading="lazy"><figcaption>Exam Sketch Ref: 3.6 x 3.6 m Isolated RCC Footing Plan & Section (Critical Shear)</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips"><span class="key-chip">3.6m × 3.6m</span><span class="key-chip">D = 630 mm</span><span class="key-chip">16φ @ 130 c/c</span></div>
         </div>
       </article>
@@ -2878,11 +3126,15 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <li>Top steel at B/C: <code>Ast ≈ 1380 mm²</code> → Provide <strong>4-20φ + 1-16φ</strong> (<code>1458 mm²</code>).</li>
 <li>Shear: <code>τv = 243×10³/(300×550) = 1.47 MPa &lt; 3.1 MPa</code>. Provide <strong>2L-8φ @ 130 mm c/c</strong> near supports.</li>
 </ul></div>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked IS 456 Continuous Beam Design Check (M20 / Fe 415)</th></tr><tr><td><strong>Given</strong></td><td>Factored support moment M<sub>u</sub> = 140 kN&middot;m; b = 250 mm, d = 450 mm.</td></tr><tr><td><strong>Formula</strong></td><td>M<sub>u,lim</sub> = 0.138&times;20&times;250&times;450&sup2;/10<sup>6</sup> = 139.7 kN&middot;m &approx; 140 kN&middot;m; A<sub>st</sub> = M<sub>u</sub> / (0.87 f<sub>y</sub> &middot; 0.82 d).</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>A<sub>st</sub> &approx; 140&times;10<sup>6</sup> / (361&times;369) = <strong>1,051 mm&sup2;</strong> &rarr; Provide <strong>4&ndash;20 mm &phi; bars</strong> (1,256 mm&sup2;) at top over support + 2-legged 8 mm stirrups.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam BMD/SFD and 300×600 mm cross-section.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="Exam Sketch Ref: 3-Span Continuous RCC Beam (300 x 600 mm) Reinforcement Detail" loading="lazy"><figcaption>Exam Sketch Ref: 3-Span Continuous RCC Beam (300 x 600 mm) Reinforcement Detail</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Using nominal bolt area instead of net tensile area (Anb &approx; 0.78 A), or forgetting throat thickness tt = 0.7s in fillet welds.</div>
+          <div class="code-source">Source: IS 800:2007 (General Construction in Steel &mdash; Limit State Method)</div>
           <div class="key-chips"><span class="key-chip">Mu = -243 kN·m</span><span class="key-chip">300×600 mm</span><span class="key-chip">M25 / Fe415</span></div>
         </div>
       </article>
@@ -2969,6 +3221,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Exam Sketch Ref: 5.5 m Cantilever Retaining Wall Stability & Base Pressure Trapezoid" loading="lazy"><figcaption>Exam Sketch Ref: 5.5 m Cantilever Retaining Wall Stability & Base Pressure Trapezoid</figcaption></figure>
 </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips"><span class="key-chip">Ka = 1/3</span><span class="key-chip">FOS_slide = 1.09 (Key!)</span><span class="key-chip">q_max = 163.2 kN/m²</span></div>
         </div>
       </article>
@@ -3022,6 +3277,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Types of Retaining Walls" loading="lazy"><figcaption>Types of Retaining Walls</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips">
             <span class="key-chip">D<sub>s</sub> = D<sub>se</sub> + D<sub>si</sub></span>
             <span class="key-chip">k = 4EI/L vs 3EI/L</span>
@@ -3080,6 +3338,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Indeterminacy Examples & Cut Method" loading="lazy"><figcaption>Indeterminacy Examples &amp; Hinge Releases</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips">
             <span class="key-chip">IS 875 Parts 1–5</span>
             <span class="key-chip">3m + r &minus; 3j &minus; h<sub>c</sub></span>
@@ -3133,6 +3394,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png" alt="Continuous Beam SFD & BMD" loading="lazy"><figcaption>Continuous Beam SFD &amp; BMD Pattern</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting Carry-Over Factor (0.5), omitting 3/4 stiffness reduction for pinned far ends, or confusing static (Ds) vs. kinematic (Dk) degrees.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; S.S. Bhavikatti / Devdas Menon (Structural Analysis)</div>
           <div class="key-chips">
             <span class="key-chip">M<sub>B</sub> = &minus;320 kN&middot;m</span>
             <span class="key-chip">R<sub>A</sub>=120, R<sub>B</sub>=400 kN</span>
@@ -3183,6 +3447,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="IS 456 RCC Beam Stress Block & Detailing" loading="lazy"><figcaption>IS 456 Stress Block &amp; Beam Detailing</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting xu,max/d check (0.48 Fe 415; 0.46 Fe 500), minimum steel percentages, or forgetting to check shear and development length Ld.</div>
+          <div class="code-source">Source: IS 456:2000 (Plain and Reinforced Concrete &mdash; Code of Practice) &amp; SP 16</div>
           <div class="key-chips">
             <span class="key-chip">M<sub>u(&minus;)</sub>=400, M<sub>u(+)</sub>=344 kN&middot;m</span>
             <span class="key-chip">300 &times; 750 mm (M25/Fe500)</span>
@@ -3231,6 +3498,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-steel-beam-connections.png" alt="IS 800 Steel Beam & Connections" loading="lazy"><figcaption>IS 800 Rolled Steel Beam &amp; Connections</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Using nominal bolt area instead of net tensile area (Anb &approx; 0.78 A), or forgetting throat thickness tt = 0.7s in fillet welds.</div>
+          <div class="code-source">Source: IS 800:2007 (General Construction in Steel &mdash; Limit State Method)</div>
           <div class="key-chips">
             <span class="key-chip">ISMB 550 @ 103.7 kg/m</span>
             <span class="key-chip">Z<sub>p</sub> = 2,712 cm<sup>3</sup></span>
@@ -3280,6 +3550,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png" alt="Bearing Capacity Failure Modes" loading="lazy"><figcaption>Bearing Capacity Failure Modes</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips">
             <span class="key-chip">q<sub>ns</sub> = (q<sub>u</sub>&minus;&gamma;D<sub>f</sub>)/FOS</span>
             <span class="key-chip">D<sub>f</sub> &le; B Shallow</span>
@@ -3328,6 +3601,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png" alt="SPT & Plate Load Test Setup" loading="lazy"><figcaption>SPT &amp; Plate Load Test Setup</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Ultimate Bearing Capacity (qu) with Safe Bearing Capacity (SBC = qnu/FOS + &gamma;Df), or forgetting water-table correction factor (0.5).</div>
+          <div class="code-source">Source: IS 6403:1981 (Bearing Capacity of Shallow Foundations), IS 1892 &amp; IS 2911 (Piles)</div>
           <div class="key-chips">
             <span class="key-chip">SPT: 63.5 kg / 750 mm</span>
             <span class="key-chip">Last 300 mm = N</span>
@@ -3378,6 +3654,9 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
               <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Retaining Wall Stability & Pressure Diagrams" loading="lazy"><figcaption>Retaining Wall Loads &amp; Stability Checks</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping any of the 4 safety checks (Overturning, Sliding, Middle-Third e &le; B/6, Bearing &le; SBC) or omitting the stem-heel reinforcement hook.</div>
+          <div class="code-source">Source: IS 456:2000 &amp; IS 14458 / Punmia (Reinforced Concrete Structures)</div>
           <div class="key-chips">
             <span class="key-chip">Overturning FOS &ge; 1.55</span>
             <span class="key-chip">Sliding + Shear Key</span>
@@ -3388,10 +3667,12 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
 <!-- TOS-NOTES-END:tos-dec2025-cards -->
 <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing the search or switching filters.</div>
       </section>
+    
+      <footer class="subject-footer"><span>Last reviewed: Dec 2025 &middot; AR 5.03 Theory of Structures 5</span><a href="https://github.com/lobhasjaywant-png/barch-5th-sem-pyq-visualiser/issues/new?title=AR+5.03+Correction" target="_blank" rel="noopener">Report an error &rarr;</a></footer>
     </main>
   </div>
 
-  <script src="./core.js?v=20261205b"></script>
+  <script src="./core.js?v=20261205c"></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'theory-of-structures' });
   </script>

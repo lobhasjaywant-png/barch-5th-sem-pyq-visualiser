@@ -131,6 +131,15 @@ for slug, storage_slug, code, title, fname in SUBJECTS:
         {"topic": k, "count": v, "pct": round((v / total_q) * 100) if total_q else 0}
         for k, v in sorted(topic_counts.items(), key=lambda kv: (-kv[1], kv[0]))
     ]
+    top3_topics = {t["topic"] for t in topic_breakdown[:3]}
+    likelihood_map = {}
+    for item in intel["searchIndex"]:
+        if item["slug"] == slug and item["type"] == "pyq":
+            sc = (2 if item["repeated"] else 0) + (1 if ("Dec 2025" in item["session"] or "Dec 2024" in item["session"]) else 0) + (1 if item["topic"] in top3_topics else 0)
+            lvl = "high" if sc >= 3 else ("medium" if sc >= 1 else "low")
+            item["likelihood"] = lvl
+            likelihood_map[item["id"]] = lvl
+
     intel["subjects"][slug] = {
         "slug": slug,
         "storageSlug": storage_slug,
@@ -145,6 +154,7 @@ for slug, storage_slug, code, title, fname in SUBJECTS:
         "topicBreakdown": topic_breakdown,
         "topTopics": [t["topic"] for t in topic_breakdown[:3]],
         "highYieldQids": high_yield_qids,
+        "likelihoodMap": likelihood_map,
         "formulas": formulas,
     }
     print(f"{code} ({fname}): {total_q} Qs | {len(chapters)} ch | {len(formulas)} formulas | {repeat_count} repeat | {dec2025_count} Dec2025")

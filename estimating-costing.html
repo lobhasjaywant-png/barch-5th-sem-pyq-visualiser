@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261205b">
+  <link rel="stylesheet" href="./styles.css?v=20261205c">
 </head>
 <body data-subject="estimating-costing">
   <header class="topbar">
@@ -135,7 +135,25 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation" loading="lazy"><figcaption>Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation</figcaption></figure>
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="IS 1200 Modes of Measurement & Opening Deduction Thresholds" loading="lazy"><figcaption>IS 1200 Modes of Measurement & Opening Deduction Thresholds</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked IS 3861 Area Rules &amp; CPWD PAR / BCI Preliminary Estimate</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Area Term (IS 3861:2002)</th><th>Included</th><th>Excluded</th><th>Typical Ratio / Rule</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Plinth Area</strong></td><td>Covered area at floor level + wall thicknesses + internal shafts &le; 2 m&sup2;</td><td>Open courtyards, cantilevered balconies, chhajjas, open staircases</td><td>Base for CPWD PAR preliminary cost</td></tr>
+              <tr><td><strong>Carpet Area</strong></td><td>Net usable floor area inside walls + internal partition walls (RERA)</td><td>External walls, balconies, lifts, stairs, corridors, lobbies</td><td>Typically 55&ndash;70% of Plinth Area</td></tr>
+              <tr><td><strong>Circulation Area</strong></td><td>Horizontal (corridors/verandahs) + Vertical (stairs/lifts/ramps)</td><td>Habitable rooms, toilets, shafts</td><td>10&ndash;15% horizontal + 4&ndash;5% vertical</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Worked CPWD PAR + Cost Index Example:</strong> Given Plinth Area = 1,200 m&sup2;, CPWD PAR Base Rate (2021 = 100) = INR 28,500/m&sup2;, Current City Cost Index = 132 &rarr; Base Cost = 1,200 &times; 28,500 = INR 3.42 Cr; Indexed Cost = 3.42 &times; (132/100) = <strong>INR 4.514 Cr</strong>; add 12.5% internal services (56.4 L), 5% contingencies &amp; 3% work-charged = <strong>INR 5.44 Cr</strong>.</p>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Plinth Area and Carpet Area under IS 3861?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Plinth Area includes wall thicknesses and circulation; Carpet Area is the net usable floor area inside walls (typically 55–70% of Plinth Area).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>How do you update a CPWD PAR base rate to today's city cost?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Multiply the Base PAR Cost by (Current Building Cost Index / Base Cost Index) before adding service percentages and contingencies.</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
@@ -189,7 +207,25 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Load-Bearing Wall Section Take-Off Sequence" loading="lazy"><figcaption>Load-Bearing Wall Section Take-Off Sequence</figcaption></figure>
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off" loading="lazy"><figcaption>BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked Junction Deductions &amp; IS 1200 Measurement Rules</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Method / Rule</th><th>Formula / Deduction</th><th>Exam Sanity Check</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Long-Wall / Short-Wall (PWD)</strong></td><td>Long Wall = C/L + B; Short Wall = C/L &minus; B</td><td>External out-to-out length; internal in-to-in length; zero junction error</td></tr>
+              <tr><td><strong>Centre-Line Method</strong></td><td>Total C/L = &Sigma;C/L &minus; (n<sub>T</sub> &times; B/2) &minus; (n<sub>+</sub> &times; B)</td><td>L-junction = 0 deduction; T-junction = &minus;B/2; Cross (+) = &minus;B</td></tr>
+              <tr><td><strong>IS 1200 Brick Openings</strong></td><td>Deduct full opening if &gt; 0.1 m&sup2;; deduct lintel bearing volume</td><td>Openings &le; 0.1 m&sup2; = nil deduction</td></tr>
+              <tr><td><strong>IS 1200 Plaster Openings</strong></td><td>&le; 0.5 m&sup2;: nil; 0.5&ndash;3.0 m&sup2;: deduct 1 face; &gt; 3.0 m&sup2;: deduct both</td><td>Add jambs, soffits &amp; sills when deducting both faces (&gt; 3.0 m&sup2;)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>For a 300 mm wall with 4 T-junctions, what is the Centre-Line length deduction?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">4 × (0.30 / 2) = 0.60 m deducted from total centre-line length.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>When do you deduct only ONE face of an opening in 12 mm wall plastering per IS 1200?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">When the opening area is between 0.5 m² and 3.0 m² (jambs/soffits are assumed compensated by the other face).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
@@ -247,7 +283,24 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification" loading="lazy"><figcaption>Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification</figcaption></figure>
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)" loading="lazy"><figcaption>CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked CPWD DSR Rate Analysis Constants (Per Unit Output)</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Work Item (Unit)</th><th>Dry Volume Factor</th><th>Material Breakdown (Standard)</th><th>Labour &amp; Overheads</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>M20 RCC 1:1.5:3 (1 m&sup3;)</strong></td><td>1.54 &rarr; 1.54 m&sup3; dry</td><td>Cement 8.0 bags (400 kg), Sand 0.42 m&sup3;, Aggregate 0.84 m&sup3;</td><td>Mason 0.17, Mazdoor 2.0, Bhisti 0.9, Mixer/Vibrator + 1.5% water + 15% CP/OH</td></tr>
+              <tr><td><strong>1:4 Brickwork (1 m&sup3;)</strong></td><td>1.33 on 0.25 m&sup3; wet mortar = 0.33 m&sup3; dry</td><td>500 modular bricks (200&times;100&times;100 mm), Cement 1.9 bags, Sand 0.26 m&sup3;</td><td>Mason 0.70, Mazdoor 1.40, Bhisti 0.25 + scaffolding + 1.5% water + 15% CP/OH</td></tr>
+              <tr><td><strong>12 mm 1:4 Plaster (10 m&sup2;)</strong></td><td>0.12 m&sup3; + 20% = 0.144 m&sup3; &times; 1.33 = 0.192 m&sup3; dry</td><td>Cement 1.1 bags (55 kg), Sand 0.15 m&sup3;</td><td>Mason 0.65, Mazdoor 0.65, Bhisti 0.20 + 1.5% water + 15% CP/OH</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why do we multiply wet concrete volume by 1.54 and wet mortar volume by 1.33?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">To account for voids between dry sand/aggregate particles and shrinkage/bulking when water is added.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>How many standard modular bricks (190×90×90 mm with 10 mm mortar) go into 1 m³ of brickwork?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">500 bricks per m³ (1 / (0.20 × 0.10 × 0.10)).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-4">
           <span class="chapter-num">Chapter 04</span>
@@ -309,7 +362,25 @@
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162" loading="lazy"><figcaption>Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked BBS Deductions &amp; Earthwork Volume Formulas (IS 2502)</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Parameter / Formula</th><th>Standard Expression</th><th>Worked Check</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Stirrup Cutting Length</strong></td><td>2(a + b) + 2(10d) &minus; 3(2d) &minus; 2(3d)</td><td>a, b = core centre-to-centre; deduct three 90&deg; bends (2d) + two 135&deg; hooks (3d)</td></tr>
+              <tr><td><strong>Bent-up Crank Length</strong></td><td>L<sub>straight</sub> + 0.42 &middot; D (for 45&deg; crank)</td><td>For D = 300 mm crank depth, extra length = 0.42 &times; 300 = +126 mm</td></tr>
+              <tr><td><strong>Unit Steel Weight</strong></td><td>w = d&sup2; / 162.2  [kg/m]</td><td>12 mm bar = 144 / 162.2 = 0.888 kg/m; 16 mm = 1.578 kg/m</td></tr>
+              <tr><td><strong>Earthwork (Trapezoidal vs. Prismoidal)</strong></td><td>V<sub>trap</sub> = (L/2)[A<sub>0</sub> + A<sub>n</sub> + 2&Sigma;A<sub>mid</sub>]</td><td>V<sub>prism</sub> = (L/3)[A<sub>0</sub> + A<sub>n</sub> + 4&Sigma;A<sub>odd</sub> + 2&Sigma;A<sub>even</sub>] (most accurate; even intervals)</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the unit weight per metre of a 16 mm steel reinforcement bar?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">16² / 162.2 = 1.578 kg/m.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>When is Simpson's / Prismoidal rule preferred over Trapezoidal rule for earthwork?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">When cross-sectional areas vary non-linearly along the alignment and the number of intervals is even.</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
@@ -361,7 +432,24 @@
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund" loading="lazy"><figcaption>Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund</figcaption></figure>
 </div>
-      </article>
+      
+          <h4>Worked Valuation, Depreciation &amp; Sinking Fund Table</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Concept</th><th>Formula</th><th>Worked Example</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Straight-Line Depreciation</strong></td><td>D = (C &minus; S) / n</td><td>Cost C = 50 L, Scrap S = 5 L (10%), Life n = 60 yr &rarr; D = 0.75 L/yr</td></tr>
+              <tr><td><strong>Sinking Fund Installment</strong></td><td>I = S<sub>cap</sub> &middot; i / [(1 + i)<sup>n</sup> &minus; 1]</td><td>To accumulate 45 L in 60 yr at i = 4% &rarr; I = 45 &times; 0.0042 = 0.189 L/yr</td></tr>
+              <tr><td><strong>Year&rsquo;s Purchase (YP)</strong></td><td>YP = 100 / R  (or 1 / (i<sub>p</sub> + s))</td><td>At 8% yield &rarr; YP = 100 / 8 = 12.5; Capitalized Value = Net Rent &times; YP</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Scrap Value and Salvage Value?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Scrap Value is the dismantled material value at the end of utility life (~10% of cost); Salvage Value is the value of an asset without dismantling.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>How is Capitalized Value calculated from Net Annual Rent?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Capitalized Value = Net Annual Rent × Year's Purchase (YP = 100 / Rate of Return).</div></div>
+          </div>
+</article>
 
         <article class="chapter" id="ch-6">
           <span class="chapter-num">Chapter 06</span>
@@ -410,7 +498,25 @@
           <div class="formula-box">Earnest Money Deposit (EMD): 1% &ndash; 2% of estimated cost (submitted with tender; forfeited if bidder backs out)<br>Security Deposit (SD): 5% &ndash; 10% of contract value (EMD adjusted + retention deducted from running bills)<br>Mobilisation Advance: 5% &ndash; 10% of contract value against bank guarantee; recovered pro-rata from RA bills<br>Price Escalation (CPWD 10CC): &Delta;V = W &times; [P<sub>m</sub>(M<sub>1</sub>&minus;M<sub>0</sub>)/M<sub>0</sub> + P<sub>l</sub>(L<sub>1</sub>&minus;L<sub>0</sub>)/L<sub>0</sub> + P<sub>f</sub>(F<sub>1</sub>&minus;F<sub>0</sub>)/F<sub>0</sub>]</div>
 
           <p><strong>Specifications:</strong> Brief specifications accompany preliminary estimates to define broad material class (e.g., first-class brickwork, M20 concrete). Detailed specifications form part of the contract document and prescribe material quality, mix proportions, workmanship tolerances, curing duration, and mode of measurement under IS 1200.</p>
-        </article>
+        
+          <h4>Tenders, Earnest Money, Security Deposit &amp; Contract Types</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Contract / Deposit</th><th>Standard Percentage / Mechanism</th><th>Risk &amp; Use Case</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Earnest Money Deposit (EMD)</strong></td><td>~2% of Estimated Cost (submitted with tender)</td><td>Guarantees bidder won&rsquo;t withdraw; refunded to unsuccessful bidders</td></tr>
+              <tr><td><strong>Security Deposit (SD)</strong></td><td>5&ndash;10% of Contract Value (incl. EMD + retention)</td><td>Held until Defect Liability Period (DLP, 6&ndash;12 months) passes</td></tr>
+              <tr><td><strong>Item-Rate vs. Lump-Sum</strong></td><td>Item-Rate: paid per measured BOQ qty; Lump-Sum: fixed total</td><td>Item-Rate suits variable foundations; Lump-Sum suits repetitive standard buildings</td></tr>
+              <tr><td><strong>EPC / Turnkey</strong></td><td>Single contractor handles Design + Build + Commissioning</td><td>Fast-track delivery; minimal owner scope changes permitted</td></tr>
+            </tbody>
+          </table>
+          <div class="chapter-check">
+            <div class="chapter-check-head">Self-Test Check</div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the standard Earnest Money Deposit (EMD) vs. Security Deposit percentage in CPWD contracts?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">EMD is ~2% submitted with the bid; Security Deposit is 5–10% held through the Defect Liability Period.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why is an Item-Rate contract safer than Lump-Sum when subsurface soil is uncertain?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Because actual excavated/foundation quantities are measured and paid per unit rate rather than guessed upfront.</div></div>
+          </div>
+</article>
       </section>
 
       <!-- ==================== PART II: SOLVED PYQs ==================== -->
@@ -588,7 +694,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Measurement Sheet</span><span class="key-chip">Abstract of Cost</span><span class="key-chip">6 Columns 250×250</span><span class="key-chip">250mm Wall</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Measurement Sheet</span><span class="key-chip">Abstract of Cost</span><span class="key-chip">6 Columns 250×250</span><span class="key-chip">250mm Wall</span></div>
   </div>
 </article><article class="q-card" id="EST-Q02" data-qid="EST-Q02" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -713,7 +822,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Flooring in Sqm</span><span class="key-chip">₹1,993 / Sqm</span><span class="key-chip">14.50–15.80 Sqm</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Flooring in Sqm</span><span class="key-chip">₹1,993 / Sqm</span><span class="key-chip">14.50–15.80 Sqm</span></div>
   </div>
 </article><article class="q-card" id="EST-Q03" data-qid="EST-Q03" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -837,7 +949,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Clear Wall Length</span><span class="key-chip">250mm Thick</span><span class="key-chip">₹6,882 / Cum</span><span class="key-chip">Net 11.88 Cum</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Clear Wall Length</span><span class="key-chip">250mm Thick</span><span class="key-chip">₹6,882 / Cum</span><span class="key-chip">Net 11.88 Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q04" data-qid="EST-Q04" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -961,7 +1076,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Perimeter × Height</span><span class="key-chip">₹295 / Sqm</span><span class="key-chip">IS 1200 Deductions</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Perimeter × Height</span><span class="key-chip">₹295 / Sqm</span><span class="key-chip">IS 1200 Deductions</span></div>
   </div>
 </article><article class="q-card" id="EST-Q05" data-qid="EST-Q05" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -1086,7 +1204,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight" loading="lazy"><figcaption>Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Frustum V=(h/3)(A1+A2+√A1A2)</span><span class="key-chip">Sub ₹8,000</span><span class="key-chip">Super ₹10,000</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Frustum V=(h/3)(A1+A2+√A1A2)</span><span class="key-chip">Sub ₹8,000</span><span class="key-chip">Super ₹10,000</span></div>
   </div>
 </article><article class="q-card" id="EST-Q06" data-qid="EST-Q06" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1128,7 +1249,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q07" data-qid="EST-Q07" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1170,7 +1294,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q08" data-qid="EST-Q08" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1212,7 +1339,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q09" data-qid="EST-Q09" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1254,7 +1384,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q10" data-qid="EST-Q10" data-session="Dec 2023" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1290,7 +1423,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q11" data-qid="EST-Q11" data-session="Dec 2023" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1330,7 +1466,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q12" data-qid="EST-Q12" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1372,7 +1511,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q13" data-qid="EST-Q13" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1408,7 +1550,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing Scrap Value (~10% dismantled material) with Salvage Value (undismantled), or using Gross Rent instead of Net Rent when multiplying by Year&rsquo;s Purchase.</div>
+          <div class="code-source">Source: CPWD Valuation Manual &amp; B.N. Dutta (Estimating and Costing in Civil Engineering)</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q14" data-qid="EST-Q14" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1447,7 +1592,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q15" data-qid="EST-Q15" data-session="Dec 2023" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1487,7 +1635,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q16" data-qid="EST-Q16" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1529,7 +1680,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Exam Sketch Ref: Depreciation, Sinking Fund & Valuation" loading="lazy"><figcaption>Exam Sketch Ref: Depreciation, Sinking Fund & Valuation</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q17" data-qid="EST-Q17" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1564,7 +1718,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q18" data-qid="EST-Q18" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1599,7 +1756,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q19" data-qid="EST-Q19" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1628,13 +1788,17 @@
     <div class="exam-answer">
             <h3>Carpet Area (RERA &amp; Architectural Norm)</h3>
 <p><strong>Carpet Area</strong> is the net usable floor area within an apartment or office where a carpet can actually be laid (bedrooms, living/dining, kitchen, toilets, internal passages). It excludes external/internal walls, balconies, common corridors, lift lobbies, and staircases. Typically equals <strong>50–75% of Plinth Area</strong> (residential ~65–70%; commercial ~70–75%).</p>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Carpet Area Check (100 m&sup2; Plinth Flat)</th></tr><tr><td><strong>Given</strong></td><td>Plinth Area = 100 m&sup2;; external/internal wall footprint = 14 m&sup2;; balcony = 8 m&sup2;; shaft = 2 m&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>Carpet Area (IS 3861) = Plinth Area &minus; (Wall Area + Balconies + Shafts + Common Circulation)</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>100 &minus; (14 + 8 + 2) = <strong>76 m&sup2;</strong> (RERA adds internal partition walls ~4 m&sup2; &rarr; ~80 m&sup2;). Check: 76% lies inside normal 60&ndash;80% residential range.</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q20" data-qid="EST-Q20" data-session="Dec 2023" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1663,13 +1827,17 @@
     <div class="exam-answer">
             <h3>Circulation Area (Horizontal &amp; Vertical)</h3>
 <p><strong>Circulation Area</strong> is the floor space dedicated strictly to movement within a building, divided into: (1) <strong>Horizontal Circulation</strong> (corridors, foyers, passages, verandahs: typically <strong>10–15%</strong> of Plinth Area) and (2) <strong>Vertical Circulation</strong> (staircases, lift shafts, escalators, ramps: typically <strong>4–5%</strong> of Plinth Area). Minimizing wasted circulation boosts Carpet-to-Plinth efficiency.</p>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Circulation Area Check (1,000 m&sup2; Institutional Floor)</th></tr><tr><td><strong>Given</strong></td><td>Plinth Area = 1,000 m&sup2;; corridors = 110 m&sup2;; 2 staircases + 2 lift lobbies = 48 m&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>Total Circulation % = (Horizontal + Vertical Circulation) / Plinth Area &times; 100</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>(110 + 48) / 1,000 = <strong>15.8%</strong> (11% horizontal + 4.8% vertical). Check: within NBC/CPWD 12&ndash;18% institutional benchmark.</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw 4 nested rectangles from Super Built-up (outermost) down to Carpet Area (innermost).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q21" data-qid="EST-Q21" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1711,7 +1879,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q22" data-qid="EST-Q22" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -1753,7 +1924,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q23" data-qid="EST-Q23" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
   <div class="q-head">
@@ -1795,7 +1969,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing Scrap Value (~10% dismantled material) with Salvage Value (undismantled), or using Gross Rent instead of Net Rent when multiplying by Year&rsquo;s Purchase.</div>
+          <div class="code-source">Source: CPWD Valuation Manual &amp; B.N. Dutta (Estimating and Costing in Civil Engineering)</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q24" data-qid="EST-Q24" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
   <div class="q-head">
@@ -1837,7 +2014,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison" loading="lazy"><figcaption>Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q25" data-qid="EST-Q25" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
   <div class="q-head">
@@ -1875,7 +2055,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q26" data-qid="EST-Q26" data-session="Dec 2023" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
   <div class="q-head">
@@ -1917,7 +2100,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q27" data-qid="EST-Q27" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -1953,7 +2139,10 @@
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q28" data-qid="EST-Q28" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -1986,13 +2175,17 @@
 Cost Overrun = ₹1.20 &minus; ₹1.00 = ₹0.20 Crore
 Percentage Increase = (0.20 / 1.00) &times; 100 = <strong>20%</strong></div>
 <p><em>CPWD Note:</em> Since excess exceeds <strong>5%</strong> of the sanctioned estimate, a formal <strong>Revised Estimate</strong> must be submitted for fresh Technical Sanction.</p>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Escalation / Contingency Check</th></tr><tr><td><strong>Given</strong></td><td>Base contractor estimate = INR 1.00 Cr; add 5% contingencies + 2% work-charged + 8% index escalation.</td></tr><tr><td><strong>Formula</strong></td><td>Revised Estimate = Base &times; (1 + 0.08) + Base &times; (0.05 + 0.02)</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>1.08 Cr + 0.07 Cr = <strong>INR 1.15 Cr</strong>. Check: Revised estimate exceeds original sanction by 15% (&gt; 10% threshold &rarr; requires Revised Administrative Approval).</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Earnest Money Deposit (~2% bid security) with Security Deposit (5&ndash;10% performance retention), or omitting Defect Liability Period (DLP) terms.</div>
+          <div class="code-source">Source: CPWD Works Manual &amp; General Financial Rules (GFR)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q29" data-qid="EST-Q29" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2032,7 +2225,10 @@ Total Material Cost = ₹6,51,429 &approx; <strong>₹6,50,000</strong></div>
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q30" data-qid="EST-Q30" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2071,7 +2267,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q31" data-qid="EST-Q31" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2107,7 +2306,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q32" data-qid="EST-Q32" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2143,7 +2345,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing Scrap Value (~10% dismantled material) with Salvage Value (undismantled), or using Gross Rent instead of Net Rent when multiplying by Year&rsquo;s Purchase.</div>
+          <div class="code-source">Source: CPWD Valuation Manual &amp; B.N. Dutta (Estimating and Costing in Civil Engineering)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q33" data-qid="EST-Q33" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2179,7 +2384,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q34" data-qid="EST-Q34" data-session="Dec 2023" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -2215,7 +2423,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q35" data-qid="EST-Q35" data-session="Dec 2023" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
   <div class="q-head">
@@ -2340,7 +2551,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Sheet 3/3</span><span class="key-chip">Section XX'</span><span class="key-chip">PCC 1:3:6</span><span class="key-chip">Zone A &amp; B</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Sheet 3/3</span><span class="key-chip">Section XX'</span><span class="key-chip">PCC 1:3:6</span><span class="key-chip">Zone A &amp; B</span></div>
   </div>
 </article><article class="q-card" id="EST-Q36" data-qid="EST-Q36" data-session="Dec 2024" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -2466,7 +2680,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Raw C/L 53.70m</span><span class="key-chip">6 T-Junctions</span><span class="key-chip">Net Super 42.912 Cum</span><span class="key-chip">Total ₹5,11,236</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Raw C/L 53.70m</span><span class="key-chip">6 T-Junctions</span><span class="key-chip">Net Super 42.912 Cum</span><span class="key-chip">Total ₹5,11,236</span></div>
   </div>
 </article><article class="q-card" id="EST-Q37" data-qid="EST-Q37" data-session="Dec 2024" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
   <div class="q-head">
@@ -2582,7 +2799,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">PCC 1100×100</span><span class="key-chip">DPC 40mm</span><span class="key-chip">Plinth +450</span><span class="key-chip">Wall 3000mm</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">PCC 1100×100</span><span class="key-chip">DPC 40mm</span><span class="key-chip">Plinth +450</span><span class="key-chip">Wall 3000mm</span></div>
   </div>
 </article><article class="q-card" id="EST-Q38" data-qid="EST-Q38" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -2623,7 +2843,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q39" data-qid="EST-Q39" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -2664,7 +2887,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q40" data-qid="EST-Q40" data-session="Dec 2024" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -2705,7 +2931,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q41" data-qid="EST-Q41" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -2744,7 +2973,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q42" data-qid="EST-Q42" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -2779,7 +3011,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">BCI = 100 Base</span><span class="key-chip">22% × 7% = 1.54%</span><span class="key-chip">Budget Escalation</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">BCI = 100 Base</span><span class="key-chip">22% × 7% = 1.54%</span><span class="key-chip">Budget Escalation</span></div>
   </div>
 </article><article class="q-card" id="EST-Q43" data-qid="EST-Q43" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -2819,7 +3054,10 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">37,500 Sqm</span><span class="key-chip">PAR ₹25,000</span><span class="key-chip">₹93.75–96.00 Cr</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">37,500 Sqm</span><span class="key-chip">PAR ₹25,000</span><span class="key-chip">₹93.75–96.00 Cr</span></div>
   </div>
 </article><article class="q-card" id="EST-Q44" data-qid="EST-Q44" data-session="Dec 2024" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -2858,7 +3096,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">2500 × 0.15</span><span class="key-chip">375 Cum/floor</span><span class="key-chip">5,625 Cum Total</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">2500 × 0.15</span><span class="key-chip">375 Cum/floor</span><span class="key-chip">5,625 Cum Total</span></div>
   </div>
 </article><article class="q-card" id="EST-Q45" data-qid="EST-Q45" data-session="Dec 2022" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -2963,7 +3204,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">2 Rooms 3×6 &amp; 4×6</span><span class="key-chip">6 Cols 300×300</span><span class="key-chip">Steel 115 kg/Cum</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting crank extra length (+0.42D), hook allowance (9d each), or bend deductions (90&deg; = 2d), or using d&sup2;/162 in cm instead of mm.</div>
+          <div class="code-source">Source: IS 2502:1963 (Code of Practice for Bending and Fixing of Bars for Concrete Reinforcement)</div>
+          <div class="key-chips"><span class="key-chip">2 Rooms 3×6 &amp; 4×6</span><span class="key-chip">6 Cols 300×300</span><span class="key-chip">Steel 115 kg/Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q46" data-qid="EST-Q46" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3004,7 +3248,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q47" data-qid="EST-Q47" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3045,7 +3292,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q48" data-qid="EST-Q48" data-session="Dec 2022" data-topic="Rate Analysis" data-type="Numerical / Drawing" data-repeated="false">
   <div class="q-head">
@@ -3089,7 +3339,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">500 Bricks/Cum</span><span class="key-chip">CM 1:4</span><span class="key-chip">Sheet 3/4 Rates</span><span class="key-chip">₹3,982.70/Cum</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">500 Bricks/Cum</span><span class="key-chip">CM 1:4</span><span class="key-chip">Sheet 3/4 Rates</span><span class="key-chip">₹3,982.70/Cum</span></div>
   </div>
 </article><article class="q-card" id="EST-Q49" data-qid="EST-Q49" data-session="Dec 2022" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3130,7 +3383,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing Scrap Value (~10% dismantled material) with Salvage Value (undismantled), or using Gross Rent instead of Net Rent when multiplying by Year&rsquo;s Purchase.</div>
+          <div class="code-source">Source: CPWD Valuation Manual &amp; B.N. Dutta (Estimating and Costing in Civil Engineering)</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q50" data-qid="EST-Q50" data-session="Dec 2022" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -3177,7 +3433,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth 49.68 Sqm</span><span class="key-chip">Carpet 42.00 Sqm</span><span class="key-chip">Total ₹8,47,305</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth 49.68 Sqm</span><span class="key-chip">Carpet 42.00 Sqm</span><span class="key-chip">Total ₹8,47,305</span></div>
   </div>
 </article><article class="q-card" id="EST-Q51" data-qid="EST-Q51" data-session="Dec 2022" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3219,7 +3478,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q52" data-qid="EST-Q52" data-session="Dec 2022" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3258,7 +3520,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Earnest Money Deposit (~2% bid security) with Security Deposit (5&ndash;10% performance retention), or omitting Defect Liability Period (DLP) terms.</div>
+          <div class="code-source">Source: CPWD Works Manual &amp; General Financial Rules (GFR)</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q53" data-qid="EST-Q53" data-session="Dec 2022" data-topic="MCQs &amp; Concrete Mixes" data-type="MCQ" data-repeated="false">
   <div class="q-head">
@@ -3302,7 +3567,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
   </div>
 </article><article class="q-card" id="EST-Q54" data-qid="EST-Q54" data-session="Dec 2022" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
   <div class="q-head">
@@ -3426,7 +3694,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Sheet 3/4</span><span class="key-chip">CPWD Rates</span><span class="key-chip">Carriage Included</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Sheet 3/4</span><span class="key-chip">CPWD Rates</span><span class="key-chip">Carriage Included</span></div>
   </div>
 </article><article class="q-card" id="EST-Q55" data-qid="EST-Q55" data-session="Dec 2019" data-topic="Quantity Take-off" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -3537,7 +3808,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">DSR ₹4,000</span><span class="key-chip">BCI 104→110</span><span class="key-chip">₹4,230.77/Cum</span><span class="key-chip">5% Contingencies</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">DSR ₹4,000</span><span class="key-chip">BCI 104→110</span><span class="key-chip">₹4,230.77/Cum</span><span class="key-chip">5% Contingencies</span></div>
   </div>
 </article><article class="q-card" id="EST-Q56" data-qid="EST-Q56" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3572,7 +3846,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Plinth Area</span><span class="key-chip">Carpet (RERA)</span><span class="key-chip">Circulation 10–15%</span><span class="key-chip">Super Built-up</span></div>
   </div>
 </article><article class="q-card" id="EST-Q57" data-qid="EST-Q57" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -3626,7 +3903,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q58" data-qid="EST-Q58" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -3680,7 +3960,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q59" data-qid="EST-Q59" data-session="Dec 2019" data-topic="Area &amp; Preliminary Estimates" data-type="Numerical / Drawing" data-repeated="true">
   <div class="q-head">
@@ -3734,7 +4017,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
   </div>
 </article><article class="q-card" id="EST-Q60" data-qid="EST-Q60" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3776,7 +4062,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q61" data-qid="EST-Q61" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3818,7 +4107,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q62" data-qid="EST-Q62" data-session="Dec 2019" data-topic="Estimation Theory &amp; Sanctions" data-type="Differentiation" data-repeated="true">
   <div class="q-head">
@@ -3860,7 +4152,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
   </div>
 </article><article class="q-card" id="EST-Q63" data-qid="EST-Q63" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3895,7 +4190,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q64" data-qid="EST-Q64" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3934,7 +4232,10 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q65" data-qid="EST-Q65" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -3963,13 +4264,17 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
     <div class="exam-answer">
             <h3>Drawbacks of CPWD Cost Index (BCI) Calculation</h3>
 <p>CPWD BCI relies on fixed basket weightages calibrated for conventional low/mid-rise masonry-and-RCC buildings. Consequently, it (1) ignores cost swings in modern aluminum/glass curtain walls, AAC blocks, and MEP/HVAC/lift packages; (2) uses a single city index that misses local site anomalies (rock/dewatering); and (3) lags behind sudden spot-price spikes in steel or sand.</p>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked BCI Limitation Check</th></tr><tr><td><strong>Given</strong></td><td>Uniform CPWD BCI = 135 applied to basement-heavy urban hospital vs. simple school.</td></tr><tr><td><strong>Check</strong></td><td>CPWD BCI weights standard above-ground residential/office inputs; deep dewatering, RCC piling, MEP/HVAC chillers (35&ndash;45% of hospital cost), and local quarry lead require separate weighted market adjustment.</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Base Year (100) → Weighted Inputs → Updated City Rate = Base × (BCI_curr / BCI_base).
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q66" data-qid="EST-Q66" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -4006,7 +4311,10 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q67" data-qid="EST-Q67" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -4035,13 +4343,17 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
     <div class="exam-answer">
             <h3>Rate Analysis: Definition &amp; Purpose (10 Marks)</h3>
 <p><strong>Rate Analysis</strong> breaks down a unit construction item (e.g., 1 m³ RCC or brickwork) into exact material quantities, carriage, skilled/unskilled labour output, T&amp;P, <strong>1.5% water charges</strong>, and <strong>15% contractor profit &amp; overheads</strong>. <strong>Purpose:</strong> (1) Prepares accurate departmental estimates; (2) Benchmarks contractor tenders against fair cost; (3) Derives rates for non-scheduled (NS) items; (4) Assesses impact of wage/material inflation.</p>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Tender EMD &amp; Security Deposit Check</th></tr><tr><td><strong>Given</strong></td><td>Estimated Cost Put to Tender = INR 2.50 Cr.</td></tr><tr><td><strong>Formula</strong></td><td>EMD = 2% of Estimated Cost; Total Security Deposit = 5% of Contract Value (incl. EMD).</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>EMD = <strong>INR 5.00 Lakh</strong> (submitted with bid); Total SD = <strong>INR 12.50 Lakh</strong> (INR 7.50 L deducted from running bills, released after DLP).</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q68" data-qid="EST-Q68" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -4075,13 +4387,17 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
   <li><strong>Labour Wages &amp; Skill Output:</strong> Regional daily wages for masons, carpenters, and beldars, plus site productivity.</li>
   <li><strong>Site Conditions &amp; Height:</strong> Vertical lift above 1st floor, dewatering, congested urban access, and contractor overhead/profit margins (15%).</li>
 </ul>
+          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Earthwork Excavation Volume (30 m Trench)</th></tr><tr><td><strong>Given</strong></td><td>Trench length L = 30 m; top width = 1.6 m; bottom width = 1.0 m; depth = 1.5 m.</td></tr><tr><td><strong>Formula</strong></td><td>Cross-Sectional Area A = ((B<sub>top</sub> + B<sub>bot</sub>) / 2) &times; d; Volume V = A &times; L</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>A = ((1.6 + 1.0)/2) &times; 1.5 = 1.95 m&sup2;; V = 1.95 &times; 30 = <strong>58.5 m&sup3;</strong> (+20&ndash;30% bulking for carting away).</td></tr></table></div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-stage Rate Analysis stack: Materials + Labour + 1.5% Water + 15% CP&amp;OH.
           <div class="plate-grid sketch-ref-grid">
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
+          <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
   </div>
 </article><article class="q-card" id="EST-Q69" data-qid="EST-Q69" data-session="Dec 2019" data-topic="Rate Analysis" data-type="Numerical / Drawing" data-repeated="false">
   <div class="q-head">
@@ -4120,7 +4436,10 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Dry Factor 1.54</span><span class="key-chip">167 Bags Cement</span><span class="key-chip">5.775 Cum Sand</span><span class="key-chip">11.55 Cum Agg</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">Dry Factor 1.54</span><span class="key-chip">167 Bags Cement</span><span class="key-chip">5.775 Cum Sand</span><span class="key-chip">11.55 Cum Agg</span></div>
   </div>
 </article><article class="q-card" id="EST-Q70" data-qid="EST-Q70" data-session="Dec 2019" data-topic="Cost Index (BCI)" data-type="Theory / Short Note" data-repeated="true">
   <div class="q-head">
@@ -4162,7 +4481,10 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Exam Sketch Ref: Depreciation, Sinking Fund & Valuation" loading="lazy"><figcaption>Exam Sketch Ref: Depreciation, Sinking Fund & Valuation</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Earnest Money Deposit (~2% bid security) with Security Deposit (5&ndash;10% performance retention), or omitting Defect Liability Period (DLP) terms.</div>
+          <div class="code-source">Source: CPWD Works Manual &amp; General Financial Rules (GFR)</div>
+          <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
   </div>
 </article><article class="q-card" id="EST-Q71" data-qid="EST-Q71" data-session="Dec 2019" data-topic="Quantity Take-off" data-type="Drawing / Data Reference" data-repeated="false">
   <div class="q-head">
@@ -4269,7 +4591,10 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
 <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
 </div>
           </div>
-    <div class="key-chips"><span class="key-chip">5 Rooms</span><span class="key-chip">Wall 0.30m</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">Chhaja 0.50m</span></div>
+    
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
+          <div class="key-chips"><span class="key-chip">5 Rooms</span><span class="key-chip">Wall 0.30m</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">Chhaja 0.50m</span></div>
   </div>
 </article>
 
@@ -4323,6 +4648,9 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Wall Section Take-Off (Foundation to Slab)" loading="lazy"><figcaption>Wall Section Take-Off (Foundation to Slab)</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Earnest Money Deposit (~2% bid security) with Security Deposit (5&ndash;10% performance retention), or omitting Defect Liability Period (DLP) terms.</div>
+          <div class="code-source">Source: CPWD Works Manual &amp; General Financial Rules (GFR)</div>
           <div class="key-chips">
             <span class="key-chip">Gross C/L = 24.00 m</span>
             <span class="key-chip">4 T-Junctions</span>
@@ -4368,6 +4696,9 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Carpet vs Built-Up vs Super Built-Up Area" loading="lazy"><figcaption>Carpet, Built-Up &amp; Super Built-Up Area</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
           <div class="key-chips">
             <span class="key-chip">PAR &times; Plinth Area</span>
             <span class="key-chip">BOQ + Abstract</span>
@@ -4420,6 +4751,9 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="PAR & Building Cost Index Escalation" loading="lazy"><figcaption>PAR &amp; Building Cost Index Escalation</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
+          <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
           <div class="key-chips">
             <span class="key-chip">Index 100 &rarr; 143</span>
             <span class="key-chip">₹3.90 Cr &times; 1.43</span>
@@ -4478,6 +4812,9 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="CPWD Rate Analysis Cost Stack" loading="lazy"><figcaption>CPWD Rate Analysis Cost Stack</figcaption></figure>
             </div>
           </div>
+          
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
+          <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
           <div class="key-chips">
             <span class="key-chip">Materials ₹4,601</span>
             <span class="key-chip">+1% Water +15% COP</span>
@@ -4491,10 +4828,12 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           No questions match your current filters. Try clearing the search box or switching to "All".
         </div>
       </section>
+    
+      <footer class="subject-footer"><span>Last reviewed: Dec 2025 &middot; AR 5.06 Estimating &amp; Costing</span><a href="https://github.com/lobhasjaywant-png/barch-5th-sem-pyq-visualiser/issues/new?title=AR+5.06+Correction" target="_blank" rel="noopener">Report an error &rarr;</a></footer>
     </main>
   </div>
 
-  <script src="./core.js?v=20261205b"></script>
+  <script src="./core.js?v=20261205c"></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'estimating-costing' });
   </script>

@@ -93,6 +93,34 @@
         "HOA-Q25",
         "HOA-Q26"
       ],
+      "likelihoodMap": {
+        "HOA-Q01": "low",
+        "HOA-Q02": "medium",
+        "HOA-Q03": "high",
+        "HOA-Q04": "high",
+        "HOA-Q05": "medium",
+        "HOA-Q06": "low",
+        "HOA-Q07": "medium",
+        "HOA-Q08": "medium",
+        "HOA-Q09": "medium",
+        "HOA-Q10": "high",
+        "HOA-Q11": "medium",
+        "HOA-Q12": "medium",
+        "HOA-Q13": "medium",
+        "HOA-Q14": "high",
+        "HOA-Q15": "medium",
+        "HOA-Q16": "medium",
+        "HOA-Q17": "high",
+        "HOA-Q18": "medium",
+        "HOA-Q19": "medium",
+        "HOA-Q20": "high",
+        "HOA-Q21": "high",
+        "HOA-Q22": "high",
+        "HOA-Q23": "high",
+        "HOA-Q24": "high",
+        "HOA-Q25": "high",
+        "HOA-Q26": "high"
+      },
       "formulas": []
     },
     "bc": {
@@ -182,6 +210,36 @@
         "BC-Q27",
         "BC-Q28"
       ],
+      "likelihoodMap": {
+        "BC-Q01": "high",
+        "BC-Q02": "high",
+        "BC-Q03": "medium",
+        "BC-Q04": "high",
+        "BC-Q05": "high",
+        "BC-Q06": "high",
+        "BC-Q07": "high",
+        "BC-Q08": "high",
+        "BC-Q09": "high",
+        "BC-Q10": "high",
+        "BC-Q11": "medium",
+        "BC-Q12": "medium",
+        "BC-Q13": "high",
+        "BC-Q14": "high",
+        "BC-Q15": "medium",
+        "BC-Q16": "high",
+        "BC-Q17": "high",
+        "BC-Q18": "high",
+        "BC-Q19": "high",
+        "BC-Q20": "high",
+        "BC-Q21": "medium",
+        "BC-Q22": "high",
+        "BC-Q23": "high",
+        "BC-Q24": "high",
+        "BC-Q25": "high",
+        "BC-Q26": "medium",
+        "BC-Q27": "medium",
+        "BC-Q28": "high"
+      },
       "formulas": [
         {
           "heading": "Passive Solar Heating & Cooling",
@@ -301,6 +359,57 @@
         "TOS-Q48",
         "TOS-Q49"
       ],
+      "likelihoodMap": {
+        "TOS-Q01": "medium",
+        "TOS-Q02": "medium",
+        "TOS-Q03": "high",
+        "TOS-Q04": "high",
+        "TOS-Q05": "medium",
+        "TOS-Q06": "high",
+        "TOS-Q07": "medium",
+        "TOS-Q08": "medium",
+        "TOS-Q09": "medium",
+        "TOS-Q10": "low",
+        "TOS-Q11": "low",
+        "TOS-Q12": "medium",
+        "TOS-Q13": "medium",
+        "TOS-Q14": "medium",
+        "TOS-Q15": "high",
+        "TOS-Q16": "high",
+        "TOS-Q17": "high",
+        "TOS-Q18": "high",
+        "TOS-Q19": "high",
+        "TOS-Q20": "medium",
+        "TOS-Q21": "high",
+        "TOS-Q22": "medium",
+        "TOS-Q23": "high",
+        "TOS-Q24": "medium",
+        "TOS-Q25": "medium",
+        "TOS-Q26": "high",
+        "TOS-Q27": "high",
+        "TOS-Q28": "high",
+        "TOS-Q29": "high",
+        "TOS-Q30": "medium",
+        "TOS-Q31": "high",
+        "TOS-Q32": "high",
+        "TOS-Q33": "high",
+        "TOS-Q34": "medium",
+        "TOS-Q35": "high",
+        "TOS-Q36": "medium",
+        "TOS-Q37": "medium",
+        "TOS-Q38": "medium",
+        "TOS-Q39": "medium",
+        "TOS-Q40": "high",
+        "TOS-Q41": "medium",
+        "TOS-Q42": "high",
+        "TOS-Q43": "high",
+        "TOS-Q44": "high",
+        "TOS-Q45": "high",
+        "TOS-Q46": "medium",
+        "TOS-Q47": "high",
+        "TOS-Q48": "high",
+        "TOS-Q49": "high"
+      },
       "formulas": [
         {
           "heading": "Static Indeterminacy (D s = D se + D si )",
@@ -429,6 +538,63 @@
         "HVAC-Q54",
         "HVAC-Q55"
       ],
+      "likelihoodMap": {
+        "HVAC-Q01": "medium",
+        "HVAC-Q02": "medium",
+        "HVAC-Q03": "medium",
+        "HVAC-Q04": "high",
+        "HVAC-Q05": "medium",
+        "HVAC-Q06": "high",
+        "HVAC-Q07": "medium",
+        "HVAC-Q08": "medium",
+        "HVAC-Q09": "medium",
+        "HVAC-Q10": "medium",
+        "HVAC-Q11": "medium",
+        "HVAC-Q12": "medium",
+        "HVAC-Q13": "medium",
+        "HVAC-Q14": "medium",
+        "HVAC-Q15": "medium",
+        "HVAC-Q16": "high",
+        "HVAC-Q17": "medium",
+        "HVAC-Q18": "medium",
+        "HVAC-Q19": "high",
+        "HVAC-Q20": "medium",
+        "HVAC-Q21": "high",
+        "HVAC-Q22": "high",
+        "HVAC-Q23": "medium",
+        "HVAC-Q24": "high",
+        "HVAC-Q25": "high",
+        "HVAC-Q26": "high",
+        "HVAC-Q27": "medium",
+        "HVAC-Q28": "high",
+        "HVAC-Q29": "high",
+        "HVAC-Q30": "high",
+        "HVAC-Q31": "high",
+        "HVAC-Q32": "medium",
+        "HVAC-Q33": "medium",
+        "HVAC-Q34": "high",
+        "HVAC-Q35": "high",
+        "HVAC-Q36": "high",
+        "HVAC-Q37": "high",
+        "HVAC-Q38": "high",
+        "HVAC-Q39": "medium",
+        "HVAC-Q40": "high",
+        "HVAC-Q41": "low",
+        "HVAC-Q42": "medium",
+        "HVAC-Q43": "high",
+        "HVAC-Q44": "high",
+        "HVAC-Q45": "high",
+        "HVAC-Q46": "high",
+        "HVAC-Q47": "high",
+        "HVAC-Q48": "medium",
+        "HVAC-Q49": "medium",
+        "HVAC-Q50": "high",
+        "HVAC-Q51": "high",
+        "HVAC-Q52": "high",
+        "HVAC-Q53": "high",
+        "HVAC-Q54": "high",
+        "HVAC-Q55": "medium"
+      },
       "formulas": [
         {
           "heading": "Key Formula",
@@ -555,6 +721,48 @@
         "ESR-Q39",
         "ESR-Q40"
       ],
+      "likelihoodMap": {
+        "ESR-Q01": "low",
+        "ESR-Q02": "low",
+        "ESR-Q03": "low",
+        "ESR-Q04": "low",
+        "ESR-Q05": "medium",
+        "ESR-Q06": "low",
+        "ESR-Q07": "low",
+        "ESR-Q08": "medium",
+        "ESR-Q09": "medium",
+        "ESR-Q10": "low",
+        "ESR-Q11": "low",
+        "ESR-Q12": "medium",
+        "ESR-Q13": "medium",
+        "ESR-Q14": "high",
+        "ESR-Q15": "medium",
+        "ESR-Q16": "low",
+        "ESR-Q17": "high",
+        "ESR-Q18": "high",
+        "ESR-Q19": "low",
+        "ESR-Q20": "high",
+        "ESR-Q21": "medium",
+        "ESR-Q22": "high",
+        "ESR-Q23": "medium",
+        "ESR-Q24": "high",
+        "ESR-Q25": "high",
+        "ESR-Q26": "high",
+        "ESR-Q27": "high",
+        "ESR-Q28": "medium",
+        "ESR-Q29": "medium",
+        "ESR-Q30": "high",
+        "ESR-Q31": "medium",
+        "ESR-Q32": "medium",
+        "ESR-Q33": "high",
+        "ESR-Q34": "medium",
+        "ESR-Q35": "high",
+        "ESR-Q36": "high",
+        "ESR-Q37": "medium",
+        "ESR-Q38": "high",
+        "ESR-Q39": "high",
+        "ESR-Q40": "medium"
+      },
       "formulas": [
         {
           "heading": "Energy Codes, Glazing Physics & Green Ratings (NBC Part 11, ECSBC 2024, ENS, GRIHA, IGBC)",
@@ -698,6 +906,83 @@
         "EST-Q74",
         "EST-Q75"
       ],
+      "likelihoodMap": {
+        "EST-Q01": "high",
+        "EST-Q02": "high",
+        "EST-Q03": "high",
+        "EST-Q04": "high",
+        "EST-Q05": "high",
+        "EST-Q06": "high",
+        "EST-Q07": "high",
+        "EST-Q08": "high",
+        "EST-Q09": "high",
+        "EST-Q10": "medium",
+        "EST-Q11": "medium",
+        "EST-Q12": "high",
+        "EST-Q13": "medium",
+        "EST-Q14": "medium",
+        "EST-Q15": "medium",
+        "EST-Q16": "high",
+        "EST-Q17": "high",
+        "EST-Q18": "high",
+        "EST-Q19": "high",
+        "EST-Q20": "high",
+        "EST-Q21": "high",
+        "EST-Q22": "high",
+        "EST-Q23": "high",
+        "EST-Q24": "high",
+        "EST-Q25": "high",
+        "EST-Q26": "high",
+        "EST-Q27": "low",
+        "EST-Q28": "low",
+        "EST-Q29": "low",
+        "EST-Q30": "low",
+        "EST-Q31": "low",
+        "EST-Q32": "low",
+        "EST-Q33": "low",
+        "EST-Q34": "low",
+        "EST-Q35": "medium",
+        "EST-Q36": "high",
+        "EST-Q37": "medium",
+        "EST-Q38": "high",
+        "EST-Q39": "high",
+        "EST-Q40": "high",
+        "EST-Q41": "high",
+        "EST-Q42": "high",
+        "EST-Q43": "high",
+        "EST-Q44": "high",
+        "EST-Q45": "high",
+        "EST-Q46": "medium",
+        "EST-Q47": "medium",
+        "EST-Q48": "low",
+        "EST-Q49": "high",
+        "EST-Q50": "high",
+        "EST-Q51": "high",
+        "EST-Q52": "medium",
+        "EST-Q53": "low",
+        "EST-Q54": "medium",
+        "EST-Q55": "high",
+        "EST-Q56": "high",
+        "EST-Q57": "high",
+        "EST-Q58": "high",
+        "EST-Q59": "high",
+        "EST-Q60": "high",
+        "EST-Q61": "high",
+        "EST-Q62": "high",
+        "EST-Q63": "medium",
+        "EST-Q64": "medium",
+        "EST-Q65": "medium",
+        "EST-Q66": "medium",
+        "EST-Q67": "medium",
+        "EST-Q68": "medium",
+        "EST-Q69": "low",
+        "EST-Q70": "medium",
+        "EST-Q71": "medium",
+        "EST-Q72": "high",
+        "EST-Q73": "high",
+        "EST-Q74": "high",
+        "EST-Q75": "high"
+      },
       "formulas": [
         {
           "heading": "Preliminary vs. Detailed Estimates",
@@ -857,7 +1142,8 @@
         "Gerrit Rietveld",
         "Michael Graves",
         "Indo-Saracenic Masters"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -876,7 +1162,8 @@
         "Jawahar Kala Kendra",
         "Sangath Doshi",
         "Climate + Craft"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -895,7 +1182,8 @@
         "Raisina Hill",
         "Kingsway Axis",
         "1911–1931"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -914,7 +1202,8 @@
         "Pilotis",
         "Plan Libre",
         "Promenade Architecturale"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -933,7 +1222,8 @@
         "Exeter Library",
         "IIM Ahmedabad",
         "Silence & Light"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -953,7 +1243,8 @@
         "Suez Canal 1869",
         "F. W. Stevens (VT 1888)",
         "Bombay High Court"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -973,7 +1264,8 @@
         "Burton & Turner",
         "Henri Labrouste",
         "Ste-Geneviève"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -993,7 +1285,8 @@
         "Galerie des Machines 115m",
         "3-Hinged Arch",
         "Eiffel Tower 300m"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1013,7 +1306,8 @@
         "Civil Lines",
         "Shimla Ridge & Mall",
         "Viceregal Lodge 1888"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1032,7 +1326,8 @@
         "Onion Dome",
         "Chhatri & Chajja",
         "Mysore Palace"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1051,7 +1346,8 @@
         "Schroder House",
         "Cafe de Unie",
         "Neoplasticism"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1070,7 +1366,8 @@
         "Pinwheel Plan",
         "Curtain Wall",
         "Form Follows Function"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1089,7 +1386,8 @@
         "Cantilevered RCC",
         "Organic Architecture",
         "Mitered Glass"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1108,7 +1406,8 @@
         "Five Points",
         "Hanging Garden",
         "Central Ramp"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1127,7 +1426,8 @@
         "4 Onion-Domed Towers",
         "Great Hall",
         "Byzantine-Saracenic"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1146,7 +1446,8 @@
         "Apsidal Hall + Rose Window",
         "Rajabai Tower (85m)",
         "Polychrome Basalt/Limestone"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1165,7 +1466,8 @@
         "Less is More",
         "Farnsworth House",
         "International Style"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1185,7 +1487,8 @@
         "Khas-Khas & Punkah",
         "1–5 Acre Compound",
         "Porte-Cochère"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1204,7 +1507,8 @@
         "Double Coding",
         "Vanna Venturi House",
         "Michael Graves"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1223,7 +1527,8 @@
         "Raisina Hill",
         "Kingsway & Queensway",
         "Hexagonal Grid"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1241,7 +1546,8 @@
         "Rietveld 1924 (De Stijl)",
         "Wright 1935 (Organic)",
         "Le Corbusier 5 Points"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1258,7 +1564,8 @@
         "Labrouste & Eiffel (Iron)",
         "Crystal Palace 1851 (Glass)",
         "Hennebique & Perret (RCC)"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1276,7 +1583,8 @@
         "Raisina Hill & Rajpath",
         "Garden City + Baroque",
         "Chhajja / Jaali / Sanchi Dome"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1293,7 +1601,8 @@
         "Shimla (Ridge & Mall)",
         "Altitude = Race & Class",
         "Lower Bazaar Segregation"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1311,7 +1620,8 @@
         "Art & Technology Unity",
         "Dessau Pinwheel (1925–26)",
         "Glass Curtain Wall"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1329,7 +1639,8 @@
         "Venturi \"Less is a bore\"",
         "Graves / Johnson / Moore",
         "Critical Regionalism"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "chapter",
@@ -1437,7 +1748,8 @@
         "4×10 = 40 Marks",
         "15 min / part",
         "Section + Arrows"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1455,7 +1767,8 @@
         "50–100mm Air Gap",
         "Thermosyphon Vents",
         "8–10 hr Time Lag"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1473,7 +1786,8 @@
         "30–50mm Air Gap",
         "Evapotranspiration",
         "Drip + Gutter"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1491,7 +1805,8 @@
         "150–300mm Curb",
         "Laminated DGU",
         "Stack Effect"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1509,7 +1824,8 @@
         "APP / HDPE 1.5mm",
         "PVC Waterstop",
         "Bentonite / Sump"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1527,7 +1843,8 @@
         "Evaporative Cooling",
         "Wind Catcher",
         "Courtyard + Jaali"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1545,7 +1862,8 @@
         "Foam Concrete",
         "Rockwool 48kg/m³",
         "ECBC U ≤ 0.33"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1562,7 +1880,8 @@
         "Scale 1:5",
         "M30/M35 RCC",
         "B1 + B2 (-6.6m)"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1580,7 +1899,8 @@
         "4mm APP / HDPE",
         "230mm PVC Waterstop",
         "115mm Brick Protection"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1598,7 +1918,8 @@
         "WP +300mm Reglet",
         "Sill +450mm NGL",
         "Z-Louvers + Mesh"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1616,7 +1937,8 @@
         "24m Total Run",
         "≥2.4m Headroom",
         "Top & Bottom Drains"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1634,7 +1956,8 @@
         "1:80 Slope",
         "Drainage Cell + Geotextile",
         "Root-Resistant APP"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1652,7 +1975,8 @@
         "1:20 Transition",
         "2–5% Super-Elevation",
         "Column Crash Guard"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1669,7 +1993,8 @@
         "Scale 1:25",
         "-6.6m to +1.2m",
         "Continuous Tanking"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1686,7 +2011,8 @@
         "E–W Elongated Plan",
         "Summer 82° / Winter 38°",
         "Rat-Trap Cavity Wall"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1704,7 +2030,8 @@
         "40mm Air Cavity",
         "M10 SS Anchors",
         "16mm Drip + Gutter"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1721,7 +2048,8 @@
         "6m × 15m Intensive",
         "300–600mm Soil",
         "Drip + Pop-Up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1739,7 +2067,8 @@
         "MS RHS + Al Cap",
         "24mm Laminated DGU",
         "300mm Curb + Flashing"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1757,7 +2086,8 @@
         "300×600 Edge Beams",
         "DI D400 Grating",
         "Silt + Oil Trap"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1775,7 +2105,8 @@
         "Atrium vs Courtyard",
         "Positive vs Negative WP",
         "Facade vs Living Wall"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1792,7 +2123,8 @@
         "8.5m × 17m",
         "300mm Gravel Border",
         "Reglet + Flashing"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1809,7 +2141,8 @@
         "5m × 5m (1.25m Grid)",
         "120×60 MS RHS",
         "PVB Laminated DGU"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1827,7 +2160,8 @@
         "20mm Plinth DPC",
         "Balcony -50mm Step",
         "Brickbat Coba + Mosaic"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1845,7 +2179,8 @@
         "Wellpoint Drawdown",
         "NBC Part 4 Atrium",
         "Smoke Curtains + Exhaust"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1862,7 +2197,8 @@
         "Scale 1:25",
         "B2 to GF Roof",
         "4 Floor Levels"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1880,7 +2216,8 @@
         "300mm WP Turn-up",
         "Granite Threshold",
         "-15mm FFL Drop"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1897,7 +2234,8 @@
         "8m × 5m Terrace",
         "150mm Threshold",
         "7-Layer Buildup"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -1914,7 +2252,8 @@
         "3m × 4m Ridge",
         "Gable Stack Louvers",
         "24mm Laminated DGU"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "chapter",
@@ -2022,7 +2361,8 @@
         "Ds = m+r-2j",
         "Ds = 3m+r-3j-rr",
         "Determinate: Ds=0"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2039,7 +2379,8 @@
         "OMC & MDD",
         "Air vs Water",
         "Proctor Test"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2056,7 +2397,8 @@
         "IS 456 Cl. 26.2.3",
         "max(d, 12φ)",
         "Ld/3 Anchorage"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2073,7 +2415,8 @@
         "0.1L Curtailment",
         "wL²/8 Sagging",
         "2L Stirrups"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2090,7 +2433,8 @@
         "POC at 0.25L",
         "-wL²/8 Hogging",
         "+9wL²/128 Sagging"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2107,7 +2451,8 @@
         "Earth Face Tension",
         "H/3 & 2H/3 Curtailment",
         "Heel Top / Toe Bot"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2124,7 +2469,8 @@
         "4EI/L vs 3EI/L",
         "DF = K/ΣK",
         "ΣDF = 1.0"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2141,7 +2487,8 @@
         "MA = -152 kN·m",
         "MB = 80 kN·m",
         "RB = 107.89 kN"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2158,7 +2505,8 @@
         "Free BM 192 & 72",
         "ΣV = 228 kN",
         "Superposition"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2175,7 +2523,8 @@
         "MB = -274.29 kN·m",
         "δ ≤ 20 mm",
         "ISMB 550 / RCC"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -2192,7 +2541,8 @@
         "No Sway",
         "MB = -wl²/18",
         "Tension Side BMD"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -2209,7 +2559,8 @@
         "Physical vs Chemical",
         "Residual vs Transported",
         "Alluvial / Aeolian"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2226,7 +2577,8 @@
         "V = Vs + Vw + Va",
         "W = Ws + Ww",
         "Vv = Vw + Va"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2243,7 +2595,8 @@
         "e = Vv/Vs",
         "S·e = w·Gs",
         "γ = W/V"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2260,7 +2613,8 @@
         "Gravity ≤3m",
         "Cantilever 3–7m",
         "Counterfort >7m"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2277,7 +2631,8 @@
         "FOS_OT ≥ 1.55",
         "FOS_slide ≥ 1.5",
         "e ≤ B/6"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2294,7 +2649,8 @@
         "Pa = ½KaγH²",
         "Backfill on Heel",
         "Trapezoidal q_base"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2311,7 +2667,8 @@
         "SBC & Settlement",
         "GWT Level",
         "Foundation Selection"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2328,7 +2685,8 @@
         "qnu = qu - γDf",
         "SBC = qns + γDf",
         "FOS = 2.5–3.0"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2345,7 +2703,8 @@
         "IS:1498 (75 μm)",
         "Cu & Cc",
         "Plasticity A-line"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2362,7 +2721,8 @@
         "5-Part Summary",
         "RCC vs Steel",
         "Shallow vs Deep"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2379,7 +2739,8 @@
         "MB = 46.875 kN·m",
         "Z_req = 312.5 cm³",
         "ISMB 250"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2396,7 +2757,8 @@
         "350×650 mm",
         "0.3L Top Extra",
         "2L-8φ Stirrups"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2413,7 +2775,8 @@
         "xu < xu,max",
         "Ductile Warning",
         "Avoid Brittle Failure"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2430,7 +2793,8 @@
         "IS 875 Parts 1–5",
         "IS 1893 Seismic",
         "DL + LL + WL + EQ"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2447,7 +2811,8 @@
         "Arch Ds = 2",
         "Frame Ds = 16 - rr",
         "Hinge Release rr"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2464,7 +2829,8 @@
         "Table 12 & 13",
         "Mu = -266.4 kN·m",
         "4-20φ + 8φ@160"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2481,7 +2847,8 @@
         "Stem Earth Face",
         "Heel Top / Toe Bot",
         "Weep Holes"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2498,7 +2865,8 @@
         "OT ≥ 1.55",
         "Slide ≥ 1.5",
         "q_max ≤ SBC"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2515,7 +2883,8 @@
         "FOS_slide < 1.5",
         "Under Stem",
         "Mobilizes Pp"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2532,7 +2901,8 @@
         "qu",
         "qnu = qu - γDf",
         "SBC = qnu/FOS + γDf"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2549,7 +2919,8 @@
         "200 ha = 2 km²",
         "3-Phase Plan",
         "150–200m Grid"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2566,7 +2937,8 @@
         "Shallow vs Deep",
         ">50% Area → Raft",
         "Weak Strata → Pile"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2583,7 +2955,8 @@
         "63.5 kg / 750 mm",
         "Last 300 mm = N",
         "Overburden + Dilatancy"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2600,7 +2973,8 @@
         "Gravity ≤3m",
         "Cantilever 3–7m",
         "Counterfort >7m"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2617,7 +2991,8 @@
         "K0 = 1 - sinφ",
         "Propped vs Free",
         "Waterstop & Drain"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2634,7 +3009,8 @@
         "Any 5 × 8M",
         "MDM COF = 0.5",
         "Field vs Lab Tests"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2651,7 +3027,8 @@
         "MC = -40 kN·m",
         "MA = -60.58",
         "MB = -35.07"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2668,7 +3045,8 @@
         "3.6m × 3.6m",
         "D = 630 mm",
         "16φ @ 130 c/c"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2685,7 +3063,8 @@
         "Mu = -243 kN·m",
         "300×600 mm",
         "M25 / Fe415"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2702,7 +3081,8 @@
         "Ka = 1/3",
         "FOS_slide = 1.09 (Key!)",
         "q_max = 163.2 kN/m²"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2720,7 +3100,8 @@
         "k = 4EI/L vs 3EI/L",
         "K a vs K p",
         "Raft & Retaining Walls"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2737,7 +3118,8 @@
         "IS 875 Parts 1–5",
         "3m + r − 3j − h c",
         "m + r − 2j (Truss)"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2755,7 +3137,8 @@
         "R A =120, R B =400 kN",
         "Max +BM = +180 kN·m",
         "Contraflexure 6.0 m"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2773,7 +3156,8 @@
         "300 × 750 mm (M25/Fe500)",
         "5–20φ Top / 4–20φ+1–16φ Bot",
         "2L–10φ @ 150 mm"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2791,7 +3175,8 @@
         "Z p = 2,712 cm 3",
         "V d = 808.3 kN (Low Shear)",
         "M d = 616.4 kN·m"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2808,7 +3193,8 @@
         "q ns = (q u −γD f )/FOS",
         "D f ≤ B Shallow",
         "Piles / Piers / Caissons"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2825,7 +3211,8 @@
         "SPT: 63.5 kg / 750 mm",
         "Last 300 mm = N",
         "PLT: 5B p Pit (IS 1888)"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2842,7 +3229,8 @@
         "Overturning FOS ≥ 1.55",
         "Sliding + Shear Key",
         "Middle Third e ≤ B/6"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "chapter",
@@ -2925,7 +3313,8 @@
         "DX vs Chilled Water",
         "Split / Packaged / VRF",
         "AHU & FCU"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2943,7 +3332,8 @@
         "Phase Change",
         "COP = Q_L / W_in",
         "High-P vs Low-P Side"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2961,7 +3351,8 @@
         "CHW 7°C / 12°C",
         "CW 30°C / 35°C",
         "Cooling Tower"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -2979,7 +3370,8 @@
         "1 TR = 3.517 kW",
         "86,400 s/day",
         "15% Safety Factor"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -2997,7 +3389,8 @@
         "Turntable + Car Lift",
         "3m Shuttle Aisle",
         "50m × 100m = 5000 m²"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3015,7 +3408,8 @@
         "MRL",
         "Escalator 30°/35°",
         "Travellator 0°–12°"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3032,7 +3426,8 @@
         "Any Four (2.5×4=10M)",
         "NBC / RPwD",
         "Mechanism + Use"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3049,7 +3444,8 @@
         "Non-Accessible",
         "Narrow Door",
         "Superseded by NBC 2016"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3067,7 +3463,8 @@
         "Car 1100×1400",
         "Braille + Audio",
         "1500×1500 Lobby"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3084,7 +3481,8 @@
         "Bucket Conveyor",
         "Storage Silos",
         "Dust Explosion Control"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3101,7 +3499,8 @@
         "Rise ≤ 3.5 m",
         "Scissor / Screw Drive",
         "Wheelchair Access"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3118,7 +3517,8 @@
         "Rack & Pinion",
         "External Mast",
         "1–3 Tonne Capacity"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3135,7 +3535,8 @@
         "15°–75° Slope",
         "Self-Leveling Cabin",
         "Hillside / Transit"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3152,7 +3553,8 @@
         "Vacuum ΔP",
         "No Pit / No MR",
         "2–4 Storeys Retrofit"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3170,7 +3572,8 @@
         "10 m²/person",
         "0.3 m²/person Refuge",
         "Every 7 Floors (>24m)"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3188,7 +3591,8 @@
         "Wet/Dry/Pre-Action/Deluge",
         "Tree/Loop/Grid",
         "IS 15105 Spacing"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3205,7 +3609,8 @@
         "Any Four (2.5×4=10M)",
         "NBC 2016 Part 4",
         "Egress Chain"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3222,7 +3627,8 @@
         "2-hr Fire Wall",
         "Self-Closing Door",
         "Hospital / Large Floor"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3239,7 +3645,8 @@
         "3-Part Chain",
         "Travel ≤ 30 m",
         "Unobstructed & Lit"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3257,7 +3664,8 @@
         "≥ 8P (544 kg)",
         "≤ 60 s to Top",
         "Fireman's Switch"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3275,7 +3683,8 @@
         "63 mm Landing Valve",
         "30m Hose Reach",
         "Yard Ring Main"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3293,7 +3702,8 @@
         "9.0 m Turning Radius",
         "5.0 m Headroom",
         "45-Tonne Load"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3310,7 +3720,8 @@
         "Direct to Exterior",
         "Cut-off from Basement",
         "Min 6m Street"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3328,7 +3739,8 @@
         "Dry Pipe + Detector",
         "Data Centers / Museums",
         "2-hr Compartmentation"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3346,7 +3758,8 @@
         "Optical vs Ionization",
         "Sidewall Deflector",
         "Heat + Fuel + O₂"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3364,7 +3777,8 @@
         "Interval = RTT / N",
         "2 × 8P Duplex",
         "Height 28.8m > 15m"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3382,7 +3796,8 @@
         "MR 2500 mm",
         "Travellator 0–12°",
         "Dumbwaiter 50–250 kg"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3400,7 +3815,8 @@
         "Chiller + Cooling Tower",
         "CHW 7/12°C",
         "CW 30/35°C"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3418,7 +3834,8 @@
         "188,117 + 6,912 + 125,280 kJ/d",
         "3.95 kW Peak",
         "1.12 TR"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3436,7 +3853,8 @@
         "ASHRAE 55",
         "1 met = 58.2 W/m²",
         "1 clo = 0.155 m²K/W"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3453,7 +3871,8 @@
         "External: Solar + Envelope + Air",
         "Internal: People + Lights + Equip",
         "Sensible & Latent"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3471,7 +3890,8 @@
         "CFM Formula",
         "Diversity + Safety",
         "ECBC / ASHRAE"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3489,7 +3909,8 @@
         "Q = U·A·ΔT",
         "SHGC 0–1",
         "Low-E Glazing"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3507,7 +3928,8 @@
         "Passive + Active",
         "Egress + Refuge",
         "Fire NOC"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3525,7 +3947,8 @@
         "30 m Hose + Reel",
         "CO₂ for Electrical Panel",
         "Class A/B/C/E"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3543,7 +3966,8 @@
         "NBC Table 4 (25–50/500mm)",
         "Min 2 Stairs ≥15m",
         "Tread 300 / Riser 150"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3561,7 +3985,8 @@
         "Interval = RTT / N",
         "5-Min HC%",
         "NBC Part 8 Sec 5A"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3579,7 +4004,8 @@
         "Escalator 30°/35°",
         "Travellator 0–12°",
         "Conveyors"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3597,7 +4023,8 @@
         "Radiant + DOAS",
         "Evaporative (Hot-Dry)",
         "Smoke Extraction 6–12 ACH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3615,7 +4042,8 @@
         "DBT / RH / MRT / Velocity",
         "Metabolic / Clothing",
         "12 Distractors"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3633,7 +4061,8 @@
         "AHU Filter/Coil/VSD",
         "VAV Boxes",
         "Dampers & Sensors"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -3651,7 +4080,8 @@
         "Condenser",
         "Expansion Valve",
         "Evaporator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3669,7 +4099,8 @@
         "U-Value & CLTD",
         "LPD (W/m²)",
         "ACH & ΔT/ΔW"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3686,7 +4117,8 @@
         "Envelope + Solar",
         "Internal Gains",
         "Ventilation + Infiltration"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3704,7 +4136,8 @@
         "Interval (Quality)",
         "Traction / Hydraulic / MRL",
         "Passenger / Hospital / Fire"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3722,7 +4155,8 @@
         "Well 1900×1900",
         "Pit 1500 / HR 4150",
         "MR 2500 mm"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3740,7 +4174,8 @@
         "OLF (Table 3)",
         "Compartmentation",
         "6m Fire Tender Path"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3758,7 +4193,8 @@
         "Access Control",
         "Territoriality",
         "Maintenance"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3776,7 +4212,8 @@
         "Bollards & Standoff",
         "Screening & Turnstiles",
         "Core Hardening"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -3794,7 +4231,8 @@
         "750 m² Compartmentation",
         "Refuge > 24 m",
         "30 ACH Basement Extract"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3812,7 +4250,8 @@
         "Wet Riser + FHC",
         "GF Fire Control Room (16–20 m²)",
         "Refuge 24 / 39 / +15 m"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3830,7 +4269,8 @@
         "LMR 2.0–2.4 m",
         "Travellator ≤ 12°",
         "Dumb Waiter ≤ 1.2 m Ht"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3848,7 +4288,8 @@
         "157,696 kJ/day = 1.825 kW",
         "4.16 kW (+15% SF)",
         "1.18 TR"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3866,7 +4307,8 @@
         "Condenser: Vapour→Liquid",
         "Expansion: Throttling Drop",
         "Evaporator: Liquid→Vapour"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -3883,7 +4325,8 @@
         "Counterweight vs. Oil Ram",
         "High-Rise vs. ≤ 6 Floors",
         "Top LMR/MRL vs. Ground Pump"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "chapter",
@@ -4005,7 +4448,8 @@
         "42 Min Target",
         "Diagram-First Strategy",
         "SI Units Mandatory"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4024,7 +4468,8 @@
         "DISCOM Contract",
         "cos φ = kW/kVA",
         "PF ≥ 0.95"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4043,7 +4488,8 @@
         "Vertical Fins",
         "Horizontal Chajja",
         "Shadow Protractor"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4061,7 +4507,8 @@
         "Sky Dome",
         "90° Overhead",
         "0° Ground Rim"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4080,7 +4527,8 @@
         "300+ Sunny Days",
         "4–7 kWh/m²/day",
         "5,000 T kWh/yr"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4098,7 +4546,8 @@
         "δ = ±23.5° (Solstice)",
         "12h/12h Day-Night",
         "γ = 90° − L + δ"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4116,7 +4565,8 @@
         "I in Candela (cd)",
         "1 cd = 1 lm/sr",
         "4π Steradians"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4134,7 +4584,8 @@
         "RH in %",
         "Comfort: 30–60% RH",
         "RH Drops When Heated"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4152,7 +4603,8 @@
         "Sling Psychrometer (WBT)",
         "WBT ≤ DBT",
         "Wet Bulb Depression"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4170,7 +4622,8 @@
         "VAWT (360° Wind)",
         "Helical (Low Noise)",
         "Betz Limit 59.3%"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4187,7 +4640,8 @@
         "2 × 8 = 16 Marks",
         "20 Min / Question",
         "Matrix + Sketches"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4207,7 +4661,8 @@
         "Sun-Path Chart",
         "Mahoney Tables",
         "5 NBC Zones"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4227,7 +4682,8 @@
         "Courtyard Sink",
         "Earth-Air Tunnel",
         "Night Flush"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4247,7 +4703,8 @@
         "WWR ≤ 40%",
         "SHGC ≤ 0.27",
         "PF ≥ 0.97"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4267,7 +4724,8 @@
         "Net Metering",
         "Biogas & EAT",
         "NZEB"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4284,7 +4742,8 @@
         "1 × 10 = 10 Marks",
         "Show All Steps",
         "Box Final Units"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4302,7 +4761,8 @@
         "BUA 40,000 SqFt",
         "Roof 8,000 SqFt",
         "Parking 3,000 SqFt"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4321,7 +4781,8 @@
         "1,60,600 kWh/yr",
         "₹12.85 L/yr Saved",
         "3.11 Yr Payback"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4340,7 +4801,8 @@
         "D = H / tan(VSA)",
         "Egg-Crate Device",
         "1200 × 1800 mm"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4360,7 +4822,8 @@
         "SW Buffer Zone",
         "AAC + XPS + DGU",
         "Egg-Crate Shading"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4379,7 +4842,8 @@
         "Soil Organic Carbon",
         "Blue Carbon",
         "Biological Pump"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4398,7 +4862,8 @@
         "Filler Slab & Rat-Trap",
         "Fly-Ash / LC3",
         "Adaptive Reuse"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4417,7 +4882,8 @@
         "Cuts Street UHI",
         "GIFT City Gujarat",
         "DLF CyberCity"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4436,7 +4902,8 @@
         "BACnet BAS",
         "15–30% Savings",
         "NAPCC 8 Missions"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4455,7 +4922,8 @@
         "6.87 L kWh/yr",
         "₹54.9 L/yr Saved",
         "3.28 Yr Payback"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4473,7 +4941,8 @@
         "17 UN SDGs",
         "BAS Sensors",
         "2-Way Smart Grid"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4492,7 +4961,8 @@
         "Mandatory Daylight",
         "Adaptive Comfort",
         "EPI Benchmark"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4510,7 +4980,8 @@
         "DALI + PIR + CO₂",
         "Indira Paryavaran Bhawan",
         "GRIHA 5★ NZEB"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4528,7 +4999,8 @@
         "SPV / BIPV",
         "FPC & ETC Collectors",
         "Solar VAM Cooling"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4547,7 +5019,8 @@
         "Eco-Niwas Samhita",
         "NBC Part 11",
         "EIA ≥ 20,000 m²"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4566,7 +5039,8 @@
         "JNNSM (Solar)",
         "NMEEE (Efficiency)",
         "NMSH (Habitat)"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4584,7 +5058,8 @@
         "BUA = 7,500 SqFt",
         "15 Residents",
         "OR-1 Choice"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4603,7 +5078,8 @@
         "37,942 kWh/yr",
         "₹3.04 L/yr",
         "3.11 Yr Payback"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4622,7 +5098,8 @@
         "Q = m·Cp·ΔT",
         "4,457 kWh/yr",
         "₹39,616/yr Saved"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4640,7 +5117,8 @@
         "BIPV & BIPV/T",
         "ISO 14040 LCA",
         "500 GW (2030) / Net Zero 2070"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4658,7 +5136,8 @@
         "Metabolic Rate (met)",
         "Clothing (clo)",
         "ASHRAE 55 / IMAC"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4675,7 +5154,8 @@
         "R1–R3 Smart Design",
         "R4–R8 Life Extension",
         "R9 Si/Ag/Glass/Al Recovery"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4693,7 +5173,8 @@
         "Thermal Mass Lag",
         "ECSBC WBP Baseline",
         "EPI (kWh/m²/yr)"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4711,7 +5192,8 @@
         "Indira Paryavaran (930 kWp)",
         "BIPV Pergola + Shading",
         "Net Metering"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4729,7 +5211,8 @@
         "LSG = 1.59 (Best)",
         "VLT 59% / SHGC 0.37",
         "U = 1.8 W/m²K"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "chapter",
@@ -4825,7 +5308,8 @@
         "Abstract of Cost",
         "6 Columns 250×250",
         "250mm Wall"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4842,7 +5326,8 @@
         "Flooring in Sqm",
         "₹1,993 / Sqm",
         "14.50–15.80 Sqm"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4860,7 +5345,8 @@
         "250mm Thick",
         "₹6,882 / Cum",
         "Net 11.88 Cum"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4877,7 +5363,8 @@
         "Perimeter × Height",
         "₹295 / Sqm",
         "IS 1200 Deductions"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4894,7 +5381,8 @@
         "Frustum V=(h/3)(A1+A2+√A1A2)",
         "Sub ₹8,000",
         "Super ₹10,000"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4912,7 +5400,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4930,7 +5419,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4948,7 +5438,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4966,7 +5457,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4984,7 +5476,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5002,7 +5495,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5020,7 +5514,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5037,7 +5532,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5054,7 +5550,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5071,7 +5568,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5089,7 +5587,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5107,7 +5606,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5125,7 +5625,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5143,7 +5644,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5161,7 +5663,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5179,7 +5682,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5197,7 +5701,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5215,7 +5720,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5233,7 +5739,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5251,7 +5758,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5269,7 +5777,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5286,7 +5795,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5303,7 +5813,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5320,7 +5831,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5337,7 +5849,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5354,7 +5867,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5371,7 +5885,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5388,7 +5903,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5405,7 +5921,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5423,7 +5940,8 @@
         "Section XX'",
         "PCC 1:3:6",
         "Zone A & B"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5441,7 +5959,8 @@
         "6 T-Junctions",
         "Net Super 42.912 Cum",
         "Total ₹5,11,236"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5459,7 +5978,8 @@
         "DPC 40mm",
         "Plinth +450",
         "Wall 3000mm"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5477,7 +5997,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5495,7 +6016,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5513,7 +6035,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5531,7 +6054,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5548,7 +6072,8 @@
         "BCI = 100 Base",
         "22% × 7% = 1.54%",
         "Budget Escalation"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5565,7 +6090,8 @@
         "37,500 Sqm",
         "PAR ₹25,000",
         "₹93.75–96.00 Cr"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5582,7 +6108,8 @@
         "2500 × 0.15",
         "375 Cum/floor",
         "5,625 Cum Total"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5599,7 +6126,8 @@
         "2 Rooms 3×6 & 4×6",
         "6 Cols 300×300",
         "Steel 115 kg/Cum"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5617,7 +6145,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5635,7 +6164,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5653,7 +6183,8 @@
         "CM 1:4",
         "Sheet 3/4 Rates",
         "₹3,982.70/Cum"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5671,7 +6202,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5688,7 +6220,8 @@
         "Plinth 49.68 Sqm",
         "Carpet 42.00 Sqm",
         "Total ₹8,47,305"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5706,7 +6239,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5723,7 +6257,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5740,7 +6275,8 @@
         "MCQ",
         "IS 456 / CPWD",
         "Quick Check"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -5757,7 +6293,8 @@
         "Sheet 3/4",
         "CPWD Rates",
         "Carriage Included"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5775,7 +6312,8 @@
         "BCI 104→110",
         "₹4,230.77/Cum",
         "5% Contingencies"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5793,7 +6331,8 @@
         "Carpet (RERA)",
         "Circulation 10–15%",
         "Super Built-up"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5811,7 +6350,8 @@
         "Mumty 12 Sqm",
         "PAR ₹20,000",
         "Total ₹19.51 Lakh"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5829,7 +6369,8 @@
         "Mumty 12 Sqm",
         "PAR ₹20,000",
         "Total ₹19.51 Lakh"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5847,7 +6388,8 @@
         "Mumty 12 Sqm",
         "PAR ₹20,000",
         "Total ₹19.51 Lakh"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5865,7 +6407,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5883,7 +6426,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5901,7 +6445,8 @@
         "BOQ vs Abstract",
         "DSR vs DAR",
         "Revised vs Supp."
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5918,7 +6463,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5935,7 +6481,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5952,7 +6499,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5969,7 +6517,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -5987,7 +6536,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -6005,7 +6555,8 @@
         "Labour 25%",
         "1.5% Water",
         "15% CP & OH"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -6023,7 +6574,8 @@
         "167 Bags Cement",
         "5.775 Cum Sand",
         "11.55 Cum Agg"
-      ]
+      ],
+      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -6040,7 +6592,8 @@
         "Base = 100",
         "EWS vs Premium",
         "Lagging Indicator"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -6058,7 +6611,8 @@
         "Wall 0.30m",
         "Mumty 12 Sqm",
         "Chhaja 0.50m"
-      ]
+      ],
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -6076,7 +6630,8 @@
         "4 T-Junctions",
         "Net C/L = 23.54 m",
         "Flooring = 17.11 sqm"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -6093,7 +6648,8 @@
         "PAR × Plinth Area",
         "BOQ + Abstract",
         "Built-Up vs Carpet"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -6110,7 +6666,8 @@
         "Index 100 → 143",
         "₹3.90 Cr × 1.43",
         "₹5,57,70,000"
-      ]
+      ],
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -6128,7 +6685,8 @@
         "+1% Water +15% COP",
         "+12% GST",
         "₹8,561 / cum"
-      ]
+      ],
+      "likelihood": "high"
     }
   ]
 }

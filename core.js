@@ -88,6 +88,35 @@
     } catch (_) {}
   }
 
+  function getSrsMap(slug) {
+    try {
+      const raw = localStorage.getItem('pyq_srs_' + slug);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveSrsMap(slug, map) {
+    try {
+      localStorage.setItem('pyq_srs_' + slug, JSON.stringify(map));
+    } catch (_) {}
+  }
+
+  function scheduleSrs(srsMap, qid, mode) {
+    const DAY = 86400000;
+    const prev = srsMap[qid] || { interval: 0 };
+    let nextInt = 1;
+    if (mode === 'revise') {
+      if (prev.interval >= 7) nextInt = 14;
+      else if (prev.interval >= 3) nextInt = 7;
+      else if (prev.interval >= 1) nextInt = 3;
+      else nextInt = 1;
+    }
+    srsMap[qid] = { interval: nextInt, nextDue: Date.now() + nextInt * DAY };
+    return nextInt;
+  }
+
   function getSubjectProgress(slug, total) {
     const set = getRevisedSet(slug);
     const count = set.size;
@@ -143,8 +172,11 @@
     const chapters = Array.from(document.querySelectorAll('.chapter[id]'));
     const revisedSet = getRevisedSet(slug);
     const weakSet = getWeakSet(slug);
+    const srsMap = getSrsMap(slug);
     const reduce = prefersReducedMotion();
     let weakOnly = false;
+    let dueOnly = false;
+    let highYieldOnly = false;
     let focusIndex = 0;
 
     const searchInput = document.getElementById('searchInput');
@@ -159,6 +191,23 @@
       lbl.innerHTML = '<input type="checkbox" id="weakOnly"><span>Weak Only</span>';
       repeatCheck.parentNode.insertAdjacentElement('afterend', lbl);
       weakCheck = lbl.querySelector('#weakOnly');
+    }
+    let dueCheck = document.getElementById('dueOnly');
+    let highYieldCheck = document.getElementById('highYieldOnly');
+    if (weakCheck && weakCheck.parentNode) {
+      const dLbl = document.createElement('label');
+      dLbl.className = 'toggle-row';
+      dLbl.style.cssText = 'display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-muted);cursor:pointer;';
+      dLbl.innerHTML = '<input type="checkbox" id="dueOnly"><span>Due Today</span>';
+      weakCheck.parentNode.insertAdjacentElement('afterend', dLbl);
+      dueCheck = dLbl.querySelector('#dueOnly');
+
+      const hLbl = document.createElement('label');
+      hLbl.className = 'toggle-row';
+      hLbl.style.cssText = 'display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-muted);cursor:pointer;';
+      hLbl.innerHTML = '<input type="checkbox" id="highYieldOnly"><span>Likely High</span>';
+      dLbl.insertAdjacentElement('afterend', hLbl);
+      highYieldCheck = hLbl.querySelector('#highYieldOnly');
     }
     const sessionChips = Array.from(document.querySelectorAll('[data-filter-session]'));
     const guideToc = document.getElementById('guideToc');
@@ -371,6 +420,9 @@
       const repeatCheckVal = repeatCheck ? repeatCheck.checked : false;
       const repOnly = repeatCheckVal;
       weakOnly = weakCheck ? weakCheck.checked : false;
+      dueOnly = dueCheck ? dueCheck.checked : false;
+      highYieldOnly = highYieldCheck ? highYieldCheck.checked : false;
+      const now = Date.now();
       let visibleCount = 0;
 
       cards.forEach((card) => {
@@ -380,6 +432,9 @@
         const cRep = card.dataset.repeated === 'true';
         const qid = card.dataset.qid;
         const isWeak = weakSet.has(qid);
+        const srsEntry = srsMap[qid];
+        const isDue = isWeak || (srsEntry && srsEntry.nextDue <= now);
+        const isHigh = card.dataset.likelihood === 'high' || cRep || sessions.includes('dec 2025');
         const text = card.textContent.toLowerCase();
 
         const okSession = activeSession === 'all' || sessions.includes(activeSession.toLowerCase());
@@ -387,9 +442,11 @@
         const okType = qtype === 'all' || cType === qtype;
         const okRep = !repOnly || cRep || sessions.includes('dec 2025');
         const okWeak = !weakOnly || isWeak;
+        const okDue = !dueOnly || isDue;
+        const okHigh = !highYieldOnly || isHigh;
         const okSearch = !q || text.includes(q);
 
-        const show = okSession && okTopic && okType && okRep && okWeak && okSearch;
+        const show = okSession && okTopic && okType && okRep && okWeak && okDue && okHigh && okSearch;
         card.classList.toggle('is-hidden', !show);
         const j = jumpList && jumpList.querySelector(`[data-jump-for="${qid}"]`);
         if (j) j.classList.toggle('is-hidden', !show);
@@ -414,8 +471,51 @@
     if (typeSelect) typeSelect.addEventListener('change', applyFilters);
     if (repeatCheck) repeatCheck.addEventListener('change', applyFilters);
     if (weakCheck) weakCheck.addEventListener('change', applyFilters);
+    if (dueCheck) dueCheck.addEventListener('change', applyFilters);
+    if (highYieldCheck) highYieldCheck.addEventListener('change', applyFilters);
+
+    // Chapter Self-Test Check reveal toggles
+    const guideEl = document.getElementById('studyGuide');
+    if (guideEl) {
+      guideEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.chapter-check-toggle');
+        if (!btn) return;
+        const item = btn.closest('.chapter-check-item');
+        if (!item) return;
+        const rev = item.classList.toggle('is-revealed');
+        btn.textContent = rev ? 'Hide' : 'Reveal';
+      });
+    }
+
+    // Load Repeat Probability badges from exam_intel.json
+    fetch('./data/exam_intel.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((intel) => {
+        if (!intel || !intel.subjects) return;
+        const sub = Object.values(intel.subjects).find((s) => (s.storageSlug || s.slug) === slug);
+        if (!sub || !sub.likelihoodMap) return;
+        cards.forEach((card) => {
+          const qid = card.dataset.qid;
+          const lvl = sub.likelihoodMap[qid];
+          if (!lvl) return;
+          card.dataset.likelihood = lvl;
+          if (lvl === 'low') return;
+          const badges = card.querySelector('.q-badges');
+          if (badges && !badges.querySelector('.badge-likely')) {
+            const sp = document.createElement('span');
+            sp.className = `badge badge-likely badge-likely-${lvl}`;
+            sp.textContent = lvl === 'high' ? 'Likely: High' : 'Likely: Med';
+            badges.appendChild(sp);
+          }
+        });
+      })
+      .catch(() => {});
 
     document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.study-modal.is-open, .study-modal-backdrop.is-open').forEach((el) => el.classList.remove('is-open'));
+        if (sidebarEl && sidebarEl.classList.contains('is-open')) toggleTocDrawer(false);
+      }
       if (e.key === '/' && document.activeElement !== searchInput &&
           !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) {
         if (searchInput) { e.preventDefault(); searchInput.focus(); }
@@ -482,10 +582,17 @@
       const revBtn = card.querySelector('.btn-revise');
       if (revBtn) {
         revBtn.addEventListener('click', () => {
-          if (revisedSet.has(qid)) revisedSet.delete(qid);
-          else revisedSet.add(qid);
+          if (revisedSet.has(qid)) {
+            revisedSet.delete(qid);
+          } else {
+            revisedSet.add(qid);
+            const days = scheduleSrs(srsMap, qid, 'revise');
+            saveSrsMap(slug, srsMap);
+            showToast(`${qid} scheduled for review in ${days}d`);
+          }
           saveRevisedSet(slug, revisedSet);
           updateProgressUI();
+          if (dueOnly) applyFilters();
         });
       }
 
@@ -510,14 +617,77 @@
           wBtn.textContent = isW ? 'Weak ✓' : 'Flag Weak';
         };
         wBtn.addEventListener('click', () => {
-          if (weakSet.has(qid)) weakSet.delete(qid);
-          else weakSet.add(qid);
+          if (weakSet.has(qid)) {
+            weakSet.delete(qid);
+          } else {
+            weakSet.add(qid);
+            scheduleSrs(srsMap, qid, 'weak');
+            saveSrsMap(slug, srsMap);
+            showToast(`${qid} flagged Weak · due tomorrow`);
+          }
           saveWeakSet(slug, weakSet);
           syncWeakUI();
-          if (weakOnly) applyFilters();
+          if (weakOnly || dueOnly) applyFilters();
         });
         syncWeakUI();
         actions.appendChild(wBtn);
+      }
+
+      // Short Exam-Hall View Toggle for long answers (> 160 words)
+      const ansEl = card.querySelector('.exam-answer');
+      if (actions && panel && ansEl && !actions.querySelector('.btn-short')) {
+        const wordCount = (ansEl.textContent || '').trim().split(/\s+/).length;
+        if (wordCount > 160) {
+          const sBtn = document.createElement('button');
+          sBtn.type = 'button';
+          sBtn.className = 'btn btn-sm btn-short';
+          sBtn.textContent = 'Short View';
+          sBtn.addEventListener('click', () => {
+            let box = panel.querySelector('.short-answer-box');
+            if (!box) {
+              box = document.createElement('div');
+              box.className = 'short-answer-box';
+              const parts = [];
+              const headings = Array.from(ansEl.querySelectorAll('h3, h4')).slice(0, 5);
+              headings.forEach((hd) => {
+                let snippet = '';
+                let sib = hd.nextElementSibling;
+                while (sib && !/^H[234]$/.test(sib.tagName)) {
+                  if (sib.tagName === 'P') {
+                    snippet = sib.textContent.trim();
+                    break;
+                  }
+                  if (sib.tagName === 'UL' || sib.tagName === 'OL') {
+                    const li = sib.querySelector('li');
+                    if (li) snippet = li.textContent.trim();
+                    break;
+                  }
+                  if (sib.tagName === 'TABLE' || sib.classList.contains('table-scroll')) {
+                    snippet = 'Include comparison/calculation table.';
+                    break;
+                  }
+                  sib = sib.nextElementSibling;
+                }
+                if (snippet.length > 180) snippet = snippet.slice(0, 177).trim() + '...';
+                parts.push(`<li><strong>${hd.textContent.replace(/\s+/g, ' ').trim()}:</strong> ${snippet}</li>`);
+              });
+              if (parts.length === 0) {
+                const ps = Array.from(ansEl.querySelectorAll('p, li')).slice(0, 4);
+                ps.forEach((el) => {
+                  let t = el.textContent.trim();
+                  if (t.length > 180) t = t.slice(0, 177).trim() + '...';
+                  parts.push(`<li>${t}</li>`);
+                });
+              }
+              box.innerHTML = `<div class="short-answer-head">Exam-Hall Short Structure (${wordCount}w &rarr; condensed)</div><ul>${parts.join('')}</ul>`;
+              ansEl.insertAdjacentElement('beforebegin', box);
+            }
+            const on = card.classList.toggle('is-short-mode');
+            sBtn.classList.toggle('active', on);
+            sBtn.textContent = on ? 'Full Answer' : 'Short View';
+          });
+          actions.appendChild(sBtn);
+        }
       }
     });
 
@@ -1366,6 +1536,35 @@
       if (line) {
         line.textContent = `${totalQ} solved questions · ${totalRev} revised${totalWeak ? ` · ${totalWeak} weak` : ''}`;
       }
+
+      const dueEl = document.getElementById('hubDueQueue');
+      if (dueEl) {
+        const now = Date.now();
+        const dueItems = [];
+        Object.values(intel.subjects).forEach((sub) => {
+          const keySlug = sub.storageSlug || sub.slug;
+          const wkSet = getWeakSet(keySlug);
+          const srs = getSrsMap(keySlug);
+          const seen = new Set();
+          wkSet.forEach((qid) => {
+            seen.add(qid);
+            dueItems.push({ code: sub.code, file: sub.file, qid, tag: 'Weak' });
+          });
+          Object.entries(srs).forEach(([qid, info]) => {
+            if (!seen.has(qid) && info && info.nextDue <= now) {
+              dueItems.push({ code: sub.code, file: sub.file, qid, tag: 'Due' });
+            }
+          });
+        });
+        if (dueItems.length > 0) {
+          dueEl.hidden = false;
+          dueEl.innerHTML = '<span class="hub-due-label">Review Queue:</span>' +
+            dueItems.slice(0, 8).map((d) => `<a class="hub-due-pill" href="./${d.file}#${d.qid}">${d.code} · ${d.qid} (${d.tag})</a>`).join('');
+        } else {
+          dueEl.hidden = true;
+          dueEl.innerHTML = '';
+        }
+      }
     };
 
     const exportProgressPayload = () => {
@@ -1503,6 +1702,15 @@
           hubSearch.addEventListener('input', runHubSearch);
           hubSearch.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') { hubResults.hidden = true; hubSearch.blur(); }
+          });
+          document.addEventListener('keydown', (e) => {
+            if (e.key === '/' && document.activeElement !== hubSearch &&
+                !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) {
+              e.preventDefault();
+              hubSearch.focus();
+            } else if (e.key === 'Escape') {
+              document.querySelectorAll('.study-modal.is-open, .study-modal-backdrop.is-open').forEach((el) => el.classList.remove('is-open'));
+            }
           });
           document.addEventListener('click', (e) => {
             if (!e.target.closest('.hub-search-wrap')) hubResults.hidden = true;
