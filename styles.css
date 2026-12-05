@@ -71,11 +71,13 @@ body {
   background-image:
     radial-gradient(ellipse at 20% 0%, rgba(196, 168, 125, 0.16), transparent 55%),
     radial-gradient(ellipse at 85% 100%, rgba(154, 118, 78, 0.14), transparent 60%);
-  background-attachment: fixed;
+  background-attachment: scroll;
   color: var(--ink);
   line-height: 1.68;
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  min-height: 100dvh;
   position: relative;
 }
 
@@ -88,7 +90,7 @@ body {
 /* Tactile Archival Cotton Paper Texture Overlay */
 body::before {
   content: "";
-  position: fixed;
+  position: absolute;
   inset: 0;
   z-index: 999;
   pointer-events: none;
