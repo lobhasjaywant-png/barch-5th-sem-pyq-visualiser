@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261205e">
+  <link rel="stylesheet" href="./styles.css?v=20261205i">
 </head>
 <body data-subject="hvac-mobility-fire">
   <header class="topbar">
@@ -2068,10 +2068,10 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
 • Express Travel Time (Up + Down): 2 × 23.4 / 1.5 = 31.2 s<br/>
 • Door Time (S + 1 stops incl. ground = 4 stops): 4 × 10 s = 40 s (or for 2 stops = 30 s)<br/>
 • Accel/Decel + Passenger Transfer (~2 s/stop + 6 s): ≈ 12 s<br/>
-• <strong>Estimated RTT</strong> ≈ 31.2 + 30 + 10 ≈ \mathbf52 to 71 s (with 2 stops RTT ≈ 52 s)<br/><br/>
+• <strong>Estimated RTT</strong> ≈ 31.2 + 30 + 10 ≈ <strong>52 to 71 s</strong> (with 2 stops RTT ≈ 52 s)<br/><br/>
 • <strong>Interval (I = RTT / N):</strong><br/>
   – For N = 1 lift: I = 52 / 1 = 52 s (<strong>&gt; 30 s — fails wait-time target</strong>)<br/>
-  – For N = 2 lifts (Duplex): I = 52 / 2 = \mathbf26 s (<strong>&lt; 30 s — PASSES!</strong>)
+  – For N = 2 lifts (Duplex): I = 52 / 2 = <strong>26 s</strong> (<strong>&lt; 30 s — PASSES!</strong>)
 </div>
 <h3>3. NBC 2016 Recommended Dimensions (8P, 544 kg @ 1.5 m/s)</h3>
 <p>Provide <strong>2 Nos. 8-Passenger (544 kg) Traction Lifts</strong> (one designated as <strong>Fireman's Lift</strong> since height is 28.8 m &gt; 15 m): Car 1300×1100 mm, Shaft 1900×1900 mm, COPD 800 mm, Pit 1600 mm, Overhead HR = CH + 2400 mm, MR height 2500 mm.</p>
@@ -3613,7 +3613,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
     </main>
   </div>
 
-  <script src="./core.js?v=20261205e"></script>
+  <script src="./core.js?v=20261205i"></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'hvac-mobility-fire' });
   </script>

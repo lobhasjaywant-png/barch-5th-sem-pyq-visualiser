@@ -1046,6 +1046,176 @@
       };
     }
 
+    // ==================== STRUCTURED FORMULA FORMATTER ====================
+    function splitTopLevelPipes(str) {
+      const parts = [];
+      let cur = '';
+      let pDepth = 0;
+      let bDepth = 0;
+      let inTag = false;
+      for (let i = 0; i < str.length; i++) {
+        const ch = str[i];
+        if (ch === '<') inTag = true;
+        else if (ch === '>') inTag = false;
+        if (!inTag) {
+          if (ch === '(') pDepth++;
+          else if (ch === ')') pDepth = Math.max(0, pDepth - 1);
+          else if (ch === '[') bDepth++;
+          else if (ch === ']') bDepth = Math.max(0, bDepth - 1);
+          if (ch === '|' && pDepth === 0 && bDepth === 0) {
+            const prevSp = i > 0 && /[\s\u00A0]/.test(str[i - 1]);
+            const nextSp = i + 1 < str.length && /[\s\u00A0]/.test(str[i + 1]);
+            if (prevSp && nextSp) {
+              if (cur.trim()) parts.push(cur.trim());
+              cur = '';
+              continue;
+            }
+          }
+        }
+        cur += ch;
+      }
+      if (cur.trim()) parts.push(cur.trim());
+      return parts;
+    }
+
+    function formatMathText(htmlStr) {
+      // Transform only text segments outside HTML tags so <strong>/<sub>/<sup> stay intact
+      return htmlStr.split(/(<[^>]+>)/g).map((tok) => {
+        if (!tok || tok.startsWith('<')) return tok;
+        let s = tok;
+        // Real subscripts: R_total, R_si, T_op, α_winter_noon, C_p,max
+        s = s.replace(/([A-Za-z\u0370-\u03FF])_([A-Za-z0-9,.\-']+(?:_[A-Za-z0-9,.\-']+)*)/g, (_, base, sub) => {
+          return `${base}<sub>${sub.replace(/_/g, ' ')}</sub>`;
+        });
+        // Real superscripts: ^αn, ^2, ^1.85
+        s = s.replace(/\^([A-Za-z0-9.\-+\u0370-\u03FF]+)/g, '<sup>$1</sup>');
+        // Unit badges like [W/m²·K], [kPa], [kN], [Pa], [lux = lm/m²], [Wh/day]
+        s = s.replace(/\[([^\[\]]{1,24})\]/g, (full, inner) => {
+          const t = inner.trim();
+          const looksLikeUnit = /^(?:[A-Za-z°%₹µΩ]+(?:[²³\d\/·\-\s=]+)?|lux\s*=.*|under-reinforced.*)$/.test(t)
+            && !/[+−]|^A[₁1]|^\(1/.test(t);
+          if (looksLikeUnit && t.length <= 22) {
+            return `<span class="formula-unit">${t}</span>`;
+          }
+          return full;
+        });
+        // Accentuate primary math comparison / implication operators softly
+        s = s.replace(/(\s)(⇒|→)(\s)/g, '$1<span class="f-op">$2</span>$3');
+        return s;
+      }).join('');
+    }
+
+    function extractTrailingNote(expr) {
+      const m = expr.match(/^(.*?)\s+\(([^()]{16,})\)\s*$/);
+      if (!m) return { expr, note: '' };
+      const before = m[1].trim();
+      const note = m[2].trim();
+      // Do not extract if preceded by a math function name or operator
+      if (/(?:tan|sin|cos|arctan|log|ln|min|max|Σ|√|[+\-×·\/=])\s*$/i.test(before)) {
+        return { expr, note: '' };
+      }
+      if (!/\s/.test(note)) return { expr, note: '' };
+      return { expr: before, note };
+    }
+
+    function splitLabelExpr(line) {
+      // Strip leading bullet or numbering cleanly? Keep numbering if present
+      const plain = line.replace(/<[^>]+>/g, '').trim();
+      // 1. Check for "Label: Expression" (skipping ratios like 1:10 or 1:2:4)
+      let pDepth = 0;
+      let bDepth = 0;
+      let inTag = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '<') inTag = true;
+        else if (ch === '>') inTag = false;
+        if (inTag) continue;
+        if (ch === '(') pDepth++;
+        else if (ch === ')') pDepth = Math.max(0, pDepth - 1);
+        else if (ch === '[') bDepth++;
+        else if (ch === ']') bDepth = Math.max(0, bDepth - 1);
+        if (ch === ':' && pDepth === 0 && bDepth === 0) {
+          const nextCh = line[i + 1] || '';
+          const prevCh = line[i - 1] || '';
+          if (/\s/.test(nextCh) && !/\d/.test(prevCh)) {
+            const labelRaw = line.slice(0, i).replace(/^[•–\-]\s*/, '').trim();
+            const rest = line.slice(i + 1).trim();
+            const labelPlain = labelRaw.replace(/<[^>]+>/g, '').trim();
+            if (labelPlain.length >= 2 && labelPlain.length <= 58 && rest.length > 0) {
+              return { label: labelRaw, expr: rest };
+            }
+          }
+          break;
+        }
+      }
+      // 2. Check for "Descriptive Name (SYM) = Expression" (e.g. Energy Performance Index (EPI) = ...)
+      const eqIdx = line.indexOf(' = ');
+      if (eqIdx > 0) {
+        const lhs = line.slice(0, eqIdx).replace(/^[•–\-]\s*/, '').trim();
+        const rhs = line.slice(eqIdx + 3).trim();
+        const lhsPlain = lhs.replace(/<[^>]+>/g, '').trim();
+        const symMatch = lhsPlain.match(/^([A-Za-z0-9\s\-\/&.,']+?)\s+\(([A-Za-z0-9_%°α-ωΑ-ΩΔΦΘΓγρμνηστωλ\-]{1,8})\)$/);
+        if (symMatch && symMatch[1].trim().split(/\s+/).length >= 2 && !/[+\/×·]/.test(symMatch[1])) {
+          return { label: symMatch[1].trim(), expr: `${symMatch[2]} = ${rhs}` };
+        }
+        if (lhsPlain.split(/\s+/).length >= 3 && lhsPlain.length <= 56 && !/[+\/×·]/.test(lhsPlain)) {
+          return { label: lhs, expr: `= ${rhs}` };
+        }
+      }
+      return { label: '', expr: plain ? line.replace(/^[•–\-]\s*/, '').trim() : line };
+    }
+
+    function formatFormulaBox(fb) {
+      if (!fb || fb.dataset.formatted === '1') return;
+      const raw = fb.innerHTML
+        .replace(/<br\s*\/?>/gi, '\n')
+        .replace(/&nbsp;/g, ' ');
+      const rawLines = raw.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      if (!rawLines.length) return;
+
+      const items = [];
+      rawLines.forEach((rawLine) => {
+        const plain = rawLine.replace(/<[^>]+>/g, '').trim();
+        // Standalone subheading ending with ":"
+        if (/^<strong>[^<]+:<\/strong>$/i.test(rawLine) || (/^For\s+[^:=]+:$/.test(plain))) {
+          items.push({ kind: 'subhead', html: rawLine.replace(/<\/?strong>/gi, '') });
+          return;
+        }
+        // Standalone footnote line (starts with "(" and ends with ")", or small muted span)
+        if (/^\([^()]+\)\.?$/.test(plain) || /^<span\b[^>]*font-size:11/i.test(rawLine)) {
+          items.push({ kind: 'footnote', html: formatMathText(rawLine.replace(/^\((.*)\)\.?$/, '$1')) });
+          return;
+        }
+        const chunks = splitTopLevelPipes(rawLine);
+        chunks.forEach((chunk) => {
+          const { label, expr } = splitLabelExpr(chunk);
+          const { expr: cleanExpr, note } = extractTrailingNote(expr);
+          items.push({
+            kind: 'row',
+            label: label ? formatMathText(label) : '',
+            expr: formatMathText(cleanExpr),
+            note: note ? formatMathText(note) : '',
+          });
+        });
+      });
+
+      const outHtml = items.map((it) => {
+        if (it.kind === 'subhead') return `<div class="formula-subhead">${it.html}</div>`;
+        if (it.kind === 'footnote') return `<div class="formula-footnote">${it.html}</div>`;
+        return `<div class="formula-row">`
+          + (it.label ? `<div class="formula-name">${it.label}</div>` : '')
+          + `<div class="formula-expr">${it.expr}</div>`
+          + (it.note ? `<div class="formula-note">${it.note}</div>` : '')
+          + `</div>`;
+      }).join('');
+
+      fb.innerHTML = outHtml;
+      fb.classList.add('is-formatted');
+      fb.dataset.formatted = '1';
+    }
+
+    document.querySelectorAll('.formula-box').forEach(formatFormulaBox);
+
     // ==================== FORMULA & CODE CHEAT-SHEET DRAWER ====================
     const topActions = document.querySelector('.topbar-actions');
     const formulaBoxes = Array.from(document.querySelectorAll('#studyGuide .formula-box'));
@@ -1068,18 +1238,39 @@
           <h3>Quick Formula &amp; Code Sheet</h3>
           <button type="button" class="btn btn-sm" id="closeFormulaDrawer">Close</button>
         </div>
+        <div class="formula-drawer-search">
+          <input type="search" id="formulaDrawerFilter" class="search-input" placeholder="Filter formulas, symbols, IS codes..." autocomplete="off">
+        </div>
         <div class="formula-drawer-body"></div>`;
       const body = dr.querySelector('.formula-drawer-body');
+      const drawerItems = [];
       formulaBoxes.forEach((fb, i) => {
         const ch = fb.closest('.chapter');
         const chTitle = ch ? (ch.querySelector('h3, h2') || {}).textContent : '';
         const item = document.createElement('div');
         item.className = 'formula-drawer-item';
-        item.innerHTML = `<h4>${escHtml(chTitle || ('Formula ' + (i + 1)))}</h4><div class="formula-box">${fb.innerHTML}</div>`;
+        item.innerHTML = `<h4>${escHtml(chTitle || ('Formula ' + (i + 1)))}</h4><div class="formula-box is-formatted">${fb.innerHTML}</div>`;
         body.appendChild(item);
+        drawerItems.push(item);
       });
       document.body.appendChild(bd);
       document.body.appendChild(dr);
+
+      const filterInput = dr.querySelector('#formulaDrawerFilter');
+      filterInput.addEventListener('input', () => {
+        const q = filterInput.value.trim().toLowerCase();
+        drawerItems.forEach((item) => {
+          const rows = Array.from(item.querySelectorAll('.formula-row, .formula-footnote'));
+          const titleHit = (item.querySelector('h4')?.textContent || '').toLowerCase().includes(q);
+          let anyRow = false;
+          rows.forEach((r) => {
+            const hit = !q || titleHit || r.textContent.toLowerCase().includes(q);
+            r.hidden = !hit;
+            if (hit) anyRow = true;
+          });
+          item.hidden = !anyRow && !titleHit;
+        });
+      });
 
       toggleFormulaDrawer = (force) => {
         const open = typeof force === 'boolean' ? force : !dr.classList.contains('is-open');

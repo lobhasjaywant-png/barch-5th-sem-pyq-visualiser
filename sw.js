@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pyq-monograph-v20261205h';
+const CACHE_NAME = 'pyq-monograph-v20261205i';
 const CORE_ASSETS = [
   './',
   './index.html',
