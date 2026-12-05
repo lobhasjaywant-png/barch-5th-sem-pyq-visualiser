@@ -4,7 +4,9 @@
   const DB_NAME = 'pyq_annotations_v1';
   const DB_STORE = 'cards';
   const PREFS_KEY = 'pyq_ann_prefs_v1';
+  const SUBJECT_KEY_PREFIX = 'pyq_ann_v2_';
   const FALLBACK_PREFIX = 'pyq_ann_fb_';
+  const MAX_CANVAS_PIXELS = 4000000;
 
   const PEN_COLORS = [
     { name: 'Ink Black', value: '#1c1917' },
@@ -47,8 +49,28 @@
     return (px - cx) * (px - cx) + (py - cy) * (py - cy);
   }
 
+  function round4(n) {
+    return Math.round(n * 10000) / 10000;
+  }
+
+  function round2(n) {
+    return Math.round(n * 100) / 100;
+  }
+
+  function compactStrokes(strokes) {
+    return (strokes || []).map((s) => ({
+      id: s.id,
+      tool: s.tool,
+      color: s.color,
+      size: s.size,
+      alpha: s.alpha,
+      points: (s.points || []).map((p) => [round4(p[0]), round4(p[1]), round2(p[2] != null ? p[2] : 0.5)])
+    }));
+  }
+
   function createStorage(slug) {
     let dbPromise = null;
+    const subjectKey = SUBJECT_KEY_PREFIX + slug;
 
     function openDb() {
       if (dbPromise) return dbPromise;
@@ -57,6 +79,14 @@
         return dbPromise;
       }
       dbPromise = new Promise((resolve) => {
+        let done = false;
+        const finish = (val) => {
+          if (!done) {
+            done = true;
+            resolve(val);
+          }
+        };
+        const timer = setTimeout(() => finish(null), 1500);
         try {
           const req = indexedDB.open(DB_NAME, 1);
           req.onupgradeneeded = (e) => {
@@ -65,10 +95,12 @@
               db.createObjectStore(DB_STORE);
             }
           };
-          req.onsuccess = () => resolve(req.result);
-          req.onerror = () => resolve(null);
+          req.onsuccess = () => { clearTimeout(timer); finish(req.result); };
+          req.onerror = () => { clearTimeout(timer); finish(null); };
+          req.onblocked = () => { clearTimeout(timer); finish(null); };
         } catch (_) {
-          resolve(null);
+          clearTimeout(timer);
+          finish(null);
         }
       });
       return dbPromise;
@@ -78,64 +110,101 @@
       return FALLBACK_PREFIX + slug + '::' + cardId;
     }
 
-    async function loadCard(cardId) {
-      const key = slug + '::' + cardId;
-      const db = await openDb();
-      if (db) {
-        const val = await new Promise((resolve) => {
-          try {
-            const tx = db.transaction(DB_STORE, 'readonly');
-            const req = tx.objectStore(DB_STORE).get(key);
-            req.onsuccess = () => resolve(req.result || null);
-            req.onerror = () => resolve(null);
-          } catch (_) {
-            resolve(null);
-          }
-        });
-        if (val && Array.isArray(val.strokes)) return val;
-      }
+    function loadAllSync() {
+      const map = {};
       try {
-        const raw = localStorage.getItem(fbKey(cardId));
+        const raw = localStorage.getItem(subjectKey);
         if (raw) {
           const parsed = JSON.parse(raw);
-          if (parsed && Array.isArray(parsed.strokes)) return parsed;
+          if (parsed && parsed.cards && typeof parsed.cards === 'object') {
+            Object.assign(map, parsed.cards);
+          }
         }
       } catch (_) {}
-      return { version: 1, updatedAt: Date.now(), strokes: [] };
-    }
-
-    async function saveCard(cardId, data) {
-      const key = slug + '::' + cardId;
-      const payload = {
-        version: 1,
-        updatedAt: Date.now(),
-        strokes: Array.isArray(data.strokes) ? data.strokes : []
-      };
-      const db = await openDb();
-      let savedDb = false;
-      if (db) {
-        savedDb = await new Promise((resolve) => {
-          try {
-            const tx = db.transaction(DB_STORE, 'readwrite');
-            const store = tx.objectStore(DB_STORE);
-            if (payload.strokes.length === 0) store.delete(key);
-            else store.put(payload, key);
-            tx.oncomplete = () => resolve(true);
-            tx.onerror = () => resolve(false);
-          } catch (_) {
-            resolve(false);
-          }
-        });
-      }
+      // Merge any legacy per-card fallback entries
       try {
-        if (payload.strokes.length === 0) localStorage.removeItem(fbKey(cardId));
-        else if (!savedDb) localStorage.setItem(fbKey(cardId), JSON.stringify(payload));
-        else localStorage.removeItem(fbKey(cardId));
+        const prefix = FALLBACK_PREFIX + slug + '::';
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith(prefix)) {
+            const cid = k.slice(prefix.length);
+            if (!map[cid]) {
+              const p = JSON.parse(localStorage.getItem(k) || 'null');
+              if (p && Array.isArray(p.strokes) && p.strokes.length > 0) map[cid] = p.strokes;
+            }
+          }
+        }
       } catch (_) {}
-      return payload;
+      return map;
     }
 
-    return { loadCard, saveCard };
+    function saveAllSync(cardStates) {
+      const cards = {};
+      let count = 0;
+      cardStates.forEach((st, cid) => {
+        if (st.strokes && st.strokes.length > 0) {
+          cards[cid] = compactStrokes(st.strokes);
+          count++;
+        }
+      });
+      try {
+        if (count === 0) {
+          localStorage.removeItem(subjectKey);
+        } else {
+          localStorage.setItem(subjectKey, JSON.stringify({ version: 2, updatedAt: Date.now(), cards }));
+        }
+        return { ok: true, backend: 'local' };
+      } catch (_) {
+        return { ok: false, cards };
+      }
+    }
+
+    async function loadCardFromIdb(cardId) {
+      const key = slug + '::' + cardId;
+      const db = await openDb();
+      if (!db) return null;
+      return new Promise((resolve) => {
+        let done = false;
+        const finish = (val) => { if (!done) { done = true; resolve(val); } };
+        const timer = setTimeout(() => finish(null), 1500);
+        try {
+          const tx = db.transaction(DB_STORE, 'readonly');
+          const req = tx.objectStore(DB_STORE).get(key);
+          req.onsuccess = () => { clearTimeout(timer); finish(req.result || null); };
+          req.onerror = () => { clearTimeout(timer); finish(null); };
+          tx.onabort = () => { clearTimeout(timer); finish(null); };
+        } catch (_) {
+          clearTimeout(timer);
+          finish(null);
+        }
+      });
+    }
+
+    async function saveCardToIdb(cardId, strokes) {
+      const key = slug + '::' + cardId;
+      const db = await openDb();
+      if (!db) return false;
+      const payload = { version: 1, updatedAt: Date.now(), strokes: compactStrokes(strokes) };
+      return new Promise((resolve) => {
+        let done = false;
+        const finish = (val) => { if (!done) { done = true; resolve(val); } };
+        const timer = setTimeout(() => finish(false), 1500);
+        try {
+          const tx = db.transaction(DB_STORE, 'readwrite');
+          const store = tx.objectStore(DB_STORE);
+          if (payload.strokes.length === 0) store.delete(key);
+          else store.put(payload, key);
+          tx.oncomplete = () => { clearTimeout(timer); finish(true); };
+          tx.onerror = () => { clearTimeout(timer); finish(false); };
+          tx.onabort = () => { clearTimeout(timer); finish(false); };
+        } catch (_) {
+          clearTimeout(timer);
+          finish(false);
+        }
+      });
+    }
+
+    return { loadAllSync, saveAllSync, loadCardFromIdb, saveCardToIdb, fbKey };
   }
 
   function init(slug) {
@@ -191,13 +260,19 @@
     function scheduleSave(cardId) {
       const state = cardStates.get(cardId);
       if (!state) return;
+      const res = storage.saveAllSync(cardStates);
+      if (res.ok) {
+        setStatus('Saved');
+        return;
+      }
+      // Fallback to IndexedDB with timeout if localStorage quota is exceeded
       setStatus('Saving...');
       if (saveTimers.has(cardId)) clearTimeout(saveTimers.get(cardId));
       saveTimers.set(cardId, setTimeout(async () => {
         saveTimers.delete(cardId);
-        await storage.saveCard(cardId, { strokes: state.strokes });
-        setStatus('Saved');
-      }, 250));
+        const ok = await storage.saveCardToIdb(cardId, state.strokes);
+        setStatus(ok ? 'Saved (IDB)' : 'Storage full');
+      }, 100));
     }
 
     function isDarkTheme() {
@@ -317,16 +392,15 @@
       const rect = state.cardEl.getBoundingClientRect();
       const w = Math.max(0, Math.round(rect.width));
       const h = Math.max(0, Math.round(rect.height));
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
       if (w === 0 || h === 0) return;
-      if (state.width !== w || state.height !== h || state.dpr !== dpr) {
+      const areaDpr = Math.sqrt(MAX_CANVAS_PIXELS / Math.max(1, w * h));
+      const dpr = Math.max(0.5, Math.min(window.devicePixelRatio || 1, 2, areaDpr));
+      if (state.width !== w || state.height !== h || Math.abs(state.dpr - dpr) > 0.01) {
         state.width = w;
         state.height = h;
         state.dpr = dpr;
         state.canvas.width = Math.round(w * dpr);
         state.canvas.height = Math.round(h * dpr);
-        state.canvas.style.width = w + 'px';
-        state.canvas.style.height = h + 'px';
       }
       redrawCard(cardId);
     }
@@ -403,6 +477,7 @@
       if (!isAnnotating) return;
       const state = cardStates.get(cardId);
       if (!state) return;
+      if (state.width <= 0 || state.height <= 0) syncCanvasSize(cardId);
 
       if (e.pointerType === 'touch') {
         activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -518,7 +593,7 @@
         const last = pts[pts.length - 1];
         const dx = (nx - last[0]) * (rect.width || 1);
         const dy = (ny - last[1]) * (rect.height || 1);
-        if (dx * dx + dy * dy >= 1.5) {
+        if (dx * dx + dy * dy >= 0.5) {
           pts.push([nx, ny, pr]);
         }
       }
@@ -658,13 +733,22 @@
         if (st && Array.isArray(strokes)) {
           st.strokes = strokes;
           redrawCard(cardId);
-          await storage.saveCard(cardId, { strokes });
           count++;
+        }
+      }
+      const res = storage.saveAllSync(cardStates);
+      if (!res.ok) {
+        for (const [cardId, strokes] of Object.entries(payload.cards)) {
+          if (cardStates.has(cardId) && Array.isArray(strokes)) {
+            await storage.saveCardToIdb(cardId, strokes);
+          }
         }
       }
       setStatus('Imported');
       return count;
     }
+
+    const syncSavedMap = storage.loadAllSync();
 
     // Attach canvases to all chapters & PYQ cards
     cards.forEach((cardEl) => {
@@ -677,18 +761,51 @@
       const ctx = canvas.getContext ? canvas.getContext('2d') : null;
       cardStates.set(cardId, { cardEl, canvas, ctx, width: 0, height: 0, dpr: 1, strokes: [] });
 
+      canvas.addEventListener('touchstart', (e) => { if (isAnnotating) e.preventDefault(); }, { passive: false });
+      canvas.addEventListener('touchmove', (e) => { if (isAnnotating) e.preventDefault(); }, { passive: false });
       canvas.addEventListener('pointerdown', (e) => handlePointerDown(cardId, e));
       canvas.addEventListener('pointermove', (e) => handlePointerMove(cardId, e));
       canvas.addEventListener('pointerup', (e) => handlePointerUpOrCancel(cardId, e));
       canvas.addEventListener('pointercancel', (e) => handlePointerUpOrCancel(cardId, e));
 
-      storage.loadCard(cardId).then((data) => {
+      if (Array.isArray(syncSavedMap[cardId]) && syncSavedMap[cardId].length > 0) {
         const st = cardStates.get(cardId);
-        if (st && Array.isArray(data.strokes) && data.strokes.length > 0) {
-          st.strokes = data.strokes;
-          syncCanvasSize(cardId);
+        st.strokes = syncSavedMap[cardId];
+        syncCanvasSize(cardId);
+      } else {
+        storage.loadCardFromIdb(cardId).then((data) => {
+          const st = cardStates.get(cardId);
+          if (st && data && Array.isArray(data.strokes) && data.strokes.length > 0 && st.strokes.length === 0) {
+            st.strokes = data.strokes;
+            syncCanvasSize(cardId);
+          }
+        });
+      }
+    });
+
+    function clearPointerTracking(e) {
+      if (e && e.pointerType === 'touch') {
+        activeTouches.delete(e.pointerId);
+        if (activeTouches.size < 2) {
+          isTwoFingerScrolling = false;
+          lastTouchMidY = activeTouches.size === 1 ? getTouchMidY() : null;
         }
-      });
+      }
+      if (activeStroke && (!e || activeStroke.pointerId === e.pointerId)) {
+        handlePointerUpOrCancel(activeStroke.cardId, e || { type: 'pointercancel', pointerType: activeStroke.pointerType, pointerId: activeStroke.pointerId });
+      }
+      if (activeEraser && (!e || activeEraser.pointerId === e.pointerId)) {
+        handlePointerUpOrCancel(activeEraser.cardId, e || { type: 'pointercancel', pointerType: 'mouse', pointerId: activeEraser.pointerId });
+      }
+    }
+
+    window.addEventListener('pointerup', clearPointerTracking);
+    window.addEventListener('pointercancel', clearPointerTracking);
+    window.addEventListener('blur', () => {
+      activeTouches.clear();
+      isTwoFingerScrolling = false;
+      lastTouchMidY = null;
+      clearPointerTracking(null);
     });
 
     if (typeof ResizeObserver !== 'undefined') {
@@ -754,8 +871,16 @@
       document.body.classList.toggle('is-annotating', isAnnotating);
       if (toggleBtn) toggleBtn.classList.toggle('is-active', isAnnotating);
       if (dockEl) dockEl.hidden = !isAnnotating;
-      if (!isAnnotating && menuEl) menuEl.hidden = true;
-      if (isAnnotating) syncAllCards();
+      if (!isAnnotating) {
+        if (menuEl) menuEl.hidden = true;
+        activeTouches.clear();
+        isTwoFingerScrolling = false;
+        lastTouchMidY = null;
+        activeStroke = null;
+        activeEraser = null;
+      } else {
+        syncAllCards();
+      }
     }
 
     function mountUI() {
