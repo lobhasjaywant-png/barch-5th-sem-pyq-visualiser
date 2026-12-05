@@ -2120,3 +2120,209 @@ body.is-exam-mode .q-card.is-exam-active {
   border: 1px solid var(--border);
 }
 .hub-due-pill:hover { border-color: var(--amber); text-decoration: none; }
+
+/* ==================== STYLUS / MOUSE ANNOTATION LAYER & DOCK ==================== */
+article.chapter[id],
+article.q-card[id] {
+  position: relative;
+}
+
+.ann-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+body.is-annotating .ann-layer {
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: crosshair;
+}
+
+body.ann-ink-hidden .ann-layer {
+  opacity: 0;
+}
+
+#annotateToggleBtn.is-active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.ann-dock {
+  position: fixed;
+  left: 50%;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 1200;
+  max-width: min(96vw, 880px);
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: rgba(250, 247, 240, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 32px rgba(28, 25, 23, 0.18);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .ann-dock {
+  background: rgba(28, 26, 23, 0.94);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+}
+
+.ann-dock[hidden] { display: none !important; }
+
+.ann-dock-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ann-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ann-divider {
+  width: 1px;
+  height: 20px;
+  background: var(--border);
+  margin: 0 2px;
+}
+
+.ann-btn,
+.ann-size-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--paper, #fff);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+:root[data-theme="dark"] .ann-btn,
+:root[data-theme="dark"] .ann-size-btn {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ann-btn:hover:not(:disabled),
+.ann-size-btn:hover {
+  border-color: var(--accent);
+}
+
+.ann-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ann-btn.is-active,
+.ann-size-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.ann-done-btn {
+  background: var(--ink);
+  color: var(--paper, #fff);
+  border-color: var(--ink);
+  margin-left: auto;
+}
+
+.ann-swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 2px solid rgba(0, 0, 0, 0.16);
+  background: var(--swatch);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.12s ease;
+}
+
+.ann-swatch.is-active {
+  transform: scale(1.16);
+  box-shadow: 0 0 0 2px var(--paper, #fff), 0 0 0 4px var(--accent);
+}
+
+.ann-status {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-faint);
+  padding: 0 4px;
+}
+
+.ann-hint {
+  margin-top: 5px;
+  font-size: 11px;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
+.ann-menu {
+  position: absolute;
+  right: 12px;
+  bottom: calc(100% + 8px);
+  min-width: 190px;
+  padding: 6px;
+  border-radius: 10px;
+  background: var(--paper, #faf7f0);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+:root[data-theme="dark"] .ann-menu {
+  background: #22201d;
+}
+
+.ann-menu[hidden] { display: none !important; }
+
+.ann-menu-item {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-sans, inherit);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.ann-menu-item:hover {
+  background: rgba(128, 128, 128, 0.12);
+}
+
+.ann-menu-item.is-danger {
+  color: #dc2626;
+}
+
+@media (max-width: 760px) {
+  .ann-dock {
+    width: calc(100vw - 16px);
+    padding: 8px 10px;
+  }
+  .ann-divider { display: none; }
+}
+
+@media print {
+  .ann-dock { display: none !important; }
+}

@@ -1707,6 +1707,9 @@
 
     updateProgressUI();
     applyFilters();
+    if (window.PYQAnnotate && typeof window.PYQAnnotate.init === 'function') {
+      window.PYQAnnotate.init(slug);
+    }
   }
 
   function initHub() {

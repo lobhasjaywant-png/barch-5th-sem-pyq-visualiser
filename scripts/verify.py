@@ -20,6 +20,7 @@ EXPECTED_SUBJECTS = {
 REQUIRED_FILES = [
     'index.html',
     'styles.css',
+    'annotate.js',
     'core.js',
     'favicon.svg',
     'manifest.webmanifest',

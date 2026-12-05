@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pyq-monograph-v20261205j';
+const CACHE_NAME = 'pyq-monograph-v20261205k';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const CORE_ASSETS = [
   './energy-systems-renewables.html',
   './estimating-costing.html',
   './styles.css',
+  './annotate.js',
   './core.js',
   './data/exam_intel.json',
   './favicon.svg',
