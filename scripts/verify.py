@@ -9,10 +9,10 @@ import tempfile
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 EXPECTED_SUBJECTS = {
-    'building-construction.html': 26,
+    'building-construction.html': 11,
     'theory-of-structures.html': 49,
     'hvac-mobility-fire.html': 55,
-    'energy-systems-renewables.html': 40,
+    'energy-systems-renewables.html': 24,
     'estimating-costing.html': 75,
     'history-of-architecture.html': 26,
 }

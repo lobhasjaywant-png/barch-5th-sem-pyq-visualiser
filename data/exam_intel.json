@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 271,
+  "totalQuestions": 240,
   "subjects": {
     "hoa": {
       "slug": "hoa",
@@ -129,9 +129,9 @@
       "code": "AR 5.02",
       "title": "Building Construction",
       "file": "building-construction.html",
-      "totalQuestions": 26,
+      "totalQuestions": 11,
       "chapterCount": 7,
-      "repeatCount": 25,
+      "repeatCount": 11,
       "dec2025Count": 0,
       "sessions": [
         "Dec 2019",
@@ -142,38 +142,38 @@
       "topicBreakdown": [
         {
           "topic": "Basement & Waterproofing",
-          "count": 7,
+          "count": 3,
           "pct": 27
         },
         {
           "topic": "Passive Solar & Insulation",
-          "count": 5,
-          "pct": 19
+          "count": 2,
+          "pct": 18
         },
         {
           "topic": "Skylights & Atriums",
-          "count": 5,
-          "pct": 19
-        },
-        {
-          "topic": "Terrace Garden",
-          "count": 4,
-          "pct": 15
+          "count": 2,
+          "pct": 18
         },
         {
           "topic": "Green Walls",
-          "count": 2,
-          "pct": 8
+          "count": 1,
+          "pct": 9
         },
         {
           "topic": "Ramps & Parking",
-          "count": 2,
-          "pct": 8
+          "count": 1,
+          "pct": 9
+        },
+        {
+          "topic": "Terrace Garden",
+          "count": 1,
+          "pct": 9
         },
         {
           "topic": "Wet Area & Section",
           "count": 1,
-          "pct": 4
+          "pct": 9
         }
       ],
       "topTopics": [
@@ -186,55 +186,26 @@
         "BC-Q03",
         "BC-Q04",
         "BC-Q05",
-        "BC-Q06",
         "BC-Q07",
         "BC-Q09",
-        "BC-Q10",
         "BC-Q11",
         "BC-Q12",
         "BC-Q13",
         "BC-Q14",
-        "BC-Q16",
-        "BC-Q17",
-        "BC-Q18",
-        "BC-Q19",
-        "BC-Q20",
-        "BC-Q21",
-        "BC-Q22",
-        "BC-Q23",
-        "BC-Q24",
-        "BC-Q25",
-        "BC-Q26",
-        "BC-Q27",
-        "BC-Q28"
+        "BC-Q26"
       ],
       "likelihoodMap": {
         "BC-Q02": "high",
-        "BC-Q03": "medium",
+        "BC-Q03": "high",
         "BC-Q04": "high",
         "BC-Q05": "high",
-        "BC-Q06": "high",
         "BC-Q07": "high",
         "BC-Q09": "high",
-        "BC-Q10": "high",
-        "BC-Q11": "medium",
-        "BC-Q12": "medium",
+        "BC-Q11": "high",
+        "BC-Q12": "high",
         "BC-Q13": "high",
         "BC-Q14": "high",
-        "BC-Q15": "medium",
-        "BC-Q16": "high",
-        "BC-Q17": "high",
-        "BC-Q18": "high",
-        "BC-Q19": "high",
-        "BC-Q20": "high",
-        "BC-Q21": "medium",
-        "BC-Q22": "high",
-        "BC-Q23": "high",
-        "BC-Q24": "high",
-        "BC-Q25": "high",
-        "BC-Q26": "medium",
-        "BC-Q27": "medium",
-        "BC-Q28": "high"
+        "BC-Q26": "medium"
       },
       "formulas": [
         {
@@ -632,9 +603,9 @@
       "code": "AR 5.05",
       "title": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "totalQuestions": 40,
+      "totalQuestions": 24,
       "chapterCount": 8,
-      "repeatCount": 19,
+      "repeatCount": 12,
       "dec2025Count": 6,
       "sessions": [
         "Dec 2022",
@@ -645,144 +616,116 @@
       "topicBreakdown": [
         {
           "topic": "solar-systems",
-          "count": 9,
-          "pct": 22
-        },
-        {
-          "topic": "codes-ratings",
-          "count": 6,
-          "pct": 15
-        },
-        {
-          "topic": "climate-passive",
           "count": 5,
-          "pct": 12
+          "pct": 21
         },
         {
           "topic": "building-tech",
-          "count": 4,
-          "pct": 10
+          "count": 3,
+          "pct": 12
+        },
+        {
+          "topic": "climate-passive",
+          "count": 3,
+          "pct": 12
+        },
+        {
+          "topic": "codes-ratings",
+          "count": 3,
+          "pct": 12
         },
         {
           "topic": "solar-geometry",
-          "count": 4,
-          "pct": 10
+          "count": 3,
+          "pct": 12
         },
         {
           "topic": "sustainability",
-          "count": 4,
-          "pct": 10
-        },
-        {
-          "topic": "exam-guide",
           "count": 3,
-          "pct": 8
-        },
-        {
-          "topic": "renewables",
-          "count": 3,
-          "pct": 8
+          "pct": 12
         },
         {
           "topic": "fundamentals",
           "count": 2,
-          "pct": 5
+          "pct": 8
+        },
+        {
+          "topic": "renewables",
+          "count": 2,
+          "pct": 8
         }
       ],
       "topTopics": [
         "solar-systems",
-        "codes-ratings",
+        "building-tech",
         "climate-passive"
       ],
       "highYieldQids": [
+        "ESR-Q04",
         "ESR-Q05",
+        "ESR-Q08",
         "ESR-Q14",
-        "ESR-Q15",
         "ESR-Q17",
-        "ESR-Q18",
-        "ESR-Q20",
         "ESR-Q22",
         "ESR-Q24",
         "ESR-Q25",
         "ESR-Q26",
-        "ESR-Q27",
-        "ESR-Q28",
-        "ESR-Q30",
         "ESR-Q31",
         "ESR-Q33",
-        "ESR-Q35",
-        "ESR-Q36",
         "ESR-Q37",
         "ESR-Q38",
-        "ESR-Q39",
         "ESR-Q40"
       ],
       "likelihoodMap": {
-        "ESR-Q01": "low",
         "ESR-Q02": "low",
         "ESR-Q03": "low",
-        "ESR-Q04": "low",
+        "ESR-Q04": "medium",
         "ESR-Q05": "medium",
-        "ESR-Q06": "low",
         "ESR-Q07": "low",
-        "ESR-Q08": "medium",
-        "ESR-Q09": "medium",
+        "ESR-Q08": "high",
         "ESR-Q10": "low",
-        "ESR-Q11": "low",
         "ESR-Q12": "medium",
         "ESR-Q13": "medium",
         "ESR-Q14": "high",
-        "ESR-Q15": "medium",
-        "ESR-Q16": "low",
         "ESR-Q17": "high",
-        "ESR-Q18": "high",
         "ESR-Q19": "low",
-        "ESR-Q20": "high",
         "ESR-Q21": "medium",
         "ESR-Q22": "high",
         "ESR-Q23": "medium",
         "ESR-Q24": "high",
         "ESR-Q25": "high",
-        "ESR-Q26": "high",
-        "ESR-Q27": "high",
-        "ESR-Q28": "medium",
-        "ESR-Q29": "medium",
-        "ESR-Q30": "high",
-        "ESR-Q31": "medium",
-        "ESR-Q32": "medium",
+        "ESR-Q26": "medium",
+        "ESR-Q31": "high",
         "ESR-Q33": "high",
         "ESR-Q34": "medium",
-        "ESR-Q35": "high",
-        "ESR-Q36": "high",
         "ESR-Q37": "medium",
         "ESR-Q38": "high",
-        "ESR-Q39": "high",
         "ESR-Q40": "medium"
       },
       "formulas": [
         {
           "heading": "Energy Codes, Glazing Physics & Green Ratings (NBC Part 11, ECSBC 2024, ENS, GRIHA, IGBC)",
-          "body": "Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m²)\nOverall Heat Transfer Coefficient: U = 1 / R_total   [W/m²·K],   where R_total = R_si + Σ(d/k) + R_so\nShading Coefficient: SC = SHGC / 0.87   (ratio relative to 3 mm clear float glass)\nLight-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG ≥ 1.25–1.50 for daylight without overheating)"
+          "body": "Energy Performance Index (EPI) = Annual Energy Consumption (kWh/yr) / Gross Floor Area (m²)\n\nOverall Heat Transfer Coefficient: U = 1 / R_total   [W/m²·K],   where R_total = R_si + Σ(d/k) + R_so\n\nShading Coefficient: SC = SHGC / 0.87   (ratio relative to 3 mm clear float glass)\n\nLight-to-Solar Gain Ratio: LSG = VLT / SHGC   (target LSG ≥ 1.25–1.50 for daylight without overheating)"
         },
         {
           "heading": "Thermal Comfort, Psychrometrics, Photometry & Electrical Fundamentals",
-          "body": "IMAC Adaptive Comfort (NV): T_op = 0.54 × T_rm + 12.83   (or 0.28 × T_rm + 17.87 for Mixed-Mode)\nIlluminance: E = Φ / A   [lux = lm/m²]   |   Luminous Efficacy = Φ / P   [lm/W]\nPower Triangle: Apparent Power S [kVA] = √(P² + Q²)   |   Power Factor: cos φ = Real Power (kW) / Apparent Power (kVA)"
+          "body": "IMAC Adaptive Comfort (NV): T_op = 0.54 × T_rm + 12.83   (or 0.28 × T_rm + 17.87 for Mixed-Mode)\n\nIlluminance: E = Φ / A   [lux = lm/m²]   |   Luminous Efficacy = Φ / P   [lm/W]\n\nPower Triangle: Apparent Power S [kVA] = √(P² + Q²)   |   Power Factor: cos φ = Real Power (kW) / Apparent Power (kVA)"
         },
         {
           "heading": "Solar Geometry, Sun-Path Diagrams & Shading Design",
-          "body": "Solar Altitude (α): sin α = sin φ · sin δ + cos φ · cos δ · cos ω\nSolar Noon Altitude: α_noon = 90° − |φ − δ|   |   Zenith Angle (θ_z) = 90° − α\nHorizontal Shadow Angle (HSA) = γ_sun − γ_wall   (plan bearing for vertical fins)\nVertical Shadow Angle (VSA) = arctan( tan α / cos HSA )   (section angle for horizontal overhangs)\nOverhang Depth (D) = Window Height (H) / tan(VSA)"
+          "body": "Solar Altitude (α): sin α = sin φ · sin δ + cos φ · cos δ · cos ω\n\nSolar Noon Altitude: α_noon = 90° − |φ − δ|   |   Zenith Angle (θ_z) = 90° − α\n\nHorizontal Shadow Angle (HSA) = γ_sun − γ_wall   (plan bearing for vertical fins)\n\nVertical Shadow Angle (VSA) = arctan( tan α / cos HSA )   (section angle for horizontal overhangs)\n\nOverhang Depth (D) = Window Height (H) / tan(VSA)"
         },
         {
           "heading": "Passive Solar, Climate Analysis & Bioclimatic Building Design",
-          "body": "Time Lag (φ): Delay (hours) between peak exterior and interior surface temperature (target 8–12 h)\nDecrement Factor (μ): Ratio of interior temperature swing to exterior swing (μ = ΔT_in / ΔT_out)"
+          "body": "Time Lag (φ): Delay (hours) between peak exterior and interior surface temperature (target 8–12 h)\n\nDecrement Factor (μ): Ratio of interior temperature swing to exterior swing (μ = ΔT_in / ΔT_out)"
         },
         {
           "heading": "Solar Energy Systems: SPV Sizing, BIPV, Solar Thermal & NZEB Integration",
-          "body": "1. Daily Energy Load (E_AC) = Σ(Wattage × Qty × Hours) [Wh/day]   |   Array Size: P_kWp = E_AC / (PSH × PR)\n   (India PSH = 4.5–5.5 h/day, Performance Ratio PR = 0.75–0.80, 1 kWp ≈ 5.5–6.5 m² Mono-Si or ~100 SqFt gross)\n2. Inverter Rating (kVA) ≥ Connected Peak Load × 1.25   |   Battery Bank (Ah) = (E_AC × Autonomy) / (V_sys × DoD × η_inv × η_batt)\n3. Inter-Row Shading Spacing: d = H_module / tan(α_winter_noon)   (prevents Dec 21 row shadowing)\n4. Simple Payback (Years) = Net Capital Cost / Annual Electricity Savings   |   SWH: Q = m · c_p · ΔT (~2.0 m² / 100 LPD)"
+          "body": "1. Daily Energy Load (E_AC) = Σ(Wattage × Qty × Hours) [Wh/day]   |   Array Size: P_kWp = E_AC / (PSH × PR)\n\n   (India PSH = 4.5–5.5 h/day, Performance Ratio PR = 0.75–0.80, 1 kWp ≈ 5.5–6.5 m² Mono-Si or ~100 SqFt gross)\n\n2. Inverter Rating (kVA) ≥ Connected Peak Load × 1.25   |   Battery Bank (Ah) = (E_AC × Autonomy) / (V_sys × DoD × η_inv × η_batt)\n\n3. Inter-Row Shading Spacing: d = H_module / tan(α_winter_noon)   (prevents Dec 21 row shadowing)\n\n4. Simple Payback (Years) = Net Capital Cost / Annual Electricity Savings   |   SWH: Q = m · c_p · ΔT (~2.0 m² / 100 LPD)"
         },
         {
           "heading": "Wind, Geothermal, Biomass / WtE, CHP & District Cooling Systems",
-          "body": "Wind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)\nCHP / CCHP Fuel Efficiency: 75–85% overall fuel utilization (vs. ~35% conventional grid power)\nDistrict Cooling Loop: 4–6°C chilled-water supply / 12–14°C return   |   Central Chiller: 0.55–0.65 kW/TR"
+          "body": "Wind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)\n\nCHP / CCHP Fuel Efficiency: 75–85% overall fuel utilization (vs. ~35% conventional grid power)\n\nDistrict Cooling Loop: 4–6°C chilled-water supply / 12–14°C return   |   Central Chiller: 0.55–0.65 kW/TR"
         }
       ]
     },
@@ -1736,15 +1679,22 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q02",
-      "title": "Q1(a) — Trombe Walls & Solar Chimneys in Cold Climate",
+      "title": "Solar Passive Design Strategies — Cold, Hot-Dry & Composite Climates",
       "topic": "Passive Solar & Insulation",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023",
       "repeated": true,
       "keywords": [
         "300–400mm Mass",
         "50–100mm Air Gap",
         "Thermosyphon Vents",
-        "8–10 hr Time Lag"
+        "8–10 hr Time Lag",
+        "Thermal Mass 10–12h",
+        "Evaporative Cooling",
+        "Wind Catcher",
+        "Courtyard + Jaali",
+        "E–W Elongated Plan",
+        "Summer 82° / Winter 38°",
+        "445mm PUF Cavity Wall"
       ],
       "likelihood": "high"
     },
@@ -1755,17 +1705,21 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q03",
-      "title": "Q1(b) — Effectiveness, Advantages & Limitations of Green Walls",
+      "title": "Green Walls — Types, Effectiveness, Limitations & 9m × 3m Facade Detail",
       "topic": "Green Walls",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023",
       "repeated": true,
       "keywords": [
         "4 Core Functions",
         "~90% Water Content",
         "75–450mm Standoff",
-        "8 Rating Credits"
+        "8 Rating Credits",
+        "9m × 3m Living Wall",
+        "Air Gap Air-Prunes",
+        "pH / TDS Fertigation",
+        "1-Cycle Drip Tray"
       ],
-      "likelihood": "medium"
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1774,15 +1728,19 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q04",
-      "title": "Q1(c) — Skylights: Climate & Comfort Applications",
+      "title": "Skylights — Climate Applications, Framing & 1:5 Fixing Details (3m×4m / 4m×4m / 5m×5m)",
       "topic": "Skylights & Atriums",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "Zenithal Daylight",
         "150–300mm Curb",
         "Laminated DGU",
-        "Stack Effect"
+        "Stack Effect",
+        "4m × 4m Pyramid",
+        "MS RHS + Al Cap",
+        "24mm Laminated DGU",
+        "300mm Curb + Flashing"
       ],
       "likelihood": "high"
     },
@@ -1802,25 +1760,6 @@
         "APP / HDPE+SBS",
         "Kota Stone / Felt",
         "Crystalline 0.80% / ICS"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q06",
-      "title": "Q1(e) — Passive Techniques for Hot & Dry Climatic Zone",
-      "topic": "Passive Solar & Insulation",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "Thermal Mass 10–12h",
-        "Evaporative Cooling",
-        "Wind Catcher",
-        "Courtyard + Jaali"
       ],
       "likelihood": "high"
     },
@@ -1850,7 +1789,7 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q09",
-      "title": "Q2(a) — 1:5 Detail: Retaining Wall & Basement Raft Junction",
+      "title": "1:5 Basement Waterproofing Junctions — Raft–Wall & Upper Ventilator / Plinth",
       "topic": "Basement & Waterproofing",
       "session": "Dec 2023",
       "repeated": true,
@@ -1858,22 +1797,7 @@
         "200mm PCC + 600mm Raft",
         "APP / HDPE+SBS",
         "Brick / 8mm HDPE Shield",
-        "400 Sand + 100 Tremix"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q10",
-      "title": "Q2(b) — 1:5 Detail: Upper Basement Ventilator, Plinth & WP Termination",
-      "topic": "Basement & Waterproofing",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
+        "400 Sand + 100 Tremix",
         "900mm Plinth Prot.",
         "WP +300mm Reglet",
         "Sill +450mm NGL",
@@ -1888,17 +1812,21 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q11",
-      "title": "Q3 — Basement Ramp Plans & Longitudinal Section (-2100mm)",
+      "title": "Basement Parking Ramp — Single & Double Basement Plans, Section & Trap Drains",
       "topic": "Ramps & Parking",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023",
       "repeated": true,
       "keywords": [
         "1:10 Main + 1:20 Trans.",
         "24m Total Run",
         "≥2.4m Headroom",
-        "Top & Bottom Drains"
+        "Top & Bottom Drains",
+        "200mm Inclined Slab",
+        "300×600 Edge Beams",
+        "DI D400 Grating",
+        "Silt + Oil Trap"
       ],
-      "likelihood": "medium"
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1907,9 +1835,9 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q12",
-      "title": "Q4 — Terrace Garden Outside a Cafeteria (Plan & Layer Details)",
+      "title": "Intensive Terrace Garden — Plan, Waterproofing Layers, Planter & Parapet Sections",
       "topic": "Terrace Garden",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "350mm Sunken / FFL -20",
@@ -1917,7 +1845,7 @@
         "Drainage Cell + Geotextile",
         "Root-Resistant APP"
       ],
-      "likelihood": "medium"
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -1926,9 +1854,9 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q13",
-      "title": "Q1(a–f) — Dec 2024 Short Notes (Skylights, Passive, WP, Roof Gardens, Green Walls, Ramps)",
+      "title": "Q1(a–f) Short Notes Compendium — Positive vs Negative WP, Dewatering, Atrium Fire Safety & Short Notes",
       "topic": "Skylights & Atriums",
-      "session": "Dec 2024",
+      "session": "Dec 2024 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "Hydroponics / Aquaponics",
@@ -1945,218 +1873,18 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "BC-Q14",
-      "title": "Q2 — 1:25 Section: Double Basement Wall (Foundation to Ground Floor)",
+      "title": "1:25 Double Basement & Full External Wall Section (Foundation to GF / Terrace)",
       "topic": "Basement & Waterproofing",
-      "session": "Dec 2024",
+      "session": "Dec 2024 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "Scale 1:25",
         "-7050 to +1350 mm",
-        "Continuous Tanking"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q15",
-      "title": "Q3 — Solar Passive Strategy for Composite Climate (Plan, Section, Elevation)",
-      "topic": "Passive Solar & Insulation",
-      "session": "Dec 2024",
-      "repeated": false,
-      "keywords": [
-        "E–W Elongated Plan",
-        "Summer 82° / Winter 38°",
-        "445mm PUF Cavity Wall"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q16",
-      "title": "Q4 — Green Wall Facade Design & Details (9m × 3m)",
-      "topic": "Green Walls",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "9m × 3m Living Wall",
-        "Air Gap Air-Prunes",
-        "pH / TDS Fertigation",
-        "1-Cycle Drip Tray"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q17",
-      "title": "Q5 — Intensive Terrace Garden 6m × 15m Outside a Cafeteria",
-      "topic": "Terrace Garden",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "6m × 15m Intensive",
-        "200–225 / 600mm Soil",
-        "Drip + Pop-Up"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q18",
-      "title": "Q6 — 4m × 4m Skylight Over a Basement Roof (Framing & Fixing Details)",
-      "topic": "Skylights & Atriums",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "4m × 4m Pyramid",
-        "MS RHS + Al Cap",
-        "24mm Laminated DGU",
-        "300mm Curb + Flashing"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q19",
-      "title": "Q7 — Double Basement Parking Ramp (Structural Framing & Trap Drains)",
-      "topic": "Ramps & Parking",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "200mm Inclined Slab",
-        "300×600 Edge Beams",
-        "DI D400 Grating",
-        "Silt + Oil Trap"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q20",
-      "title": "Q1(a–f) — Dec 2022 Short Notes (Passive Zones, Atrium vs Courtyard, Positive vs Negative WP, Green Facade vs Wall)",
-      "topic": "Passive Solar & Insulation",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "5 Indian Climates",
-        "Atrium vs Courtyard",
-        "Positive vs Negative WP",
-        "Facade vs Living Wall"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q21",
-      "title": "Q2 — Terrace Garden 8.5m × 17m (Plan, Planter & Parapet Sections)",
-      "topic": "Terrace Garden",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "8.5m × 17m",
-        "115mm Brick Toe Wall",
-        "300×300 C.I. Catch Basin"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q22",
-      "title": "Q3 — 5m × 5m Skylight Over School Waiting Lounge",
-      "topic": "Skylights & Atriums",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "5m × 5m (1.25m Grid)",
-        "120×60 MS RHS",
-        "PVB Laminated DGU"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q23",
-      "title": "Q4 — Full External Wall Section (2 Basements + 4 Floors + Balcony + Terrace)",
-      "topic": "Basement & Waterproofing",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
+        "Continuous Tanking",
         "2B + 4F Envelope",
         "20mm Plinth DPC",
         "Balcony -50mm Step",
         "Brickbat Coba + Mosaic"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q24",
-      "title": "Q1(a–f) — Dec 2019 Short Notes (Green Facades vs Living Walls, Dewatering, Atrium Fire Safety)",
-      "topic": "Basement & Waterproofing",
-      "session": "Dec 2019",
-      "repeated": true,
-      "keywords": [
-        "Sump & Trench",
-        "Wellpoint Drawdown",
-        "NBC Part 4 Atrium",
-        "Smoke Curtains + Exhaust"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q25",
-      "title": "Q2 — 1:25 Section: School Building with Two Basements (Foundation to GF Roof)",
-      "topic": "Basement & Waterproofing",
-      "session": "Dec 2019",
-      "repeated": true,
-      "keywords": [
-        "Scale 1:25",
-        "B2 to GF Roof",
-        "4 Floor Levels"
       ],
       "likelihood": "high"
     },
@@ -2178,42 +1906,6 @@
         "-15mm FFL Drop"
       ],
       "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q27",
-      "title": "Q4 — Terrace Garden Outside a Living Room (Indoor–Outdoor & Hard–Soft)",
-      "topic": "Terrace Garden",
-      "session": "Dec 2019",
-      "repeated": true,
-      "keywords": [
-        "8m × 5m Terrace",
-        "350mm Sunken / FFL -20",
-        "7-Layer Buildup"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q28",
-      "title": "Q5 — 3m × 4m Skylight Over Residential Internal Courtyard",
-      "topic": "Skylights & Atriums",
-      "session": "Dec 2019",
-      "repeated": true,
-      "keywords": [
-        "3m × 4m Ridge",
-        "Gable Stack Louvers",
-        "24mm Laminated DGU"
-      ],
-      "likelihood": "high"
     },
     {
       "type": "chapter",
@@ -4398,25 +4090,6 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q01",
-      "title": "PART - I: Answer any SIX of the following (6 × 4 = 24 Marks)",
-      "topic": "exam-guide",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
-        "6 × 4 = 24 Marks",
-        "42 Min Target",
-        "Diagram-First Strategy",
-        "SI Units Mandatory"
-      ],
-      "likelihood": "low"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
       "id": "ESR-Q02",
       "title": "Define Electrical Energy Consumption, (Maximum) Demand Intensity, Sanctioned Load, Power Factor.",
       "topic": "fundamentals",
@@ -4458,35 +4131,19 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q04",
-      "title": "Differentiate between Zenith and Horizon giving diagrams for each.",
+      "title": "Solar Geometry Fundamentals — Zenith vs. Horizon & Equinoxes vs. Solstices",
       "topic": "solar-geometry",
       "session": "Dec 2023",
-      "repeated": false,
+      "repeated": true,
       "keywords": [
         "θz + γ = 90°",
         "Sky Dome",
         "90° Overhead",
-        "0° Ground Rim"
-      ],
-      "likelihood": "low"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q05",
-      "title": "Name different type of renewable energy sources. Which renewable source is in abundance in India and why?",
-      "topic": "renewables",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "6 Renewable Types",
-        "Solar Most Abundant",
-        "300+ Sunny Days",
-        "4–7 kWh/m²/day",
-        "5,000 T kWh/yr"
+        "0° Ground Rim",
+        "δ = 0° (Equinox)",
+        "δ = ±23.5° (Solstice)",
+        "12h/12h Day-Night",
+        "γ = 90° − L + δ"
       ],
       "likelihood": "medium"
     },
@@ -4496,18 +4153,29 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q06",
-      "title": "What is meant by Solar equinoxes and Solar solstices days? Describe with diagrams.",
-      "topic": "solar-geometry",
-      "session": "Dec 2023",
-      "repeated": false,
+      "id": "ESR-Q05",
+      "title": "Renewable Energy Sources, India Potential & Active Solar Integration in Buildings",
+      "topic": "renewables",
+      "session": "Dec 2023 Dec 2022",
+      "repeated": true,
       "keywords": [
-        "δ = 0° (Equinox)",
-        "δ = ±23.5° (Solstice)",
-        "12h/12h Day-Night",
-        "γ = 90° − L + δ"
+        "6 Renewable Types",
+        "Solar Most Abundant",
+        "300+ Sunny Days",
+        "4–7 kWh/m²/day",
+        "5,000 T kWh/yr",
+        "Prosumer Building",
+        "BAPV & BIPV",
+        "Solar Thermal (FPC/ETC)",
+        "Net Metering",
+        "Biogas & EAT",
+        "NZEB",
+        "Passive vs Active",
+        "SPV / BIPV",
+        "FPC & ETC Collectors",
+        "Solar VAM Cooling"
       ],
-      "likelihood": "low"
+      "likelihood": "medium"
     },
     {
       "type": "pyq",
@@ -4535,36 +4203,25 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q08",
-      "title": "Differentiate between absolute humidity and relative humidity with units.",
+      "title": "Psychrometric Properties (DBT, WBT, AH, RH) & Human Thermal Comfort Parameters",
       "topic": "climate-passive",
-      "session": "Dec 2023",
-      "repeated": false,
+      "session": "Dec 2025 Dec 2023",
+      "repeated": true,
       "keywords": [
         "AH in g/m³",
         "RH in %",
         "Comfort: 30–60% RH",
-        "RH Drops When Heated"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q09",
-      "title": "Differentiate between Dry bulb and Wet bulb temperature giving methods of measurement.",
-      "topic": "climate-passive",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
+        "RH Drops When Heated",
         "Stevenson Screen (DBT)",
         "Sling Psychrometer (WBT)",
         "WBT ≤ DBT",
-        "Wet Bulb Depression"
+        "Wet Bulb Depression",
+        "T a , MRT, RH, Air Velocity",
+        "Metabolic Rate (met)",
+        "Clothing (clo)",
+        "ASHRAE 55 / IMAC"
       ],
-      "likelihood": "medium"
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4582,24 +4239,6 @@
         "VAWT (360° Wind)",
         "Helical (Low Noise)",
         "Betz Limit 59.3%"
-      ],
-      "likelihood": "low"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q11",
-      "title": "PART - II: Answer any TWO of the following (2 × 8 = 16 Marks)",
-      "topic": "exam-guide",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
-        "2 × 8 = 16 Marks",
-        "20 Min / Question",
-        "Matrix + Sketches"
       ],
       "likelihood": "low"
     },
@@ -4652,58 +4291,30 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q14",
-      "title": "What is the significance of ECBC 2017 in building energy conservation? Support your response with different components and minimum benchmarks to be met for basic and above compliance.",
+      "title": "Indian Building Energy Codes — ECBC 2017, ECSBC 2024 & Eco-Niwas Samhita (ENS)",
       "topic": "codes-ratings",
-      "session": "Dec 2023",
+      "session": "Dec 2024 Dec 2023 Dec 2022",
       "repeated": true,
       "keywords": [
+        "EC Act 2001",
+        "ECBC 2017",
+        "Eco-Niwas Samhita",
+        "NBC Part 11",
+        "EIA ≥ 20,000 m²",
         "BEE India",
         "≥100 kW / 120 kVA",
         "ECBC / ECBC+ / SuperECBC",
         "WWR ≤ 40%",
         "SHGC ≤ 0.27",
-        "PF ≥ 0.97"
+        "PF ≥ 0.97",
+        "ECBC (Commercial)",
+        "ENS (RETV ≤ 15 W/m²)",
+        "Delhi Composite",
+        "SW Buffer Zone",
+        "AAC + XPS + DGU",
+        "Egg-Crate Shading"
       ],
       "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q15",
-      "title": "What do you understand by renewable energy integration? Which all renewable energy sources can be integrated in the buildings of India?",
-      "topic": "renewables",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "Prosumer Building",
-        "BAPV & BIPV",
-        "Solar Thermal (FPC/ETC)",
-        "Net Metering",
-        "Biogas & EAT",
-        "NZEB"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q16",
-      "title": "PART – III: Answer any ONE of the following (1 × 10 = 10 Marks)",
-      "topic": "exam-guide",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
-        "1 × 10 = 10 Marks",
-        "Show All Steps",
-        "Box Final Units"
-      ],
-      "likelihood": "low"
     },
     {
       "type": "pyq",
@@ -4712,7 +4323,7 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q17",
-      "title": "An educational institute, situated in New Delhi seeks to design Solar Photovoltaic (SPV) System within its site and building based on the given site data.",
+      "title": "Institutional SPV System Design & Sizing — New Delhi Educational Institute (Complete Numerical)",
       "topic": "solar-systems",
       "session": "Dec 2023",
       "repeated": true,
@@ -4720,22 +4331,7 @@
         "Plot 20,000 SqFt",
         "BUA 40,000 SqFt",
         "Roof 8,000 SqFt",
-        "Parking 3,000 SqFt"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q18",
-      "title": "[Continuation of Q3.i] Calculate Installed SPV capacity, electricity generation, space required, and energy savings for the New Delhi institute.",
-      "topic": "solar-systems",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
+        "Parking 3,000 SqFt",
         "Load = 140 kW",
         "Roof Cap = 80 kW",
         "1,60,600 kWh/yr",
@@ -4763,27 +4359,6 @@
         "1200 × 1800 mm"
       ],
       "likelihood": "low"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q20",
-      "title": "What is the difference between Energy Conservation Building Code (ECBC) and Eco-Niwas Samhita? Elaborate upon the envelope optimisation design for your school design project having south west orientation in Delhi.",
-      "topic": "codes-ratings",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "ECBC (Commercial)",
-        "ENS (RETV ≤ 15 W/m²)",
-        "Delhi Composite",
-        "SW Buffer Zone",
-        "AAC + XPS + DGU",
-        "Egg-Crate Shading"
-      ],
-      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4852,11 +4427,15 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q24",
-      "title": "Answer the following: i. Embodied vs operational energy; ii. SHGC & VLT; iii. 5 ways energy efficiency via intelligent systems; iv. BAS; v. NAPCC.",
+      "title": "Intelligent Buildings, BMS Automation & Key Glazing/Energy Metrics (SHGC, VLT, Embodied vs. Operational)",
       "topic": "building-tech",
-      "session": "Dec 2024",
+      "session": "Dec 2024 Dec 2022",
       "repeated": true,
       "keywords": [
+        "IBMS Feedback Loop",
+        "DALI + PIR + CO₂",
+        "Indira Paryavaran Bhawan",
+        "GRIHA 5★ NZEB",
         "EE vs OE",
         "SHGC & VLT",
         "BACnet BAS",
@@ -4872,16 +4451,20 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q25",
-      "title": "A School campus (10,000 sqm, 40% ground coverage, height 30 m) plans to integrate PV on roof and façade. What design considerations and calculations are required for BAPV and BIPV?",
+      "title": "BAPV vs. BIPV Integration, 10,000 sqm Campus Sizing & NZEB Case Study",
       "topic": "solar-systems",
-      "session": "Dec 2024",
+      "session": "Dec 2025 Dec 2024",
       "repeated": true,
       "keywords": [
         "BAPV = 300 kW",
         "BIPV = 60 kW",
         "6.87 L kWh/yr",
         "₹54.9 L/yr Saved",
-        "3.28 Yr Payback"
+        "3.28 Yr Payback",
+        "EPI → 42 kWh/m²/yr",
+        "Indira Paryavaran (930 kWp)",
+        "BIPV Pergola + Shading",
+        "Net Metering"
       ],
       "likelihood": "high"
     },
@@ -4892,26 +4475,7 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q26",
-      "title": "Describe the following terms briefly (Attempt any FOUR): i. 5 green rating systems in India; ii. Embodied energy; iii. SDGs; iv. Building automation; v. 5 RE sources; vi. Smart grid.",
-      "topic": "codes-ratings",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "GRIHA/IGBC/LEED",
-        "17 UN SDGs",
-        "BAS Sensors",
-        "2-Way Smart Grid"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q27",
-      "title": "What is a green building rating system? With help of any one green building rating system prevalent in India, explain how it influences integration of passive strategies in design.",
+      "title": "Green Building Rating Systems in India (GRIHA, IGBC, LEED, BEE, GEM) & Key Terms",
       "topic": "codes-ratings",
       "session": "Dec 2022",
       "repeated": true,
@@ -4920,67 +4484,13 @@
         "100-Point Scale",
         "Mandatory Daylight",
         "Adaptive Comfort",
-        "EPI Benchmark"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q28",
-      "title": "What are intelligent buildings? Are they energy efficient? Justify your response with an example of any green rated building which has intelligent features.",
-      "topic": "building-tech",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "IBMS Feedback Loop",
-        "DALI + PIR + CO₂",
-        "Indira Paryavaran Bhawan",
-        "GRIHA 5★ NZEB"
+        "EPI Benchmark",
+        "GRIHA/IGBC/LEED",
+        "17 UN SDGs",
+        "BAS Sensors",
+        "2-Way Smart Grid"
       ],
       "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q29",
-      "title": "What are the ways of using solar energy in buildings? Explain active systems with the help of examples, and sketches.",
-      "topic": "solar-systems",
-      "session": "Dec 2022",
-      "repeated": false,
-      "keywords": [
-        "Passive vs Active",
-        "SPV / BIPV",
-        "FPC & ETC Collectors",
-        "Solar VAM Cooling"
-      ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q30",
-      "title": "What are the various regulatory mechanisms/codes related to building level energy efficiency in India? Briefly explain any one of them.",
-      "topic": "codes-ratings",
-      "session": "Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "EC Act 2001",
-        "ECBC 2017",
-        "Eco-Niwas Samhita",
-        "NBC Part 11",
-        "EIA ≥ 20,000 m²"
-      ],
-      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -4989,37 +4499,22 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q31",
-      "title": "What is the National Action Plan on Climate Change? Briefly explain the missions under NAPCC.",
+      "title": "NAPCC (8 National Missions), IPCC, BIPV, LCA & India's Climate Agenda",
       "topic": "sustainability",
-      "session": "Dec 2022",
+      "session": "Dec 2025 Dec 2022",
       "repeated": true,
       "keywords": [
         "June 2008",
         "8 National Missions",
         "JNNSM (Solar)",
         "NMEEE (Efficiency)",
-        "NMSH (Habitat)"
+        "NMSH (Habitat)",
+        "NAPCC (2008)",
+        "BIPV & BIPV/T",
+        "ISO 14040 LCA",
+        "500 GW (2030) / Net Zero 2070"
       ],
-      "likelihood": "medium"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q32",
-      "title": "SECTION-II Design Data: Attempt any ONE of Q7 or Q8 using the residential unit design data.",
-      "topic": "solar-systems",
-      "session": "Dec 2022",
-      "repeated": false,
-      "keywords": [
-        "Roof = 1,890 SqFt",
-        "BUA = 7,500 SqFt",
-        "15 Residents",
-        "OR-1 Choice"
-      ],
-      "likelihood": "medium"
+      "likelihood": "high"
     },
     {
       "type": "pyq",
@@ -5067,44 +4562,6 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q35",
-      "title": "NAPCC, IPCC, BIPV, LCA & India Climate Agenda",
-      "topic": "sustainability",
-      "session": "Dec 2025",
-      "repeated": true,
-      "keywords": [
-        "NAPCC (2008)",
-        "BIPV & BIPV/T",
-        "ISO 14040 LCA",
-        "500 GW (2030) / Net Zero 2070"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q36",
-      "title": "Human Thermal Comfort Parameters",
-      "topic": "climate-passive",
-      "session": "Dec 2025",
-      "repeated": true,
-      "keywords": [
-        "T a , MRT, RH, Air Velocity",
-        "Metabolic Rate (met)",
-        "Clothing (clo)",
-        "ASHRAE 55 / IMAC"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
       "id": "ESR-Q37",
       "title": "09 R's of PV Circularity",
       "topic": "solar-systems",
@@ -5133,25 +4590,6 @@
         "Thermal Mass Lag",
         "ECSBC WBP Baseline",
         "EPI (kWh/m²/yr)"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q39",
-      "title": "PV Integration & NZEB Case Study",
-      "topic": "solar-systems",
-      "session": "Dec 2025",
-      "repeated": true,
-      "keywords": [
-        "EPI → 42 kWh/m²/yr",
-        "Indira Paryavaran (930 kWp)",
-        "BIPV Pergola + Shading",
-        "Net Metering"
       ],
       "likelihood": "high"
     },
