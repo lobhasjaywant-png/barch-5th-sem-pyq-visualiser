@@ -13,7 +13,14 @@
     if (btn) btn.textContent = theme === 'dark' ? 'Light' : 'Dark';
   }
 
+  function registerServiceWorker() {
+    if (!('serviceWorker' in navigator)) return;
+    if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') return;
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+
   function initTheme() {
+    registerServiceWorker();
     let saved = 'light';
     try {
       saved = localStorage.getItem(THEME_KEY) ||
@@ -256,6 +263,63 @@
           if (document.body.getAttribute('data-view-mode') === 'qa') setViewMode('all');
         });
         guideToc.appendChild(a);
+      });
+    }
+
+    // Active Sidebar Scroll-Spy + Lazy-Image Anchor Re-Alignment
+    if (sidebarEl) {
+      const allJumpItems = Array.from(sidebarEl.querySelectorAll('.jump-item[href^="#"]'));
+      const jumpByTarget = new Map();
+      allJumpItems.forEach((a) => {
+        const tid = (a.getAttribute('href') || '').slice(1);
+        if (tid) jumpByTarget.set(tid, a);
+      });
+
+      const setCurrentJump = (tid) => {
+        allJumpItems.forEach((a) => a.classList.remove('is-current'));
+        const active = jumpByTarget.get(tid);
+        if (active) {
+          active.classList.add('is-current');
+          if (window.innerWidth >= 1024) {
+            const sRect = sidebarEl.getBoundingClientRect();
+            const aRect = active.getBoundingClientRect();
+            if (aRect.top < sRect.top + 20 || aRect.bottom > sRect.bottom - 20) {
+              active.scrollIntoView({ block: 'nearest' });
+            }
+          }
+        }
+      };
+
+      const targets = [...chapters, ...cards].filter((el) => el.id && jumpByTarget.has(el.id));
+      if (typeof IntersectionObserver !== 'undefined' && targets.length > 0) {
+        const io = new IntersectionObserver((entries) => {
+          const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          if (visible.length > 0) setCurrentJump(visible[0].target.id);
+        }, { rootMargin: '-18% 0px -65% 0px', threshold: 0 });
+        targets.forEach((t) => io.observe(t));
+      }
+
+      sidebarEl.addEventListener('click', (e) => {
+        const link = e.target.closest('.jump-item[href^="#"]');
+        if (!link) return;
+        const tid = (link.getAttribute('href') || '').slice(1);
+        const target = document.getElementById(tid);
+        if (!target) return;
+        setCurrentJump(tid);
+        document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+          if (target.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_PRECEDING) {
+            img.loading = 'eager';
+          }
+        });
+        [180, 450].forEach((delay) => {
+          setTimeout(() => {
+            const topH = topbarEl ? Math.round(topbarEl.getBoundingClientRect().height) : 56;
+            const y = target.getBoundingClientRect().top;
+            if (Math.abs(y - (topH + 16)) > 48) {
+              window.scrollTo({ top: window.scrollY + y - topH - 16, behavior: 'auto' });
+            }
+          }, delay);
+        });
       });
     }
 
@@ -856,7 +920,7 @@
       focusBtn.type = 'button';
       focusBtn.className = 'btn btn-sm';
       focusBtn.id = 'focusModeBtn';
-      focusBtn.textContent = 'Focus Deck';
+      focusBtn.textContent = 'Focus';
       topActions.prepend(focusBtn);
 
       const fbar = document.createElement('div');
@@ -893,7 +957,7 @@
       const setFocusMode = (on) => {
         document.body.classList.toggle('is-focus-mode', on);
         focusBtn.classList.toggle('active', on);
-        focusBtn.textContent = on ? 'Exit Focus' : 'Focus Deck';
+        focusBtn.textContent = on ? 'Exit Focus' : 'Focus';
         if (on) {
           setViewMode('qa');
           focusIndex = 0;
@@ -956,6 +1020,312 @@
       }
     }
 
+    // ==================== LAST-NIGHT REVISION PRINT MENU ====================
+    if (topActions) {
+      const pBtn = document.createElement('button');
+      pBtn.type = 'button';
+      pBtn.className = 'btn btn-sm';
+      pBtn.id = 'printMenuBtn';
+      pBtn.textContent = 'Print';
+      topActions.appendChild(pBtn);
+
+      const pBd = document.createElement('div');
+      pBd.className = 'study-modal-backdrop';
+      const pModal = document.createElement('div');
+      pModal.className = 'study-modal';
+      pModal.id = 'printModal';
+      pModal.setAttribute('role', 'dialog');
+      pModal.setAttribute('aria-modal', 'true');
+      pModal.setAttribute('aria-label', 'Print Study Sheet Options');
+      pModal.innerHTML = `
+        <div class="study-modal-head">
+          <h3>Print / Export PDF</h3>
+          <button type="button" class="btn btn-sm" id="closePrintModal">Close</button>
+        </div>
+        <div class="study-modal-body">
+          <p class="study-modal-sub">Choose what to include in your printed packet or Save-as-PDF export:</p>
+          <div class="study-modal-stack">
+            <button type="button" class="btn" id="printFullBtn">Full Monograph &amp; All PYQs</button>
+            <button type="button" class="btn" id="printWeakBtn">Weak-Flagged PYQs Only (<span id="printWeakCount">${weakSet.size}</span>)</button>
+            <button type="button" class="btn" id="printCheatBtn">Last-Night Cheat Sheet (Formulas, Mental Models &amp; Sketch Guides)</button>
+          </div>
+        </div>`;
+      document.body.appendChild(pBd);
+      document.body.appendChild(pModal);
+
+      const togglePrintModal = (on) => {
+        const cnt = pModal.querySelector('#printWeakCount');
+        if (cnt) cnt.textContent = weakSet.size;
+        pBd.classList.toggle('is-open', on);
+        pModal.classList.toggle('is-open', on);
+      };
+      const clearPrintModes = () => {
+        document.body.classList.remove('print-weak-only', 'print-cheat-sheet');
+      };
+      window.addEventListener('afterprint', clearPrintModes);
+
+      pBtn.addEventListener('click', () => togglePrintModal(true));
+      pBd.addEventListener('click', () => togglePrintModal(false));
+      pModal.querySelector('#closePrintModal').addEventListener('click', () => togglePrintModal(false));
+      pModal.querySelector('#printFullBtn').addEventListener('click', () => {
+        clearPrintModes();
+        togglePrintModal(false);
+        setTimeout(() => window.print(), 80);
+      });
+      pModal.querySelector('#printWeakBtn').addEventListener('click', () => {
+        if (weakSet.size === 0) {
+          showToast('Flag at least one Weak question first');
+          return;
+        }
+        clearPrintModes();
+        document.body.classList.add('print-weak-only');
+        togglePrintModal(false);
+        setTimeout(() => window.print(), 80);
+      });
+      pModal.querySelector('#printCheatBtn').addEventListener('click', () => {
+        clearPrintModes();
+        document.body.classList.add('print-cheat-sheet');
+        togglePrintModal(false);
+        setTimeout(() => window.print(), 80);
+      });
+    }
+
+    // ==================== TIMED MOCK-EXAM SIMULATOR ====================
+    if (topActions && pyqBank && cards.length >= 4) {
+      const mBtn = document.createElement('button');
+      mBtn.type = 'button';
+      mBtn.className = 'btn btn-sm';
+      mBtn.id = 'mockExamBtn';
+      mBtn.textContent = 'Mock';
+      topActions.prepend(mBtn);
+
+      const mBd = document.createElement('div');
+      mBd.className = 'study-modal-backdrop';
+      const mModal = document.createElement('div');
+      mModal.className = 'study-modal';
+      mModal.id = 'mockExamModal';
+      mModal.setAttribute('role', 'dialog');
+      mModal.setAttribute('aria-modal', 'true');
+      mModal.setAttribute('aria-label', 'Timed Mock Exam Simulator');
+      mModal.innerHTML = `
+        <div class="study-modal-head">
+          <h3>Timed Mock Exam</h3>
+          <button type="button" class="btn btn-sm" id="closeMockModal">Close</button>
+        </div>
+        <div class="study-modal-body">
+          <p class="study-modal-sub">Answers stay hidden until you submit. Self-graded Weak answers auto-save to your Weak filter.</p>
+          <label class="toggle-row" style="margin-bottom:12px;">
+            <input type="checkbox" id="mockPrioritize" checked>
+            <span>Prioritize Weak &amp; Repeated high-yield PYQs</span>
+          </label>
+          <div class="study-modal-stack">
+            <button type="button" class="btn" data-mock-preset="30:5">Quick Drill &mdash; 30 min &middot; 5 Questions</button>
+            <button type="button" class="btn" data-mock-preset="60:8">Half Paper &mdash; 60 min &middot; 8 Questions</button>
+            <button type="button" class="btn btn-primary" data-mock-preset="120:12">Full SPA Paper &mdash; 120 min &middot; 12 Questions</button>
+          </div>
+        </div>`;
+      document.body.appendChild(mBd);
+      document.body.appendChild(mModal);
+
+      const examHud = document.createElement('div');
+      examHud.className = 'exam-hud';
+      examHud.id = 'examHudBar';
+      examHud.innerHTML = `
+        <div class="exam-hud-row">
+          <div class="exam-hud-left">
+            <span class="exam-timer" id="examTimer">30:00</span>
+            <button type="button" class="btn btn-sm" id="examPrev">&larr; Prev</button>
+            <span class="focus-counter" id="examCounter">Q 1 / 5</span>
+            <button type="button" class="btn btn-sm" id="examNext">Next &rarr;</button>
+          </div>
+          <div class="exam-hud-right">
+            <div class="exam-grade-row" id="examGradeRow" hidden>
+              <button type="button" class="btn btn-sm" data-grade="got">Got It</button>
+              <button type="button" class="btn btn-sm" data-grade="review">Review</button>
+              <button type="button" class="btn btn-sm" data-grade="weak">Weak</button>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" id="examSubmit">Submit &amp; Grade</button>
+            <button type="button" class="btn btn-sm" id="examExit">Exit</button>
+          </div>
+        </div>
+        <div class="exam-summary" id="examSummary" hidden></div>`;
+      pyqBank.insertAdjacentElement('afterbegin', examHud);
+
+      let examDeck = [];
+      let examIdx = 0;
+      let examSec = 0;
+      let examTimerId = null;
+      let examSubmitted = false;
+      const examGrades = new Map();
+
+      const fmtTime = (s) => {
+        const m = Math.floor(Math.max(0, s) / 60);
+        const r = Math.max(0, s) % 60;
+        return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+      };
+
+      const renderExamCard = () => {
+        cards.forEach((c) => c.classList.remove('is-exam-active'));
+        if (!examDeck.length) return;
+        if (examIdx < 0) examIdx = examDeck.length - 1;
+        if (examIdx >= examDeck.length) examIdx = 0;
+        const active = examDeck[examIdx];
+        active.classList.add('is-exam-active');
+        const qid = active.dataset.qid || '';
+        const cntEl = document.getElementById('examCounter');
+        if (cntEl) cntEl.textContent = `Q ${examIdx + 1} / ${examDeck.length} · ${qid}`;
+        const gradeRow = document.getElementById('examGradeRow');
+        if (gradeRow) {
+          gradeRow.hidden = !examSubmitted;
+          const curG = examGrades.get(qid) || '';
+          gradeRow.querySelectorAll('[data-grade]').forEach((b) => {
+            b.classList.toggle('active', b.dataset.grade === curG);
+          });
+        }
+      };
+
+      const updateExamSummary = () => {
+        const sumEl = document.getElementById('examSummary');
+        if (!sumEl) return;
+        let got = 0, rev = 0, wk = 0;
+        examGrades.forEach((v) => {
+          if (v === 'got') got++;
+          else if (v === 'review') rev++;
+          else if (v === 'weak') wk++;
+        });
+        sumEl.hidden = false;
+        sumEl.textContent = `Submitted (${examDeck.length} Qs) · Got It: ${got} · Review: ${rev} · Weak: ${wk} · Ungraded: ${examDeck.length - got - rev - wk}`;
+      };
+
+      const exitExam = () => {
+        if (examTimerId) { clearInterval(examTimerId); examTimerId = null; }
+        document.body.classList.remove('is-exam-mode');
+        cards.forEach((c) => {
+          c.classList.remove('is-exam-active');
+          const p = c.querySelector('.answer-panel');
+          const b = c.querySelector('.btn-recall');
+          if (p) p.classList.remove('is-recall-hidden');
+          if (b) b.textContent = 'Hide Answer';
+        });
+        mBtn.classList.remove('active');
+        setViewMode('all');
+      };
+
+      const startExam = (mins, count) => {
+        const prio = mModal.querySelector('#mockPrioritize')?.checked;
+        let pool = cards.slice();
+        if (prio) {
+          pool.sort((a, b) => {
+            const sa = (weakSet.has(a.dataset.qid) ? 2 : 0) + (a.dataset.repeated === 'true' ? 1 : 0);
+            const sb = (weakSet.has(b.dataset.qid) ? 2 : 0) + (b.dataset.repeated === 'true' ? 1 : 0);
+            return sb - sa || (Math.random() - 0.5);
+          });
+        } else {
+          pool.sort(() => Math.random() - 0.5);
+        }
+        examDeck = pool.slice(0, Math.min(count, pool.length));
+        examIdx = 0;
+        examSubmitted = false;
+        examGrades.clear();
+        examSec = mins * 60;
+
+        if (document.body.classList.contains('is-focus-mode')) {
+          document.body.classList.remove('is-focus-mode');
+        }
+        document.body.classList.add('is-exam-mode');
+        mBtn.classList.add('active');
+        setViewMode('qa');
+
+        examDeck.forEach((c) => {
+          const p = c.querySelector('.answer-panel');
+          const b = c.querySelector('.btn-recall');
+          if (p) p.classList.add('is-recall-hidden');
+          if (b) b.textContent = 'Reveal Answer';
+        });
+
+        const tEl = document.getElementById('examTimer');
+        const subBtn = document.getElementById('examSubmit');
+        const sumEl = document.getElementById('examSummary');
+        if (sumEl) sumEl.hidden = true;
+        if (subBtn) subBtn.hidden = false;
+        if (tEl) { tEl.textContent = fmtTime(examSec); tEl.classList.remove('is-low'); }
+
+        if (examTimerId) clearInterval(examTimerId);
+        examTimerId = setInterval(() => {
+          examSec--;
+          if (tEl) {
+            tEl.textContent = fmtTime(examSec);
+            tEl.classList.toggle('is-low', examSec <= 300);
+          }
+          if (examSec <= 0) {
+            clearInterval(examTimerId);
+            examTimerId = null;
+            document.getElementById('examSubmit').click();
+            showToast('Time up — answers unlocked for self-grading');
+          }
+        }, 1000);
+
+        mBd.classList.remove('is-open');
+        mModal.classList.remove('is-open');
+        renderExamCard();
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      };
+
+      mBtn.addEventListener('click', () => {
+        if (document.body.classList.contains('is-exam-mode')) {
+          exitExam();
+        } else {
+          mBd.classList.add('is-open');
+          mModal.classList.add('is-open');
+        }
+      });
+      mBd.addEventListener('click', () => { mBd.classList.remove('is-open'); mModal.classList.remove('is-open'); });
+      mModal.querySelector('#closeMockModal').addEventListener('click', () => { mBd.classList.remove('is-open'); mModal.classList.remove('is-open'); });
+      mModal.querySelectorAll('[data-mock-preset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [mins, cnt] = btn.dataset.mockPreset.split(':').map(Number);
+          startExam(mins, cnt);
+        });
+      });
+      examHud.querySelector('#examPrev').addEventListener('click', () => { examIdx--; renderExamCard(); });
+      examHud.querySelector('#examNext').addEventListener('click', () => { examIdx++; renderExamCard(); });
+      examHud.querySelector('#examExit').addEventListener('click', exitExam);
+      examHud.querySelector('#examSubmit').addEventListener('click', () => {
+        if (examTimerId) { clearInterval(examTimerId); examTimerId = null; }
+        examSubmitted = true;
+        examDeck.forEach((c) => {
+          const p = c.querySelector('.answer-panel');
+          const b = c.querySelector('.btn-recall');
+          if (p) p.classList.remove('is-recall-hidden');
+          if (b) b.textContent = 'Hide Answer';
+        });
+        examHud.querySelector('#examSubmit').hidden = true;
+        renderExamCard();
+        updateExamSummary();
+      });
+      examHud.querySelectorAll('[data-grade]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const active = examDeck[examIdx];
+          if (!active) return;
+          const qid = active.dataset.qid;
+          const g = btn.dataset.grade;
+          examGrades.set(qid, g);
+          if (g === 'weak') {
+            weakSet.add(qid);
+            revisedSet.delete(qid);
+          } else if (g === 'got') {
+            revisedSet.add(qid);
+            weakSet.delete(qid);
+          }
+          saveWeakSet(slug, weakSet);
+          saveRevisedSet(slug, revisedSet);
+          updateProgressUI();
+          renderExamCard();
+          updateExamSummary();
+        });
+      });
+    }
+
     updateProgressUI();
     applyFilters();
   }
@@ -965,33 +1335,179 @@
     const grid = document.getElementById('subjectGrid');
     if (!grid) return;
 
+    const refreshHubStats = (intel) => {
+      if (!intel || !intel.subjects) return;
+      let totalQ = 0;
+      let totalRev = 0;
+      let totalWeak = 0;
+
+      Object.values(intel.subjects).forEach((sub) => {
+        const keySlug = sub.storageSlug || sub.slug;
+        totalQ += sub.totalQuestions;
+        const rev = getRevisedSet(keySlug).size;
+        const wk = getWeakSet(keySlug).size;
+        totalRev += rev;
+        totalWeak += wk;
+
+        const card = grid.querySelector(`[data-subject-slug="${sub.slug}"]`);
+        if (!card) return;
+
+        const progWrap = card.querySelector('.flash-progress');
+        if (progWrap) {
+          const ratio = sub.totalQuestions ? rev / sub.totalQuestions : 0;
+          const pct = Math.round(ratio * 100);
+          progWrap.innerHTML = `
+            <div class="flash-progress-meta"><span>Revised ${rev}/${sub.totalQuestions}${wk ? ` · ${wk} weak` : ''}</span><span>${pct}%</span></div>
+            <div class="flash-progress-track"><span class="flash-progress-fill" style="transform:scaleX(${ratio.toFixed(4)})"></span></div>`;
+        }
+      });
+
+      const line = document.getElementById('hubProgressLine');
+      if (line) {
+        line.textContent = `${totalQ} solved questions · ${totalRev} revised${totalWeak ? ` · ${totalWeak} weak` : ''}`;
+      }
+    };
+
+    const exportProgressPayload = () => {
+      const data = { v: 1, keys: {} };
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith('pyq_')) data.keys[k] = localStorage.getItem(k);
+      }
+      return data;
+    };
+
+    const encodeSyncCode = (obj) => {
+      const bytes = new TextEncoder().encode(JSON.stringify(obj));
+      let bin = '';
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    };
+
+    const decodeSyncCode = (str) => {
+      const bin = atob(str.trim());
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return JSON.parse(new TextDecoder().decode(bytes));
+    };
+
+    let cachedIntel = null;
+
+    // Cross-Device Progress Backup / Sync Modal
+    const syncBtn = document.getElementById('syncProgressBtn');
+    if (syncBtn) {
+      const sBd = document.createElement('div');
+      sBd.className = 'study-modal-backdrop';
+      const sModal = document.createElement('div');
+      sModal.className = 'study-modal';
+      sModal.id = 'syncModal';
+      sModal.setAttribute('role', 'dialog');
+      sModal.setAttribute('aria-modal', 'true');
+      sModal.setAttribute('aria-label', 'Backup and Sync Study Progress');
+      sModal.innerHTML = `
+        <div class="study-modal-head">
+          <h3>Backup &amp; Cross-Device Sync</h3>
+          <button type="button" class="btn btn-sm" id="closeSyncModal">Close</button>
+        </div>
+        <div class="study-modal-body">
+          <p class="study-modal-sub">Copy this code or download JSON to move your Revised &amp; Weak flags between laptop and phone.</p>
+          <textarea id="syncCodeBox" class="sync-textarea" rows="3" spellcheck="false" aria-label="Sync code"></textarea>
+          <div class="study-modal-actions">
+            <button type="button" class="btn btn-sm btn-primary" id="copySyncBtn">Copy Code</button>
+            <button type="button" class="btn btn-sm" id="downloadSyncBtn">Download JSON</button>
+            <button type="button" class="btn btn-sm" id="importSyncBtn">Restore from Box</button>
+          </div>
+        </div>`;
+      document.body.appendChild(sBd);
+      document.body.appendChild(sModal);
+
+      const box = sModal.querySelector('#syncCodeBox');
+      const openSync = (on) => {
+        if (on && box) box.value = encodeSyncCode(exportProgressPayload());
+        sBd.classList.toggle('is-open', on);
+        sModal.classList.toggle('is-open', on);
+      };
+      syncBtn.addEventListener('click', () => openSync(true));
+      sBd.addEventListener('click', () => openSync(false));
+      sModal.querySelector('#closeSyncModal').addEventListener('click', () => openSync(false));
+      sModal.querySelector('#copySyncBtn').addEventListener('click', () => {
+        if (navigator.clipboard && box) {
+          navigator.clipboard.writeText(box.value).then(() => showToast('Sync code copied'));
+        }
+      });
+      sModal.querySelector('#downloadSyncBtn').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(exportProgressPayload(), null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'pyq-progress-backup.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+      sModal.querySelector('#importSyncBtn').addEventListener('click', () => {
+        try {
+          const raw = (box ? box.value : '').trim();
+          if (!raw) return;
+          const parsed = raw.startsWith('{') ? JSON.parse(raw) : decodeSyncCode(raw);
+          if (!parsed || !parsed.keys) throw new Error('Invalid');
+          Object.entries(parsed.keys).forEach(([k, v]) => {
+            if (k.startsWith('pyq_') && typeof v === 'string') localStorage.setItem(k, v);
+          });
+          initTheme();
+          if (cachedIntel) refreshHubStats(cachedIntel);
+          openSync(false);
+          showToast('Progress restored');
+        } catch (_) {
+          showToast('Invalid sync code or JSON');
+        }
+      });
+    }
+
+    // Global Cross-Subject Search
+    const hubSearch = document.getElementById('hubSearchInput');
+    const hubResults = document.getElementById('hubSearchResults');
+
     fetch('./data/exam_intel.json')
       .then((r) => (r.ok ? r.json() : null))
       .then((intel) => {
         if (!intel || !intel.subjects) return;
-        let totalQ = 0;
-        let totalRev = 0;
+        cachedIntel = intel;
+        refreshHubStats(intel);
 
-        Object.values(intel.subjects).forEach((sub) => {
-          totalQ += sub.totalQuestions;
-          const rev = getRevisedSet(sub.slug).size;
-          totalRev += rev;
+        if (hubSearch && hubResults && Array.isArray(intel.searchIndex)) {
+          const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const runHubSearch = () => {
+            const q = hubSearch.value.trim().toLowerCase();
+            if (q.length < 2) {
+              hubResults.hidden = true;
+              hubResults.innerHTML = '';
+              return;
+            }
+            const tokens = q.split(/\s+/).filter(Boolean);
+            const hits = intel.searchIndex.filter((item) => {
+              const hay = `${item.code} ${item.subject} ${item.id} ${item.title} ${item.topic} ${item.session} ${(item.keywords || []).join(' ')}`.toLowerCase();
+              return tokens.every((tk) => hay.includes(tk));
+            }).slice(0, 14);
 
-          const card = grid.querySelector(`[data-subject-slug="${sub.slug}"]`);
-          if (!card) return;
+            if (hits.length === 0) {
+              hubResults.innerHTML = '<div class="hub-search-empty">No matching chapters or PYQs found.</div>';
+            } else {
+              hubResults.innerHTML = hits.map((item) => {
+                const badge = item.type === 'chapter' ? `${esc(item.code)} · ${esc(item.id.toUpperCase())}` : `${esc(item.code)} · ${esc(item.id)}`;
+                const meta = item.type === 'chapter' ? 'Study Guide' : `${esc(item.session)} · ${esc(item.topic)}`;
+                return `<a class="hub-search-item" href="./${esc(item.file)}#${esc(item.id)}"><span class="hub-search-code">${badge}</span><span class="hub-search-title">${esc(item.title)}</span><span class="hub-search-meta">${meta}</span></a>`;
+              }).join('');
+            }
+            hubResults.hidden = false;
+          };
 
-          const progWrap = card.querySelector('.flash-progress');
-          if (progWrap) {
-            const ratio = sub.totalQuestions ? rev / sub.totalQuestions : 0;
-            const pct = Math.round(ratio * 100);
-            progWrap.innerHTML = `
-              <div class="flash-progress-meta"><span>Revised ${rev}/${sub.totalQuestions}</span><span>${pct}%</span></div>
-              <div class="flash-progress-track"><span class="flash-progress-fill" style="transform:scaleX(${ratio.toFixed(4)})"></span></div>`;
-          }
-        });
-
-        const line = document.getElementById('hubProgressLine');
-        if (line) line.textContent = `${totalQ} solved questions · ${totalRev} revised`;
+          hubSearch.addEventListener('input', runHubSearch);
+          hubSearch.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') { hubResults.hidden = true; hubSearch.blur(); }
+          });
+          document.addEventListener('click', (e) => {
+            if (!e.target.closest('.hub-search-wrap')) hubResults.hidden = true;
+          });
+        }
       })
       .catch(() => {});
   }

@@ -1,11 +1,11 @@
 {
   "name": "B.Arch 5th Sem PYQ Visualiser",
-  "short_name": "PYQ Visualiser",
-  "description": "Interactive animated exam visualisers covering 243 PYQs across 6 B.Arch 3rd Year 5th Semester subjects (2019-2024).",
+  "short_name": "PYQ Monograph",
+  "description": "Interactive exam study monographs & PYQ visualisers covering 273 solved questions across 6 B.Arch 5th Semester subjects (2018-2025).",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f5f5f2",
-  "theme_color": "#bf4520",
+  "background_color": "#f6f2e8",
+  "theme_color": "#a62c1b",
   "icons": [
     {
       "src": "./favicon.svg",
