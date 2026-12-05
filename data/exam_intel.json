@@ -262,8 +262,8 @@
           "body": "ECBC Skylight Limits: Skylight-to-Roof Ratio (SRR) ≤ 5%, SHGC ≤ 0.35, U ≤ 4.25 W/m²·K\nDrainage & Curb: Minimum skylight pitch ≥ 15°; RCC curb upstand ≥ 200–300 mm above roof finish\nOverhead Safety Glazing: Toughened top pane + Laminated bottom pane (≥ 10.76 mm)"
         },
         {
-          "heading": "Green Walls & Vertical Facades",
-          "body": "Green Wall Dead Load: Hydroponic felt/modular 40–80 kg/m² (saturated); Soil tray 120–200 kg/m²\nMoisture & Structure: Ventilated air gap behind waterproof backing 40–50 mm; SS 316 anchors\nIrrigation & Drainage: Automated drip line 2–4 L/m²/day + bottom collection gutter"
+          "heading": "Green Walls & Vertical Facades (SPA Class Notes)",
+          "body": "Green Façade Standoff: Flush or 75–450 mm off-wall (waterproofing NOT required; 3–5 yr growth)\nLiving Wall Lead Time: 4–6 / 6–12 months greenhouse pre-growth (instant coverage)\nDrip Tray Sizing: Hold 1 full irrigation cycle volume + drain pipe; continuous gravel strip at base"
         }
       ]
     },
@@ -1723,7 +1723,7 @@
       "subject": "Building Construction",
       "file": "building-construction.html",
       "id": "ch-7",
-      "title": "Green Walls & Vertical Facades",
+      "title": "Green Walls & Vertical Facades (SPA Class Notes)",
       "topic": "Study Guide",
       "session": "",
       "repeated": false,
@@ -1760,10 +1760,10 @@
       "session": "Dec 2023",
       "repeated": true,
       "keywords": [
-        "40–120 kg/m²",
-        "30–50mm Air Gap",
-        "Evapotranspiration",
-        "Drip + Gutter"
+        "4 Core Functions",
+        "~90% Water Content",
+        "75–450mm Standoff",
+        "8 Rating Credits"
       ],
       "likelihood": "medium"
     },
@@ -1798,10 +1798,10 @@
       "session": "Dec 2023",
       "repeated": true,
       "keywords": [
-        "BS 8102 Type A/B/C",
-        "APP / HDPE 1.5mm",
-        "PVC Waterstop",
-        "Bentonite / Sump"
+        "Barrier vs Integral",
+        "APP / HDPE+SBS",
+        "Kota Stone / Felt",
+        "Crystalline 0.80% / ICS"
       ],
       "likelihood": "high"
     },
@@ -1836,10 +1836,10 @@
       "session": "Dec 2023",
       "repeated": true,
       "keywords": [
-        "XPS 50–75mm",
-        "Foam Concrete",
-        "Rockwool 48kg/m³",
-        "ECBC U ≤ 0.33"
+        "100mm Foam Concrete",
+        "75mm Earthen Pots",
+        "150mm Mudphuska",
+        "150mm Dia Gola"
       ],
       "likelihood": "high"
     },
@@ -1855,10 +1855,10 @@
       "session": "Dec 2023",
       "repeated": true,
       "keywords": [
-        "100mm PCC",
-        "4mm APP / HDPE",
-        "230mm PVC Waterstop",
-        "115mm Brick Protection"
+        "200mm PCC + 600mm Raft",
+        "APP / HDPE+SBS",
+        "Brick / 8mm HDPE Shield",
+        "400 Sand + 100 Tremix"
       ],
       "likelihood": "high"
     },
@@ -1912,7 +1912,7 @@
       "session": "Dec 2023",
       "repeated": true,
       "keywords": [
-        "150mm Threshold Step",
+        "350mm Sunken / FFL -20",
         "1:80 Slope",
         "Drainage Cell + Geotextile",
         "Root-Resistant APP"
@@ -1951,7 +1951,7 @@
       "repeated": true,
       "keywords": [
         "Scale 1:25",
-        "-6.6m to +1.2m",
+        "-7050 to +1350 mm",
         "Continuous Tanking"
       ],
       "likelihood": "high"
@@ -1970,7 +1970,7 @@
       "keywords": [
         "E–W Elongated Plan",
         "Summer 82° / Winter 38°",
-        "Rat-Trap Cavity Wall"
+        "445mm PUF Cavity Wall"
       ],
       "likelihood": "medium"
     },
@@ -1986,10 +1986,10 @@
       "session": "Dec 2024",
       "repeated": true,
       "keywords": [
-        "9m × 3m (108 Modules)",
-        "40mm Air Cavity",
-        "M10 SS Anchors",
-        "16mm Drip + Gutter"
+        "9m × 3m Living Wall",
+        "Air Gap Air-Prunes",
+        "pH / TDS Fertigation",
+        "1-Cycle Drip Tray"
       ],
       "likelihood": "high"
     },
@@ -2006,7 +2006,7 @@
       "repeated": true,
       "keywords": [
         "6m × 15m Intensive",
-        "300–600mm Soil",
+        "200–225 / 600mm Soil",
         "Drip + Pop-Up"
       ],
       "likelihood": "high"
@@ -2081,8 +2081,8 @@
       "repeated": true,
       "keywords": [
         "8.5m × 17m",
-        "300mm Gravel Border",
-        "Reglet + Flashing"
+        "115mm Brick Toe Wall",
+        "300×300 C.I. Catch Basin"
       ],
       "likelihood": "medium"
     },
@@ -2192,7 +2192,7 @@
       "repeated": true,
       "keywords": [
         "8m × 5m Terrace",
-        "150mm Threshold",
+        "350mm Sunken / FFL -20",
         "7-Layer Buildup"
       ],
       "likelihood": "medium"
