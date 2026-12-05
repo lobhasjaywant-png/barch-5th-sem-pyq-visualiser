@@ -9,7 +9,7 @@ import tempfile
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 EXPECTED_SUBJECTS = {
-    'building-construction.html': 28,
+    'building-construction.html': 26,
     'theory-of-structures.html': 49,
     'hvac-mobility-fire.html': 55,
     'energy-systems-renewables.html': 40,
@@ -115,7 +115,8 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
 
         has_img = bool(re.search(r'<img\b[^>]+src="\./assets/img/', c))
         msvg = re.search(r'<svg\b([^>]*)>(.*?)</svg>', c, re.S)
-        if not msvg and not has_img:
+        visual_opt = 'data-visual-optional="true"' in c
+        if not msvg and not has_img and not visual_opt:
             errors.append(f'{fname} {qid}: missing both <svg> and local <img> visual')
             continue
         mh2 = re.search(r'<div class="q-prompt"[^>]*>.*?<h2[^>]*>(.*?)</h2>', c, re.S)

@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 273,
+  "totalQuestions": 271,
   "subjects": {
     "hoa": {
       "slug": "hoa",
@@ -129,9 +129,9 @@
       "code": "AR 5.02",
       "title": "Building Construction",
       "file": "building-construction.html",
-      "totalQuestions": 28,
+      "totalQuestions": 26,
       "chapterCount": 7,
-      "repeatCount": 27,
+      "repeatCount": 25,
       "dec2025Count": 0,
       "sessions": [
         "Dec 2019",
@@ -142,33 +142,33 @@
       "topicBreakdown": [
         {
           "topic": "Basement & Waterproofing",
-          "count": 8,
-          "pct": 29
+          "count": 7,
+          "pct": 27
         },
         {
           "topic": "Passive Solar & Insulation",
-          "count": 6,
-          "pct": 21
+          "count": 5,
+          "pct": 19
         },
         {
           "topic": "Skylights & Atriums",
           "count": 5,
-          "pct": 18
+          "pct": 19
         },
         {
           "topic": "Terrace Garden",
           "count": 4,
-          "pct": 14
+          "pct": 15
         },
         {
           "topic": "Green Walls",
           "count": 2,
-          "pct": 7
+          "pct": 8
         },
         {
           "topic": "Ramps & Parking",
           "count": 2,
-          "pct": 7
+          "pct": 8
         },
         {
           "topic": "Wet Area & Section",
@@ -182,14 +182,12 @@
         "Skylights & Atriums"
       ],
       "highYieldQids": [
-        "BC-Q01",
         "BC-Q02",
         "BC-Q03",
         "BC-Q04",
         "BC-Q05",
         "BC-Q06",
         "BC-Q07",
-        "BC-Q08",
         "BC-Q09",
         "BC-Q10",
         "BC-Q11",
@@ -211,14 +209,12 @@
         "BC-Q28"
       ],
       "likelihoodMap": {
-        "BC-Q01": "high",
         "BC-Q02": "high",
         "BC-Q03": "medium",
         "BC-Q04": "high",
         "BC-Q05": "high",
         "BC-Q06": "high",
         "BC-Q07": "high",
-        "BC-Q08": "high",
         "BC-Q09": "high",
         "BC-Q10": "high",
         "BC-Q11": "medium",
@@ -267,7 +263,7 @@
         },
         {
           "heading": "Green Walls & Vertical Facades",
-          "body": "Green Wall Dead Load: Hydroponic felt/modular 40–80 kg/m² (saturated); Soil tray 120–200 kg/m²\nMoisture & Structure: Ventilated air gap behind waterproof backing ≥ 50 mm; SS 316 anchors\nIrrigation & Drainage: Automated drip line 2–4 L/m²/day + bottom collection gutter"
+          "body": "Green Wall Dead Load: Hydroponic felt/modular 40–80 kg/m² (saturated); Soil tray 120–200 kg/m²\nMoisture & Structure: Ventilated air gap behind waterproof backing 40–50 mm; SS 316 anchors\nIrrigation & Drainage: Automated drip line 2–4 L/m²/day + bottom collection gutter"
         }
       ]
     },
@@ -1739,24 +1735,6 @@
       "code": "AR 5.02",
       "subject": "Building Construction",
       "file": "building-construction.html",
-      "id": "BC-Q01",
-      "title": "Q1 — Short Notes Overview (Answer any FOUR, 4×10 = 40M)",
-      "topic": "Passive Solar & Insulation",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "4×10 = 40 Marks",
-        "15 min / part",
-        "Section + Arrows"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
       "id": "BC-Q02",
       "title": "Q1(a) — Trombe Walls & Solar Chimneys in Cold Climate",
       "topic": "Passive Solar & Insulation",
@@ -1862,24 +1840,6 @@
         "Foam Concrete",
         "Rockwool 48kg/m³",
         "ECBC U ≤ 0.33"
-      ],
-      "likelihood": "high"
-    },
-    {
-      "type": "pyq",
-      "slug": "bc",
-      "code": "AR 5.02",
-      "subject": "Building Construction",
-      "file": "building-construction.html",
-      "id": "BC-Q08",
-      "title": "Q2 — Double Basement Retail Mall (1:5 Details Context)",
-      "topic": "Basement & Waterproofing",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "Scale 1:5",
-        "M30/M35 RCC",
-        "B1 + B2 (-6.6m)"
       ],
       "likelihood": "high"
     },

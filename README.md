@@ -6,7 +6,7 @@ An offline-ready, zero-build static web app covering **243 Previous Year Questio
 
 | Code | Subject | Papers | Questions | Page |
 | :--- | :--- | :--- | :---: | :--- |
-| **AR 5.02** | Building Construction | Dec 2019, 2022, 2023, 2024 | 28 | `building-construction.html` |
+| **AR 5.02** | Building Construction | Dec 2019, 2022, 2023, 2024 | 26 | `building-construction.html` |
 | **AR 5.03** | Theory of Structures 5 | Dec 2019, 2023, 2024 | 41 | `theory-of-structures.html` |
 | **AR 5.04** | HVAC, Mech. Mobility & Fire Safety | Dec 2019, 2022, 2023, 2024 | 49 | `hvac-mobility-fire.html` |
 | **AR 5.05** | Energy Systems & Renewables | Dec 2022, 2023, 2024 | 34 | `energy-systems-renewables.html` |

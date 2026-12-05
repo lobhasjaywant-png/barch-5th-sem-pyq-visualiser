@@ -171,4 +171,4 @@ if audit_failures:
     if len(audit_failures) > 25:
         print(f" ... +{len(audit_failures)-25} more")
 else:
-    print("\n273/273 Q&A COMPLETENESS AUDIT: 100% PASSED!")
+    print(f"\n{intel['totalQuestions']}/{intel['totalQuestions']} Q&A COMPLETENESS AUDIT: 100% PASSED!")
