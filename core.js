@@ -5,6 +5,13 @@
   const VIEW_KEY = 'pyq_view_mode';
   const prefersReducedMotion = () =>
     window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const escHtml = (s) =>
+    String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
 
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
@@ -28,7 +35,8 @@
     } catch (_) {}
     applyTheme(saved);
     const btn = document.getElementById('themeToggle');
-    if (btn) {
+    if (btn && !btn.dataset.themeBound) {
+      btn.dataset.themeBound = '1';
       btn.addEventListener('click', () => {
         const cur = document.documentElement.getAttribute('data-theme') || 'light';
         applyTheme(cur === 'dark' ? 'light' : 'dark');
@@ -307,7 +315,7 @@
         const a = document.createElement('a');
         a.href = '#' + ch.id;
         a.className = 'jump-item';
-        a.innerHTML = `<span class="jump-qid">Ch.${idx + 1}</span><span class="jump-title">${label}</span>`;
+        a.innerHTML = `<span class="jump-qid">Ch.${idx + 1}</span><span class="jump-title">${escHtml(label)}</span>`;
         a.addEventListener('click', () => {
           if (document.body.getAttribute('data-view-mode') === 'qa') setViewMode('all');
         });
@@ -382,7 +390,7 @@
         a.href = '#' + card.id;
         a.className = 'jump-item';
         a.dataset.jumpFor = qid;
-        a.innerHTML = `<span class="jump-qid">${qid}</span><span class="jump-title">${title}</span>`;
+        a.innerHTML = `<span class="jump-qid">${escHtml(qid)}</span><span class="jump-title">${escHtml(title)}</span>`;
         a.addEventListener('click', () => {
           if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
         });
@@ -669,14 +677,14 @@
                   sib = sib.nextElementSibling;
                 }
                 if (snippet.length > 180) snippet = snippet.slice(0, 177).trim() + '...';
-                parts.push(`<li><strong>${hd.textContent.replace(/\s+/g, ' ').trim()}:</strong> ${snippet}</li>`);
+                parts.push(`<li><strong>${escHtml(hd.textContent.replace(/\s+/g, ' ').trim())}:</strong> ${escHtml(snippet)}</li>`);
               });
               if (parts.length === 0) {
                 const ps = Array.from(ansEl.querySelectorAll('p, li')).slice(0, 4);
                 ps.forEach((el) => {
                   let t = el.textContent.trim();
                   if (t.length > 180) t = t.slice(0, 177).trim() + '...';
-                  parts.push(`<li>${t}</li>`);
+                  parts.push(`<li>${escHtml(t)}</li>`);
                 });
               }
               box.innerHTML = `<div class="short-answer-head">Exam-Hall Short Structure (${wordCount}w &rarr; condensed)</div><ul>${parts.join('')}</ul>`;
@@ -701,7 +709,7 @@
         const activate = () => {
           const title = hs.dataset.title || hs.dataset.hotspot || 'Component';
           const desc = hs.dataset.desc || '';
-          if (infoBox) infoBox.innerHTML = `<strong>${title}:</strong> ${desc}`;
+          if (infoBox) infoBox.innerHTML = `<strong>${escHtml(title)}:</strong> ${escHtml(desc)}`;
           hotspots.forEach((h) => h.classList.remove('hotspot-selected'));
           hs.classList.add('hotspot-selected');
         };
@@ -820,7 +828,7 @@
         if (narrationBox) {
           const note = extractStepNote(stage, currentStep, totalSteps);
           const tag = showAll ? 'FULL' : `STEP ${currentStep}/${totalSteps}`;
-          narrationBox.innerHTML = `<strong>${tag}</strong> ${note}`;
+          narrationBox.innerHTML = `<strong>${escHtml(tag)}</strong> ${escHtml(note)}`;
         }
         stage.dispatchEvent(new CustomEvent('vis:step', { detail: { step: currentStep, total: totalSteps } }));
       }
@@ -934,7 +942,7 @@
           lbImg.classList.remove('is-zoomed');
           lbImg.src = img.dataset.full || img.src;
           lbImg.alt = img.alt || '';
-          if (lbCap) lbCap.innerHTML = (cap ? cap.innerHTML : (img.alt || '')) + (lbImgs.length > 1 ? ` <span style="opacity:.65;">(${lbIdx + 1}/${lbImgs.length})</span>` : '');
+          if (lbCap) lbCap.innerHTML = (cap ? cap.innerHTML : escHtml(img.alt || '')) + (lbImgs.length > 1 ? ` <span style="opacity:.65;">(${lbIdx + 1}/${lbImgs.length})</span>` : '');
         };
         const closeLb = () => { lb.classList.remove('is-open'); lbImg.classList.remove('is-zoomed'); };
         lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
@@ -1017,7 +1025,7 @@
         const label = topicLabels[key] || key;
         btn.innerHTML = `
           <div class="intel-bar-meta">
-            <span>${label}</span>
+            <span>${escHtml(label)}</span>
             <span class="intel-bar-count">${cnt} Qs · ${pct}%</span>
           </div>
           <div class="intel-bar-track"><span class="intel-bar-fill" style="transform:scaleX(${rel.toFixed(3)})"></span></div>`;
@@ -1067,7 +1075,7 @@
         const chTitle = ch ? (ch.querySelector('h3, h2') || {}).textContent : '';
         const item = document.createElement('div');
         item.className = 'formula-drawer-item';
-        item.innerHTML = `<h4>${chTitle || ('Formula ' + (i + 1))}</h4><div class="formula-box">${fb.innerHTML}</div>`;
+        item.innerHTML = `<h4>${escHtml(chTitle || ('Formula ' + (i + 1)))}</h4><div class="formula-box">${fb.innerHTML}</div>`;
         body.appendChild(item);
       });
       document.body.appendChild(bd);
@@ -1483,12 +1491,22 @@
           if (g === 'weak') {
             weakSet.add(qid);
             revisedSet.delete(qid);
+            scheduleSrs(srsMap, qid, 'weak');
+            saveSrsMap(slug, srsMap);
           } else if (g === 'got') {
             revisedSet.add(qid);
             weakSet.delete(qid);
+            scheduleSrs(srsMap, qid, 'revise');
+            saveSrsMap(slug, srsMap);
           }
           saveWeakSet(slug, weakSet);
           saveRevisedSet(slug, revisedSet);
+          const wBtn = active.querySelector('.btn-weak');
+          if (wBtn) {
+            const isW = weakSet.has(qid);
+            wBtn.classList.toggle('is-weak', isW);
+            wBtn.textContent = isW ? 'Weak ✓' : 'Flag Weak';
+          }
           updateProgressUI();
           renderExamCard();
           updateExamSummary();
@@ -1559,7 +1577,7 @@
         if (dueItems.length > 0) {
           dueEl.hidden = false;
           dueEl.innerHTML = '<span class="hub-due-label">Review Queue:</span>' +
-            dueItems.slice(0, 8).map((d) => `<a class="hub-due-pill" href="./${d.file}#${d.qid}">${d.code} · ${d.qid} (${d.tag})</a>`).join('');
+            dueItems.slice(0, 8).map((d) => `<a class="hub-due-pill" href="./${escHtml(d.file)}#${escHtml(d.qid)}">${escHtml(d.code)} · ${escHtml(d.qid)} (${escHtml(d.tag)})</a>`).join('');
         } else {
           dueEl.hidden = true;
           dueEl.innerHTML = '';
@@ -1630,8 +1648,15 @@
       sBd.addEventListener('click', () => openSync(false));
       sModal.querySelector('#closeSyncModal').addEventListener('click', () => openSync(false));
       sModal.querySelector('#copySyncBtn').addEventListener('click', () => {
-        if (navigator.clipboard && box) {
-          navigator.clipboard.writeText(box.value).then(() => showToast('Sync code copied'));
+        if (!box) return;
+        const fallback = () => {
+          try { box.select(); document.execCommand('copy'); } catch (_) {}
+          showToast('Sync code copied');
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(box.value).then(() => showToast('Sync code copied'), fallback);
+        } else {
+          fallback();
         }
       });
       sModal.querySelector('#downloadSyncBtn').addEventListener('click', () => {
@@ -1645,13 +1670,39 @@
       sModal.querySelector('#importSyncBtn').addEventListener('click', () => {
         try {
           const raw = (box ? box.value : '').trim();
-          if (!raw) return;
+          if (!raw || raw.length > 200000) return;
           const parsed = raw.startsWith('{') ? JSON.parse(raw) : decodeSyncCode(raw);
-          if (!parsed || !parsed.keys) throw new Error('Invalid');
+          if (!parsed || typeof parsed.keys !== 'object' || Array.isArray(parsed.keys)) throw new Error('Invalid');
+          const QID_RE = /^[A-Z]+-Q\d+$/;
+          let restoredCount = 0;
           Object.entries(parsed.keys).forEach(([k, v]) => {
-            if (k.startsWith('pyq_') && typeof v === 'string') localStorage.setItem(k, v);
+            if (typeof v !== 'string') return;
+            if (k === THEME_KEY && (v === 'light' || v === 'dark')) {
+              applyTheme(v);
+              restoredCount++;
+            } else if (/^pyq_(?:revised|weak)_[a-z0-9-]+$/.test(k)) {
+              const arr = JSON.parse(v);
+              if (Array.isArray(arr)) {
+                const clean = arr.filter((id) => typeof id === 'string' && QID_RE.test(id));
+                localStorage.setItem(k, JSON.stringify(clean));
+                restoredCount++;
+              }
+            } else if (/^pyq_srs_[a-z0-9-]+$/.test(k)) {
+              const obj = JSON.parse(v);
+              if (obj && typeof obj === 'object' && !Array.isArray(obj)) {
+                const cleanSrs = {};
+                Object.entries(obj).forEach(([qid, info]) => {
+                  if (QID_RE.test(qid) && info && typeof info === 'object' &&
+                      Number.isFinite(info.interval) && Number.isFinite(info.nextDue)) {
+                    cleanSrs[qid] = { interval: info.interval, nextDue: info.nextDue };
+                  }
+                });
+                localStorage.setItem(k, JSON.stringify(cleanSrs));
+                restoredCount++;
+              }
+            }
           });
-          initTheme();
+          if (restoredCount === 0) throw new Error('No valid keys');
           if (cachedIntel) refreshHubStats(cachedIntel);
           openSync(false);
           showToast('Progress restored');
