@@ -2334,3 +2334,90 @@ body.ann-ink-hidden .ann-layer {
 @media print {
   .ann-dock { display: none !important; }
 }
+
+/* ==================== SIDEBAR MULTI-PART HOVER DROPDOWN ==================== */
+.jump-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.jump-group.is-hidden {
+  display: none;
+}
+
+.jump-item.has-parts {
+  position: relative;
+}
+
+.jump-caret {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--ink-faint);
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.1);
+  transition: transform 0.18s ease, color 0.16s ease;
+}
+
+.jump-group:hover .jump-caret,
+.jump-group:focus-within .jump-caret {
+  color: var(--accent);
+}
+
+.jump-sublist {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.18s ease, opacity 0.16s ease;
+}
+
+.jump-group:hover .jump-sublist,
+.jump-group:focus-within .jump-sublist {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.jump-sublist-inner {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border);
+  margin: 2px 0 4px 10px;
+}
+
+.jump-subitem {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  color: var(--ink-soft, var(--ink-faint));
+  text-decoration: none;
+  min-width: 0;
+}
+
+.jump-subitem:hover {
+  background: rgba(194, 65, 12, 0.08);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.jump-subcode {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.jump-subtitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

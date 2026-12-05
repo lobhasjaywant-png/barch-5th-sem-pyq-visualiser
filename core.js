@@ -390,11 +390,67 @@
         a.href = '#' + card.id;
         a.className = 'jump-item';
         a.dataset.jumpFor = qid;
-        a.innerHTML = `<span class="jump-qid">${escHtml(qid)}</span><span class="jump-title">${escHtml(title)}</span>`;
-        a.addEventListener('click', () => {
-          if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
+
+        // Detect stacked sub-questions (1-a, 1-b, ...)
+        const subParts = [];
+        const boxes = card.querySelectorAll('.q-prompt .q-data-box');
+        const h4s = Array.from(card.querySelectorAll('.answer-panel h4'));
+        boxes.forEach((box, idx) => {
+          const strong = box.querySelector('strong');
+          if (!strong) return;
+          const m = strong.textContent.trim().match(/^(\d+-[a-z])\b/i);
+          if (!m) return;
+          const code = m[1].toLowerCase();
+          const subId = `${card.id}-part-${idx + 1}`;
+          if (!box.id) box.id = subId;
+
+          // Prefer matching <h4> heading in answer panel for a concise label
+          let shortTitle = '';
+          const matchH4 = h4s.find((h) => h.textContent.trim().toLowerCase().startsWith(code));
+          if (matchH4) {
+            shortTitle = matchH4.textContent.trim().replace(/^\d+-[a-z]\s*[—\-:]\s*/i, '').trim();
+          } else {
+            const fullText = box.textContent.replace(strong.textContent, '').trim();
+            shortTitle = fullText.replace(/\s+/g, ' ').slice(0, 68);
+          }
+          subParts.push({ code, subId: box.id, shortTitle: shortTitle || code });
         });
-        jumpList.appendChild(a);
+
+        if (subParts.length >= 2) {
+          a.classList.add('has-parts');
+          a.innerHTML = `<span class="jump-qid">${escHtml(qid)}</span><span class="jump-title">${escHtml(title)}</span><span class="jump-caret" aria-hidden="true">${subParts.length} &#9662;</span>`;
+          a.addEventListener('click', () => {
+            if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
+          });
+
+          const group = document.createElement('div');
+          group.className = 'jump-group';
+          group.appendChild(a);
+
+          const subList = document.createElement('div');
+          subList.className = 'jump-sublist';
+          const inner = document.createElement('div');
+          inner.className = 'jump-sublist-inner';
+          subParts.forEach((sp) => {
+            const sa = document.createElement('a');
+            sa.href = '#' + sp.subId;
+            sa.className = 'jump-subitem';
+            sa.innerHTML = `<span class="jump-subcode">${escHtml(sp.code)}</span><span class="jump-subtitle">${escHtml(sp.shortTitle)}</span>`;
+            sa.addEventListener('click', () => {
+              if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
+            });
+            inner.appendChild(sa);
+          });
+          subList.appendChild(inner);
+          group.appendChild(subList);
+          jumpList.appendChild(group);
+        } else {
+          a.innerHTML = `<span class="jump-qid">${escHtml(qid)}</span><span class="jump-title">${escHtml(title)}</span>`;
+          a.addEventListener('click', () => {
+            if (document.body.getAttribute('data-view-mode') === 'guide') setViewMode('all');
+          });
+          jumpList.appendChild(a);
+        }
       });
     }
 
@@ -457,7 +513,7 @@
         const show = okSession && okTopic && okType && okRep && okWeak && okDue && okHigh && okSearch;
         card.classList.toggle('is-hidden', !show);
         const j = jumpList && jumpList.querySelector(`[data-jump-for="${qid}"]`);
-        if (j) j.classList.toggle('is-hidden', !show);
+        if (j) (j.closest('.jump-group') || j).classList.toggle('is-hidden', !show);
         if (show) visibleCount++;
       });
 
