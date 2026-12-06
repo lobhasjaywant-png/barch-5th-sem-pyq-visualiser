@@ -191,31 +191,31 @@
       "formulas": [
         {
           "heading": "Passive Solar Heating & Cooling",
-          "body": "Trombe Wall: Air cavity 50–100 mm, masonry mass wall 200–400 mm, Time Lag 8–12 h\nThermal Mass + Night Flush: Effective where diurnal swing ΔT > 10°C (masonry 250–350 mm)\nSolar Chimney Stack Pressure: ΔP = g · H · (ρ_out − ρ_in)  [Pa]"
+          "body": "Trombe Wall: Air cavity 50–100 mm, masonry mass wall 200–400 mm, Time Lag 8–12 h\n\nThermal Mass + Night Flush: Effective where diurnal swing ΔT > 10°C (masonry 250–350 mm)\n\nSolar Chimney Stack Pressure: ΔP = g · H · (ρ_out − ρ_in)  [Pa]"
         },
         {
           "heading": "Roof Thermal Insulation",
-          "body": "Overall U-Value: U = 1 / R_total  [W/m²·K]  (ECBC Roof U ≤ 0.33 W/m²·K; ENS ≤ 1.2 W/m²·K)\nOver-Deck XPS / PUF Insulation: 50–75 mm (k = 0.028–0.032 W/m·K)\nCool Roof High-Albedo Finish: Solar Reflectance Index SRI ≥ 78"
+          "body": "Overall U-Value: U = 1 / R_total  [W/m²·K]  (ECBC Roof U ≤ 0.33 W/m²·K; ENS ≤ 1.2 W/m²·K)\n\nOver-Deck XPS / PUF Insulation: 50–75 mm (k = 0.028–0.032 W/m·K)\n\nCool Roof High-Albedo Finish: Solar Reflectance Index SRI ≥ 78"
         },
         {
           "heading": "Deep Basements & Waterproofing",
-          "body": "Hydrostatic Pressure: P = ρ · g · h = 9.81 · h  [kPa]   |   Buoyancy Uplift: F_b = γ_w · V  [kN]\nCodes & Concrete: IS 3067 (Waterproofing) & IS 2645 (Integral Compound); M30 RCC with W/C ≤ 0.45\nExpansion / Construction Joints: PVC Waterstop 230 mm wide + 20 mm polysulphide sealant"
+          "body": "Hydrostatic Pressure: P = ρ · g · h = 9.81 · h  [kPa]   |   Buoyancy Uplift: F_b = γ_w · V  [kN]\n\nCodes & Concrete: IS 3067 (Waterproofing) & IS 2645 (Integral Compound); M30 RCC with W/C ≤ 0.45\n\nExpansion / Construction Joints: PVC Waterstop 230 mm wide + 20 mm polysulphide sealant"
         },
         {
           "heading": "Basement Ramps & Parking Design",
-          "body": "Max Basement Ramp Slope: 1:8 (straight) / 1:10 (curved)   |   Transition Slope: 1:16–1:20 for 3.6 m\nMinimum Clear Headroom: 2.4 m (2.1 m under beams)   |   Turning Radius: ≥ 6.0 m inner / 9.0 m outer\nStandard Car Bay: 2.5 m × 5.0 m (Accessible Bay: 3.6 m × 5.0 m); Drive Aisle ≥ 6.0 m (90°)"
+          "body": "Max Basement Ramp Slope: 1:8 (straight) / 1:10 (curved)   |   Transition Slope: 1:16–1:20 for 3.6 m\n\nMinimum Clear Headroom: 2.4 m (2.1 m under beams)   |   Turning Radius: ≥ 6.0 m inner / 9.0 m outer\n\nStandard Car Bay: 2.5 m × 5.0 m (Accessible Bay: 3.6 m × 5.0 m); Drive Aisle ≥ 6.0 m (90°)"
         },
         {
           "heading": "Terrace Gardens & Wet Area Details",
-          "body": "Intensive Roof Garden: Soil depth 300–600 mm, Saturated Dead Load 5–10 kN/m² (trees/shrubs)\nExtensive Green Roof: Soil depth 100–150 mm, Saturated Dead Load 1.5–2.5 kN/m² (sedum/grass)\nDrainage & Protection: Screed slope 1:80–1:100; HDPE Root Barrier ≥ 1.0 mm + 200 GSM Geotextile"
+          "body": "Intensive Roof Garden: Soil depth 300–600 mm, Saturated Dead Load 5–10 kN/m² (trees/shrubs)\n\nExtensive Green Roof: Soil depth 100–150 mm, Saturated Dead Load 1.5–2.5 kN/m² (sedum/grass)\n\nDrainage & Protection: Screed slope 1:80–1:100; HDPE Root Barrier ≥ 1.0 mm + 200 GSM Geotextile"
         },
         {
           "heading": "Skylights & Atriums",
-          "body": "ECBC Skylight Limits: Skylight-to-Roof Ratio (SRR) ≤ 5%, SHGC ≤ 0.35, U ≤ 4.25 W/m²·K\nDrainage & Curb: Minimum skylight pitch ≥ 15°; RCC curb upstand ≥ 200–300 mm above roof finish\nOverhead Safety Glazing: Toughened top pane + Laminated bottom pane (≥ 10.76 mm)"
+          "body": "ECBC Skylight Limits: Skylight-to-Roof Ratio (SRR) ≤ 5%, SHGC ≤ 0.35, U ≤ 4.25 W/m²·K\n\nDrainage & Curb: Minimum skylight pitch ≥ 15°; RCC curb upstand ≥ 200–300 mm above roof finish\n\nOverhead Safety Glazing: Toughened top pane + Laminated bottom pane (≥ 10.76 mm)"
         },
         {
           "heading": "Green Walls & Vertical Facades (SPA Class Notes)",
-          "body": "Green Façade Standoff: Flush or 75–450 mm off-wall (waterproofing NOT required; 3–5 yr growth)\nLiving Wall Lead Time: 4–6 / 6–12 months greenhouse pre-growth (instant coverage)\nDrip Tray Sizing: Hold 1 full irrigation cycle volume + drain pipe; continuous gravel strip at base"
+          "body": "Green Façade Standoff: Flush or 75–450 mm off-wall (waterproofing NOT required; 3–5 yr growth)\n\nLiving Wall Lead Time: 4–6 / 6–12 months greenhouse pre-growth (instant coverage)\n\nDrip Tray Sizing: Hold 1 full irrigation cycle volume + drain pipe; continuous gravel strip at base"
         }
       ]
     },
