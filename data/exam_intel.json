@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 97,
+  "totalQuestions": 98,
   "subjects": {
     "hoa": {
       "slug": "hoa",
@@ -107,51 +107,52 @@
       "code": "AR 5.02",
       "title": "Building Construction",
       "file": "building-construction.html",
-      "totalQuestions": 11,
+      "totalQuestions": 12,
       "chapterCount": 7,
       "repeatCount": 11,
-      "dec2025Count": 0,
+      "dec2025Count": 9,
       "sessions": [
         "Dec 2019",
         "Dec 2022",
         "Dec 2023",
-        "Dec 2024"
+        "Dec 2024",
+        "Dec 2025"
       ],
       "topicBreakdown": [
         {
           "topic": "Basement & Waterproofing",
           "count": 3,
-          "pct": 27
+          "pct": 25
         },
         {
           "topic": "Passive Solar & Insulation",
-          "count": 2,
-          "pct": 18
+          "count": 3,
+          "pct": 25
         },
         {
           "topic": "Skylights & Atriums",
           "count": 2,
-          "pct": 18
+          "pct": 17
         },
         {
           "topic": "Green Walls",
           "count": 1,
-          "pct": 9
+          "pct": 8
         },
         {
           "topic": "Ramps & Parking",
           "count": 1,
-          "pct": 9
+          "pct": 8
         },
         {
           "topic": "Terrace Garden",
           "count": 1,
-          "pct": 9
+          "pct": 8
         },
         {
           "topic": "Wet Area & Section",
           "count": 1,
-          "pct": 9
+          "pct": 8
         }
       ],
       "topTopics": [
@@ -170,7 +171,8 @@
         "BC-Q08",
         "BC-Q09",
         "BC-Q10",
-        "BC-Q11"
+        "BC-Q11",
+        "BC-Q12"
       ],
       "likelihoodMap": {
         "BC-Q01": "high",
@@ -183,7 +185,8 @@
         "BC-Q08": "high",
         "BC-Q09": "high",
         "BC-Q10": "high",
-        "BC-Q11": "medium"
+        "BC-Q11": "medium",
+        "BC-Q12": "medium"
       },
       "formulas": [
         {
@@ -1230,7 +1233,7 @@
       "id": "BC-Q01",
       "title": "Solar Passive Design Strategies — Cold, Hot-Dry & Composite Climates",
       "topic": "Passive Solar & Insulation",
-      "session": "Dec 2024 Dec 2023",
+      "session": "Dec 2025 Dec 2024 Dec 2023",
       "repeated": true,
       "keywords": [
         "300–400mm Mass",
@@ -1256,7 +1259,7 @@
       "id": "BC-Q02",
       "title": "Green Walls — Types, Effectiveness, Limitations & 9m × 3m Facade Detail",
       "topic": "Green Walls",
-      "session": "Dec 2024 Dec 2023",
+      "session": "Dec 2025 Dec 2024 Dec 2023",
       "repeated": true,
       "keywords": [
         "4 Core Functions",
@@ -1279,7 +1282,7 @@
       "id": "BC-Q03",
       "title": "Skylights — Climate Applications, Framing & 1:5 Fixing Details (3m×4m / 4m×4m / 5m×5m)",
       "topic": "Skylights & Atriums",
-      "session": "Dec 2024 Dec 2023 Dec 2022 Dec 2019",
+      "session": "Dec 2025 Dec 2024 Dec 2023 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "Zenithal Daylight",
@@ -1302,7 +1305,7 @@
       "id": "BC-Q04",
       "title": "Three Methods of Waterproofing for Deep Basements",
       "topic": "Basement & Waterproofing",
-      "session": "Dec 2023",
+      "session": "Dec 2025 Dec 2023",
       "repeated": true,
       "keywords": [
         "Barrier vs Integral",
@@ -1321,7 +1324,7 @@
       "id": "BC-Q05",
       "title": "Roof Insulation & Two Methods",
       "topic": "Passive Solar & Insulation",
-      "session": "Dec 2023",
+      "session": "Dec 2025 Dec 2023",
       "repeated": true,
       "keywords": [
         "100mm Foam Concrete",
@@ -1340,7 +1343,7 @@
       "id": "BC-Q06",
       "title": "1:5 Basement Waterproofing Junctions — Raft–Wall & Upper Ventilator / Plinth",
       "topic": "Basement & Waterproofing",
-      "session": "Dec 2023",
+      "session": "Dec 2025 Dec 2023",
       "repeated": true,
       "keywords": [
         "200mm PCC + 600mm Raft",
@@ -1386,7 +1389,7 @@
       "id": "BC-Q08",
       "title": "Intensive Terrace Garden — Plan, Waterproofing Layers, Planter & Parapet Sections",
       "topic": "Terrace Garden",
-      "session": "Dec 2024 Dec 2023 Dec 2022 Dec 2019",
+      "session": "Dec 2025 Dec 2024 Dec 2023 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "350mm Sunken / FFL -20",
@@ -1424,7 +1427,7 @@
       "id": "BC-Q10",
       "title": "1:25 Double Basement & Full External Wall Section (Foundation to GF / Terrace)",
       "topic": "Basement & Waterproofing",
-      "session": "Dec 2024 Dec 2022 Dec 2019",
+      "session": "Dec 2025 Dec 2024 Dec 2022 Dec 2019",
       "repeated": true,
       "keywords": [
         "Scale 1:25",
@@ -1454,6 +1457,20 @@
         "Granite Threshold",
         "-15mm FFL Drop"
       ],
+      "likelihood": "medium"
+    },
+    {
+      "type": "pyq",
+      "slug": "bc",
+      "code": "AR 5.02",
+      "subject": "Building Construction",
+      "file": "building-construction.html",
+      "id": "BC-Q12",
+      "title": "Insulated Cavity Wall in Composite Climate — 1:50 Plan, 1:5 Junction Details & Full-Fill vs. Partial-Fill",
+      "topic": "Passive Solar & Insulation",
+      "session": "Dec 2025",
+      "repeated": false,
+      "keywords": [],
       "likelihood": "medium"
     },
     {
