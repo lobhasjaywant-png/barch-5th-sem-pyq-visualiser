@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 96,
+  "totalQuestions": 86,
   "subjects": {
     "hoa": {
       "slug": "hoa",
@@ -475,7 +475,7 @@
       "code": "AR 5.05",
       "title": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "totalQuestions": 22,
+      "totalQuestions": 12,
       "chapterCount": 8,
       "repeatCount": 12,
       "dec2025Count": 6,
@@ -600,7 +600,7 @@
           "body": "Wind Power: P = 0.5 · ρ · A · v³ · C_p   (ρ ≈ 1.225 kg/m³, Betz Limit C_p,max = 16/27 ≈ 59.3%)\n\nCHP / CCHP Fuel Efficiency: 75–85% overall fuel utilization (vs. ~35% conventional grid power)\n\nDistrict Cooling Loop: 4–6°C chilled-water supply / 12–14°C return   |   Central Chiller: 0.55–0.65 kW/TR"
         }
       ],
-      "questionCount": 22
+      "questionCount": 12
     },
     "est": {
       "slug": "est",
@@ -3193,16 +3193,19 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q01",
-      "title": "Electrical Energy Metrics — Consumption, MDI, Sanctioned Load & Power Factor",
+      "title": "Electrical & Photometric Fundamentals (kWh, MDI, PF, Luminous Flux vs. Intensity)",
       "topic": "fundamentals",
       "session": "Dec 2023",
-      "repeated": false,
+      "repeated": true,
       "keywords": [
         "kWh (Energy)",
         "W/m² (MDI)",
         "DISCOM Contract",
         "cos φ = kW/kVA",
-        "PF ≥ 0.95"
+        "PF ≥ 0.95",
+        "Φ in Lumens (lm)",
+        "I in Candela (cd)",
+        "1 cd = 1 lm/sr"
       ]
     },
     {
@@ -3212,29 +3215,7 @@
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
       "id": "ESR-Q02",
-      "title": "Solar Shading Design — HSA vs. VSA & Gangtok Sun-Path Numerical",
-      "topic": "solar-geometry",
-      "session": "Dec 2023",
-      "repeated": true,
-      "keywords": [
-        "HSA = |αs − αw|",
-        "tan(VSA) = tan(γ)/cos(HSA)",
-        "Vertical Fins",
-        "Horizontal Chajja",
-        "Shadow Protractor",
-        "DOB × 10° Azimuth",
-        "Gangtok 27.3°N",
-        "D = H / tan(VSA)"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q03",
-      "title": "Solar Geometry Fundamentals — Zenith vs. Horizon & Equinoxes vs. Solstices",
+      "title": "Solar Geometry, Sun-Path & Shading Design (Zenith/Horizon, Equinox/Solstice, HSA/VSA & Gangtok Numerical)",
       "topic": "solar-geometry",
       "session": "Dec 2023",
       "repeated": true,
@@ -3255,47 +3236,7 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q04",
-      "title": "Renewable Energy Sources, India Potential & Active Solar Integration in Buildings",
-      "topic": "renewables",
-      "session": "Dec 2023 Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "6 Renewable Types",
-        "Solar Most Abundant",
-        "300+ Sunny Days",
-        "4–7 kWh/m²/day",
-        "5,000 T kWh/yr",
-        "Prosumer Building",
-        "BAPV & BIPV",
-        "Solar Thermal (FPC/ETC)"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q05",
-      "title": "Photometry — Luminous Flux vs. Luminous Intensity",
-      "topic": "fundamentals",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
-        "Φ in Lumens (lm)",
-        "I in Candela (cd)",
-        "1 cd = 1 lm/sr",
-        "4π Steradians"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q06",
+      "id": "ESR-Q03",
       "title": "Psychrometric Properties (DBT, WBT, AH, RH) & Human Thermal Comfort Parameters",
       "topic": "climate-passive",
       "session": "Dec 2025 Dec 2023",
@@ -3317,56 +3258,20 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q07",
-      "title": "Wind Turbines — Horizontal, Vertical & Helical Axis",
-      "topic": "renewables",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
-        "HAWT (Max Cp)",
-        "VAWT (360° Wind)",
-        "Helical (Low Noise)",
-        "Betz Limit 59.3%"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q08",
-      "title": "Architectural Climate Analysis — Methodology & Chart Types",
+      "id": "ESR-Q04",
+      "title": "Architectural Climate Analysis & Hot-Dry Passive Design Strategies",
       "topic": "climate-passive",
-      "session": "Dec 2023",
-      "repeated": false,
+      "session": "Dec 2023 Dec 2022",
+      "repeated": true,
       "keywords": [
         "IMD / EPW Data",
         "Givoni Psychrometric",
         "Wind Rose",
         "Sun-Path Chart",
         "Mahoney Tables",
-        "5 NBC Zones"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q09",
-      "title": "Hot-Dry Climate Passive Building Design Strategies Matrix",
-      "topic": "climate-passive",
-      "session": "Dec 2023",
-      "repeated": false,
-      "keywords": [
+        "5 NBC Zones",
         "Low S/V Ratio",
-        "Thermal Mass (8–10h lag)",
-        "Evaporative Cooling",
-        "Courtyard Sink",
-        "Earth-Air Tunnel",
-        "Night Flush"
+        "Thermal Mass (8–10h lag)"
       ]
     },
     {
@@ -3375,10 +3280,32 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q10",
-      "title": "Indian Building Energy Codes — ECBC 2017, ECSBC 2024 & Eco-Niwas Samhita (ENS)",
+      "id": "ESR-Q05",
+      "title": "Renewable Energy Sources, Wind Turbines (HAWT/VAWT/Helical) & Active Solar Integration",
+      "topic": "renewables",
+      "session": "Dec 2023 Dec 2022",
+      "repeated": true,
+      "keywords": [
+        "6 Renewable Types",
+        "Solar Most Abundant",
+        "300+ Sunny Days",
+        "4–7 kWh/m²/day",
+        "5,000 T kWh/yr",
+        "Prosumer Building",
+        "BAPV & BIPV",
+        "Solar Thermal (FPC/ETC)"
+      ]
+    },
+    {
+      "type": "pyq",
+      "slug": "esr",
+      "code": "AR 5.05",
+      "subject": "Energy Systems & Renewables",
+      "file": "energy-systems-renewables.html",
+      "id": "ESR-Q06",
+      "title": "Indian Energy Codes (ECBC 2017, ECSBC 2024, ENS) & Delhi DGU Glazing Selection",
       "topic": "codes-ratings",
-      "session": "Dec 2024 Dec 2023 Dec 2022",
+      "session": "Dec 2025 Dec 2024 Dec 2023 Dec 2022",
       "repeated": true,
       "keywords": [
         "EC Act 2001",
@@ -3397,130 +3324,7 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q11",
-      "title": "SPV System Design & Sizing Numericals — Institutional & Residential",
-      "topic": "solar-systems",
-      "session": "Dec 2023 Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "Plot 20,000 SqFt",
-        "BUA 40,000 SqFt",
-        "Roof 8,000 SqFt",
-        "Parking 3,000 SqFt",
-        "Load = 140 kW",
-        "Roof Cap = 80 kW",
-        "1,60,600 kWh/yr",
-        "₹12.85 L/yr Saved"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q12",
-      "title": "Carbon Sequestration & Carbon Sinks (Plants, Soil, Ocean)",
-      "topic": "sustainability",
-      "session": "Dec 2024",
-      "repeated": false,
-      "keywords": [
-        "Carbon Sink",
-        "Photosynthesis",
-        "Soil Organic Carbon",
-        "Blue Carbon",
-        "Biological Pump"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q13",
-      "title": "Embodied Energy — Significance, Measurement & Reduction",
-      "topic": "sustainability",
-      "session": "Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "MJ/kg & GJ/m²",
-        "LCA (EN 15978)",
-        "Filler Slab & Rat-Trap",
-        "Fly-Ash / LC3",
-        "Adaptive Reuse"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q14",
-      "title": "District Cooling Systems (DCS), Urban Heat Island & Indian Examples",
-      "topic": "building-tech",
-      "session": "Dec 2024",
-      "repeated": false,
-      "keywords": [
-        "4–6°C Chilled Loop",
-        "Thermal Energy Storage",
-        "Cuts Street UHI",
-        "GIFT City Gujarat",
-        "DLF CyberCity"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q15",
-      "title": "Intelligent Buildings, BMS Automation & Key Glazing/Energy Metrics (SHGC, VLT, Embodied vs. Operational)",
-      "topic": "building-tech",
-      "session": "Dec 2024 Dec 2022",
-      "repeated": true,
-      "keywords": [
-        "IBMS Feedback Loop",
-        "DALI + PIR + CO₂",
-        "Indira Paryavaran Bhawan",
-        "GRIHA 5★ NZEB",
-        "EE vs OE",
-        "SHGC & VLT",
-        "BACnet BAS",
-        "15–30% Savings"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q16",
-      "title": "BAPV vs. BIPV Integration, 10,000 sqm Campus Sizing & NZEB Case Study",
-      "topic": "solar-systems",
-      "session": "Dec 2025 Dec 2024",
-      "repeated": true,
-      "keywords": [
-        "BAPV = 300 kW",
-        "BIPV = 60 kW",
-        "6.87 L kWh/yr",
-        "₹54.9 L/yr Saved",
-        "3.28 Yr Payback",
-        "EPI → 42 kWh/m²/yr",
-        "Indira Paryavaran (930 kWp)",
-        "BIPV Pergola + Shading"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q17",
+      "id": "ESR-Q07",
       "title": "Green Building Rating Systems in India (GRIHA, IGBC, LEED, BEE, GEM) & Key Terms",
       "topic": "codes-ratings",
       "session": "Dec 2022",
@@ -3542,10 +3346,10 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q18",
-      "title": "NAPCC (8 National Missions), IPCC, BIPV, LCA & India's Climate Agenda",
+      "id": "ESR-Q08",
+      "title": "Climate Agenda (NAPCC, IPCC, LCA), Embodied Energy & Carbon Sequestration",
       "topic": "sustainability",
-      "session": "Dec 2025 Dec 2022",
+      "session": "Dec 2025 Dec 2024 Dec 2023 Dec 2022",
       "repeated": true,
       "keywords": [
         "June 2008",
@@ -3564,7 +3368,29 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q19",
+      "id": "ESR-Q09",
+      "title": "SPV System Design & Sizing Numericals — Institutional & Residential",
+      "topic": "solar-systems",
+      "session": "Dec 2023 Dec 2022",
+      "repeated": true,
+      "keywords": [
+        "Plot 20,000 SqFt",
+        "BUA 40,000 SqFt",
+        "Roof 8,000 SqFt",
+        "Parking 3,000 SqFt",
+        "Load = 140 kW",
+        "Roof Cap = 80 kW",
+        "1,60,600 kWh/yr",
+        "₹12.85 L/yr Saved"
+      ]
+    },
+    {
+      "type": "pyq",
+      "slug": "esr",
+      "code": "AR 5.05",
+      "subject": "Energy Systems & Renewables",
+      "file": "energy-systems-renewables.html",
+      "id": "ESR-Q10",
       "title": "Solar Thermal (SWH) System Sizing Numerical — Residential Unit",
       "topic": "solar-systems",
       "session": "Dec 2022",
@@ -3583,33 +3409,20 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q20",
-      "title": "09 R's of PV Circularity",
+      "id": "ESR-Q11",
+      "title": "BAPV vs. BIPV Integration, NZEB Campus Sizing & 9 R's of PV Circularity",
       "topic": "solar-systems",
-      "session": "Dec 2025",
-      "repeated": false,
-      "keywords": [
-        "R1–R3 Smart Design",
-        "R4–R8 Life Extension",
-        "R9 Si/Ag/Glass/Al Recovery"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "esr",
-      "code": "AR 5.05",
-      "subject": "Energy Systems & Renewables",
-      "file": "energy-systems-renewables.html",
-      "id": "ESR-Q21",
-      "title": "Building Energy Modelling & Simulation",
-      "topic": "building-tech",
-      "session": "Dec 2025",
+      "session": "Dec 2025 Dec 2024",
       "repeated": true,
       "keywords": [
-        "8,760 Hours/Yr",
-        "Thermal Mass Lag",
-        "ECSBC WBP Baseline",
-        "EPI (kWh/m²/yr)"
+        "BAPV = 300 kW",
+        "BIPV = 60 kW",
+        "6.87 L kWh/yr",
+        "₹54.9 L/yr Saved",
+        "3.28 Yr Payback",
+        "EPI → 42 kWh/m²/yr",
+        "Indira Paryavaran (930 kWp)",
+        "BIPV Pergola + Shading"
       ]
     },
     {
@@ -3618,16 +3431,20 @@
       "code": "AR 5.05",
       "subject": "Energy Systems & Renewables",
       "file": "energy-systems-renewables.html",
-      "id": "ESR-Q22",
-      "title": "Delhi DGU Glazing Selection (ECBC)",
-      "topic": "codes-ratings",
-      "session": "Dec 2025",
-      "repeated": false,
+      "id": "ESR-Q12",
+      "title": "Intelligent Buildings (BMS/BAS), Building Energy Modelling (BEM) & District Cooling (DCS)",
+      "topic": "building-tech",
+      "session": "Dec 2025 Dec 2024 Dec 2022",
+      "repeated": true,
       "keywords": [
-        "Green Essence plus",
-        "LSG = 1.59 (Best)",
-        "VLT 59% / SHGC 0.37",
-        "U = 1.8 W/m²K"
+        "IBMS Feedback Loop",
+        "DALI + PIR + CO₂",
+        "Indira Paryavaran Bhawan",
+        "GRIHA 5★ NZEB",
+        "EE vs OE",
+        "SHGC & VLT",
+        "BACnet BAS",
+        "15–30% Savings"
       ]
     }
   ]

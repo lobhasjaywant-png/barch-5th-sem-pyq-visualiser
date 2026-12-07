@@ -12,7 +12,7 @@ EXPECTED_SUBJECTS = {
     'building-construction.html': 12,
     'theory-of-structures.html': 18,
     'hvac-mobility-fire.html': 17,
-    'energy-systems-renewables.html': 22,
+    'energy-systems-renewables.html': 12,
     'estimating-costing.html': 15,
     'history-of-architecture.html': 12,
 }
