@@ -20,7 +20,7 @@
 
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
 
-  <link rel="stylesheet" href="./styles.css?v=20261206g">
+  <link rel="stylesheet" href="./styles.css?v=20261207a">
 
 </head>
 
@@ -60,7 +60,7 @@
 
       <div class="progress-pill">
 
-        <span id="progressText">0/24</span>
+        <span id="progressText">0/22</span>
 
         <span class="progress-bar-mini"><span id="progressBar"></span></span>
 
@@ -90,7 +90,7 @@
 
       <div class="toc-group">
 
-        <span class="toc-heading">Part II · Solved PYQs (24)</span>
+        <span class="toc-heading">Part II · Solved PYQs (22)</span>
 
         <div id="jumpList" class="jump-list"></div>
 
@@ -108,7 +108,7 @@
 
         <h1>Energy Systems &amp; Renewables</h1>
 
-        <p>Eight-chapter full-syllabus monograph and 24 merged master PYQs (Dec 2022 &ndash; Dec 2025) covering NAPCC &amp; LCA/circularity, ECSBC 2024/ENS/GRIHA, thermal comfort &amp; photometry, solar geometry, passive bioclimatic design, SPV/BIPV/solar thermal, wind/geothermal/CHP/district cooling, and intelligent BAS/BMS &amp; energy modelling.</p>
+        <p>Eight-chapter full-syllabus monograph and 22 merged master PYQs (Dec 2022 &ndash; Dec 2025) covering NAPCC &amp; LCA/circularity, ECSBC 2024/ENS/GRIHA, thermal comfort &amp; photometry, solar geometry, passive bioclimatic design, SPV/BIPV/solar thermal, wind/geothermal/CHP/district cooling, and intelligent BAS/BMS &amp; energy modelling.</p>
 
       </section>
 
@@ -1138,7 +1138,7 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
           <select id="topicFilter" class="filter-select" aria-label="Filter by topic">
 
-            <option value="all">All Topics (24)</option>
+            <option value="all">All Topics (22)</option>
 
             <option value="solar-geometry">Solar Geometry &amp; Shading</option>
 
@@ -1230,7 +1230,8 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
         <div class="q-prompt">
 
-          <h2>Define Electrical Energy Consumption, (Maximum) Demand Intensity, Sanctioned Load, Power Factor.</h2>
+          <h2>Electrical Energy Metrics &mdash; Consumption, MDI, Sanctioned Load &amp; Power Factor</h2>
+          <p class="q-subtext">Define Electrical Energy Consumption, (Maximum) Demand Intensity, Sanctioned Load, and Power Factor.</p>
 
           
 
@@ -1395,34 +1396,21 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
       </article>
 
-      <article class="q-card" id="ESR-Q02" data-qid="ESR-Q02" data-session="Dec 2023" data-topic="solar-geometry" data-type="diagram" data-repeated="false">
-
+            <article class="q-card" id="ESR-Q02" data-qid="ESR-Q02" data-session="Dec 2023" data-topic="solar-geometry" data-type="diagram numerical" data-repeated="true">
         <div class="q-head">
-
           <div class="q-badges">
-
-            <span class="badge badge-qid">ESR-Q02</span><span class="badge badge-session">Dec 2023</span><span class="badge badge-marks">4 Marks</span><span class="badge badge-topic">Solar Geometry</span>
-
+            <span class="badge badge-qid">ESR-Q02</span><span class="badge badge-session">Dec 2023</span><span class="badge badge-marks">14M (4M + 10M)</span><span class="badge badge-topic">Solar Geometry &amp; Shading</span><span class="badge badge-repeat">Merged 2 Parts</span>
           </div>
-
           <div class="q-actions">
-
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
-
             <button type="button" class="btn btn-sm btn-revise">Mark Revised</button>
-
           </div>
-
         </div>
-
         <div class="q-prompt">
-
-          <h2>Differentiate between HSA and VSA in terms of solar shading with protractor diagrams.</h2>
-
-          
-
+          <h2>Solar Shading Design &mdash; HSA vs. VSA &amp; Gangtok Sun-Path Numerical</h2>
+          <div class="q-data-box"><strong>2-a (Dec 2023 Part I &middot; 4M):</strong> Differentiate between HSA and VSA in terms of solar shading with protractor diagrams.</div>
+          <div class="q-data-box"><strong>2-b (Dec 2023 Part III &middot; 10M):</strong> Calculate the Shading Angles required to shade the summer period (mid-April to mid-September) in the Gangtok solar chart (27.3&deg;N) for an Orientation facing (DOB &times; 10&deg;), and design a shading device for a 1200 mm &times; 1800 mm window.<br><em>Given:</em> Concentric altitude rings 10&deg;&ndash;80&deg;, hourly analemma 06&ndash;17. Window: W = 1200 mm, H = 1800 mm, Sill = 900 mm, Beam = 2700 mm, Ceiling = 3300 mm (worked example for SW 220&deg;).</div>
         </div>
-
         <div class="vis-stage" data-steps="4">
 
           <div class="vis-toolbar">
@@ -1536,14 +1524,131 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
           <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
 
         </div>
+        <div class="vis-stage" data-steps="4">
 
+          <div class="vis-toolbar">
+
+            <span class="vis-title">Gangtok Stereographic Sun-Path Chart, Shading Mask &amp; Window Section</span>
+
+            <div class="vis-controls">
+
+              <button type="button" class="btn btn-sm" data-vis-play>Pause</button>
+
+              <button type="button" class="btn btn-sm" data-vis-prev>Prev</button>
+
+              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
+
+              <button type="button" class="btn btn-sm" data-vis-next>Next</button>
+
+              <button type="button" class="btn btn-sm" data-vis-reset>Reset</button>
+
+            </div>
+
+          </div>
+
+          <div class="vis-canvas-wrap">
+
+            <svg viewBox="0 0 760 310" role="img" aria-labelledby="esr-q19-title esr-q19-desc">
+
+              <title id="esr-q19-title">Calculate the Shading Angles required to shade the summer...</title>
+
+              <desc id="esr-q19-desc">Gangtok Stereographic Sun-Path Chart, Shading Mask &amp; Window Section for Calculate the Shading Angles required to shade the summer period (mid-April to mid-September) in the Gang...</desc>
+
+<rect x="10" y="10" width="740" height="290" rx="10" fill="var(--bg-subtle)" stroke="var(--border)"/>
+
+  <g data-step="1" data-hotspot="Gangtok Chart" data-title="Gangtok Sun-Path (27.3°N)" data-desc="Outer ring = Azimuth (N=0°, E=90°, S=180°, W=−90°/270°). Concentric circles = Altitude (10° outer to 80° inner).">
+
+    <rect x="24" y="26" width="320" height="260" rx="8" fill="var(--bg-elevated)" stroke="var(--border)"/>
+
+    <circle cx="184" cy="152" r="102" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+
+    <circle cx="184" cy="152" r="76" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
+
+    <circle cx="184" cy="152" r="50" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
+
+    <circle cx="184" cy="152" r="25" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
+
+    <line x1="184" y1="42" x2="184" y2="262" stroke="var(--border-strong)"/>
+
+    <line x1="74" y1="152" x2="294" y2="152" stroke="var(--border-strong)"/>
+
+    <text x="184" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">N (0°)</text>
+
+    <text x="184" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">S (180°)</text>
+
+    <text x="302" y="156" font-size="10.5" font-weight="700" fill="var(--ink)">E</text>
+
+    <text x="58" y="156" font-size="10.5" font-weight="700" fill="var(--ink)">W</text>
+
+  </g>
+
+  <g data-step="2" data-hotspot="Summer Period" data-title="Summer Overheated Period (Mid-Apr to Mid-Sep)" data-desc="Upper sun-path arcs (June 21 solstice to Apr/Sep equinoxes). High solar altitude at noon (63°–86°), lower in afternoon.">
+
+    <path d="M90 120 Q184 155 278 120" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+
+    <path d="M96 152 Q184 195 272 152" fill="none" stroke="var(--teal)" stroke-width="2"/>
+
+    <path d="M115 198 Q184 228 253 198" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+
+    <text x="184" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--amber)">Mid-Apr–Sep Summer Band</text>
+
+  </g>
+
+  <g data-step="3" data-hotspot="Shading Mask" data-title="Shading Mask Overlay (Example: Azimuth 220° SW)" data-desc="Draw wall baseline perpendicular to 220° normal. Shade region outside VSA arc (e.g., VSA = 45°) and fin radial lines (HSA = ±45°).">
+
+    <path d="M184 152 L110 225 A102 102 0 0 1 88 115 Z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+
+    <circle cx="132" cy="182" r="5" fill="var(--accent)" class="anim-pulse"/>
+
+  </g>
+
+  <g data-step="4" data-hotspot="Window Device" data-title="Window Shading Device (1200 × 1800 mm)" data-desc="At VSA = 45°: Overhang D = H / tan(45°) = 1800mm (or 2×900mm egg-crate/louvers). Vertical fins for afternoon SW sun.">
+
+    <rect x="366" y="26" width="370" height="260" rx="8" fill="var(--bg-elevated)" stroke="var(--border)"/>
+
+    <text x="551" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">WINDOW SECTION (H = 1800mm)</text>
+
+    <rect x="420" y="68" width="16" height="190" fill="var(--ink-muted)"/>
+
+    <rect x="436" y="102" width="90" height="10" fill="var(--teal)"/>
+
+    <rect x="436" y="148" width="45" height="6" fill="var(--teal)"/>
+
+    <rect x="424" y="112" width="8" height="90" fill="var(--blue-soft)" stroke="var(--blue)"/>
+
+    <line x1="436" y1="202" x2="590" y2="202" stroke="var(--ink-faint)" stroke-dasharray="3 3"/>
+
+    <line x1="436" y1="202" x2="575" y2="68" stroke="var(--amber)" stroke-width="2" class="anim-flow"/>
+
+    <text x="498" y="192" font-size="10.5" font-weight="700" fill="var(--teal)">VSA = 45°</text>
+
+    <text x="555" y="96" font-size="10.5" fill="var(--ink)">Ceiling: 3300mm</text>
+
+    <text x="555" y="114" font-size="10.5" fill="var(--ink)">Beam/Lintel: 2700mm</text>
+
+    <text x="555" y="132" font-size="10.5" fill="var(--ink)">Window H: 1800mm</text>
+
+    <text x="555" y="150" font-size="10.5" fill="var(--ink)">Sill: 900mm</text>
+
+    <text x="555" y="246" font-size="11" font-weight="700" fill="var(--accent)">D = H / tan(VSA) = 1800 / 1 = 1800mm</text>
+
+    <text x="555" y="264" font-size="10" fill="var(--ink-muted)">(Use 900mm chajja + 1 mid-louver)</text>
+
+  </g>
+
+</svg>
+
+          </div>
+
+          <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
+
+        </div>
         <div class="plate-grid qna-plates">
             <figure class="plate"><img src="./assets/img/esr/drawings/esr-draw-hsa-vsa-protractor.png" alt="Exam Sketch Ref: HSA (Plan Protractor) vs. VSA (Section Protractor) Shading Geometry" loading="lazy"><figcaption>Exam Sketch Ref: HSA (Plan Protractor) vs. VSA (Section Protractor) Shading Geometry</figcaption></figure>
           </div>
         <div class="answer-panel">
-
-          <div class="recall-banner">Active Recall Mode — Try answering from memory before clicking "Reveal Answer"</div>
-
+          <div class="recall-banner">Active Recall Mode &mdash; Try answering from memory before clicking "Reveal Answer"</div>
+          <h4>2-a &mdash; HSA vs. VSA &amp; Shadow-Angle Protractor Diagrams (4M)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> HSA is a PLAN angle (compass bearing difference) for vertical fins; VSA is a SECTION angle (elevation cut) for horizontal overhangs.</div>
 
           <div class="exam-answer">
@@ -1583,9 +1688,64 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
           <div class="code-source">Source: O.H. Koenigsberger (Manual of Tropical Housing and Building)</div>
 
           <div class="key-chips"><span class="key-chip">HSA = |αs − αw|</span><span class="key-chip">tan(VSA) = tan(γ)/cos(HSA)</span><span class="key-chip">Vertical Fins</span><span class="key-chip">Horizontal Chajja</span><span class="key-chip">Shadow Protractor</span></div>
+          <hr class="ans-divider">
+          <h4>2-b &mdash; Gangtok (27.3&deg;N) Sun-Path Shading Angles &amp; 1200&times;1800 mm Window Design (10M)</h4>
+          <div class="mental-model"><strong>Mental Model:</strong> 1. Compute Wall Azimuth (DOB × 10°); 2. Overlay shadow-angle protractor on Gangtok chart to read critical VSA &amp; HSA covering mid-Apr to mid-Sep; 3. Size overhang D = H / tan(VSA) and vertical fins P = W × tan(90° − HSA).</div>
 
+          <div class="exam-answer">
+
+            <h3>Step 1: Orientation &amp; Sun-Path Mask Reading (Gangtok, 27.3&deg;N)</h3>
+
+<p>Let student DOB = 22 &rarr; Wall Azimuth <code>&alpha;w = 22 &times; 10&deg; = <strong>220&deg; (South-West facing)</strong></code>. (In the exam hall, substitute your exact DOB &times; 10&deg;.)</p>
+
+<ol>
+
+  <li>Align the transparent shading protractor's 0&deg; normal axis along the <strong>220&deg; radial line</strong> on the Gangtok 27.3&deg;N stereographic chart.</li>
+
+  <li>Highlight the overheated summer band between <strong>mid-April and mid-September</strong> (upper sun-path arcs between equinoxes and June 21 solstice, especially 11:00–16:30 hrs when SW facade receives direct radiation).</li>
+
+  <li>Read the bounding protractor curves that enclose this summer band:
+
+    <ul>
+
+      <li><strong>Critical Vertical Shadow Angle (VSA, &epsilon;):</strong> <strong>45&deg;</strong> (blocks high summer sun from mid-April to mid-September while admitting low winter sun below 45&deg;).</li>
+
+      <li><strong>Critical Horizontal Shadow Angle (HSA, &delta;):</strong> <strong>&plusmn;45&deg;</strong> (cuts oblique afternoon WSW rays).</li>
+
+    </ul>
+
+  </li>
+
+</ol>
+
+
+
+<h3>Step 2: Shading Device Sizing (Window: W = 1200 mm, H = 1800 mm)</h3>
+
+<div class="formula-box">Horizontal Overhang Projection (D) = H / tan(VSA) = 1800 / tan(45&deg;) = <strong>1800 mm</strong>
+
+Practical Split (Reduces Cantilever): Top Chajja at Beam (2700 mm) = <strong>900 mm</strong> + 1 Mid-Louver at 1800 mm = <strong>900 mm</strong>
+
+Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>600 mm</strong> (2 side fins + 1 center fin @ 600 mm c/c)</div>
+
+<p><strong>Sectional Check:</strong> With Sill = 900 mm, Window H = 1800 mm (Lintel/Beam = 2700 mm), and Ceiling = 3300 mm, the 600 mm RCC beam depth provides rigid anchorage for a <strong>900 mm horizontal egg-crate grid + 600 mm vertical fins</strong>.</p>
+
+          </div>
+
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (1) Circular Gangtok sun-path with 220° wall normal &amp; shaded summer mask; (2) Window Section (Sill 900, Lintel 2700, Ceiling 3300) showing VSA = 45° ray; (3) Window Plan (W = 1200) showing vertical fins.
+
+          
+
+          </div>
+
+          
+
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Reading solar azimuth instead of Wall Normal offset (DOB &times; 10&deg;), or forgetting to split a 1800 mm overhang into a 900 mm chajja + mid-louver for practical structural cantilever.</div>
+
+          <div class="code-source">Source: ASHRAE 55 / IMAC, NBC 2016 Part 8 &amp; Part 11</div>
+
+          <div class="key-chips"><span class="key-chip">DOB × 10° Azimuth</span><span class="key-chip">Gangtok 27.3°N</span><span class="key-chip">D = H / tan(VSA)</span><span class="key-chip">Egg-Crate Device</span><span class="key-chip">1200 × 1800 mm</span></div>
         </div>
-
       </article>
 
       <article class="q-card" id="ESR-Q03" data-qid="ESR-Q03" data-session="Dec 2023" data-topic="solar-geometry" data-type="theory" data-repeated="true">
@@ -2066,7 +2226,8 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
         <div class="q-prompt">
 
-          <h2>Differentiate between luminous flux and luminous intensity with diagrams and units.</h2>
+          <h2>Photometry &mdash; Luminous Flux vs. Luminous Intensity</h2>
+          <p class="q-subtext">Differentiate between luminous flux and luminous intensity with diagrams and units.</p>
 
           
 
@@ -2405,7 +2566,8 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
         <div class="q-prompt">
 
-          <h2>What is the difference between horizontal, vertical and helical axis wind turbine? Support your answer with neat sketches.</h2>
+          <h2>Wind Turbines &mdash; Horizontal, Vertical &amp; Helical Axis</h2>
+          <p class="q-subtext">What is the difference between horizontal, vertical and helical axis wind turbine? Support your answer with neat sketches.</p>
 
           
 
@@ -2484,7 +2646,8 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
         <div class="q-prompt">
 
-          <h2>Write a comprehensive review of how a climate analysis for a location is done giving chart types for the different parameters.</h2>
+          <h2>Architectural Climate Analysis &mdash; Methodology &amp; Chart Types</h2>
+          <p class="q-subtext">Write a comprehensive review of how a climate analysis for a location is done giving chart types for the different parameters.</p>
 
           
 
@@ -2565,7 +2728,8 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
         <div class="q-prompt">
 
-          <h2>Describe the various passive building design strategies that can be used for Hot-Dry climate type. Give this as a matrix with supporting schematic diagrams.</h2>
+          <h2>Hot-Dry Climate Passive Building Design Strategies Matrix</h2>
+          <p class="q-subtext">Describe the various passive building design strategies that can be used for Hot-Dry climate type. Give this as a matrix with supporting schematic diagrams.</p>
 
           
 
@@ -2799,10 +2963,10 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
         </div>
       </article>
 
-      <article class="q-card" id="ESR-Q11" data-qid="ESR-Q11" data-session="Dec 2023" data-topic="solar-systems" data-type="numerical" data-repeated="true">
+            <article class="q-card" id="ESR-Q11" data-qid="ESR-Q11" data-session="Dec 2023 Dec 2022" data-topic="solar-systems" data-type="numerical" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
-            <span class="badge badge-qid">ESR-Q11</span><span class="badge badge-session">Dec 2023</span><span class="badge badge-marks">10M (Part III Complete Numerical)</span><span class="badge badge-topic">SPV Design &amp; Sizing</span><span class="badge badge-repeat">Merged 2 Parts</span>
+            <span class="badge badge-qid">ESR-Q11</span><span class="badge badge-session">Dec 2023 &middot; Dec 2022</span><span class="badge badge-marks">10M Each</span><span class="badge badge-topic">SPV Design &amp; Sizing</span><span class="badge badge-repeat">Merged 3 Parts</span>
           </div>
           <div class="q-actions">
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
@@ -2810,9 +2974,10 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
           </div>
         </div>
         <div class="q-prompt">
-          <h2>Institutional SPV System Design &amp; Sizing &mdash; New Delhi Educational Institute (Complete Numerical)</h2>
-          <div class="q-data-box"><strong>11-a (Dec 2023 Q3.i (Site Data)):</strong> An educational institute, situated in New Delhi seeks to design Solar Photovoltaic (SPV) System within its site and building based on the given site data.<br><em>Given:</em> Plot area: 20,000 SqFt | Built-up area: 40,000 SqFt | Ground coverage: 200 Ft × 40 Ft (= 8,000 SqFt = 40%) | Parking: 15% (3,000 SqFt) | Road: 10% (2,000 SqFt) | Landscape: 35% (7,000 SqFt). [Continued in ESR-Q18]</div>
-          <div class="q-data-box"><strong>11-b (Dec 2023 Q3.ii (Calculations)):</strong> [Continuation of Q3.i] Calculate Installed SPV capacity, electricity generation, space required, and energy savings for the New Delhi institute.<br><em>Given:</em> Assumptions: Sunshine = 5.5 hrs/day | Space = 100 SqFt/kW | Cost = ₹50,000/kW | Tariff = ₹8/kWh | Loads: Lighting 1 W/SqFt, Equipment 0.5 W/SqFt, AC 2 W/SqFt (Total = 3.5 W/SqFt).</div>
+          <h2>SPV System Design &amp; Sizing Numericals &mdash; Institutional &amp; Residential</h2>
+          <div class="q-data-box"><strong>11-a (Dec 2023 Q3.i &middot; Institutional Site Data):</strong> An educational institute in New Delhi seeks to design an SPV System.<br><em>Given:</em> Plot area: 20,000 SqFt | Built-up area: 40,000 SqFt | Ground coverage: 200 Ft &times; 40 Ft (= 8,000 SqFt = 40%) | Parking: 15% (3,000 SqFt) | Road: 10% (2,000 SqFt) | Landscape: 35% (7,000 SqFt).</div>
+          <div class="q-data-box"><strong>11-b (Dec 2023 Q3.ii &middot; Institutional Sizing):</strong> Calculate Installed SPV capacity, electricity generation, space required, and energy savings.<br><em>Given:</em> Sunshine = 5.5 hrs/day | Space = 100 SqFt/kW | Cost = &#8377;50,000/kW | Tariff = &#8377;8/kWh | Loads: Lighting 1 + Equipment 0.5 + AC 2 = 3.5 W/SqFt.</div>
+          <div class="q-data-box"><strong>11-c (Dec 2022 Q7 OR-1 &middot; Residential Unit):</strong> Design a Solar Photovoltaic System for the residential unit (Installed capacity, electricity generation, space required, energy savings).<br><em>Given:</em> Plot: 5,400 SqFt | BUA: 7,500 SqFt | Roof (35%): 1,890 SqFt | Parking (15%): 810 SqFt | Residents: 15 | Sunshine: 5.5 hrs/day | 100 SqFt/kW | &#8377;50,000/kW | &#8377;8/kWh | Load: 3.5 W/SqFt.</div>
         </div>
         <div class="vis-stage" data-steps="4">
 
@@ -2925,12 +3090,115 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
           <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
 
         </div>
+        <div class="vis-stage" data-steps="4">
+
+          <div class="vis-toolbar">
+
+            <span class="vis-title">Residential SPV Sizing: 26.25 kW Load vs 18.9 kW Roof Capacity</span>
+
+            <div class="vis-controls">
+
+              <button type="button" class="btn btn-sm" data-vis-play>Pause</button>
+
+              <button type="button" class="btn btn-sm" data-vis-prev>Prev</button>
+
+              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
+
+              <button type="button" class="btn btn-sm" data-vis-next>Next</button>
+
+              <button type="button" class="btn btn-sm" data-vis-reset>Reset</button>
+
+            </div>
+
+          </div>
+
+          <div class="vis-canvas-wrap">
+
+            <svg viewBox="0 0 760 280" role="img" aria-labelledby="esr-q33-title esr-q33-desc">
+
+              <title id="esr-q33-title">Q7 (OR-1): Design a Solar Photovoltaic System for the res...</title>
+
+              <desc id="esr-q33-desc">Residential SPV Sizing: 26.25 kW Load vs 18.9 kW Roof Capacity for Q7 (OR-1): Design a Solar Photovoltaic System for the residential unit (Installed capacity, electricity genera...</desc>
+
+<rect x="10" y="10" width="740" height="260" rx="10" fill="var(--bg-subtle)" stroke="var(--border)"/>
+
+  <g data-step="1" data-hotspot="Load" data-title="1. Connected Load = 26.25 kW" data-desc="7,500 SqFt × 3.5 W/SqFt = 26,250 W = 26.25 kW. Needs 2,625 SqFt if 100% offset.">
+
+    <rect x="26" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="2"/>
+
+    <text x="106" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--blue)">1. LOAD</text>
+
+    <text x="106" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">7,500 × 3.5 W/SqFt</text>
+
+    <text x="106" y="140" text-anchor="middle" font-size="18" font-weight="800" fill="var(--blue)">26.25 kW</text>
+
+    <text x="106" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Needs 2,625 SqFt</text>
+
+  </g>
+
+  <g data-step="2" data-hotspot="Roof Cap" data-title="2. Roof-Limited Capacity = 18.9 kW (or 18 kW)" data-desc="Roof area = 1,890 SqFt → 1,890 / 100 = 18.9 kW (72% of connected load).">
+
+    <path d="M186 128 L212 128" stroke="var(--amber)" stroke-width="2.5" class="anim-flow"/>
+
+    <rect x="212" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="2"/>
+
+    <text x="292" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--amber)">2. CAPACITY</text>
+
+    <text x="292" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Roof: 1,890 SqFt</text>
+
+    <text x="292" y="140" text-anchor="middle" font-size="18" font-weight="800" fill="var(--amber)">18.9 kW</text>
+
+    <text x="292" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">(1,890 SqFt used)</text>
+
+  </g>
+
+  <g data-step="3" data-hotspot="Gen" data-title="3. Generation = 37,941.75 kWh/yr" data-desc="18.9 kW × 5.5 hrs/day × 365 days = 37,941.75 kWh/year (103.95 kWh/day).">
+
+    <path d="M372 128 L398 128" stroke="var(--teal)" stroke-width="2.5" class="anim-flow"/>
+
+    <rect x="398" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--teal)" stroke-width="2"/>
+
+    <text x="478" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">3. GENERATION</text>
+
+    <text x="478" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">18.9 × 5.5 × 365</text>
+
+    <text x="478" y="140" text-anchor="middle" font-size="16" font-weight="800" fill="var(--teal)">37,942 kWh</text>
+
+    <text x="478" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">103.95 Units/day</text>
+
+  </g>
+
+  <g data-step="4" data-hotspot="Savings" data-title="4. Savings & Payback" data-desc="Savings = 37,941.75 × ₹8 = ₹3,03,534/yr. Capex = 18.9 × ₹50,000 = ₹9,45,000. Payback = 3.11 years.">
+
+    <path d="M558 128 L584 128" stroke="var(--ok)" stroke-width="2.5" class="anim-flow"/>
+
+    <rect x="584" y="40" width="150" height="175" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2"/>
+
+    <text x="659" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ok)">4. SAVINGS</text>
+
+    <text x="659" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Cost: ₹9.45 Lakhs</text>
+
+    <text x="659" y="140" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ok)">₹3.04 L / yr</text>
+
+    <text x="659" y="175" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Payback: 3.11 yrs</text>
+
+  </g>
+
+  <text x="380" y="246" text-anchor="middle" font-size="11" fill="var(--ink-muted)">Note: Adding 810 SqFt parking canopy (+8.1 kW) brings total to 27 kW, achieving 100% Net-Zero for the 26.25 kW load!</text>
+
+</svg>
+
+          </div>
+
+          <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
+
+        </div>
         <div class="plate-grid qna-plates">
             <figure class="plate"><img src="./assets/img/esr/rooftop-solar-pv.jpg" alt="Institutional Rooftop Solar PV Array with Maintenance Walkways" loading="lazy"><figcaption>Institutional Rooftop Solar PV Array with Maintenance Walkways</figcaption></figure>
             <figure class="plate"><img src="./assets/img/esr/drawings/esr-draw-spv-sizing-schematic.png" alt="Exam Sketch Ref: 20,000 SqFt Institute Site Zoning (Roof 8,000 + Parking 3,000 SqFt) & SPV SLD" loading="lazy"><figcaption>Exam Sketch Ref: 20,000 SqFt Institute Site Zoning (Roof 8,000 + Parking 3,000 SqFt) & SPV SLD</figcaption></figure>
           </div>
         <div class="answer-panel">
-          <div class="recall-banner">Active Recall Mode — Try answering from memory before clicking "Reveal Answer"</div>
+          <div class="recall-banner">Active Recall Mode &mdash; Try answering from memory before clicking "Reveal Answer"</div>
           <h4>11-a &mdash; Site Roof Area, Usable PV Potential &amp; Preliminary Design</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Always verify site percentages first (40% + 15% + 10% + 35% = 100%) and compute Roof Area (200 × 40 = 8,000 SqFt) + Parking Area (3,000 SqFt) before sizing SPV.</div>
 
@@ -2952,7 +3220,7 @@ District Cooling Loop: 4&ndash;6&deg;C chilled-water supply / 12&ndash;14&deg;C 
 
   <tr><td><strong>Landscape / Open</strong></td><td>35%</td><td><code>0.35 &times; 20,000 = <strong>7,000 SqFt</strong></code></td><td>Preserved for permeable soil, trees &amp; microclimate cooling.</td></tr>
 
-  <tr><td><strong>Total Plot / BUA</strong></td><td>100%</td><td>Plot: <strong>20,000 SqFt</strong> | BUA: <strong>40,000 SqFt</strong> (FAR 2.0, G+4)</td><td>40,000 SqFt BUA determines connected load in ESR-Q18.</td></tr>
+  <tr><td><strong>Total Plot / BUA</strong></td><td>100%</td><td>Plot: <strong>20,000 SqFt</strong> | BUA: <strong>40,000 SqFt</strong> (FAR 2.0, G+4)</td><td>40,000 SqFt BUA determines connected load in <strong>11-b</strong>.</td></tr>
 
 </table>
 
@@ -3034,207 +3302,53 @@ Simple Payback Period = ₹40,00,000 / ₹12,84,800 = <strong>3.11 years</strong
           <div class="code-source">Source: MNRE Rooftop Solar Benchmarks &amp; ASHRAE / NBC 2016 Part 11</div>
 
           <div class="key-chips"><span class="key-chip">Load = 140 kW</span><span class="key-chip">Roof Cap = 80 kW</span><span class="key-chip">1,60,600 kWh/yr</span><span class="key-chip">₹12.85 L/yr Saved</span><span class="key-chip">3.11 Yr Payback</span></div>
-        </div>
-      </article>
-
-      <article class="q-card" id="ESR-Q12" data-qid="ESR-Q12" data-session="Dec 2023" data-topic="solar-geometry" data-type="numerical" data-repeated="false">
-
-        <div class="q-head">
-
-          <div class="q-badges">
-
-            <span class="badge badge-qid">ESR-Q12</span><span class="badge badge-session">Dec 2023</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Sun-Path &amp; Shading</span>
-
-          </div>
-
-          <div class="q-actions">
-
-            <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
-
-            <button type="button" class="btn btn-sm btn-revise">Mark Revised</button>
-
-          </div>
-
-        </div>
-
-        <div class="q-prompt">
-
-          <h2>Calculate the Shading Angles required to shade the summer period (mid-April to mid-September) in the Gangtok solar chart for an Orientation facing (DOB × 10°), and design a shading device for a 1200mm × 1800mm window.</h2>
-
-          <div class="q-data-box">Gangtok (27.3°N): Concentric altitude rings 10°–80°, hourly analemma 06–17. Window: W = 1200mm, H = 1800mm, Sill = 900mm, Beam = 2700mm, Ceiling = 3300mm. Example worked for South-West orientation (220°).</div>
-
-        </div>
-
-        <div class="vis-stage" data-steps="4">
-
-          <div class="vis-toolbar">
-
-            <span class="vis-title">Gangtok Stereographic Sun-Path Chart, Shading Mask &amp; Window Section</span>
-
-            <div class="vis-controls">
-
-              <button type="button" class="btn btn-sm" data-vis-play>Pause</button>
-
-              <button type="button" class="btn btn-sm" data-vis-prev>Prev</button>
-
-              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
-
-              <button type="button" class="btn btn-sm" data-vis-next>Next</button>
-
-              <button type="button" class="btn btn-sm" data-vis-reset>Reset</button>
-
-            </div>
-
-          </div>
-
-          <div class="vis-canvas-wrap">
-
-            <svg viewBox="0 0 760 310" role="img" aria-labelledby="esr-q19-title esr-q19-desc">
-
-              <title id="esr-q19-title">Calculate the Shading Angles required to shade the summer...</title>
-
-              <desc id="esr-q19-desc">Gangtok Stereographic Sun-Path Chart, Shading Mask &amp; Window Section for Calculate the Shading Angles required to shade the summer period (mid-April to mid-September) in the Gang...</desc>
-
-<rect x="10" y="10" width="740" height="290" rx="10" fill="var(--bg-subtle)" stroke="var(--border)"/>
-
-  <g data-step="1" data-hotspot="Gangtok Chart" data-title="Gangtok Sun-Path (27.3°N)" data-desc="Outer ring = Azimuth (N=0°, E=90°, S=180°, W=−90°/270°). Concentric circles = Altitude (10° outer to 80° inner).">
-
-    <rect x="24" y="26" width="320" height="260" rx="8" fill="var(--bg-elevated)" stroke="var(--border)"/>
-
-    <circle cx="184" cy="152" r="102" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
-
-    <circle cx="184" cy="152" r="76" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
-
-    <circle cx="184" cy="152" r="50" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
-
-    <circle cx="184" cy="152" r="25" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 3"/>
-
-    <line x1="184" y1="42" x2="184" y2="262" stroke="var(--border-strong)"/>
-
-    <line x1="74" y1="152" x2="294" y2="152" stroke="var(--border-strong)"/>
-
-    <text x="184" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">N (0°)</text>
-
-    <text x="184" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">S (180°)</text>
-
-    <text x="302" y="156" font-size="10.5" font-weight="700" fill="var(--ink)">E</text>
-
-    <text x="58" y="156" font-size="10.5" font-weight="700" fill="var(--ink)">W</text>
-
-  </g>
-
-  <g data-step="2" data-hotspot="Summer Period" data-title="Summer Overheated Period (Mid-Apr to Mid-Sep)" data-desc="Upper sun-path arcs (June 21 solstice to Apr/Sep equinoxes). High solar altitude at noon (63°–86°), lower in afternoon.">
-
-    <path d="M90 120 Q184 155 278 120" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
-
-    <path d="M96 152 Q184 195 272 152" fill="none" stroke="var(--teal)" stroke-width="2"/>
-
-    <path d="M115 198 Q184 228 253 198" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
-
-    <text x="184" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--amber)">Mid-Apr–Sep Summer Band</text>
-
-  </g>
-
-  <g data-step="3" data-hotspot="Shading Mask" data-title="Shading Mask Overlay (Example: Azimuth 220° SW)" data-desc="Draw wall baseline perpendicular to 220° normal. Shade region outside VSA arc (e.g., VSA = 45°) and fin radial lines (HSA = ±45°).">
-
-    <path d="M184 152 L110 225 A102 102 0 0 1 88 115 Z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
-
-    <circle cx="132" cy="182" r="5" fill="var(--accent)" class="anim-pulse"/>
-
-  </g>
-
-  <g data-step="4" data-hotspot="Window Device" data-title="Window Shading Device (1200 × 1800 mm)" data-desc="At VSA = 45°: Overhang D = H / tan(45°) = 1800mm (or 2×900mm egg-crate/louvers). Vertical fins for afternoon SW sun.">
-
-    <rect x="366" y="26" width="370" height="260" rx="8" fill="var(--bg-elevated)" stroke="var(--border)"/>
-
-    <text x="551" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">WINDOW SECTION (H = 1800mm)</text>
-
-    <rect x="420" y="68" width="16" height="190" fill="var(--ink-muted)"/>
-
-    <rect x="436" y="102" width="90" height="10" fill="var(--teal)"/>
-
-    <rect x="436" y="148" width="45" height="6" fill="var(--teal)"/>
-
-    <rect x="424" y="112" width="8" height="90" fill="var(--blue-soft)" stroke="var(--blue)"/>
-
-    <line x1="436" y1="202" x2="590" y2="202" stroke="var(--ink-faint)" stroke-dasharray="3 3"/>
-
-    <line x1="436" y1="202" x2="575" y2="68" stroke="var(--amber)" stroke-width="2" class="anim-flow"/>
-
-    <text x="498" y="192" font-size="10.5" font-weight="700" fill="var(--teal)">VSA = 45°</text>
-
-    <text x="555" y="96" font-size="10.5" fill="var(--ink)">Ceiling: 3300mm</text>
-
-    <text x="555" y="114" font-size="10.5" fill="var(--ink)">Beam/Lintel: 2700mm</text>
-
-    <text x="555" y="132" font-size="10.5" fill="var(--ink)">Window H: 1800mm</text>
-
-    <text x="555" y="150" font-size="10.5" fill="var(--ink)">Sill: 900mm</text>
-
-    <text x="555" y="246" font-size="11" font-weight="700" fill="var(--accent)">D = H / tan(VSA) = 1800 / 1 = 1800mm</text>
-
-    <text x="555" y="264" font-size="10" fill="var(--ink-muted)">(Use 900mm chajja + 1 mid-louver)</text>
-
-  </g>
-
-</svg>
-
-          </div>
-
-          <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
-
-        </div>
-
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/esr/drawings/esr-draw-hsa-vsa-protractor.png" alt="Exam Sketch Ref: Gangtok 27.3 deg N Sun-Path Mask + 1200x1800 mm Window Section (VSA/HSA)" loading="lazy"><figcaption>Exam Sketch Ref: Gangtok 27.3 deg N Sun-Path Mask + 1200x1800 mm Window Section (VSA/HSA)</figcaption></figure>
-          </div>
-        <div class="answer-panel">
-
-          <div class="recall-banner">Active Recall Mode — Try answering from memory before clicking "Reveal Answer"</div>
-
-          <div class="mental-model"><strong>Mental Model:</strong> 1. Compute Wall Azimuth (DOB × 10°); 2. Overlay shadow-angle protractor on Gangtok chart to read critical VSA &amp; HSA covering mid-Apr to mid-Sep; 3. Size overhang D = H / tan(VSA) and vertical fins P = W × tan(90° − HSA).</div>
+          <hr class="ans-divider">
+          <h4>11-c &mdash; Residential Unit SPV Sizing (Dec 2022 Q7 OR-1 &middot; 10M)</h4>
+          <div class="mental-model"><strong>Mental Model:</strong> Notice the exact same 3.11-year payback ratio! Roof (1,890 SqFt) gives 18.9 kW; adding the 810 SqFt parking carport (+8.1 kW) hits 27 kW &gt; 26.25 kW load for full Net-Zero.</div>
 
           <div class="exam-answer">
 
-            <h3>Step 1: Orientation &amp; Sun-Path Mask Reading (Gangtok, 27.3&deg;N)</h3>
+            <h3>1. Total Connected Electrical Load</h3>
 
-<p>Let student DOB = 22 &rarr; Wall Azimuth <code>&alpha;w = 22 &times; 10&deg; = <strong>220&deg; (South-West facing)</strong></code>. (In the exam hall, substitute your exact DOB &times; 10&deg;.)</p>
+<div class="formula-box">Load Density = 1.0 (Lighting) + 0.5 (Equip) + 2.0 (AC) = <strong>3.5 W/SqFt</strong>
 
-<ol>
-
-  <li>Align the transparent shading protractor's 0&deg; normal axis along the <strong>220&deg; radial line</strong> on the Gangtok 27.3&deg;N stereographic chart.</li>
-
-  <li>Highlight the overheated summer band between <strong>mid-April and mid-September</strong> (upper sun-path arcs between equinoxes and June 21 solstice, especially 11:00–16:30 hrs when SW facade receives direct radiation).</li>
-
-  <li>Read the bounding protractor curves that enclose this summer band:
-
-    <ul>
-
-      <li><strong>Critical Vertical Shadow Angle (VSA, &epsilon;):</strong> <strong>45&deg;</strong> (blocks high summer sun from mid-April to mid-September while admitting low winter sun below 45&deg;).</li>
-
-      <li><strong>Critical Horizontal Shadow Angle (HSA, &delta;):</strong> <strong>&plusmn;45&deg;</strong> (cuts oblique afternoon WSW rays).</li>
-
-    </ul>
-
-  </li>
-
-</ol>
+Total Load = 7,500 SqFt &times; 3.5 W/SqFt = 26,250 W = <strong>26.25 kW</strong></div>
 
 
 
-<h3>Step 2: Shading Device Sizing (Window: W = 1200 mm, H = 1800 mm)</h3>
+<h3>2. Installed Capacity &amp; Space Verification</h3>
 
-<div class="formula-box">Horizontal Overhang Projection (D) = H / tan(VSA) = 1800 / tan(45&deg;) = <strong>1800 mm</strong>
+<ul>
 
-Practical Split (Reduces Cantilever): Top Chajja at Beam (2700 mm) = <strong>900 mm</strong> + 1 Mid-Louver at 1800 mm = <strong>900 mm</strong>
+  <li><strong>Space needed for 100% load (26.25 kW):</strong> <code>26.25 &times; 100 = <strong>2,625 SqFt</strong></code>.</li>
 
-Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>600 mm</strong> (2 side fins + 1 center fin @ 600 mm c/c)</div>
+  <li><strong>Available Roof Area:</strong> <code>35% &times; 5,400 = <strong>1,890 SqFt</strong></code> (binding constraint).</li>
 
-<p><strong>Sectional Check:</strong> With Sill = 900 mm, Window H = 1800 mm (Lintel/Beam = 2700 mm), and Ceiling = 3300 mm, the 600 mm RCC beam depth provides rigid anchorage for a <strong>900 mm horizontal egg-crate grid + 600 mm vertical fins</strong>.</p>
+  <li><strong>Installed Rooftop Capacity:</strong> <code>1,890 / 100 = <strong>18.9 kW</strong></code> (~54 modules of 350 Wp; covers 72% of connected load). <em>(Note: Adding the 810 SqFt parking carport adds 8.1 kW &rarr; 27 kW total, achieving 100% Net-Zero!)</em></li>
+
+</ul>
+
+
+
+<h3>3. Electricity Generation (18.9 kW Rooftop System)</h3>
+
+<div class="formula-box">Daily Generation = 18.9 kW &times; 5.5 hrs/day = <strong>103.95 kWh/day</strong>
+
+Annual Generation = 103.95 &times; 365 days = <strong>37,941.75 kWh/year</strong></div>
+
+
+
+<h3>4. Annual Savings &amp; Payback</h3>
+
+<div class="formula-box">Annual Monetary Savings = 37,941.75 kWh &times; ₹8/kWh = <strong>₹3,03,534 / year</strong> (₹3.04 Lakhs/yr)
+
+System Capital Cost = 18.9 kW &times; ₹50,000/kW = <strong>₹9,45,000</strong>
+
+Simple Payback Period = ₹9,45,000 / ₹3,03,534 = <strong>3.11 years</strong></div>
 
           </div>
 
-          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw (1) Circular Gangtok sun-path with 220° wall normal &amp; shaded summer mask; (2) Window Section (Sill 900, Lintel 2700, Ceiling 3300) showing VSA = 45° ray; (3) Window Plan (W = 1200) showing vertical fins.
+          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Sketch the 1,890 SqFt roof with ~54 PV panels (350 Wp each = 18.9 kW) wired to a 20 kW grid-tied inverter and net meter.
 
           
 
@@ -3242,23 +3356,21 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
           
 
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Omitting SI units (lux, lm, cd, kW/m&sup2;, kWh/m&sup2;/yr) or failing to tie climate metrics to a specific architectural envelope response.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting to compare Load-based capacity (26.25 kW) against Roof-area capacity (18.9 kW @ 100 SqFt/kW), or omitting the 810 SqFt parking carport option (+8.1 kW) to reach 100% Net-Zero.</div>
 
           <div class="code-source">Source: ASHRAE 55 / IMAC, NBC 2016 Part 8 &amp; Part 11</div>
 
-          <div class="key-chips"><span class="key-chip">DOB × 10° Azimuth</span><span class="key-chip">Gangtok 27.3°N</span><span class="key-chip">D = H / tan(VSA)</span><span class="key-chip">Egg-Crate Device</span><span class="key-chip">1200 × 1800 mm</span></div>
-
+          <div class="key-chips"><span class="key-chip">Load 26.25 kW</span><span class="key-chip">Roof 18.9 kW</span><span class="key-chip">37,942 kWh/yr</span><span class="key-chip">₹3.04 L/yr</span><span class="key-chip">3.11 Yr Payback</span></div>
         </div>
-
       </article>
 
-      <article class="q-card" id="ESR-Q13" data-qid="ESR-Q13" data-session="Dec 2024" data-topic="sustainability" data-type="diagram" data-repeated="false">
+      <article class="q-card" id="ESR-Q12" data-qid="ESR-Q12" data-session="Dec 2024" data-topic="sustainability" data-type="diagram" data-repeated="false">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q13</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Carbon Sinks</span>
+            <span class="badge badge-qid">ESR-Q12</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Carbon Sinks</span>
 
           </div>
 
@@ -3274,7 +3386,8 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
         <div class="q-prompt">
 
-          <h2>What is carbon sequestration and carbon sink? Elaborate with sketches any TWO of: i. Plants, ii. Soil, iii. Ocean.</h2>
+          <h2>Carbon Sequestration &amp; Carbon Sinks (Plants, Soil, Ocean)</h2>
+          <p class="q-subtext">What is carbon sequestration and carbon sink? Elaborate with sketches any TWO of: i. Plants, ii. Soil, iii. Ocean.</p>
 
           
 
@@ -3339,13 +3452,13 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
       </article>
 
-      <article class="q-card" id="ESR-Q14" data-qid="ESR-Q14" data-session="Dec 2024" data-topic="sustainability" data-type="theory" data-repeated="true">
+      <article class="q-card" id="ESR-Q13" data-qid="ESR-Q13" data-session="Dec 2024" data-topic="sustainability" data-type="theory" data-repeated="true">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q14</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Embodied Energy</span><span class="badge badge-repeat">Repeated</span>
+            <span class="badge badge-qid">ESR-Q13</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Embodied Energy</span><span class="badge badge-repeat">Repeated</span>
 
           </div>
 
@@ -3361,7 +3474,8 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
         <div class="q-prompt">
 
-          <h2>Discuss the concept of embodied energy and its significance in architectural design. How can architects measure and minimize embodied energy in their projects?</h2>
+          <h2>Embodied Energy &mdash; Significance, Measurement &amp; Reduction</h2>
+          <p class="q-subtext">Discuss the concept of embodied energy and its significance in architectural design. How can architects measure and minimize embodied energy in their projects?</p>
 
           <div class="q-data-box">Repeated theme across Dec 2024 (Q3, Q5.i) and Dec 2022 (Q1.ii).</div>
 
@@ -3426,13 +3540,13 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
       </article>
 
-      <article class="q-card" id="ESR-Q15" data-qid="ESR-Q15" data-session="Dec 2024" data-topic="building-tech" data-type="theory" data-repeated="false">
+      <article class="q-card" id="ESR-Q14" data-qid="ESR-Q14" data-session="Dec 2024" data-topic="building-tech" data-type="theory" data-repeated="false">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q15</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">District Cooling</span>
+            <span class="badge badge-qid">ESR-Q14</span><span class="badge badge-session">Dec 2024</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">District Cooling</span>
 
           </div>
 
@@ -3448,7 +3562,8 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
         <div class="q-prompt">
 
-          <h2>What is a district cooling system, and how does it influence the urban heat island effect? Provide two examples of district cooling systems in India.</h2>
+          <h2>District Cooling Systems (DCS), Urban Heat Island &amp; Indian Examples</h2>
+          <p class="q-subtext">What is a district cooling system, and how does it influence the urban heat island effect? Provide two examples of district cooling systems in India.</p>
 
           
 
@@ -3514,10 +3629,10 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
 
       </article>
 
-      <article class="q-card" id="ESR-Q16" data-qid="ESR-Q16" data-session="Dec 2024 Dec 2022" data-topic="building-tech" data-type="theory" data-repeated="true">
+      <article class="q-card" id="ESR-Q15" data-qid="ESR-Q15" data-session="Dec 2024 Dec 2022" data-topic="building-tech" data-type="theory" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
-            <span class="badge badge-qid">ESR-Q16</span><span class="badge badge-session">Dec 2024 &middot; Dec 2022</span><span class="badge badge-marks">10M + 10M</span><span class="badge badge-topic">Intelligent Buildings &amp; BMS</span><span class="badge badge-repeat">Merged 2 PYQs</span>
+            <span class="badge badge-qid">ESR-Q15</span><span class="badge badge-session">Dec 2024 &middot; Dec 2022</span><span class="badge badge-marks">10M + 10M</span><span class="badge badge-topic">Intelligent Buildings &amp; BMS</span><span class="badge badge-repeat">Merged 2 PYQs</span>
           </div>
           <div class="q-actions">
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
@@ -3652,10 +3767,10 @@ Vertical Fin Projection (P) = (W / 2) / tan(HSA) = 600 / tan(45&deg;) = <strong>
         </div>
       </article>
 
-      <article class="q-card" id="ESR-Q17" data-qid="ESR-Q17" data-session="Dec 2025 Dec 2024" data-topic="solar-systems" data-type="numerical" data-repeated="true">
+      <article class="q-card" id="ESR-Q16" data-qid="ESR-Q16" data-session="Dec 2025 Dec 2024" data-topic="solar-systems" data-type="numerical" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
-            <span class="badge badge-qid">ESR-Q17</span><span class="badge badge-session">Dec 2025 &middot; Dec 2024</span><span class="badge badge-marks">10M + 10M (Q5)</span><span class="badge badge-topic">BAPV, BIPV &amp; NZEB</span><span class="badge badge-repeat">Merged 2 PYQs</span>
+            <span class="badge badge-qid">ESR-Q16</span><span class="badge badge-session">Dec 2025 &middot; Dec 2024</span><span class="badge badge-marks">10M + 10M (Q5)</span><span class="badge badge-topic">BAPV, BIPV &amp; NZEB</span><span class="badge badge-repeat">Merged 2 PYQs</span>
           </div>
           <div class="q-actions">
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
@@ -3801,10 +3916,10 @@ For 300 kW Net Roof BAPV alone:
         </div>
       </article>
 
-      <article class="q-card" id="ESR-Q18" data-qid="ESR-Q18" data-session="Dec 2022" data-topic="codes-ratings" data-type="theory" data-repeated="true">
+      <article class="q-card" id="ESR-Q17" data-qid="ESR-Q17" data-session="Dec 2022" data-topic="codes-ratings" data-type="theory" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
-            <span class="badge badge-qid">ESR-Q18</span><span class="badge badge-session">Dec 2022</span><span class="badge badge-marks">10M + 10M</span><span class="badge badge-topic">Green Ratings &amp; Terms</span><span class="badge badge-repeat">Merged 2 PYQs</span>
+            <span class="badge badge-qid">ESR-Q17</span><span class="badge badge-session">Dec 2022</span><span class="badge badge-marks">10M + 10M</span><span class="badge badge-topic">Green Ratings &amp; Terms</span><span class="badge badge-repeat">Merged 2 PYQs</span>
           </div>
           <div class="q-actions">
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
@@ -3934,10 +4049,10 @@ For 300 kW Net Roof BAPV alone:
         </div>
       </article>
 
-      <article class="q-card" id="ESR-Q19" data-qid="ESR-Q19" data-session="Dec 2025 Dec 2022" data-topic="sustainability" data-type="theory" data-repeated="true">
+      <article class="q-card" id="ESR-Q18" data-qid="ESR-Q18" data-session="Dec 2025 Dec 2022" data-topic="sustainability" data-type="theory" data-repeated="true">
         <div class="q-head">
           <div class="q-badges">
-            <span class="badge badge-qid">ESR-Q19</span><span class="badge badge-session">Dec 2025 &middot; Dec 2022</span><span class="badge badge-marks">10M + 20M (Q1)</span><span class="badge badge-topic">NAPCC, IPCC &amp; Climate Agenda</span><span class="badge badge-repeat">Merged 2 PYQs</span>
+            <span class="badge badge-qid">ESR-Q18</span><span class="badge badge-session">Dec 2025 &middot; Dec 2022</span><span class="badge badge-marks">10M + 20M (Q1)</span><span class="badge badge-topic">NAPCC, IPCC &amp; Climate Agenda</span><span class="badge badge-repeat">Merged 2 PYQs</span>
           </div>
           <div class="q-actions">
             <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
@@ -4085,13 +4200,13 @@ For 300 kW Net Roof BAPV alone:
         </div>
       </article>
 
-      <article class="q-card" id="ESR-Q20" data-qid="ESR-Q20" data-session="Dec 2022" data-topic="solar-systems" data-type="numerical" data-repeated="true">
+      <article class="q-card" id="ESR-Q19" data-qid="ESR-Q19" data-session="Dec 2022" data-topic="solar-systems" data-type="numerical" data-repeated="false">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q20</span><span class="badge badge-session">Dec 2022</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Residential SPV</span><span class="badge badge-repeat">Repeated</span><span class="badge badge-or">OR-1</span>
+            <span class="badge badge-qid">ESR-Q19</span><span class="badge badge-session">Dec 2022</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Solar Thermal SWH</span><span class="badge badge-or">OR-1</span>
 
           </div>
 
@@ -4107,212 +4222,8 @@ For 300 kW Net Roof BAPV alone:
 
         <div class="q-prompt">
 
-          <h2>Design a Solar Photovoltaic System for the residential unit (Installed capacity, electricity generation, space required, energy savings).</h2>
-
-          <div class="q-data-box"><strong>Section-II Residential Unit Design Data:</strong> Plot area: 5,400 SqFt | Built-up area: 7,500 SqFt | Ground coverage: 35% (1,890 SqFt) | Parking: 15% (810 SqFt) | Road: 10% (540 SqFt) | Landscape: 40% (2,160 SqFt) | Residents: 15 nos.</div>
-          <div class="q-data-box">BUA: 7,500 SqFt | Roof: 1,890 SqFt | Sunshine: 5.5 hrs/day | Space: 100 SqFt/kW | Cost: ₹50,000/kW | Tariff: ₹8/kWh | Load: 1 + 0.5 + 2 = 3.5 W/SqFt.</div>
-
-        </div>
-
-        
-
-        <div class="vis-stage" data-steps="4">
-
-          <div class="vis-toolbar">
-
-            <span class="vis-title">Residential SPV Sizing: 26.25 kW Load vs 18.9 kW Roof Capacity</span>
-
-            <div class="vis-controls">
-
-              <button type="button" class="btn btn-sm" data-vis-play>Pause</button>
-
-              <button type="button" class="btn btn-sm" data-vis-prev>Prev</button>
-
-              <span class="vis-step-label" data-vis-step-label>Step 1 / 4</span>
-
-              <button type="button" class="btn btn-sm" data-vis-next>Next</button>
-
-              <button type="button" class="btn btn-sm" data-vis-reset>Reset</button>
-
-            </div>
-
-          </div>
-
-          <div class="vis-canvas-wrap">
-
-            <svg viewBox="0 0 760 280" role="img" aria-labelledby="esr-q33-title esr-q33-desc">
-
-              <title id="esr-q33-title">Q7 (OR-1): Design a Solar Photovoltaic System for the res...</title>
-
-              <desc id="esr-q33-desc">Residential SPV Sizing: 26.25 kW Load vs 18.9 kW Roof Capacity for Q7 (OR-1): Design a Solar Photovoltaic System for the residential unit (Installed capacity, electricity genera...</desc>
-
-<rect x="10" y="10" width="740" height="260" rx="10" fill="var(--bg-subtle)" stroke="var(--border)"/>
-
-  <g data-step="1" data-hotspot="Load" data-title="1. Connected Load = 26.25 kW" data-desc="7,500 SqFt × 3.5 W/SqFt = 26,250 W = 26.25 kW. Needs 2,625 SqFt if 100% offset.">
-
-    <rect x="26" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="2"/>
-
-    <text x="106" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--blue)">1. LOAD</text>
-
-    <text x="106" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">7,500 × 3.5 W/SqFt</text>
-
-    <text x="106" y="140" text-anchor="middle" font-size="18" font-weight="800" fill="var(--blue)">26.25 kW</text>
-
-    <text x="106" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Needs 2,625 SqFt</text>
-
-  </g>
-
-  <g data-step="2" data-hotspot="Roof Cap" data-title="2. Roof-Limited Capacity = 18.9 kW (or 18 kW)" data-desc="Roof area = 1,890 SqFt → 1,890 / 100 = 18.9 kW (72% of connected load).">
-
-    <path d="M186 128 L212 128" stroke="var(--amber)" stroke-width="2.5" class="anim-flow"/>
-
-    <rect x="212" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="2"/>
-
-    <text x="292" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--amber)">2. CAPACITY</text>
-
-    <text x="292" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Roof: 1,890 SqFt</text>
-
-    <text x="292" y="140" text-anchor="middle" font-size="18" font-weight="800" fill="var(--amber)">18.9 kW</text>
-
-    <text x="292" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">(1,890 SqFt used)</text>
-
-  </g>
-
-  <g data-step="3" data-hotspot="Gen" data-title="3. Generation = 37,941.75 kWh/yr" data-desc="18.9 kW × 5.5 hrs/day × 365 days = 37,941.75 kWh/year (103.95 kWh/day).">
-
-    <path d="M372 128 L398 128" stroke="var(--teal)" stroke-width="2.5" class="anim-flow"/>
-
-    <rect x="398" y="40" width="160" height="175" rx="8" fill="var(--bg-elevated)" stroke="var(--teal)" stroke-width="2"/>
-
-    <text x="478" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">3. GENERATION</text>
-
-    <text x="478" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">18.9 × 5.5 × 365</text>
-
-    <text x="478" y="140" text-anchor="middle" font-size="16" font-weight="800" fill="var(--teal)">37,942 kWh</text>
-
-    <text x="478" y="175" text-anchor="middle" font-size="10" fill="var(--ink-muted)">103.95 Units/day</text>
-
-  </g>
-
-  <g data-step="4" data-hotspot="Savings" data-title="4. Savings & Payback" data-desc="Savings = 37,941.75 × ₹8 = ₹3,03,534/yr. Capex = 18.9 × ₹50,000 = ₹9,45,000. Payback = 3.11 years.">
-
-    <path d="M558 128 L584 128" stroke="var(--ok)" stroke-width="2.5" class="anim-flow"/>
-
-    <rect x="584" y="40" width="150" height="175" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2"/>
-
-    <text x="659" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ok)">4. SAVINGS</text>
-
-    <text x="659" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Cost: ₹9.45 Lakhs</text>
-
-    <text x="659" y="140" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ok)">₹3.04 L / yr</text>
-
-    <text x="659" y="175" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Payback: 3.11 yrs</text>
-
-  </g>
-
-  <text x="380" y="246" text-anchor="middle" font-size="11" fill="var(--ink-muted)">Note: Adding 810 SqFt parking canopy (+8.1 kW) brings total to 27 kW, achieving 100% Net-Zero for the 26.25 kW load!</text>
-
-</svg>
-
-          </div>
-
-          <div class="vis-hotspot-info">Click any highlighted element in the diagram to inspect details.</div>
-
-        </div>
-
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/esr/rooftop-solar-pv.jpg" alt="Residential Rooftop Grid-Tied Solar PV Installation" loading="lazy"><figcaption>Residential Rooftop Grid-Tied Solar PV Installation</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/esr/drawings/esr-draw-spv-sizing-schematic.png" alt="Exam Sketch Ref: 18.9 kW Rooftop SPV Single-Line Diagram & Net-Zero Carport Option" loading="lazy"><figcaption>Exam Sketch Ref: 18.9 kW Rooftop SPV Single-Line Diagram & Net-Zero Carport Option</figcaption></figure>
-          </div>
-        <div class="answer-panel">
-
-          <div class="recall-banner">Active Recall Mode — Try answering from memory before clicking "Reveal Answer"</div>
-
-          <div class="mental-model"><strong>Mental Model:</strong> Notice the exact same 3.11-year payback ratio! Roof (1,890 SqFt) gives 18.9 kW; adding the 810 SqFt parking carport (+8.1 kW) hits 27 kW &gt; 26.25 kW load for full Net-Zero.</div>
-
-          <div class="exam-answer">
-
-            <h3>1. Total Connected Electrical Load</h3>
-
-<div class="formula-box">Load Density = 1.0 (Lighting) + 0.5 (Equip) + 2.0 (AC) = <strong>3.5 W/SqFt</strong>
-
-Total Load = 7,500 SqFt &times; 3.5 W/SqFt = 26,250 W = <strong>26.25 kW</strong></div>
-
-
-
-<h3>2. Installed Capacity &amp; Space Verification</h3>
-
-<ul>
-
-  <li><strong>Space needed for 100% load (26.25 kW):</strong> <code>26.25 &times; 100 = <strong>2,625 SqFt</strong></code>.</li>
-
-  <li><strong>Available Roof Area:</strong> <code>35% &times; 5,400 = <strong>1,890 SqFt</strong></code> (binding constraint).</li>
-
-  <li><strong>Installed Rooftop Capacity:</strong> <code>1,890 / 100 = <strong>18.9 kW</strong></code> (~54 modules of 350 Wp; covers 72% of connected load). <em>(Note: Adding the 810 SqFt parking carport adds 8.1 kW &rarr; 27 kW total, achieving 100% Net-Zero!)</em></li>
-
-</ul>
-
-
-
-<h3>3. Electricity Generation (18.9 kW Rooftop System)</h3>
-
-<div class="formula-box">Daily Generation = 18.9 kW &times; 5.5 hrs/day = <strong>103.95 kWh/day</strong>
-
-Annual Generation = 103.95 &times; 365 days = <strong>37,941.75 kWh/year</strong></div>
-
-
-
-<h3>4. Annual Savings &amp; Payback</h3>
-
-<div class="formula-box">Annual Monetary Savings = 37,941.75 kWh &times; ₹8/kWh = <strong>₹3,03,534 / year</strong> (₹3.04 Lakhs/yr)
-
-System Capital Cost = 18.9 kW &times; ₹50,000/kW = <strong>₹9,45,000</strong>
-
-Simple Payback Period = ₹9,45,000 / ₹3,03,534 = <strong>3.11 years</strong></div>
-
-          </div>
-
-          <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Sketch the 1,890 SqFt roof with ~54 PV panels (350 Wp each = 18.9 kW) wired to a 20 kW grid-tied inverter and net meter.
-
-          
-
-          </div>
-
-          
-
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Omitting SI units (lux, lm, cd, kW/m&sup2;, kWh/m&sup2;/yr) or failing to tie climate metrics to a specific architectural envelope response.</div>
-
-          <div class="code-source">Source: ASHRAE 55 / IMAC, NBC 2016 Part 8 &amp; Part 11</div>
-
-          <div class="key-chips"><span class="key-chip">Load 26.25 kW</span><span class="key-chip">Roof 18.9 kW</span><span class="key-chip">37,942 kWh/yr</span><span class="key-chip">₹3.04 L/yr</span><span class="key-chip">3.11 Yr Payback</span></div>
-
-        </div>
-
-      </article>
-
-      <article class="q-card" id="ESR-Q21" data-qid="ESR-Q21" data-session="Dec 2022" data-topic="solar-systems" data-type="numerical" data-repeated="false">
-
-        <div class="q-head">
-
-          <div class="q-badges">
-
-            <span class="badge badge-qid">ESR-Q21</span><span class="badge badge-session">Dec 2022</span><span class="badge badge-marks">10 Marks</span><span class="badge badge-topic">Solar Thermal SWH</span><span class="badge badge-or">OR-1</span>
-
-          </div>
-
-          <div class="q-actions">
-
-            <button type="button" class="btn btn-sm btn-recall">Test Yourself</button>
-
-            <button type="button" class="btn btn-sm btn-revise">Mark Revised</button>
-
-          </div>
-
-        </div>
-
-        <div class="q-prompt">
-
-          <h2>Design a Solar Thermal System for the residential unit (Hot water requirement, space requirement, energy savings).</h2>
+          <h2>Solar Thermal (SWH) System Sizing Numerical &mdash; Residential Unit</h2>
+          <p class="q-subtext">Design a Solar Thermal System for the residential unit (Hot water requirement, space requirement, energy savings).</p>
 
           <div class="q-data-box"><strong>Section-II Residential Unit Design Data:</strong> Plot area: 5,400 SqFt | Built-up area: 7,500 SqFt | Ground coverage: 35% (1,890 SqFt) | Parking: 15% (810 SqFt) | Road: 10% (540 SqFt) | Landscape: 40% (2,160 SqFt) | Residents: 15 nos.</div>
           <div class="q-data-box">Residents: 15 nos. | NBC Hot Water: 20 LPD/person (Total water = 135 LPD) | Sunshine: 5.5 hrs/day | Standard SWH: 100 LPD ≈ 2 sqm (21.5 SqFt) collector, ΔT = 35°C (25°C → 60°C).</div>
@@ -4389,13 +4300,13 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
       </article>
 
-      <article class="q-card" id="ESR-Q22" data-qid="ESR-Q22" data-session="Dec 2025" data-topic="solar-systems" data-type="theory" data-repeated="false">
+      <article class="q-card" id="ESR-Q20" data-qid="ESR-Q20" data-session="Dec 2025" data-topic="solar-systems" data-type="theory" data-repeated="false">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q22</span>
+            <span class="badge badge-qid">ESR-Q20</span>
 
             <span class="badge badge-session">Dec 2025 · Q3</span>
 
@@ -4407,7 +4318,7 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
           <div class="q-actions">
 
-            <button class="btn btn-sm btn-recall" type="button">Hide Answer</button>
+            <button class="btn btn-sm btn-recall" type="button">Test Yourself</button>
 
             <button class="btn btn-sm btn-revise" type="button">Mark Revised</button>
 
@@ -4473,9 +4384,9 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
           
 
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Sizing SPV only from load without checking usable roof area (~60–70% of total roof after walkways &amp; shading spacing), or omitting PR (0.75–0.80).</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing higher-value R1&ndash;R3 (Refuse/Rethink/Reduce) with R9 Recycle, or omitting module material composition (~75% glass, ~10% Al frame, ~10% polymer, ~5% Si/Ag/Cu).</div>
 
-          <div class="code-source">Source: MNRE Rooftop Solar Benchmarks &amp; ASHRAE / NBC 2016 Part 11</div>
+          <div class="code-source">Source: IEA-PVPS Task 12 &amp; MNRE Solar PV Circularity Guidelines</div>
 
           <div class="key-chips">
 
@@ -4491,13 +4402,13 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
       </article>
 
-      <article class="q-card" id="ESR-Q23" data-qid="ESR-Q23" data-session="Dec 2025" data-topic="building-tech" data-type="theory" data-repeated="true">
+      <article class="q-card" id="ESR-Q21" data-qid="ESR-Q21" data-session="Dec 2025" data-topic="building-tech" data-type="theory" data-repeated="true">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q23</span>
+            <span class="badge badge-qid">ESR-Q21</span>
 
             <span class="badge badge-session">Dec 2025 · Q4</span>
 
@@ -4511,7 +4422,7 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
           <div class="q-actions">
 
-            <button class="btn btn-sm btn-recall" type="button">Hide Answer</button>
+            <button class="btn btn-sm btn-recall" type="button">Test Yourself</button>
 
             <button class="btn btn-sm btn-revise" type="button">Mark Revised</button>
 
@@ -4573,9 +4484,9 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
           
 
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Omitting SI units (lux, lm, cd, kW/m&sup2;, kWh/m&sup2;/yr) or failing to tie climate metrics to a specific architectural envelope response.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Confusing dynamic 8,760-hour TMY simulation with steady-state manual U-value calculations, or omitting ECSBC 2024 Whole Building Performance (Baseline vs. Proposed EPI) compliance.</div>
 
-          <div class="code-source">Source: ASHRAE 55 / IMAC, NBC 2016 Part 8 &amp; Part 11</div>
+          <div class="code-source">Source: BEE ECSBC 2024 WBP &amp; ASHRAE 90.1 Appendix G</div>
 
           <div class="key-chips">
 
@@ -4593,13 +4504,13 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
       </article>
 
-      <article class="q-card" id="ESR-Q24" data-qid="ESR-Q24" data-session="Dec 2025" data-topic="codes-ratings" data-type="numerical" data-repeated="false">
+      <article class="q-card" id="ESR-Q22" data-qid="ESR-Q22" data-session="Dec 2025" data-topic="codes-ratings" data-type="numerical" data-repeated="false">
 
         <div class="q-head">
 
           <div class="q-badges">
 
-            <span class="badge badge-qid">ESR-Q24</span>
+            <span class="badge badge-qid">ESR-Q22</span>
 
             <span class="badge badge-session">Dec 2025 · Q6</span>
 
@@ -4611,7 +4522,7 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
           <div class="q-actions">
 
-            <button class="btn btn-sm btn-recall" type="button">Hide Answer</button>
+            <button class="btn btn-sm btn-recall" type="button">Test Yourself</button>
 
             <button class="btn btn-sm btn-revise" type="button">Mark Revised</button>
 
@@ -4730,8 +4641,8 @@ Annual Bill Savings (@ ₹8/kWh) = 3,663 &times; ₹8 = <strong>₹29,304 / year
 
 
 
-  <script src="./annotate.js?v=20261206g"></script>
-  <script src="./core.js?v=20261206g"></script>
+  <script src="./annotate.js?v=20261207a"></script>
+  <script src="./core.js?v=20261207a"></script>
 
   <script>
 
