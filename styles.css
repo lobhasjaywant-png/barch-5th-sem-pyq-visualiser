@@ -2451,3 +2451,77 @@ html[data-theme="dark"] .ep-convention { color: #93c5fd; }
 html[data-theme="dark"] .ep-current { color: #67e8f9; }
 html[data-theme="dark"] .ep-unverified { color: #fca5a5; }
 
+/* Inline building thumbnails inside sub-answers, bullets & tables (clickable for Lightbox) */
+.photo-card.bldg-thumb {
+  width: 156px;
+  max-width: 100%;
+  flex-shrink: 0;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+.photo-card.bldg-thumb img {
+  height: 102px;
+  max-height: 102px;
+  object-fit: cover;
+  padding: 2px;
+}
+.photo-card.bldg-thumb figcaption {
+  padding: 4px 7px;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.bldg-row-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+.bldg-row-item .bldg-text {
+  flex: 1;
+  min-width: 0;
+}
+.bldg-thumb-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex-shrink: 0;
+  max-width: 326px;
+  justify-content: flex-end;
+}
+.bldg-cell-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.photo-card.bldg-cell {
+  width: 120px;
+  margin: 0;
+  border-radius: 5px;
+}
+.photo-card.bldg-cell img {
+  height: 76px;
+  max-height: 76px;
+  object-fit: cover;
+  padding: 2px;
+}
+.photo-card.bldg-cell figcaption {
+  padding: 3px 5px;
+  font-size: 10px;
+  line-height: 1.2;
+}
+@media (max-width: 640px) {
+  .bldg-row-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .photo-card.bldg-thumb {
+    width: 100%;
+    max-width: 240px;
+  }
+  .photo-card.bldg-thumb img {
+    height: 130px;
+    max-height: 130px;
+  }
+}
+
