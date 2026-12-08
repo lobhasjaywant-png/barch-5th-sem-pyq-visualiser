@@ -1,0 +1,126 @@
+{
+  "subject": "AR 5.07 — History of Architecture IV",
+  "lastAudited": "2026-12-08",
+  "sources": [
+    {
+      "id": "src-fagus-unesco",
+      "topic": "Fagus Factory (Alfeld, 1911)",
+      "claim": "Designed by Walter Gropius and Adolf Meyer (building on Eduard Werner's initial plan); steel-and-glass curtain facade with recessed supports.",
+      "title": "Fagus Factory in Alfeld",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1368/",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-csmt-unesco",
+      "topic": "Victoria Terminus / CSMT (Bombay, 1878–88)",
+      "claim": "Designed by Frederick William Stevens; construction began 1878 and continued for ten years; High Victorian Gothic Revival blended with Indian motifs.",
+      "title": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/945/",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-bauhaus-chronology",
+      "topic": "Bauhaus Chronology (1919–1933)",
+      "claim": "1919 Weimar craft-unity manifesto; 1923 industrial turn ('Art and Technology: A New Unity'); 1925 Dessau relocation (iron-concrete frame workshop); 1928 Hannes Meyer; 1930 Mies; 1933 closure.",
+      "title": "14 Years of Bauhaus",
+      "publisher": "Bauhaus-Archiv Berlin / Museum für Gestaltung",
+      "url": "https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-bauhaus-met",
+      "topic": "Bauhaus Pedagogy & Dessau",
+      "claim": "Vorkurs preliminary course and shift from expressionist craft workshops to industrial prototyping.",
+      "title": "The Bauhaus, 1919–1933",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-eiffel-material",
+      "topic": "Eiffel Tower (Paris, 1889)",
+      "claim": "Constructed in puddled wrought iron (7,300 tonnes of iron, 18,038 metallic parts, 2.5 million rivets, 300 m original height).",
+      "title": "What is the Eiffel Tower made of? & Key Figures",
+      "publisher": "Société d'Exploitation de la Tour Eiffel",
+      "url": "https://www.toureiffel.paris/en/news/130-years/what-eiffel-tower-made",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-chatsworth",
+      "topic": "Crystal Palace Forerunner (1836–40)",
+      "claim": "Joseph Paxton's Great Conservatory at Chatsworth (1836–40) served as the direct structural forerunner of the 1851 Crystal Palace, distinct from Burton & Turner's Kew Palm House (1844–48).",
+      "title": "The Great Conservatory at Chatsworth",
+      "publisher": "Conservatory Heritage / Historic England",
+      "url": "https://www.conservatoryheritage.org/historic-conservatories-library/19-century/the-great-conservatory-at-chatsworth",
+      "tier": 2,
+      "status": "Verified"
+    },
+    {
+      "id": "src-destijl-moma",
+      "topic": "De Stijl (1917–1931)",
+      "claim": "Founded in 1917 by Theo van Doesburg (journal founder/editor), with Piet Mondrian as principal artistic theorist/member and Gerrit Rietveld / J.J.P. Oud in architecture.",
+      "title": "De Stijl Collection & Essays",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/terms/de-stijl",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-victoriamemorial",
+      "topic": "Victoria Memorial, Calcutta (1906–21)",
+      "claim": "Italian Classical Renaissance composition with Indian/Mughal influences; William Emerson (architect) and Vincent J. Esch (supervising architect).",
+      "title": "Architecture of Victoria Memorial Hall",
+      "publisher": "Victoria Memorial Hall, Kolkata (Ministry of Culture)",
+      "url": "https://victoriamemorial-cal.org/",
+      "tier": 1,
+      "status": "Verified"
+    },
+    {
+      "id": "src-pruitt-igoe-bristol",
+      "topic": "Pruitt-Igoe & Crisis of Postwar Housing (1972)",
+      "claim": "1972 demolition symbolizes postwar housing crisis; Katharine G. Bristol (1991) demonstrated policy, economic disinvestment, and institutional neglect alongside architectural factors.",
+      "title": "The Pruitt-Igoe Myth (Journal of Architectural Education, 1991)",
+      "publisher": "Taylor & Francis / ACSA",
+      "url": "https://doi.org/10.1080/10464883.1991.11102687",
+      "tier": 2,
+      "status": "Verified"
+    },
+    {
+      "id": "src-king-bungalow",
+      "topic": "The Indian Bungalow",
+      "claim": "Evolved from Bengali bangla dwelling into hybridized colonial domestic variants combining climatic response and social hierarchy.",
+      "title": "The Bungalow: The Production of a Global Culture",
+      "publisher": "Routledge (Anthony D. King)",
+      "url": "https://www.routledge.com/",
+      "tier": 2,
+      "status": "Verified"
+    },
+    {
+      "id": "src-metcalf-irving",
+      "topic": "Indo-Saracenic & Imperial New Delhi",
+      "claim": "Post-1857 imperial architectural synthesis (Metcalf) and Lutyens/Baker/Russell roles in New Delhi (Irving).",
+      "title": "An Imperial Vision (Metcalf) & Indian Summer (Irving)",
+      "publisher": "Oxford University Press / Yale University Press",
+      "url": "https://global.oup.com/",
+      "tier": 2,
+      "status": "Verified"
+    },
+    {
+      "id": "src-frampton",
+      "topic": "Modern Movement & Critical Regionalism",
+      "claim": "Critical Regionalism ('architecture of resistance') and Modern architectural history.",
+      "title": "Modern Architecture: A Critical History",
+      "publisher": "Thames & Hudson (Kenneth Frampton)",
+      "url": "https://thamesandhudson.com/",
+      "tier": 2,
+      "status": "Verified"
+    }
+  ]
+}
