@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 89,
+  "totalQuestions": 86,
   "subjects": {
     "hoa": {
       "slug": "hoa",
@@ -7,7 +7,7 @@
       "code": "AR 5.07",
       "title": "History of Architecture 4",
       "file": "history-of-architecture.html",
-      "totalQuestions": 15,
+      "totalQuestions": 12,
       "chapterCount": 8,
       "repeatCount": 9,
       "dec2025Count": 6,
@@ -3395,59 +3395,6 @@
         "Robert Venturi",
         "Less is a Bore",
         "Double Coding"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "hoa",
-      "code": "AR 5.07",
-      "subject": "History of Architecture 4",
-      "file": "history-of-architecture.html",
-      "id": "HOA-Q13",
-      "title": "Town Planning of Early British Calcutta & Madras (Presidency Towns)",
-      "topic": "Colonial Urbanism & Settlements",
-      "session": "Question Bank",
-      "repeated": true,
-      "keywords": [
-        "Calcutta (1690)",
-        "Government House & Writers’",
-        "Madras (1639)",
-        "St. Mary’s & Rajaji Hall"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "hoa",
-      "code": "AR 5.07",
-      "subject": "History of Architecture 4",
-      "file": "history-of-architecture.html",
-      "id": "HOA-Q14",
-      "title": "Chicago School, The International Style & Ludwig Mies van der Rohe",
-      "topic": "Modernist Masters",
-      "session": "Question Bank",
-      "repeated": true,
-      "keywords": [
-        "Chicago School",
-        "International Style 1932",
-        "Barcelona Pavilion 1929",
-        "Farnsworth & Seagram"
-      ]
-    },
-    {
-      "type": "pyq",
-      "slug": "hoa",
-      "code": "AR 5.07",
-      "subject": "History of Architecture 4",
-      "file": "history-of-architecture.html",
-      "id": "HOA-Q15",
-      "title": "Colonial & Indo-Saracenic Short Notes Compendium (Calcutta, Madras, Bombay, Baroda & Delhi)",
-      "topic": "Colonial Urbanism & Settlements",
-      "session": "Question Bank",
-      "repeated": true,
-      "keywords": [
-        "12 Colonial Short Notes",
-        "Lakshmi Vilas Baroda",
-        "India Gate"
       ]
     }
   ]

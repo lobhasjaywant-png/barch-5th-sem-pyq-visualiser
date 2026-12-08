@@ -14,7 +14,7 @@ EXPECTED_SUBJECTS = {
     'hvac-mobility-fire.html': 17,
     'energy-systems-renewables.html': 12,
     'estimating-costing.html': 15,
-    'history-of-architecture.html': 15,
+    'history-of-architecture.html': 12,
 }
 
 REQUIRED_FILES = [
