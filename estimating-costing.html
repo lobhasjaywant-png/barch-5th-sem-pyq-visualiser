@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261208i">
+  <link rel="stylesheet" href="./styles.css?v=20261208j">
 </head>
 <body data-subject="estimating-costing">
   <header class="topbar">
@@ -53,7 +53,7 @@
       <section class="subject-banner">
         <span class="subject-kicker">AR 5.06 &middot; B.Arch Quantity Surveying &amp; Valuation</span>
         <h1>Estimating &amp; Costing</h1>
-        <p>Start-to-end technical reference covering IS 1200 measurement rules, centre-line vs long-wall take-offs, rate analysis, bar bending schedules, valuation, and contract administration, followed by 71 worked university PYQs (Dec 2019 &ndash; Dec 2024).</p>
+        <p>Start-to-end technical reference covering IS 1200 measurement rules, centre-line vs long-wall take-offs, rate analysis, bar bending schedules, valuation, and contract administration, followed by 15 merged master PYQ groups (Dec 2019 &ndash; Dec 2025) with independent arithmetic &amp; IS-code verification.</p>
       </section>
 
       <!-- ==================== PART I: SYLLABUS STUDY GUIDE ==================== -->
@@ -65,458 +65,316 @@
           </div>
         </div>
 
-        <article class="chapter" id="ch-1">
+                <article class="chapter" id="ch-1">
           <span class="chapter-num">Chapter 01</span>
-          <h3>Area Calculations, Types of Estimates (PAR/BCI) &amp; IS 1200 Measurement</h3>
+          <h3>Area Definitions (IS 3861 vs. RERA), Preliminary Estimates &amp; IS 1200 Precision</h3>
           <p>An estimate forecasts the probable cost of a structure before execution. Preliminary estimates establish financial feasibility at the schematic stage, whereas detailed estimates price every item of work from working drawings for administrative approval, technical sanction, and tendering.</p>
 
-          <h4>Preliminary vs. Detailed Estimates</h4>
-          <p>Approximate methods rely on unit rates derived from recently completed buildings of similar specification and structural system. A detailed estimate breaks the project into two documents: the Measurement Sheet (length, breadth, height, and quantity per item) and the Abstract of Estimated Cost (quantities multiplied by Schedule of Rates, plus 3&ndash;5% contingencies and 1.5&ndash;2% work-charged establishment).</p>
+          <h4>1.1 Preliminary vs. Detailed Estimates &amp; Departmental Thresholds</h4>
+          <p><span class="ep-tag ep-convention">Convention</span> Approximate methods rely on unit rates derived from recently completed buildings of similar specification and structural system. Indicative planning accuracies cited in Indian textbooks (B.N. Dutta) are &plusmn;15&ndash;20% for preliminary estimates and &plusmn;3&ndash;5% for detailed estimates (depending on drawing completeness and market stability).</p>
+          <p><span class="ep-tag ep-verified">CPWD Works Manual 2022</span> A detailed estimate comprises two documents: the <strong>Measurement Sheet</strong> and the <strong>Abstract of Estimated Cost</strong>, to which departmental provisions add <strong>contingencies</strong> (commonly 3&ndash;5% in PWD practice) and <strong>work-charged establishment</strong> (1.5&ndash;2% where applicable). Under CPWD Works Manual / GFR rules, a <strong>Revised Estimate</strong> is triggered when sanctioned expenditure is likely to exceed the approved amount by more than <strong>5%</strong>, or when major material deviations exceed <strong>10%</strong> (subject to specific departmental delegation).</p>
 
-          <div class="formula-box">Plinth Area Estimate = Plinth Area (m&sup2;) &times; Plinth Area Rate (&#8377;/m&sup2;) &times; (Current BCI / Base BCI)<br>Cubic Content Estimate = Plinth Area &times; Height (Floor-to-Roof) &times; Cube Rate (&#8377;/m&sup3;)<br>Revised Estimate = Required when sanctioned cost is exceeded by &gt; 5% or material deviation &gt; 10%</div>
+          <div class="formula-box">Plinth Area Estimate = Plinth Area (m&sup2;) &times; Plinth Area Rate (&#8377;/m&sup2;) &times; (Current BCI / Base BCI)<br>Cubic Content Estimate = Plinth Area &times; Height (Floor-to-Roof) &times; Cube Rate (&#8377;/m&sup3;)<br>Revised Estimate Trigger (CPWD/PWD Convention) = Excess &gt; 5% over sanctioned cost or major scope/material deviation &gt; 10%</div>
 
+          <h4>1.2 Independent Area Definitions: IS 3861:2002 vs. RERA Act 2016</h4>
+          <p>Do <strong>not</strong> mix BIS measurement rules with statutory real-estate carpet area. Both frameworks are distinct:</p>
+
+          <h5>A. IS 3861:2002 &mdash; Method of Measurement of Plinth, Carpet and Rentable Areas</h5>
           <table class="ref-table">
             <thead>
-              <tr>
-                <th>Estimate Type</th>
-                <th>Basis of Calculation</th>
-                <th>Purpose / Stage</th>
-              </tr>
+              <tr><th>IS 3861:2002 Term</th><th>Measurement Basis &amp; Inclusions</th><th>Exclusions &amp; Special Rules</th></tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Plinth Area Estimate</strong></td>
-                <td>External built-up area at floor level (excludes open courtyards, cantilevers &amp; lofts)</td>
-                <td>Administrative approval &amp; early budget</td>
+                <td><strong>Plinth Area</strong></td>
+                <td>Built-up covered area measured at floor level of basement or any storey, measured to outer faces of external walls. <strong>Includes</strong> wall areas, internal shafts &le; 2 m&sup2;, staircases, and lift wells (at one level as specified).</td>
+                <td><strong>Excludes</strong> open courtyards, cantilevered chhajjas/projections, and open-to-sky terraces. <strong>Verandahs/Balconies:</strong> 100% included if protected/covered from above; <strong>50%</strong> if unprotected/open from above. <strong>Mumty, machine rooms &amp; terraces</strong> are measured separately, not lumped into ordinary floor area.</td>
               </tr>
               <tr>
-                <td><strong>Cube Rate Estimate</strong></td>
-                <td>Plinth area multiplied by height from floor top to flat roof top (or half-pitch)</td>
-                <td>Multi-storeyed buildings with varying heights</td>
+                <td><strong>Carpet Area (IS 3861)</strong></td>
+                <td>Floor area of usable rooms measured between inner faces of walls.</td>
+                <td><strong>Deducts</strong> all wall areas (external and internal) plus specified exclusions: verandahs, corridors/passages, entrance halls, staircases, lift shafts, <strong>kitchens, pantries, stores, bathrooms, and WCs</strong> (traditional IS 3861 non-habitable/service exclusions).</td>
               </tr>
               <tr>
-                <td><strong>Approximate Quantity</strong></td>
-                <td>Running-metre wall cost + foundation + roof per m&sup2;</td>
-                <td>Quick check when schematic plan is available</td>
-              </tr>
-              <tr>
-                <td><strong>Detailed Estimate</strong></td>
-                <td>Item-by-item quantities from working drawings + DSR/market rates</td>
-                <td>Technical sanction &amp; tender invitation</td>
-              </tr>
-              <tr>
-                <td><strong>Supplementary Estimate</strong></td>
-                <td>Additional work not included in original sanctioned scope</td>
-                <td>Mid-construction scope additions</td>
+                <td><strong>Rentable Area</strong></td>
+                <td>Carpet area plus specified usable/service spaces added back per building category (e.g., corridors, WCs, canteens, or apportioned common areas in commercial leases).</td>
+                <td>Excludes open terraces, structural walls, and common shafts not leased exclusively.</td>
               </tr>
             </tbody>
           </table>
 
-          <h4>IS 1200 Measurement Precision &amp; Deduction Rules</h4>
-          <p>IS 1200 standardises units and tolerances across Indian public works. Linear dimensions are measured to 0.01 m, areas to 0.01 m&sup2;, and volumes to 0.01 m&sup3; (woodwork cross-sections to 0.002 m; steel weight to 0.001 t or 1 kg).</p>
-          <ul>
-            <li><strong>Masonry openings (IS 1200 Part 3):</strong> No deduction is made for openings up to 0.10 m&sup2;, ends of joists/lintels/beams up to 0.05 m&sup2; in section, or bed plates. Openings exceeding 0.10 m&sup2; are deducted in full; jambs and sills are not measured separately.</li>
-            <li><strong>Plastering &amp; pointing (IS 1200 Part 12):</strong> No deduction for openings up to 0.50 m&sup2; (nothing added for jambs/soffits). For openings 0.50 m&sup2; to 3.00 m&sup2;, deduct 50% of the opening area (covers one face and compensates jambs/sills). Above 3.00 m&sup2;, deduct 100% and add jambs, soffits, and sills separately.</li>
-            <li><strong>Painting &amp; distempering:</strong> Multipliers convert flat elevation area to equivalent painted surface (e.g., fully panelled door = 1.30 per side or 2.25&ndash;2.60 both sides combined; fully glazed = 0.50&ndash;0.80 per side; collapsible gate = 1.50; corrugated sheets = 1.14).</li>
-          </ul>
-        
-        <h4>1.3 Building Area Definitions (IS 3861 / CPWD PAR)</h4>
-        <table class="ref-table">
-          <thead><tr><th>Area Type</th><th>Definition</th><th>Typical Share / Role</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Plinth Area (PA)</strong></td><td>Built-up area measured at floor level at outer-to-outer wall faces (includes walls, internal shafts &le; 2 m²).</td><td>100% base for Preliminary PAR Estimate</td></tr>
-            <tr><td><strong>Floor Area (FA)</strong></td><td><code>Plinth Area &minus; Wall Area</code> (usually walls = 10–15% of PA).</td><td>85–90% of PA</td></tr>
-            <tr><td><strong>Carpet Area (CA)</strong></td><td>Net usable floor space inside rooms (excludes walls, corridors, lobbies, stairs, lifts, verandahs).</td><td>50–75% of PA (RERA / rentable norm)</td></tr>
-            <tr><td><strong>Circulation Area</strong></td><td>Horizontal (corridors, passages, balconies: 10–15% PA) + Vertical (stairs, lifts: 4–5% PA).</td><td>14–20% of PA total</td></tr>
-          </tbody>
-        </table>
-<div class="plate-grid">
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Plinth Area, Floor Area, Carpet Area & Circulation Area Definitions" loading="lazy"><figcaption>Plinth Area, Floor Area, Carpet Area & Circulation Area Definitions</figcaption></figure>
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation" loading="lazy"><figcaption>Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation</figcaption></figure>
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="IS 1200 Modes of Measurement & Opening Deduction Thresholds" loading="lazy"><figcaption>IS 1200 Modes of Measurement & Opening Deduction Thresholds</figcaption></figure>
-</div>
-      
-          <h4>Worked IS 3861 Area Rules &amp; CPWD PAR / BCI Preliminary Estimate</h4>
+          <h5>B. RERA Act 2016 Section 2(k) &mdash; Statutory Carpet Area</h5>
           <table class="ref-table">
             <thead>
-              <tr><th>Area Term (IS 3861:2002)</th><th>Included</th><th>Excluded</th><th>Typical Ratio / Rule</th></tr>
+              <tr><th>RERA &sect;2(k) Term</th><th>Included</th><th>Excluded</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>Plinth Area</strong></td><td>Covered area at floor level + wall thicknesses + internal shafts &le; 2 m&sup2;</td><td>Open courtyards, cantilevered balconies, chhajjas, open staircases</td><td>Base for CPWD PAR preliminary cost</td></tr>
-              <tr><td><strong>Carpet Area</strong></td><td>Net usable floor area inside walls + internal partition walls (RERA)</td><td>External walls, balconies, lifts, stairs, corridors, lobbies</td><td>Typically 55&ndash;70% of Plinth Area</td></tr>
-              <tr><td><strong>Circulation Area</strong></td><td>Horizontal (corridors/verandahs) + Vertical (stairs/lifts/ramps)</td><td>Habitable rooms, toilets, shafts</td><td>10&ndash;15% horizontal + 4&ndash;5% vertical</td></tr>
+              <tr>
+                <td><strong>Statutory Carpet Area</strong></td>
+                <td>Net usable floor area of an apartment (bedrooms, living, dining, <strong>kitchens, bathrooms/WCs</strong>) <strong>INCLUDING the area covered by internal partition walls</strong> of the apartment.</td>
+                <td><strong>External walls</strong>, areas under <strong>service shafts</strong>, <strong>exclusive balcony or verandah area</strong>, and <strong>exclusive open terrace area</strong> (disclosed separately in agreements).</td>
+              </tr>
+              <tr>
+                <td><strong>Built-up &amp; Super Built-up Area</strong> <span class="ep-tag ep-convention">Commercial</span></td>
+                <td><em>Built-up Area</em> (real-estate convention, not interchangeable with IS 3861 Plinth Area) = RERA Carpet + external walls + exclusive balcony. <em>Super Built-up Area</em> = Built-up + proportionate common areas (lobbies, stairs, club).</td>
+                <td><strong>Neither Built-up nor Super Built-up Area is defined in IS 3861:2002.</strong> Indicative textbook proportions (walls ~10&ndash;15% PA, floor area ~85&ndash;90% PA, carpet ~50&ndash;75% PA, circulation ~10&ndash;20% PA, super built-up loading ~20&ndash;35%) are preliminary assumptions only, not code constants.</td>
+              </tr>
             </tbody>
           </table>
-          <p><strong>Worked CPWD PAR + Cost Index Example:</strong> Given Plinth Area = 1,200 m&sup2;, CPWD PAR Base Rate (2021 = 100) = INR 28,500/m&sup2;, Current City Cost Index = 132 &rarr; Base Cost = 1,200 &times; 28,500 = INR 3.42 Cr; Indexed Cost = 3.42 &times; (132/100) = <strong>INR 4.514 Cr</strong>; add 12.5% internal services (56.4 L), 5% contingencies &amp; 3% work-charged = <strong>INR 5.44 Cr</strong>.</p>
+
+          <div class="plate-grid">
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Plinth Area, Floor Area, Carpet Area & Circulation Area Definitions" loading="lazy"><figcaption>Plinth Area, Floor Area, Carpet Area &amp; Circulation Area Definitions</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Estimate Types, CPWD PAR & Building Cost Index (BCI) Escalation" loading="lazy"><figcaption>Estimate Types, CPWD PAR &amp; Building Cost Index (BCI) Escalation</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="IS 1200 Modes of Measurement & Opening Deduction Thresholds" loading="lazy"><figcaption>IS 1200 Modes of Measurement &amp; Opening Deduction Thresholds</figcaption></figure>
+          </div>
+
+          <h4>1.3 Specific IS 1200 Parts, Precision &amp; Deduction Rules</h4>
+          <p>IS 1200 standardises measurement tolerances (linear to 0.01 m, areas to 0.01 m&sup2;, volumes to 0.01 m&sup3;, woodwork cross-sections to 0.002 m, steel weight to 0.001 t / 1 kg). Always cite the exact Part:</p>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Work Category</th><th>IS 1200 Part</th><th>Unit</th><th>Key Deduction &amp; Multiplier Rules</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Earthwork</strong></td><td>Part 1 (1992)</td><td>m&sup3;</td><td>Net in-situ volume; classified by soil type, 1.5 m lift stages, and lead distances.</td></tr>
+              <tr><td><strong>Concrete (PCC / RCC)</strong></td><td>Part 2 (1974)</td><td>m&sup3;</td><td>Net volume; steel reinforcement not deducted; openings &le; 0.10 m&sup2; not deducted.</td></tr>
+              <tr><td><strong>Brickwork</strong></td><td>Part 3 (1976)</td><td>m&sup3; / m&sup2;</td><td>&le; 0.10 m&sup2; openings, beam/joist ends &le; 0.05 m&sup2;, &amp; bed plates not deducted; &gt; 0.10 m&sup2; deducted in full (jambs/sills not added).</td></tr>
+              <tr><td><strong>Formwork</strong></td><td>Part 5 (1982)</td><td>m&sup2;</td><td>Actual concrete contact area; openings &le; 0.40 m&sup2; not deducted.</td></tr>
+              <tr><td><strong>Steel Reinforcement</strong></td><td>Part 8 (1993)</td><td>kg / t</td><td>Measured by theoretical weight; rolling margin/wastage not added to measured weight.</td></tr>
+              <tr><td><strong>Flooring &amp; DPC</strong></td><td>Part 11 (1972)</td><td>m&sup2;</td><td>Net finished area between walls; DPC measured in m&sup2; specifying thickness &amp; mix.</td></tr>
+              <tr><td><strong>Plastering &amp; Pointing</strong></td><td>Part 12 (1976)</td><td>m&sup2;</td><td>&le; 0.50 m&sup2;: no deduction; 0.50&ndash;3.00 m&sup2;: deduct 50% (1 face, compensates jambs/sills); &gt; 3.00 m&sup2;: deduct 100% &amp; add jambs/soffits/sills separately.</td></tr>
+              <tr><td><strong>Painting &amp; Finishing</strong></td><td>Part 13 &amp; Part 15 (1987)</td><td>m&sup2;</td><td>Equivalent plain area factors: Wooden panelled = <strong>1.30/side</strong>; Partly panelled/glazed = <strong>1.00/side</strong>; Wooden fully glazed = <strong>0.80/side</strong>; Steel fully glazed = <strong>0.50/side</strong>; Collapsible gate = <strong>1.50</strong> (all over); MS/CI corrugated sheets = <strong>+14%</strong>.</td></tr>
+            </tbody>
+          </table>
+
+          <p><strong>Worked CPWD PAR + Cost Index Example:</strong> Given Plinth Area = 1,200 m&sup2;, Base PAR = &#8377;28,500/m&sup2; (Base BCI = 100), Current City BCI = 132 &rarr; Base Cost = &#8377;3.42 Cr; Indexed Cost = 3.42 &times; (132/100) = <strong>&#8377;4.514 Cr</strong>; add 12.5% internal services (&#8377;56.43 L), 5% contingencies &amp; 3% work-charged = <strong>&#8377;5.44 Cr</strong> (illustrative preliminary add-ons).</p>
+          <p class="code-source">Citations: IS 3861:2002; RERA Act 2016 &sect;2(k); IS 1200 Parts 1, 2, 3, 5, 8, 11, 12, 13 &amp; 15; CPWD Works Manual 2022.</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Plinth Area and Carpet Area under IS 3861?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Plinth Area includes wall thicknesses and circulation; Carpet Area is the net usable floor area inside walls (typically 55–70% of Plinth Area).</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>How do you update a CPWD PAR base rate to today's city cost?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Multiply the Base PAR Cost by (Current Building Cost Index / Base Cost Index) before adding service percentages and contingencies.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>How does RERA &sect;2(k) Carpet Area treat internal partition walls, kitchens, and bathrooms compared to IS 3861:2002?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">RERA &sect;2(k) INCLUDES internal partition walls, kitchens, and bathrooms (excluding external walls, shafts, and exclusive balconies/terraces). IS 3861:2002 deducts ALL walls as well as kitchens, bathrooms, stores, and corridors from Carpet Area.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the IS 3861:2002 rule for open vs. covered balconies/verandahs in Plinth Area?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">100% of area if protected/covered from above; 50% of area if unprotected/open from above.</div></div>
           </div>
-</article>
+        </article>
 
-        <article class="chapter" id="ch-2">
+                <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
-          <h3>Detailed Estimate Take-Off: Manual (Long-Wall / Centre-Line), BIM, BOQ &amp; BOM</h3>
-          <p>Quantity take-off for earthwork, foundation concrete, damp-proof course (DPC), plinth masonry, and superstructure brickwork follows either the PWD Long-Wall / Short-Wall method or the Centre-Line method. Both yield identical volumes when junctions are handled accurately.</p>
+          <h3>Detailed Estimate Take-Off: Generalised Centre-Line vs. Long-Wall / Short-Wall, BIM &amp; BOQ</h3>
+          <p>Quantity take-off for earthwork, foundation concrete, damp-proof course (DPC), plinth masonry, and superstructure brickwork follows either the PWD Long-Wall / Short-Wall method or the Centre-Line method. Both yield identical volumes when junctions and varying footing widths are handled accurately.</p>
 
-          <h4>Long-Wall / Short-Wall (Separate Wall) Method</h4>
-          <p>Walls running in one direction (typically the longer plan axis) are treated as external-to-external Long Walls, and perpendicular walls are treated as internal-to-internal Short Walls. Because footing widths step inward as height rises, Long-Wall length decreases from foundation to superstructure while Short-Wall length increases.</p>
+          <h4>2.1 Long-Wall / Short-Wall (Separate Wall) Method</h4>
+          <p>Walls running in one direction are treated as external-to-external Long Walls, and perpendicular walls as internal-to-internal Short Walls. Because footing widths step inward as height rises, lengths <strong>must be recalculated for every footing course</strong> (PCC bed, 1st footing, 2nd footing, plinth, and superstructure):</p>
+          <div class="formula-box">Long-Wall Length (Out-to-Out) = Centre-to-Centre Length + Breadth of Current Course (B)<br>Short-Wall Length (In-to-In) = Centre-to-Centre Length &minus; Breadth of Current Course (B)</div>
 
-          <div class="formula-box">Long-Wall Length (Out-to-Out) = Centre-to-Centre Length + Breadth of Item (B)<br>Short-Wall Length (In-to-In) = Centre-to-Centre Length &minus; Breadth of Item (B)</div>
+          <h4>2.2 Generalised Centre-Line Method (Uniform &amp; Unequal Geometries)</h4>
+          <p>The simplified textbook formula <code>Net C/L = &Sigma;C/L &minus; (n<sub>T</sub> &times; B/2)</code> is a <strong>special case valid only when all intersecting walls/footings have identical breadth B</strong>. In real plans with varying wall thicknesses (e.g., 230 mm external vs. 115 mm partition), unequal footing widths, or multiple internal partitions, each junction must be deducted using the <strong>actual breadth of the main wall/footing being crossed</strong>:</p>
+          <div class="formula-box">General Junction Rule: At any T-junction where wall of breadth B<sub>2</sub> meets a continuous wall of breadth B<sub>1</sub>, deduct <strong>0.5 &times; B<sub>1</sub></strong> from the C/L of wall B<sub>2</sub>.<br>At a Cross (+) junction of breadths B<sub>1</sub> and B<sub>2</sub>: deduct <strong>1.0 &times; B<sub>1</sub></strong> from wall B<sub>2</sub> (2 T-junctions).<br>L-Junction (Corner): Deduction = 0 <em>only when both meeting legs have equal symmetrical breadth B</em> (outer +B/2 cancels inner &minus;B/2). If unequal (B<sub>1</sub> &ne; B<sub>2</sub>), measure exact corner overlap explicitly.</div>
 
-          <h4>Centre-Line Method &amp; Junction Deductions</h4>
-          <p>The Centre-Line method sums the centre-line lengths of all walls of uniform cross-section in one step and multiplies by breadth and height. At every T-junction, the cross-wall's centre line stops at the main wall's centre line, overlapping half the main wall's breadth. At L-junctions (external corners), the extra half-breadth on the outside is balanced by the missing half-breadth on the inside, so zero deduction applies.</p>
+          <h4>2.3 Comparative Worked Example: 2-Room Plan (Both Methods Equivalent)</h4>
+          <p>Consider two adjacent rooms (3.00 m &times; 4.00 m and 3.00 m &times; 4.00 m clear) with uniform 0.30 m superstructure walls and 0.90 m PCC trench:</p>
+          <ul>
+            <li><strong>C/L Spans:</strong> Horizontal C/L = <code>0.15 + 3.00 + 0.30 + 3.00 + 0.15 = 6.60 m</code> (top &amp; bottom = <code>13.20 m</code>); Vertical C/L = <code>0.15 + 4.00 + 0.15 = 4.30 m</code> (left, middle, right = <code>12.90 m</code>). Gross C/L = <code>26.10 m</code> with <strong>2 T-junctions</strong>.</li>
+            <li><strong>Centre-Line Method:</strong> Superstructure (B = 0.30 m): <code>26.10 &minus; 2(0.15) = 25.80 m</code> &rarr; <code>25.80 &times; 0.30 = 7.74 m&sup2;</code>. Trench (B = 0.90 m): <code>26.10 &minus; 2(0.45) = 25.20 m</code> &rarr; <code>25.20 &times; 0.90 = 22.68 m&sup2;</code>.</li>
+            <li><strong>Long-Wall / Short-Wall Method:</strong>
+              Superstructure: 2 Long Walls = <code>2(6.60 + 0.30) = 13.80 m</code>; 3 Short Walls = <code>3(4.30 &minus; 0.30) = 12.00 m</code> &rarr; Total = <strong>25.80 m</strong> (<code>7.74 m&sup2;</code>, exact match!).
+              Trench (B = 0.90 m): 2 Long Walls = <code>2(6.60 + 0.90) = 15.00 m</code>; 3 Short Walls = <code>3(4.30 &minus; 0.90) = 10.20 m</code> &rarr; Total = <strong>25.20 m</strong> (<code>22.68 m&sup2;</code>, exact match!).</li>
+          </ul>
 
-          <div class="formula-box">Net Centre-Line Length = Total Centre-Line Length &minus; (0.5 &times; Breadth of Item &times; Number of T-Junctions)<br>L-Junction (Corner) Deduction = 0 &nbsp;|&nbsp; Cross (+) Junction Deduction = 1.0 &times; Breadth (2 T-junctions)</div>
-
-          <table class="ref-table">
-            <thead>
-              <tr>
-                <th>Parameter</th>
-                <th>Long-Wall / Short-Wall Method</th>
-                <th>Centre-Line Method</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Best Suited For</strong></td>
-                <td>Buildings with varying wall thicknesses or different footing levels</td>
-                <td>Symmetrical plans with uniform wall thickness and circular/hexagonal plans</td>
-              </tr>
-              <tr>
-                <td><strong>Length Change per Course</strong></td>
-                <td>Recalculated at every step (PCC, 1st footing, 2nd footing, plinth, wall)</td>
-                <td>Constant base centre-line; adjust only for T-junctions using current breadth</td>
-              </tr>
-              <tr>
-                <td><strong>Error Risk</strong></td>
-                <td>Low for beginners; each wall itemised explicitly</td>
-                <td>Miscounting T-junctions or mixing different wall thicknesses</td>
-              </tr>
-            </tbody>
-          </table>
-        
-        <h4>2.3 Manual vs. BIM Take-Off &amp; BOQ vs. BOM (AR 5.06 Official Syllabus)</h4>
-        <ul>
-          <li><strong>Manual vs. 5D BIM Quantity Extraction:</strong> Manual take-off uses Long-Wall/Short-Wall or Centre-Line tables from 2D CAD drawings; BIM software (Revit/Navisworks) automatically extracts live wall, slab, column, and finish quantities directly from parametric 3D elements and updates the BOQ instantly on design revisions.</li>
-          <li><strong>BOQ vs. BOM:</strong> A <em>Bill of Quantities (BOQ)</em> lists finished work items in measurement units (m³, m², Rmt) for contractor tendering and interim billing; a <em>Bill of Materials (BOM)</em> converts BOQ items into raw procurement quantities (cement bags, steel MT, bricks) for site store ordering.</li>
-        </ul>
-<div class="plate-grid">
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Long-Wall / Short-Wall vs. Centre-Line T-Junction Method" loading="lazy"><figcaption>Long-Wall / Short-Wall vs. Centre-Line T-Junction Method</figcaption></figure>
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Load-Bearing Wall Section Take-Off Sequence" loading="lazy"><figcaption>Load-Bearing Wall Section Take-Off Sequence</figcaption></figure>
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off" loading="lazy"><figcaption>BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off</figcaption></figure>
-</div>
-      
-          <h4>Worked Junction Deductions &amp; IS 1200 Measurement Rules</h4>
-          <table class="ref-table">
-            <thead>
-              <tr><th>Method / Rule</th><th>Formula / Deduction</th><th>Exam Sanity Check</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Long-Wall / Short-Wall (PWD)</strong></td><td>Long Wall = C/L + B; Short Wall = C/L &minus; B</td><td>External out-to-out length; internal in-to-in length; zero junction error</td></tr>
-              <tr><td><strong>Centre-Line Method</strong></td><td>Total C/L = &Sigma;C/L &minus; (n<sub>T</sub> &times; B/2) &minus; (n<sub>+</sub> &times; B)</td><td>L-junction = 0 deduction; T-junction = &minus;B/2; Cross (+) = &minus;B</td></tr>
-              <tr><td><strong>IS 1200 Brick Openings</strong></td><td>Deduct full opening if &gt; 0.1 m&sup2;; deduct lintel bearing volume</td><td>Openings &le; 0.1 m&sup2; = nil deduction</td></tr>
-              <tr><td><strong>IS 1200 Plaster Openings</strong></td><td>&le; 0.5 m&sup2;: nil; 0.5&ndash;3.0 m&sup2;: deduct 1 face; &gt; 3.0 m&sup2;: deduct both</td><td>Add jambs, soffits &amp; sills when deducting both faces (&gt; 3.0 m&sup2;)</td></tr>
-            </tbody>
-          </table>
+          <h4>2.4 Mandatory BOQ / Measurement Sheet Columns &amp; 5D BIM</h4>
+          <p>Every worked take-off must maintain full traceability across 10 fields: <strong>(1) Item Description, (2) Drawing Ref, (3) Nos., (4) Length, (5) Breadth, (6) Height/Depth, (7) Opening Deductions, (8) Net Quantity, (9) Unit, (10) Abstract of Cost</strong>. In 5D BIM (Revit/Navisworks), parametric elements auto-generate BOQs (finished work for tendering) and BOMs (raw cement/steel/brick procurement) while preserving IS 1200 deduction logic.</p>
+          <div class="plate-grid">
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Long-Wall / Short-Wall vs. Centre-Line T-Junction Method" loading="lazy"><figcaption>Long-Wall / Short-Wall vs. Centre-Line T-Junction Method</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Load-Bearing Wall Section Take-Off Sequence" loading="lazy"><figcaption>Load-Bearing Wall Section Take-Off Sequence</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="BOQ vs. BOM, Abstract of Cost & Manual vs. 5D BIM Take-Off" loading="lazy"><figcaption>BOQ vs. BOM, Abstract of Cost &amp; Manual vs. 5D BIM Take-Off</figcaption></figure>
+          </div>
+          <p class="code-source">Citations: IS 1200 Parts 1, 2, 3, 11, 12; B.N. Dutta (Estimating &amp; Costing).</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>For a 300 mm wall with 4 T-junctions, what is the Centre-Line length deduction?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">4 × (0.30 / 2) = 0.60 m deducted from total centre-line length.</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>When do you deduct only ONE face of an opening in 12 mm wall plastering per IS 1200?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">When the opening area is between 0.5 m² and 3.0 m² (jambs/soffits are assumed compensated by the other face).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why is L-junction deduction equal to zero in a uniform-wall plan, and when does it fail?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Under uniform symmetrical breadth B, the +B/2 outer corner overhang equals the &minus;B/2 inner corner overlap. When meeting walls have unequal breadths (B1 &ne; B2), the overlap does not cancel symmetrically and must be computed geometrically.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>In the Long-Wall / Short-Wall method, why must lengths be recalculated for every footing step?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Because each course has a different breadth B: Long Wall = C/L + B decreases going upward, while Short Wall = C/L &minus; B increases going upward.</div></div>
           </div>
-</article>
+        </article>
 
-        <article class="chapter" id="ch-3">
+                <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
-          <h3>Rate Analysis (CPWD DSR, Non-Scheduled Market Rates) &amp; Material Quantification</h3>
-          <p>Rate analysis establishes the unit rate of an item of work by summing material cost, labour cost, tools and plants (T&amp;P), water charges, and contractor's profit. Standard analyses are computed for 10 m&sup3; of concrete or brickwork, or 100 m&sup2; of plastering/flooring, then divided to obtain the rate per 1 m&sup3; or 1 m&sup2;.</p>
+          <h3>Rate Analysis: Exam Conventions vs. CPWD DAR 2023 (OM Aug 2024) &amp; Material Quantification</h3>
+          <p>Rate analysis derives the unit rate of an item from materials, labour, tools &amp; plants (T&amp;P), carriage, water charges, overheads/profit, and statutory taxes. <strong>Never blend historical textbook/exam conventions with the updated CPWD DAR methodology.</strong></p>
 
-          <h4>Dry-to-Wet Volume Conversion Factors</h4>
-          <p>Voids between coarse and fine aggregates close up when water and cement are added. To produce 1 m&sup3; of compacted wet concrete, dry loose ingredients must total 1.52 to 1.54 m&sup3;. For cement mortar, voids in sand require 1.25 to 1.33 m&sup3; of dry ingredients per 1 m&sup3; of wet mortar.</p>
+          <h4>3.1 Two Independent Calculation Modes</h4>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Step</th><th>Mode 1: Traditional Academic / Exam Convention</th><th>Mode 2: CPWD DAR 2023 Modified (OM 08/09 Aug 2024)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1. Base Cost (W)</strong></td><td>Materials + Carriage + Labour + T&amp;P + Sundries (per 10 m&sup3; or 100 m&sup2;)</td><td>Bare rate of Materials, Labour, Sundries, POL &amp; T&amp;P = <strong>W</strong></td></tr>
+              <tr><td><strong>2. Water Charges</strong></td><td>Usually <strong>1.5%</strong> (or exam-supplied %; older textbook norm)</td><td><strong>1% of W</strong> &rarr; <strong>WC = W + 1%</strong></td></tr>
+              <tr><td><strong>3. CP &amp; Overheads</strong></td><td><strong>10&ndash;15%</strong> (some exam sheets apply 15% on W or on WC &mdash; state explicitly)</td><td><strong>15% of WC</strong> &rarr; <strong>Q = WC + 15%</strong></td></tr>
+              <tr><td><strong>4. Labour Cess</strong></td><td>Often omitted in older B.Arch numericals unless specified</td><td><strong>1% of Q</strong> &rarr; <strong>S = Q + 1%</strong></td></tr>
+              <tr><td><strong>5. GST &amp; Final Rate</strong></td><td>Applied only if specified by exam paper (e.g., 12% in Dec 2025 Q5)</td><td><strong>18% of S</strong> (check contract/tax applicability) &rarr; <strong>Gross = S + GST</strong>.<br><em>Note:</em> Pre-OM DAR 2023 printed rates use multiplying factor <strong>0.973</strong> for fresh estimates.</td></tr>
+            </tbody>
+          </table>
 
-          <div class="formula-box">Concrete Dry Volume = 1.54 &times; Wet Volume (m&sup3;) &nbsp;|&nbsp; Mortar Dry Volume = 1.33 &times; Wet Volume (m&sup3;)<br>Component Volume = (Mix Part / Sum of Mix Parts) &times; Dry Volume<br>Cement Bags (50 kg) = Cement Volume (m&sup3;) / 0.0347 &nbsp;(since 1 m&sup3; cement = 1440 kg = 28.8 bags)<br>Nominal Bricks (190&times;90&times;90 mm, 10 mm mortar) = 1 / (0.20 &times; 0.10 &times; 0.10) = 500 bricks / m&sup3;</div>
+          <h4>3.2 Approximate Estimating Conventions &amp; Material Quantification</h4>
+          <div class="formula-box"><span class="ep-tag ep-convention">Estimating Conventions</span> Concrete Dry Factor &approx; <strong>1.54</strong> (approximate convention, not a statutory constant) &nbsp;|&nbsp; Mortar Dry Factor &approx; <strong>1.33</strong> (approximate convention)<br>1 m&sup3; Cement = 1,440 kg = 28.8 bags (50 kg/bag, 0.0347 m&sup3;/bag)<br>Nominal Modular Brick = <strong>200 &times; 100 &times; 100 mm</strong> (actual brick <strong>190 &times; 90 &times; 90 mm</strong> + 10 mm mortar joint) &rarr; <strong>500 bricks/m&sup3;</strong></div>
 
           <table class="ref-table">
             <thead>
-              <tr>
-                <th>Work Item (Unit)</th>
-                <th>Dry Volume / Base</th>
-                <th>Key Material &amp; Overhead Norms</th>
-              </tr>
+              <tr><th>Work Item (Unit)</th><th>Methodology &amp; Mix Note</th><th>Verified Material Breakdown</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>PCC 1:4:8 (1 m&sup3;)</strong></td>
-                <td>1.54 m&sup3; dry mix</td>
-                <td>Cement = 3.41 bags, Sand = 0.47 m&sup3;, Aggregate = 0.95 m&sup3;</td>
-              </tr>
-              <tr>
-                <td><strong>RCC 1:1.5:3 / M20 (1 m&sup3;)</strong></td>
-                <td>1.54 m&sup3; dry mix</td>
-                <td>Cement = 8.06 bags, Sand = 0.42 m&sup3;, Aggregate = 0.84 m&sup3; (steel measured separately)</td>
-              </tr>
-              <tr>
-                <td><strong>Brickwork 1:6 CM (1 m&sup3;)</strong></td>
-                <td>500 bricks + 0.30 m&sup3; dry mortar</td>
-                <td>Wet mortar &approx; 0.22&ndash;0.24 m&sup3;; dry mortar &approx; 0.30 m&sup3; &rarr; 1.24 bags cement + 0.26 m&sup3; sand</td>
-              </tr>
-              <tr>
-                <td><strong>12 mm Plaster 1:4 (100 m&sup2;)</strong></td>
-                <td>1.20 m&sup3; wet + 30% joints/wastage = 1.56 m&sup3;</td>
-                <td>Dry volume = 1.56 &times; 1.33 &approx; 2.07 m&sup3; &rarr; 12 bags cement + 1.66 m&sup3; sand</td>
-              </tr>
-              <tr>
-                <td><strong>Standard Overheads</strong></td>
-                <td>Applied on (Material + Labour)</td>
-                <td>Water charges = 1.5%, Sundries / T&amp;P = 1&ndash;2%, Contractor's Profit &amp; Overheads = 10&ndash;15%</td>
-              </tr>
+              <tr><td><strong>PCC 1:4:8 (1 m&sup3;)</strong></td><td>Sum = 13; Dry = 1.54 m&sup3; (convention)</td><td>Cement = 0.1185 m&sup3; (<strong>3.41 bags</strong>), Sand = <strong>0.47 m&sup3;</strong>, Aggregate = <strong>0.95 m&sup3;</strong></td></tr>
+              <tr><td><strong>PCC 1:2:4 (1 m&sup3;)</strong></td><td>Sum = 7; Dry = 1.54 m&sup3; (convention)</td><td>Cement = 0.220 m&sup3; (<strong>6.34 bags</strong>), Sand = <strong>0.44 m&sup3;</strong>, Aggregate = <strong>0.88 m&sup3;</strong></td></tr>
+              <tr><td><strong>M20 vs. M25 RCC (1 m&sup3;)</strong></td><td><strong>IS 456:2000:</strong> 1:1.5:3 is a <em>nominal</em> mix for M20 under ordinary conditions. <strong>M25 requires a Design Mix</strong> (not fixed 1:1.5:3).</td><td>Nominal 1:1.5:3 (Sum 5.5, 1.54 m&sup3;): Cement = <strong>8.06 bags</strong>, Sand = <strong>0.42 m&sup3;</strong>, Agg = <strong>0.84 m&sup3;</strong></td></tr>
+              <tr><td><strong>Brickwork 1:6 CM (1 m&sup3;)</strong></td><td>500 modular bricks (190&times;90&times;90 + 10 mm joint)</td><td>Wet mortar = 1 &minus; 500(0.19&times;0.09&times;0.09) = 0.2305 m&sup3;; Dry (&times;1.33) &approx; <strong>0.307 m&sup3;</strong> &rarr; <strong>1.26 bags</strong> cement + <strong>0.26 m&sup3;</strong> sand</td></tr>
+              <tr><td><strong>12 mm Plaster 1:4 (100 m&sup2;)</strong></td><td>Separate geometric volume, unevenness, wastage &amp; dry conversion</td><td>Geometric wet = <code>100 &times; 0.012 = 1.20 m&sup3;</code>; +20% unevenness/joints (+0.24) +5% wastage (+0.06) = <code>1.50 m&sup3;</code> (or +30% combined = <code>1.56 m&sup3;</code>). Dry (&times;1.33): <code>1.50&times;1.33 = 1.995 m&sup3;</code> (<strong>11.49 bags</strong> cement + <strong>1.60 m&sup3;</strong> sand) or at +30%: <code>2.075 m&sup3;</code> (<strong>11.95 &approx; 12 bags</strong> + <strong>1.66 m&sup3;</strong> sand).</td></tr>
             </tbody>
           </table>
-        
-        <h4>3.2 CPWD DSR Scheduled vs. Non-Scheduled &amp; Market Rate Analysis</h4>
-        <ul>
-          <li><strong>Scheduled Items (CPWD DSR):</strong> Pre-analyzed standard items published in the Delhi Schedule of Rates, updated to project date and city using the <strong>Building Cost Index (BCI)</strong>: <code>Updated Rate = DSR Rate &times; (BCI_current / BCI_base)</code>.</li>
-          <li><strong>Non-Scheduled (NS) / Market-Rate Items:</strong> Specialized architectural items absent from DSR are derived from first principles: verified market material quotes (inclusive of carriage/loading) + skilled/unskilled labour output + T&amp;P + 1.5% water charges + 15% contractor's profit &amp; overheads.</li>
-        </ul>
-<div class="plate-grid">
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification" loading="lazy"><figcaption>Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification</figcaption></figure>
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)" loading="lazy"><figcaption>CPWD Rate Analysis Cost Tree (Materials + Labour + 1.5% Water + 15% CP&OH)</figcaption></figure>
-</div>
-      
-          <h4>Worked CPWD DSR Rate Analysis Constants (Per Unit Output)</h4>
-          <table class="ref-table">
-            <thead>
-              <tr><th>Work Item (Unit)</th><th>Dry Volume Factor</th><th>Material Breakdown (Standard)</th><th>Labour &amp; Overheads</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>M20 RCC 1:1.5:3 (1 m&sup3;)</strong></td><td>1.54 &rarr; 1.54 m&sup3; dry</td><td>Cement 8.0 bags (400 kg), Sand 0.42 m&sup3;, Aggregate 0.84 m&sup3;</td><td>Mason 0.17, Mazdoor 2.0, Bhisti 0.9, Mixer/Vibrator + 1.5% water + 15% CP/OH</td></tr>
-              <tr><td><strong>1:4 Brickwork (1 m&sup3;)</strong></td><td>1.33 on 0.25 m&sup3; wet mortar = 0.33 m&sup3; dry</td><td>500 modular bricks (200&times;100&times;100 mm), Cement 1.9 bags, Sand 0.26 m&sup3;</td><td>Mason 0.70, Mazdoor 1.40, Bhisti 0.25 + scaffolding + 1.5% water + 15% CP/OH</td></tr>
-              <tr><td><strong>12 mm 1:4 Plaster (10 m&sup2;)</strong></td><td>0.12 m&sup3; + 20% = 0.144 m&sup3; &times; 1.33 = 0.192 m&sup3; dry</td><td>Cement 1.1 bags (55 kg), Sand 0.15 m&sup3;</td><td>Mason 0.65, Mazdoor 0.65, Bhisti 0.20 + 1.5% water + 15% CP/OH</td></tr>
-            </tbody>
-          </table>
+
+          <h4>3.3 Required Components of Every Rate Analysis</h4>
+          <p>Every complete rate analysis must display: <strong>Materials</strong> (qty, unit, rate), <strong>Labour</strong> (category, output, daily wage), <strong>Equipment/T&amp;P</strong> (hire rate, duration), <strong>Carriage</strong> (lead/lift), <strong>Sundries</strong> (defined basis), <strong>Water</strong> (% &amp; base), <strong>CP&amp;OH</strong> (% &amp; base), <strong>Labour Cess</strong> (1% where applicable), <strong>GST</strong> (verified tax applicability), and <strong>Rounded Unit Rate</strong>.</p>
+          <div class="plate-grid">
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Concrete (1.54), Mortar (1.33) & Brickwork (500/m³) Quantification" loading="lazy"><figcaption>Concrete (1.54), Mortar (1.33) &amp; Brickwork (500/m&sup3;) Quantification</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="CPWD Rate Analysis Cost Tree" loading="lazy"><figcaption>CPWD Rate Analysis Cost Breakdown (Mode 1 vs. Mode 2 OM 2024)</figcaption></figure>
+          </div>
+          <p class="code-source">Citations: CPWD DAR Vol. I (2023); CPWD OM 158/SE(TAS)/GST/2024/02-E (08/09 Aug 2024); IS 456:2000; B.N. Dutta.</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why do we multiply wet concrete volume by 1.54 and wet mortar volume by 1.33?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">To account for voids between dry sand/aggregate particles and shrinkage/bulking when water is added.</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>How many standard modular bricks (190×90×90 mm with 10 mm mortar) go into 1 m³ of brickwork?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">500 bricks per m³ (1 / (0.20 × 0.10 × 0.10)).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the exact sequence in CPWD OM dated 08/09 August 2024 for Rate Analysis?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Bare Cost W &rarr; +1% Water (WC) &rarr; +15% CP&amp;OH (Q) &rarr; +1% Labour Cess (S) &rarr; +18% GST (Gross Total). Pre-OM DSR/DAR 2023 rates are multiplied by 0.973.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why is 200 &times; 100 &times; 100 mm used to compute 500 bricks/m&sup3; when actual modular bricks are 190 &times; 90 &times; 90 mm?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">200 &times; 100 &times; 100 mm is the nominal size including a 10 mm mortar joint on each face; actual brick size is 190 &times; 90 &times; 90 mm.</div></div>
           </div>
-</article>
+        </article>
 
-        <article class="chapter" id="ch-4">
+                <article class="chapter" id="ch-4">
           <span class="chapter-num">Chapter 04</span>
-          <h3>Bar Bending Schedule (BBS) &amp; Earthwork Volumes</h3>
-          <p>Reinforcement steel is billed by weight in kilograms or metric tonnes, derived from a Bar Bending Schedule that lists bar mark, diameter, shape, number of bars, cutting length, and unit weight. Road, canal, and site grading earthwork is computed from cross-sectional areas along fixed chainage intervals.</p>
+          <h3>Bar Bending Schedule (IS 2502:1963 / IS 13920:2016) &amp; Earthwork Volumes</h3>
+          <p>Reinforcement steel is billed by weight in kg or metric tonnes from a Bar Bending Schedule (BBS), while road, canal, and site grading earthwork is computed from cross-sectional areas along fixed chainage intervals.</p>
 
-          <h4>BBS Cutting Length &amp; Bend Deductions</h4>
-          <p>When a bar is bent, the outer fibres stretch while the centre-line length remains slightly shorter than the sum of straight outer legs. IS 2502 specifies bend deductions and standard hook allowances per diameter <em>d</em>.</p>
+          <h4>4.1 BBS Unit Weight, Measurement Basis &amp; Standard Deductions</h4>
+          <p><span class="ep-tag ep-verified">IS 2502:1963 / IS 1786:2008 / IS 13920:2016</span> The formula <code>w = d&sup2; / 162.2</code> kg/m is an <strong>approximate theoretical unit-weight relationship</strong> derived from steel density 7,850 kg/m&sup3; (&pi; &times; 7850 / 4,000,000 &approx; 1 / 162.197). Always state whether bar dimensions are measured on the <strong>centre-line</strong> or <strong>outer-to-outer</strong> face:</p>
+          <ul>
+            <li><strong>Plain Mild Steel (Fe 250) vs. HYSD/TMT (Fe 415/500/550):</strong> Minimum mandrel diameter under IS 2502:1963 is <strong>2d</strong> for mild steel bars and <strong>4d</strong> (or higher for larger bars per IS 1786) for cold-worked/HYSD bars to prevent micro-cracking.</li>
+            <li><strong>Standard Hooks &amp; Seismic Stirrups:</strong> Under IS 2502:1963, a 180&deg; U-hook adds <strong>9d</strong> per hook (for centre-line allowance). Under <strong>IS 13920:2016</strong> (ductile seismic detailing), transverse stirrups require <strong>135&deg; hooks</strong> with a minimum straight extension of <strong>10d</strong> (not less than <strong>75 mm</strong>) into the concrete core.</li>
+            <li><strong>Bend Deductions (when summing outer leg lengths):</strong> 45&deg; bend = <strong>1d</strong>; 90&deg; bend = <strong>2d</strong>; 135&deg; bend = <strong>3d</strong>. Crank extra length at 45&deg; = <code>0.42 &times; H</code> (where H = clear vertical crank depth).</li>
+          </ul>
 
-          <div class="formula-box">Unit Weight of Steel (kg/m) = d&sup2; / 162.2 &nbsp;(where d is bar diameter in mm)<br>Standard Hook Allowance (180&deg;) = 9d per hook (or 10d for mild steel U-hook; 18d for both ends)<br>Crank / Bent-up Bar Extra Length = 0.42 &times; H &nbsp;(at 45&deg;, where H = effective vertical crank depth)<br>Bend Deductions: 45&deg; bend = 1d &nbsp;|&nbsp; 90&deg; bend = 2d &nbsp;|&nbsp; 135&deg; stirrup hook bend = 3d</div>
+          <h4>4.2 Derivation of Rectangular Stirrup Cutting Length</h4>
+          <div class="formula-box">Stirrup Cutting Length = 2(a + b) + 2(10d) &minus; 3(2d) &minus; 2(3d)</div>
+          <p><strong>Exact Derivation:</strong> Let <em>a</em> and <em>b</em> be the outer-to-outer dimensions of the closed rectangular stirrup (core width &amp; depth inside clear cover). Traversing the perimeter adds <code>2(a + b)</code>. Three corners have <strong>90&deg; bends</strong> (<code>&minus;3 &times; 2d</code>), while the 4th closing corner has <strong>two 135&deg; hooks</strong> (<code>&minus;2 &times; 3d</code>) plus <strong>two 10d</strong> hook extensions (<code>+2 &times; 10d</code>). Net adjustment = <code>+20d &minus; 6d &minus; 6d = +8d</code>, giving <code>2(a + b) + 8d</code> (or <code>2(a + b) + 12d</code> if 12d seismic extension is specified).</p>
 
-          <h4>Road &amp; Embankment Earthwork Formulas</h4>
-          <p>For a uniform formation width <em>B</em>, side slope <em>s</em>:1 (horizontal : vertical), and depth/height <em>d</em> at chainage interval <em>L</em>, the cross-sectional area at any station is <code>A = B&middot;d + s&middot;d&sup2;</code>.</p>
-
-          <div class="formula-box">Trapezoidal (Average End Area) Rule: V = (L / 2) &times; [A&#8321; + A&#8345; + 2(A&#8322; + A&#8323; + &hellip; + A&#8345;&#8331;&#8321;)]<br>Prismoidal (Simpson's) Rule (even intervals): V = (L / 3) &times; [A&#8321; + A&#8345; + 4(A&#8322; + A&#8324; + &hellip;) + 2(A&#8323; + A&#8325; + &hellip;)]<br>Mid-Sectional Area Method: V = (B&middot;d<sub>m</sub> + s&middot;d<sub>m</sub>&sup2;) &times; L &nbsp;where d<sub>m</sub> = (d&#8321; + d&#8322;) / 2</div>
+          <h4>4.3 Road &amp; Site Earthwork Formulas</h4>
+          <p>For formation width <em>B</em>, depth/height <em>d</em>, and side slope <em>s</em>:1 (horizontal : vertical) on each side, the symmetrical cross-sectional area is <code>A = B&middot;d + s&middot;d&sup2;</code>. For <strong>unequal side slopes</strong> <em>s<sub>1</sub></em>:1 and <em>s<sub>2</sub></em>:1: <code>A = B&middot;d + &frac12;(s<sub>1</sub> + s<sub>2</sub>)d&sup2;</code>.</p>
+          <div class="formula-box">Trapezoidal (Average End Area) Rule: V = (L / 2) &times; [A<sub>1</sub> + A<sub>n</sub> + 2(A<sub>2</sub> + A<sub>3</sub> + &hellip; + A<sub>n&minus;1</sub>)]<br>Prismoidal (Simpson's) Rule: V = (L / 3) &times; [A<sub>1</sub> + A<sub>n</sub> + 4(A<sub>2</sub> + A<sub>4</sub> + &hellip;) + 2(A<sub>3</sub> + A<sub>5</sub> + &hellip;)]<br><em>Conditions:</em> Requires <strong>equal chainage intervals L</strong> and an <strong>even number of intervals</strong> (odd number of cross-sections); assumes parabolic longitudinal variation (not universally "most accurate" for abrupt terrain breaks).</div>
+          <p><strong>Earthwork Volume States:</strong> Distinguish <strong>Excavated / Bank volume</strong> (natural in-situ ground, measured net per IS 1200 Part 1), <strong>Loose volume</strong> (after excavation expansion / <em>bulking</em>), and <strong>Compacted fill volume</strong> (after rolling <em>shrinkage</em>). Do <strong>not</strong> apply a generic 20&ndash;30% bulking factor to IS 1200 excavation quantities; haulage/fill factors depend on tested soil type.</p>
 
           <table class="ref-table">
             <thead>
-              <tr>
-                <th>Bar Diameter (mm)</th>
-                <th>Unit Weight (kg/m)</th>
-                <th>90&deg; Bend Deduction (2d)</th>
-                <th>180&deg; Hook (9d)</th>
-              </tr>
+              <tr><th>Bar Diameter (mm)</th><th>Unit Weight (d&sup2;/162.2)</th><th>90&deg; Bend Deduction (2d)</th><th>180&deg; Hook (9d)</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td>8 mm</td>
-                <td>0.395 kg/m</td>
-                <td>16 mm</td>
-                <td>72 mm</td>
-              </tr>
-              <tr>
-                <td>10 mm</td>
-                <td>0.617 kg/m</td>
-                <td>20 mm</td>
-                <td>90 mm</td>
-              </tr>
-              <tr>
-                <td>12 mm</td>
-                <td>0.888 kg/m</td>
-                <td>24 mm</td>
-                <td>108 mm</td>
-              </tr>
-              <tr>
-                <td>16 mm</td>
-                <td>1.578 kg/m</td>
-                <td>32 mm</td>
-                <td>144 mm</td>
-              </tr>
-              <tr>
-                <td>20 mm</td>
-                <td>2.466 kg/m</td>
-                <td>40 mm</td>
-                <td>180 mm</td>
-              </tr>
+              <tr><td>8 mm</td><td>0.395 kg/m</td><td>16 mm</td><td>72 mm</td></tr>
+              <tr><td>10 mm</td><td>0.617 kg/m</td><td>20 mm</td><td>90 mm</td></tr>
+              <tr><td>12 mm</td><td>0.888 kg/m</td><td>24 mm</td><td>108 mm</td></tr>
+              <tr><td>16 mm</td><td>1.578 kg/m</td><td>32 mm</td><td>144 mm</td></tr>
+              <tr><td>20 mm</td><td>2.466 kg/m</td><td>40 mm</td><td>180 mm</td></tr>
             </tbody>
           </table>
-        <div class="plate-grid">
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162" loading="lazy"><figcaption>Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162</figcaption></figure>
-</div>
-      
-          <h4>Worked BBS Deductions &amp; Earthwork Volume Formulas (IS 2502)</h4>
-          <table class="ref-table">
-            <thead>
-              <tr><th>Parameter / Formula</th><th>Standard Expression</th><th>Worked Check</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Stirrup Cutting Length</strong></td><td>2(a + b) + 2(10d) &minus; 3(2d) &minus; 2(3d)</td><td>a, b = core centre-to-centre; deduct three 90&deg; bends (2d) + two 135&deg; hooks (3d)</td></tr>
-              <tr><td><strong>Bent-up Crank Length</strong></td><td>L<sub>straight</sub> + 0.42 &middot; D (for 45&deg; crank)</td><td>For D = 300 mm crank depth, extra length = 0.42 &times; 300 = +126 mm</td></tr>
-              <tr><td><strong>Unit Steel Weight</strong></td><td>w = d&sup2; / 162.2  [kg/m]</td><td>12 mm bar = 144 / 162.2 = 0.888 kg/m; 16 mm = 1.578 kg/m</td></tr>
-              <tr><td><strong>Earthwork (Trapezoidal vs. Prismoidal)</strong></td><td>V<sub>trap</sub> = (L/2)[A<sub>0</sub> + A<sub>n</sub> + 2&Sigma;A<sub>mid</sub>]</td><td>V<sub>prism</sub> = (L/3)[A<sub>0</sub> + A<sub>n</sub> + 4&Sigma;A<sub>odd</sub> + 2&Sigma;A<sub>even</sub>] (most accurate; even intervals)</td></tr>
-            </tbody>
-          </table>
+          <div class="plate-grid">
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Bar Bending Schedule (BBS): Crank, Hooks & Unit Weight d²/162.2" loading="lazy"><figcaption>Bar Bending Schedule (BBS): Crank, Hooks &amp; Unit Weight d&sup2;/162.2</figcaption></figure>
+          </div>
+          <p class="code-source">Citations: IS 2502:1963 (reaffirmed 1990/1999); IS 1786:2008; IS 13920:2016; IS 1200 Part 1 &amp; Part 8; B.N. Dutta.</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the unit weight per metre of a 16 mm steel reinforcement bar?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">16² / 162.2 = 1.578 kg/m.</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>When is Simpson's / Prismoidal rule preferred over Trapezoidal rule for earthwork?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">When cross-sectional areas vary non-linearly along the alignment and the number of intervals is even.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why does the rectangular stirrup formula deduct 3(2d) and 2(3d)?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Because a closed stirrup has three 90&deg; bends (2d each) and two 135&deg; closing hooks (3d each) at the fourth corner.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What two conditions must hold before applying Simpson's / Prismoidal rule?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Equal chainage intervals L and an even number of intervals (odd number of cross-sections).</div></div>
           </div>
-</article>
+        </article>
 
-        <article class="chapter" id="ch-5">
+                <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
-          <h3>Valuation, Depreciation &amp; Sinking Fund</h3>
-          <p>Valuation determines the fair market price of a property at a given date for sale, mortgage, municipal taxation, or rent fixation. Cost reflects actual construction expenditure; value reflects present worth, which rises with location demand or falls with physical wear and obsolescence.</p>
+          <h3>Valuation, Depreciation, Sinking Fund &amp; Year's Purchase</h3>
+          <p>Valuation estimates the fair market price of a property at a given date for sale, mortgage, municipal taxation, or rent fixation. Cost reflects past expenditure; value reflects present worth.</p>
 
-          <h4>Market Value vs. Book Value &amp; Scrap vs. Salvage</h4>
+          <h4>5.1 Key Valuation Terminology</h4>
           <ul>
             <li><strong>Market Value:</strong> Price a property fetches in an open, competitive sale between a willing buyer and a willing seller.</li>
-            <li><strong>Book Value:</strong> Original construction cost minus total accumulated depreciation recorded in accounting books.</li>
-            <li><strong>Salvage Value:</strong> Value of a structure at the end of its utility period without being dismantled.</li>
-            <li><strong>Scrap Value:</strong> Value of dismantled materials (steel, timber, bricks) after deducting demolition cost; typically ~10% of original cost.</li>
+            <li><strong>Book Value:</strong> Original construction cost minus total accumulated depreciation recorded in accounts.</li>
+            <li><strong>Replacement Cost:</strong> Current cost of constructing an equivalent structure with modern materials/methods at present rates.</li>
+            <li><strong>Salvage Value vs. Scrap Value:</strong> Per standard Indian valuation texts (B.N. Dutta), <strong>Salvage Value</strong> is the estimated value of a built asset at the end of its utility period <em>without</em> being dismantled; <strong>Scrap Value</strong> is the net value of dismantled materials (steel, timber, bricks) minus demolition cost. (An example value such as 10% of original cost is an <em>illustrative textbook assumption</em>, not a universal rule.)</li>
           </ul>
 
-          <h4>Depreciation &amp; Capitalisation Formulas</h4>
-          <div class="formula-box">Straight-Line Method: Annual Depreciation D = (C &minus; S) / n<br>Constant Percentage (Declining Balance): D<sub>rate</sub> = 1 &minus; (S / C)<sup>1/n</sup> &nbsp;|&nbsp; Value after m yrs = C(1 &minus; D<sub>rate</sub>)<sup>m</sup><br>Sinking Fund Annual Instalment: I = S &middot; i / [(1 + i)<sup>n</sup> &minus; 1]<br>Year's Purchase (YP): YP = 1 / (i<sub>r</sub> + i<sub>s</sub>) &nbsp;(dual rate) &nbsp;or&nbsp; YP = 1 / i &nbsp;(perpetuity)<br>Capitalised Value = Net Annual Rent &times; Year's Purchase (YP)</div>
+          <h4>5.2 Depreciation, Sinking Fund &amp; Capitalisation Formulas</h4>
+          <div class="formula-box">Straight-Line Method: Annual Depreciation D = (C &minus; S) / n<br>Constant Percentage (Declining Balance): D<sub>rate</sub> = 1 &minus; (S / C)<sup>1/n</sup> &nbsp;|&nbsp; Value after m yrs = C(1 &minus; D<sub>rate</sub>)<sup>m</sup><br>Sinking Fund Annual Instalment: I = S<sub>target</sub> &middot; i / [(1 + i)<sup>n</sup> &minus; 1]<br><em>Symbols:</em> C = original cost, S = scrap/residual value, n = useful life (yrs), S<sub>target</sub> = capital to be accumulated (typically replacement cost &minus; residual value), i = annual compound interest rate (decimal), I = annual sinking fund instalment.<br>Single-Rate YP (Perpetuity): YP = 1 / i<sub>p</sub> &nbsp;|&nbsp; Dual-Rate YP (Terminable): YP = 1 / [i<sub>p</sub> + i<sub>s</sub> / ((1 + i<sub>s</sub>)<sup>n</sup> &minus; 1)]<br>Capitalised Value = Net Annual Income &times; Year's Purchase (YP), where Net Annual Income = Gross Rent &minus; Outgoings (repairs, taxes, insurance, management, sinking fund)</div>
+
+          <h4>5.3 Principal Valuation Methods &amp; Worked Arithmetic</h4>
+          <ul>
+            <li><strong>Rental Method:</strong> Capitalise Net Annual Income using YP based on prevailing yield rate <em>i<sub>p</sub></em>.</li>
+            <li><strong>Direct Comparison Method:</strong> Compare recent sales of similar nearby properties adjusted for location, frontage, and condition.</li>
+            <li><strong>Land &amp; Building Method:</strong> Market value of land + depreciated replacement cost of building.</li>
+          </ul>
 
           <table class="ref-table">
             <thead>
-              <tr>
-                <th>Depreciation Method</th>
-                <th>Annual Charge Behaviour</th>
-                <th>Typical Application</th>
-              </tr>
+              <tr><th>Worked Check</th><th>Inputs &amp; Formula</th><th>Verified Result</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>Straight-Line</strong></td>
-                <td>Uniform every year: (C &minus; S) / n</td>
-                <td>Standard municipal &amp; exam valuation</td>
-              </tr>
-              <tr>
-                <td><strong>Constant Percentage</strong></td>
-                <td>High in early years, tapers off geometrically</td>
-                <td>Plant, machinery, and tax accounting</td>
-              </tr>
-              <tr>
-                <td><strong>Sinking Fund</strong></td>
-                <td>Accumulates compound interest at rate <em>i</em> to recover capital <em>S</em></td>
-                <td>Long-life RCC/masonry buildings</td>
-              </tr>
-              <tr>
-                <td><strong>Quantity Survey</strong></td>
-                <td>Detailed inspection of remaining life per component</td>
-                <td>Refurbishment &amp; forensic valuation</td>
-              </tr>
+              <tr><td><strong>Straight-Line Depreciation</strong></td><td>C = &#8377;50.00 L, Assumed S = &#8377;5.00 L (10% example), n = 60 yrs &rarr; D = (50 &minus; 5)/60</td><td><strong>&#8377;0.75 Lakh / year</strong></td></tr>
+              <tr><td><strong>Sinking Fund Instalment</strong></td><td>S<sub>target</sub> = &#8377;45.00 L, n = 60 yrs, i = 4% (0.04) &rarr; I = 45 &times; 0.04 / (1.04<sup>60</sup> &minus; 1) = 45 &times; 0.004202</td><td><strong>&#8377;0.1891 Lakh / year</strong></td></tr>
+              <tr><td><strong>Rental Capitalisation</strong></td><td>Gross Rent = &#8377;3,60,000/yr; Outgoings = &#8377;60,000/yr &rarr; Net = &#8377;3,00,000/yr; Yield i<sub>p</sub> = 8% (YP = 12.5)</td><td><strong>&#8377;37,50,000</strong></td></tr>
             </tbody>
           </table>
-        <div class="plate-grid">
-<figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund" loading="lazy"><figcaption>Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund</figcaption></figure>
-</div>
-      
-          <h4>Worked Valuation, Depreciation &amp; Sinking Fund Table</h4>
-          <table class="ref-table">
-            <thead>
-              <tr><th>Concept</th><th>Formula</th><th>Worked Example</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Straight-Line Depreciation</strong></td><td>D = (C &minus; S) / n</td><td>Cost C = 50 L, Scrap S = 5 L (10%), Life n = 60 yr &rarr; D = 0.75 L/yr</td></tr>
-              <tr><td><strong>Sinking Fund Installment</strong></td><td>I = S<sub>cap</sub> &middot; i / [(1 + i)<sup>n</sup> &minus; 1]</td><td>To accumulate 45 L in 60 yr at i = 4% &rarr; I = 45 &times; 0.0042 = 0.189 L/yr</td></tr>
-              <tr><td><strong>Year&rsquo;s Purchase (YP)</strong></td><td>YP = 100 / R  (or 1 / (i<sub>p</sub> + s))</td><td>At 8% yield &rarr; YP = 100 / 8 = 12.5; Capitalized Value = Net Rent &times; YP</td></tr>
-            </tbody>
-          </table>
+          <div class="plate-grid">
+            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Valuation, Straight-Line / Constant-% Depreciation & Sinking Fund" loading="lazy"><figcaption>Valuation, Straight-Line / Constant-% Depreciation &amp; Sinking Fund</figcaption></figure>
+          </div>
+          <p class="code-source">Citations: B.N. Dutta (Valuation); CPWD Valuation &amp; Depreciation Guidelines.</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Scrap Value and Salvage Value?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Scrap Value is the dismantled material value at the end of utility life (~10% of cost); Salvage Value is the value of an asset without dismantling.</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>How is Capitalized Value calculated from Net Annual Rent?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Capitalized Value = Net Annual Rent × Year's Purchase (YP = 100 / Rate of Return).</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why must Outgoings be subtracted from Gross Rent before multiplying by Year's Purchase?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Because Capitalised Value reflects Net Annual Income (after deducting taxes, repairs, management, insurance, and sinking fund), not gross rent.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the difference between Single-Rate YP and Dual-Rate YP?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Single-rate YP (1/i_p) applies to perpetual income (like freehold land); Dual-rate YP adds the sinking fund accumulation factor s = i_s / [(1+i_s)^n &minus; 1] for finite-life buildings.</div></div>
           </div>
-</article>
+        </article>
 
-        <article class="chapter" id="ch-6">
+                <article class="chapter" id="ch-6">
           <span class="chapter-num">Chapter 06</span>
-          <h3>Tenders, Contracts &amp; Specifications</h3>
-          <p>A tender is a contractor's written offer to execute specified work within a stipulated time and cost. Once accepted by the client, the tender, drawings, general conditions, and technical specifications form a legally binding contract.</p>
+          <h3>Tenders, Contracts, CPWD Works Manual 2022 Securities &amp; Clause 10CC Escalation</h3>
+          <p>A tender is a contractor's written offer to execute specified work within a stipulated time and cost. Once accepted, the tender, drawings, General Conditions of Contract (GCC), and technical specifications form a binding contract.</p>
 
-          <h4>Contract Types &amp; Risk Allocation</h4>
+          <h4>6.1 Contract Types &amp; Risk Allocation</h4>
           <table class="ref-table">
             <thead>
-              <tr>
-                <th>Contract Type</th>
-                <th>Payment Mechanism</th>
-                <th>When Used</th>
-              </tr>
+              <tr><th>Contract Type</th><th>Payment Mechanism</th><th>When Used</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>Item-Rate (Unit Price)</strong></td>
-                <td>Contractor quotes rates against each BOQ item; paid on actual measured quantities</td>
-                <td>Public works (CPWD/PWD) where final quantities may vary</td>
-              </tr>
-              <tr>
-                <td><strong>Percentage-Rate</strong></td>
-                <td>Contractor quotes a single % above or below the department's DSR schedule</td>
-                <td>Routine civil works with fixed schedules of rates</td>
-              </tr>
-              <tr>
-                <td><strong>Lump-Sum</strong></td>
-                <td>Fixed total price for complete work per drawings &amp; specifications</td>
-                <td>Fully designed buildings with minimal expected variations</td>
-              </tr>
-              <tr>
-                <td><strong>Cost-Plus (Fee / %)</strong></td>
-                <td>Actual audited cost reimbursed + fixed fee or % overhead/profit</td>
-                <td>Urgent, repair, or undefined-scope works</td>
-              </tr>
-              <tr>
-                <td><strong>EPC / Turnkey</strong></td>
-                <td>Single-point responsibility for design, procurement, and commissioning</td>
-                <td>Infrastructure, industrial plants, and design-build projects</td>
-              </tr>
+              <tr><td><strong>Item-Rate (Unit Price)</strong></td><td>Contractor quotes rates per BOQ item; paid on actual measured quantities</td><td>Public works (CPWD/PWD) where foundation/site quantities vary</td></tr>
+              <tr><td><strong>Percentage-Rate</strong></td><td>Single % above or below department's DSR schedule</td><td>Routine civil works with fixed schedules of rates</td></tr>
+              <tr><td><strong>Lump-Sum</strong></td><td>Fixed total price for complete work per drawings &amp; specifications</td><td>Fully designed repetitive buildings with minimal variations</td></tr>
+              <tr><td><strong>Cost-Plus (Fee / %)</strong></td><td>Actual audited cost reimbursed + fixed fee or % overhead/profit</td><td>Urgent, repair, or undefined-scope works</td></tr>
+              <tr><td><strong>EPC / Turnkey</strong></td><td>Single-point responsibility for design, procurement, and commissioning</td><td>Infrastructure, industrial plants, and design-build projects</td></tr>
             </tbody>
           </table>
 
-          <h4>Financial Securities, Advances &amp; Escalation</h4>
-          <div class="formula-box">Earnest Money Deposit (EMD): 1% &ndash; 2% of estimated cost (submitted with tender; forfeited if bidder backs out)<br>Security Deposit (SD): 5% &ndash; 10% of contract value (EMD adjusted + retention deducted from running bills)<br>Mobilisation Advance: 5% &ndash; 10% of contract value against bank guarantee; recovered pro-rata from RA bills<br>Price Escalation (CPWD 10CC): &Delta;V = W &times; [P<sub>m</sub>(M<sub>1</sub>&minus;M<sub>0</sub>)/M<sub>0</sub> + P<sub>l</sub>(L<sub>1</sub>&minus;L<sub>0</sub>)/L<sub>0</sub> + P<sub>f</sub>(F<sub>1</sub>&minus;F<sub>0</sub>)/F<sub>0</sub>]</div>
-
-          <p><strong>Specifications:</strong> Brief specifications accompany preliminary estimates to define broad material class (e.g., first-class brickwork, M20 concrete). Detailed specifications form part of the contract document and prescribe material quality, mix proportions, workmanship tolerances, curing duration, and mode of measurement under IS 1200.</p>
-        
-          <h4>Tenders, Earnest Money, Security Deposit &amp; Contract Types</h4>
+          <h4>6.2 CPWD Works Manual 2022 Financial Securities &amp; GCC Provisions</h4>
           <table class="ref-table">
             <thead>
-              <tr><th>Contract / Deposit</th><th>Standard Percentage / Mechanism</th><th>Risk &amp; Use Case</th></tr>
+              <tr><th>Security / Provision</th><th>CPWD Works Manual 2022 / GCC Rule</th><th>Purpose &amp; Notes</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>Earnest Money Deposit (EMD)</strong></td><td>~2% of Estimated Cost (submitted with tender)</td><td>Guarantees bidder won&rsquo;t withdraw; refunded to unsuccessful bidders</td></tr>
-              <tr><td><strong>Security Deposit (SD)</strong></td><td>5&ndash;10% of Contract Value (incl. EMD + retention)</td><td>Held until Defect Liability Period (DLP, 6&ndash;12 months) passes</td></tr>
-              <tr><td><strong>Item-Rate vs. Lump-Sum</strong></td><td>Item-Rate: paid per measured BOQ qty; Lump-Sum: fixed total</td><td>Item-Rate suits variable foundations; Lump-Sum suits repetitive standard buildings</td></tr>
-              <tr><td><strong>EPC / Turnkey</strong></td><td>Single contractor handles Design + Build + Commissioning</td><td>Fast-track delivery; minimal owner scope changes permitted</td></tr>
+              <tr><td><strong>Earnest Money Deposit (EMD)</strong></td><td>Up to &#8377;10 Crore: <strong>2%</strong> of estimated cost put to tender.<br>Above &#8377;10 Crore: <strong>&#8377;20 lakh + 1%</strong> of amount exceeding &#8377;10 Crore.<br>Petty works &le; &#8377;25,000: EMD may be dispensed with at EE's discretion.</td><td>Bid security submitted with tender; refunded to unsuccessful bidders (verify subsequent GFR/CPWD circulars for latest relaxations).</td></tr>
+              <tr><td><strong>Performance Guarantee (PG)</strong></td><td><strong>5% of contract/tendered amount</strong> (per CPWD Works Manual 2022 / as prescribed in NIT).</td><td><strong>Distinct from Security Deposit:</strong> furnished post-LoI to guarantee contract performance until completion.</td></tr>
+              <tr><td><strong>Security Deposit (SD)</strong></td><td><strong>2.5% of tendered value</strong> under standard CPWD GCC (recovered via running bills; varies by agency/NIT &mdash; do not assume 5&ndash;10% universally).</td><td>Held through the Defect Liability Period (DLP).</td></tr>
+              <tr><td><strong>Mobilisation Advance &amp; DLP</strong></td><td>Governed by specific <strong>GCC &amp; NIT/Schedule F</strong> clauses (not an automatic 5&ndash;10% entitlement; requires Bank Guarantee &amp; interest where stipulated). DLP varies by work category and tender.</td><td>Check exact contract Schedule F before quoting percentages or durations.</td></tr>
             </tbody>
           </table>
+
+          <h4>6.3 Complete CPWD GCC Clause 10CC Price Escalation Structure</h4>
+          <p>Applicable to long-duration contracts (typically &gt; 18 months) where Clause 10CC is stipulated in Schedule F (note: cement &amp; steel are normally adjusted separately under <strong>Clause 10CA</strong>):</p>
+          <div class="formula-box">Eligible Work Cost: <strong>W = N &minus; (K + L)</strong>, where N = 0.85 &times; M (85% of gross work done M, keeping 15% fixed for CP&amp;OH), K = dept-supplied material (Cl. 10), L = fixed-charge services (Cl. 34)<br>Material Component: <strong>V<sub>m</sub> = W &times; (X<sub>m</sub> / 100) &times; [(MI &minus; MI<sub>0</sub>) / MI<sub>0</sub>]</strong> &nbsp;(All-India WPI)<br>Labour Component: <strong>V<sub>l</sub> = W &times; (X<sub>l</sub> / 100) &times; [(LI &minus; LI<sub>0</sub>) / LI<sub>0</sub>]</strong> &nbsp;(Notified minimum wage)<br>POL / Fuel Component: <strong>V<sub>f</sub> = W &times; (X<sub>f</sub> / 100) &times; [(FI &minus; FI<sub>0</sub>) / FI<sub>0</sub>]</strong> &nbsp;(HSD / fuel WPI)<br>Weightages X<sub>m</sub>, X<sub>l</sub>, X<sub>f</sub> are specified in <strong>Schedule F</strong>; base indices (<sub>0</sub>) are those on last date of tender receipt.</div>
+
+          <p><strong>Specifications:</strong> Brief specifications accompany preliminary estimates to define broad material class. Detailed specifications form part of the contract document and prescribe material quality, mix proportions, workmanship tolerances, curing, and IS 1200 mode of measurement.</p>
+          <p class="code-source">Citations: CPWD Works Manual 2022; CPWD General Conditions of Contract (GCC) Clauses 10CA &amp; 10CC.</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the standard Earnest Money Deposit (EMD) vs. Security Deposit percentage in CPWD contracts?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">EMD is ~2% submitted with the bid; Security Deposit is 5–10% held through the Defect Liability Period.</div></div>
-            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why is an Item-Rate contract safer than Lump-Sum when subsurface soil is uncertain?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Because actual excavated/foundation quantities are measured and paid per unit rate rather than guessed upfront.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>What is the EMD slab under CPWD Works Manual 2022 for a &#8377;15 Crore tender?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">&#8377;20 lakh (2% on first &#8377;10 Cr) + 1% on &#8377;5 Cr = &#8377;25 lakh.</div></div>
+            <div class="chapter-check-item"><div class="chapter-check-q"><span>Why does CPWD Clause 10CC define N = 0.85 &times; M instead of 1.00 &times; M?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">15% is excluded as fixed contractor's overheads and profit, so escalation applies only to the 85% actual work cost component (minus departmental materials K and fixed services L).</div></div>
           </div>
-</article>
+        </article>
       </section>
 
       <!-- ==================== PART II: SOLVED PYQs ==================== -->
@@ -564,12 +422,22 @@
 
 <!-- EST-NOTES-START:est-exam-predictor -->
         <div class="mental-model" style="margin-bottom:18px;border-left:4px solid var(--accent);">
-          <strong>2026 Exam Predictor &amp; High-Frequency Themes (Dec 2018 – Dec 2025):</strong>
-          Every SPA AR 5.06 paper repeats these 4 high-weight blocks:
-          (1) <strong>Centerline / Long-Wall BOQ &amp; Abstract from Plan + Section</strong> (20 Marks compulsory: 2025 Q1, 2024, 2023, 2022, 2019, 2018);
-          (2) <strong>Area Definitions &amp; Preliminary Estimate Add-Ons</strong> (+12.5% electrical, +10% water/sanitary, +5% contingencies: 2025 Q2–Q3, 2024, 2023);
-          (3) <strong>CPWD Building Cost Index (BCI) Escalation Numerical</strong> (2025 Q4, 2024, 2022);
-          (4) <strong>CPWD DAR Rate Analysis (PCC 1:2:4 / Brickwork / Plaster)</strong> with 1% water, 15% COP &amp; 12% GST (2025 Q5, 2024, 2023, 2019).
+          <strong>PYQ Frequency Analysis &amp; Revision Priorities (Authenticated Archive: Dec 2019 &ndash; Dec 2025):</strong>
+          Computed directly from the 15 merged PYQ groups in this bank (note: Dec 2025 drawing sheet is not in the local scanned archive and is flagged for source verification; no 2026 exam data exists).
+          <div class="table-scroll" style="margin-top:8px;">
+            <table class="ref-table">
+              <thead>
+                <tr><th>Topic Cluster</th><th>Merged Groups</th><th>Years Asked</th><th>Marks Weight</th><th>Type</th><th>Revision Priority</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Quantity Take-off (C/L &amp; Long-Wall BOQ)</strong></td><td>5 (<code>Q11&ndash;Q15</code>)</td><td>2019, 2022, 2023, 2024, 2025</td><td>20 Marks each (Compulsory Q1)</td><td>Numerical / Drawing</td><td><strong>Core Compulsory</strong></td></tr>
+                <tr><td><strong>Estimation Theory, Sanctions &amp; Distinctions</strong></td><td>2 (<code>Q01, Q03</code>)</td><td>2019, 2022, 2023, 2024, 2025</td><td>5&ndash;10 Marks / paper</td><td>Theory / Differentiation</td><td><strong>High</strong></td></tr>
+                <tr><td><strong>Area Definitions &amp; Preliminary Estimates</strong></td><td>3 (<code>Q02, Q05, Q06</code>)</td><td>2019, 2022, 2023, 2024, 2025</td><td>5&ndash;10 Marks / paper</td><td>Theory + Numerical</td><td><strong>High</strong></td></tr>
+                <tr><td><strong>Rate Analysis &amp; Material Quantification</strong></td><td>3 (<code>Q07, Q08, Q09</code>)</td><td>2019, 2022, 2023, 2024, 2025</td><td>6&ndash;10 Marks / paper</td><td>Theory + Numerical</td><td><strong>High</strong></td></tr>
+                <tr><td><strong>Building Cost Index (BCI) &amp; MCQs</strong></td><td>2 (<code>Q04, Q10</code>)</td><td>2019, 2022, 2023, 2024</td><td>10 Marks / paper</td><td>Theory + MCQ / Numerical</td><td><strong>Medium-High</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 <!-- EST-NOTES-END:est-exam-predictor -->
 <article class="q-card" id="EST-Q01" data-qid="EST-Q01" data-session="Dec 2023 Dec 2024 Dec 2022 Dec 2019 Dec 2025" data-topic="Estimation Theory &amp; Sanctions" data-type="Theory / Short Note" data-repeated="true">
@@ -620,7 +488,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -641,7 +509,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -722,7 +590,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -821,7 +689,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -900,7 +768,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1029,7 +897,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1067,7 +935,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1106,7 +974,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1180,7 +1048,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1278,7 +1146,7 @@
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Base = 100</span><span class="key-chip">EWS vs Premium</span><span class="key-chip">Lagging Indicator</span></div>
           <hr class="ans-divider">
@@ -1345,13 +1213,11 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="mental-model"><strong>Mental Model:</strong> Total Plinth Area = <code>15 floors × 2,500 Sqm = 37,500 Sqm</code>. Check height adjustment beyond 3.5m (400mm extra).</div>
     <div class="exam-answer"><h3>Worked Calculation — 15-Storey Building</h3>
             <table class="exam-table">
-              <tr><th>Step</th><th>Calculation</th><th>Value</th></tr>
-              <tr><td>Total Plinth Area (15 floors)</td><td>15 × 2,500 Sqm</td><td><strong>37,500 Sqm</strong></td></tr>
-              <tr><td>Base PAR (for 3.9m floor height)</td><td>₹25,000 / Sqm</td><td>₹93,75,00,000 (₹93.75 Cr)</td></tr>
-              <tr><td>Extra Height Adjustment (3.9m − 3.5m = 400mm)</td><td>(400 / 300) × ₹450 = ₹600 / Sqm</td><td>+ ₹2,25,00,000 (₹2.25 Cr)</td></tr>
-              <tr><th colspan="2">Total Cost (with height extra ₹25,600/Sqm)</th><th>₹96,00,00,000 (₹96.00 Cr)</th></tr>
+              <tr><th>Interpretation (Governs by Original Wording)</th><th>Rate / Sqm</th><th>Total Cost (37,500 Sqm)</th></tr>
+              <tr><td><strong>Case A:</strong> ₹25,000/Sqm already applies to 3.9 m storey height</td><td>₹25,000 / Sqm</td><td><strong>₹93,75,00,000 (₹93.75 Cr)</strong></td></tr>
+              <tr><td><strong>Case B:</strong> ₹25,000/Sqm is base 3.5 m rate + extra ₹450 per 300 mm for 400 mm = +₹600/Sqm</td><td>₹25,600 / Sqm</td><td><strong>₹96,00,00,000 (₹96.00 Cr)</strong></td></tr>
             </table>
-            <p><em>Exam Note:</em> Mention both ₹93.75 Cr (if ₹25,000 already includes 3.9m) and ₹96.00 Cr (adding ₹600/Sqm for 400mm above 3.5m).</p></div>
+            <p><span class="ep-tag ep-assumption">Ambiguous Wording</span> Because the Dec 2024 paper states both &ldquo;for a floor height of 3.9 m&rdquo; and &ldquo;extra beyond 3.5 m&rdquo;, show both Case A and Case B explicitly rather than silently choosing one.</p></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch a 15-floor stack (2,500 Sqm each) with 3.9m floor-to-floor height.
           
           </div>
@@ -1361,7 +1227,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="key-chips"><span class="key-chip">37,500 Sqm</span><span class="key-chip">PAR ₹25,000</span><span class="key-chip">₹93.75–96.00 Cr</span></div>
           <hr class="ans-divider">
           <h4>5-b &mdash; Find the preliminary cost of the enclosed sketch with the following data: i. Cost ...</h4>
-          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, add 300mm wall footprint (~16 Sqm) + Mumty (12 Sqm) for <strong>Plinth Area (~80.62 Sqm)</strong>.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, exact outer plan 9.30 &times; 7.60 = 70.68 Sqm + Mumty 12.00 Sqm for <strong>Plinth Area (82.68 Sqm incl. Mumty)</strong>.</div>
     <div class="exam-answer"><h3>1. Area Calculation</h3>
             <table class="exam-table">
               <tr><th>Room</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
@@ -1371,19 +1237,20 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td>Drawing Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><td>Dining Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><th colspan="2">Total Carpet Area (Ground Floor)</th><th>52.62 Sqm</th></tr>
-              <tr><td colspan="2">Add 300mm Wall Area (~16.00 Sqm) + Terrace Mumty (12.00 Sqm)</td><td>28.00 Sqm</td></tr>
-              <tr><th colspan="2">Total Plinth Area (approx.)</th><th>80.62 Sqm</th></tr>
+              <tr><td colspan="2">Exact Wall + Stair Footprint from 9.30 m &times; 7.60 m Outer Plan (70.68 &minus; 52.62)</td><td>18.06 Sqm</td></tr>
+              <tr><td colspan="2">Ground Floor Plinth Area (9.30 &times; 7.60 m) + Terrace Mumty (12.00 Sqm per drawing)</td><td><strong>70.68 + 12.00 Sqm</strong></td></tr>
+              <tr><th colspan="2">Total Plinth Area (Verified from Plan)</th><th>82.68 Sqm</th></tr>
             </table>
             <h3>2. Preliminary Cost Estimate</h3>
             <table class="exam-table">
               <tr><th>Item</th><th>% / Rate</th><th>Amount (₹)</th></tr>
-              <tr><td>i. Cost of Building (80.62 Sqm)</td><td>₹20,000 / Sqm</td><td>16,12,400.00</td></tr>
-              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,12,868.00</td></tr>
-              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,124.00</td></tr>
-              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>32,248.00</td></tr>
-              <tr><th colspan="2">Sub-total</th><th>17,73,640.00</th></tr>
-              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
-              <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
+              <tr><td>i. Cost of Building (82.68 Sqm)</td><td>₹20,000 / Sqm</td><td>16,53,600.00</td></tr>
+              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,15,752.00</td></tr>
+              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,536.00</td></tr>
+              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>33,072.00</td></tr>
+              <tr><th colspan="2">Sub-total</th><th>18,18,960.00</th></tr>
+              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,81,896.00</td></tr>
+              <tr><th colspan="2">Total Preliminary Cost</th><th>₹20,00,856.00</th></tr>
             </table></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
           
@@ -1391,10 +1258,10 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
     
           <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
           <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
-          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹20.01 Lakh</span></div>
           <hr class="ans-divider">
           <h4>5-c &mdash; iv. Cost of Sanitary installations @ 2% of the Building cost v. Contingencies @ 5 ...</h4>
-          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, add 300mm wall footprint (~16 Sqm) + Mumty (12 Sqm) for <strong>Plinth Area (~80.62 Sqm)</strong>.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, exact outer plan 9.30 &times; 7.60 = 70.68 Sqm + Mumty 12.00 Sqm for <strong>Plinth Area (82.68 Sqm incl. Mumty)</strong>.</div>
     <div class="exam-answer"><h3>1. Area Calculation</h3>
             <table class="exam-table">
               <tr><th>Room</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
@@ -1404,27 +1271,28 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td>Drawing Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><td>Dining Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><th colspan="2">Total Carpet Area (Ground Floor)</th><th>52.62 Sqm</th></tr>
-              <tr><td colspan="2">Add 300mm Wall Area (~16.00 Sqm) + Terrace Mumty (12.00 Sqm)</td><td>28.00 Sqm</td></tr>
-              <tr><th colspan="2">Total Plinth Area (approx.)</th><th>80.62 Sqm</th></tr>
+              <tr><td colspan="2">Exact Wall + Stair Footprint from 9.30 m &times; 7.60 m Outer Plan (70.68 &minus; 52.62)</td><td>18.06 Sqm</td></tr>
+              <tr><td colspan="2">Ground Floor Plinth Area (9.30 &times; 7.60 m) + Terrace Mumty (12.00 Sqm per drawing)</td><td><strong>70.68 + 12.00 Sqm</strong></td></tr>
+              <tr><th colspan="2">Total Plinth Area (Verified from Plan)</th><th>82.68 Sqm</th></tr>
             </table>
             <h3>2. Preliminary Cost Estimate</h3>
             <table class="exam-table">
               <tr><th>Item</th><th>% / Rate</th><th>Amount (₹)</th></tr>
-              <tr><td>i. Cost of Building (80.62 Sqm)</td><td>₹20,000 / Sqm</td><td>16,12,400.00</td></tr>
-              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,12,868.00</td></tr>
-              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,124.00</td></tr>
-              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>32,248.00</td></tr>
-              <tr><th colspan="2">Sub-total</th><th>17,73,640.00</th></tr>
-              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
-              <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
+              <tr><td>i. Cost of Building (82.68 Sqm)</td><td>₹20,000 / Sqm</td><td>16,53,600.00</td></tr>
+              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,15,752.00</td></tr>
+              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,536.00</td></tr>
+              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>33,072.00</td></tr>
+              <tr><th colspan="2">Sub-total</th><th>18,18,960.00</th></tr>
+              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,81,896.00</td></tr>
+              <tr><th colspan="2">Total Preliminary Cost</th><th>₹20,00,856.00</th></tr>
             </table></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
-          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹20.01 Lakh</span></div>
           <hr class="ans-divider">
           <h4>5-d &mdash; CPWD Cost Index Numerical (143 vs 100)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> <code>Present Cost = Base Cost &times; (Present BCI / Base BCI)</code>. Here <code>₹3,90,00,000 &times; (143 / 100) = <strong>₹5,57,70,000 (₹5.577 Crore)</strong></code> — a +43% escalation!</div>
@@ -1511,7 +1379,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="key-chips"><span class="key-chip">Plinth 49.68 Sqm</span><span class="key-chip">Carpet 42.00 Sqm</span><span class="key-chip">Total ₹8,47,305</span></div>
           <hr class="ans-divider">
           <h4>6-b &mdash; Find the Plinth area and the carpet area in the enclosed sketch</h4>
-          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, add 300mm wall footprint (~16 Sqm) + Mumty (12 Sqm) for <strong>Plinth Area (~80.62 Sqm)</strong>.</div>
+          <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, exact outer plan 9.30 &times; 7.60 = 70.68 Sqm + Mumty 12.00 Sqm for <strong>Plinth Area (82.68 Sqm incl. Mumty)</strong>.</div>
     <div class="exam-answer"><h3>1. Area Calculation</h3>
             <table class="exam-table">
               <tr><th>Room</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
@@ -1521,19 +1389,20 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td>Drawing Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><td>Dining Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
               <tr><th colspan="2">Total Carpet Area (Ground Floor)</th><th>52.62 Sqm</th></tr>
-              <tr><td colspan="2">Add 300mm Wall Area (~16.00 Sqm) + Terrace Mumty (12.00 Sqm)</td><td>28.00 Sqm</td></tr>
-              <tr><th colspan="2">Total Plinth Area (approx.)</th><th>80.62 Sqm</th></tr>
+              <tr><td colspan="2">Exact Wall + Stair Footprint from 9.30 m &times; 7.60 m Outer Plan (70.68 &minus; 52.62)</td><td>18.06 Sqm</td></tr>
+              <tr><td colspan="2">Ground Floor Plinth Area (9.30 &times; 7.60 m) + Terrace Mumty (12.00 Sqm per drawing)</td><td><strong>70.68 + 12.00 Sqm</strong></td></tr>
+              <tr><th colspan="2">Total Plinth Area (Verified from Plan)</th><th>82.68 Sqm</th></tr>
             </table>
             <h3>2. Preliminary Cost Estimate</h3>
             <table class="exam-table">
               <tr><th>Item</th><th>% / Rate</th><th>Amount (₹)</th></tr>
-              <tr><td>i. Cost of Building (80.62 Sqm)</td><td>₹20,000 / Sqm</td><td>16,12,400.00</td></tr>
-              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,12,868.00</td></tr>
-              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,124.00</td></tr>
-              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>32,248.00</td></tr>
-              <tr><th colspan="2">Sub-total</th><th>17,73,640.00</th></tr>
-              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,77,364.00</td></tr>
-              <tr><th colspan="2">Total Preliminary Cost</th><th>₹19,51,004.00</th></tr>
+              <tr><td>i. Cost of Building (82.68 Sqm)</td><td>₹20,000 / Sqm</td><td>16,53,600.00</td></tr>
+              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,15,752.00</td></tr>
+              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,536.00</td></tr>
+              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>33,072.00</td></tr>
+              <tr><th colspan="2">Sub-total</th><th>18,18,960.00</th></tr>
+              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,81,896.00</td></tr>
+              <tr><th colspan="2">Total Preliminary Cost</th><th>₹20,00,856.00</th></tr>
             </table></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
           
@@ -1541,7 +1410,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
     
           <div class="exam-trap"><strong>Marks You Lose Here:</strong> Including open balconies or chhajjas inside Plinth Area, or failing to state whether internal partition walls are excluded (IS 3861) or included (RERA Carpet Area).</div>
           <div class="code-source">Source: IS 3861:2002 (Method of Measurement of Plinth, Carpet and Rentable Areas) &amp; CPWD PAR</div>
-          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹19.51 Lakh</span></div>
+          <div class="key-chips"><span class="key-chip">Carpet 52.62 Sqm</span><span class="key-chip">Mumty 12 Sqm</span><span class="key-chip">PAR ₹20,000</span><span class="key-chip">Total ₹20.01 Lakh</span></div>
         </div>
       </article>
 
@@ -1594,7 +1463,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Admin vs Tech Sanction</span><span class="key-chip">BOQ vs Abstract</span><span class="key-chip">DSR vs DAR</span><span class="key-chip">Revised vs Supp.</span></div>
           <hr class="ans-divider">
@@ -1628,7 +1497,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
           <hr class="ans-divider">
@@ -1688,7 +1557,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
           <hr class="ans-divider">
@@ -1763,7 +1632,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Materials 65%</span><span class="key-chip">Labour 25%</span><span class="key-chip">1.5% Water</span><span class="key-chip">15% CP &amp; OH</span></div>
         </div>
@@ -1806,8 +1675,9 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td>Sundries (T&amp;P, Scaffolding)</td><td>L.S.</td><td>1.70 × 10</td><td>17.00</td></tr>
               <tr><th colspan="3">Sub-total (Materials + Labour + Sundries for 10 Cum)</th><th>34,186.29</th></tr>
               <tr><td>Add 1.5% Water Charges</td><td>1.5%</td><td>—</td><td>512.79</td></tr>
-              <tr><td>Add 15% Contractor's Profit &amp; Overheads</td><td>15%</td><td>—</td><td>5,127.94</td></tr>
-              <tr><th colspan="3">Total for 10 Cum → Rate per 1 Cum</th><th>₹39,827.02 → ₹3,982.70/Cum</th></tr>
+              <tr><td>Add 15% CP&amp;OH (<em>Exam Convention:</em> 15% on Base ₹34,186.29)</td><td>15%</td><td>—</td><td>5,127.94</td></tr>
+              <tr><th colspan="3">Total for 10 Cum (Base-CP&amp;OH Convention) &rarr; Rate per 1 Cum</th><th>₹39,827.02 &rarr; ₹3,982.70/Cum</th></tr>
+              <tr><td colspan="3"><em>Sequential Reconciliation (15% on ₹34,699.08 incl. Water = ₹5,204.86):</em></td><td><strong>₹39,903.94 &rarr; ₹3,990.39/Cum</strong></td></tr>
             </table></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box cost stack: Materials (78%) → Labour (22%) → +1.5% Water → +15% CP&OH.
           
@@ -1829,7 +1699,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td>Stone Aggregate 10 mm</td><td>0.22 cum</td><td>2,100.00</td><td>462.00</td></tr>
               <tr><td>Coarse Sand</td><td>0.45 cum</td><td>1,300.00</td><td>585.00</td></tr>
               <tr><td colspan="3"><strong>Subtotal A (Materials)</strong></td><td><strong>₹4,601.00</strong></td></tr>
-              <tr><td colspan="4"><strong>B. Labour &amp; Machinery (2025 Assumed DAR Wages)</strong></td></tr>
+              <tr><td colspan="4"><strong>B. Labour &amp; Machinery <span class="ep-tag ep-assumption">Assumed Daily Wages (Not Exam-Supplied)</span></strong></td></tr>
               <tr><td>Mason</td><td>0.10 day</td><td>950.00</td><td>95.00</td></tr>
               <tr><td>Beldar</td><td>1.65 day</td><td>750.00</td><td>1,237.50</td></tr>
               <tr><td>Bhisti</td><td>0.70 day</td><td>750.00</td><td>525.00</td></tr>
@@ -1840,8 +1710,18 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <tr><td colspan="3">Add <strong>1% Water Charges</strong> (on Prime Cost)</td><td>65.81</td></tr>
               <tr><td colspan="3">Cost incl. Water (₹6,646.81) + <strong>15% Contractor's Profit &amp; Overheads (COP)</strong></td><td>997.02</td></tr>
               <tr><td colspan="3">Subtotal before GST = ₹7,643.83 + <strong>12% GST</strong></td><td>917.26</td></tr>
-              <tr><td colspan="3"><strong>Final Rate per cum of PCC (1:2:4)</strong></td><td><strong>₹8,561.09 / cum</strong></td></tr>
+              <tr><td colspan="3"><strong>Final Rate per cum (Exam-Specified 1% Water + 15% COP + 12% GST)</strong></td><td><strong>₹8,561.09 / cum</strong></td></tr>
+              <tr><td colspan="3"><em>CPWD OM Aug 2024 Comparison (+1% Labour Cess ₹76.44 &rarr; ₹7,720.27 + 18% GST ₹1,389.65):</em></td><td><strong>₹9,109.92 / cum</strong></td></tr>
             </table>
+            <div class="formula-box" style="margin-top:10px;">
+              <strong>Interactive Wage &amp; Tax Check (Materials fixed at ₹4,601/cum):</strong>
+              Mason ₹<input id="raMason" type="number" value="950" style="width:68px;padding:2px 4px;">
+              Beldar ₹<input id="raBeldar" type="number" value="750" style="width:68px;padding:2px 4px;">
+              Bhisti ₹<input id="raBhisti" type="number" value="750" style="width:68px;padding:2px 4px;">
+              GST % <input id="raGst" type="number" value="12" style="width:52px;padding:2px 4px;">
+              <button type="button" class="btn btn-sm" onclick="var w=4601+0.1*(+raMason.value)+1.65*(+raBeldar.value)+0.7*(+raBhisti.value)+122.5;var wc=w*1.01;var q=wc*1.15;var g=q*(1+(+raGst.value)/100);raOut.textContent='Prime ₹'+w.toFixed(2)+' | Pre-GST ₹'+q.toFixed(2)+' | Final ₹'+g.toFixed(2)+'/cum';">Recalculate</button>
+              <span id="raOut" style="margin-left:8px;font-weight:700;">Final ₹8,561.09/cum</span>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the Rate Analysis stack bar showing Material (~54%), Labour/Plant (~23%), Water+COP (~12%), and GST (~11%) adding up to ₹8,561/cum.
             
@@ -1890,7 +1770,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
 Slab Thickness = 150 mm = 0.15 m
 Concrete Volume per Floor = 2,500 m² &times; 0.15 m = <strong>375 m³ / floor</strong>
 Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></div>
-<p><em>Dry Material Note:</em> Using 1.54 dry factor, 5,625 m³ wet concrete requires ~8,662.5 m³ dry ingredients (approx. 50,000+ bags cement in M25).</p>
+<p><em>Dry Material Note:</em> Using 1.54 dry factor, 5,625 m³ wet concrete requires ~8,662.5 m³ dry ingredients (approx. 45,338 bags cement for nominal 1:1.5:3 (M20); M25 requires design mix proportions).</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw one 2,500 Sqm slab plate of 0.15m thickness = 375 Cum.
           
@@ -1961,7 +1841,7 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
           <hr class="ans-divider">
@@ -2058,7 +1938,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">MCQ</span><span class="key-chip">IS 456 / CPWD</span><span class="key-chip">Quick Check</span></div>
           <hr class="ans-divider">
@@ -2693,7 +2573,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Flooring in Sqm</span><span class="key-chip">₹1,993 / Sqm</span><span class="key-chip">14.50–15.80 Sqm</span></div>
           <hr class="ans-divider">
@@ -2754,7 +2634,20 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <hr class="ans-divider">
           <h4>11-f &mdash; [Architectural Drawing Sheet (3/3) for Q 1: SECTION XX&#x27;, PLAN, and TYP. SEC. OF RC...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Always extract <strong>5 key numbers</strong> from any drawing sheet before calculating: Wall thickness, Column size, Room clear spans, Plinth-to-slab height, and Foundation depth.</div>
-    <div class="exam-answer"><h3>Extracted Drawing Specifications (Page 10)</h3>
+    <div class="exam-answer"><h3>Complete Verified Measurement Sheet &amp; Abstract of Cost (Dec 2023 Plan &amp; Section XX', Page 10)</h3>
+            <p><span class="ep-tag ep-verified">Verified from Page 10</span> Plan: Store Room (2.50 &times; 2.50 m) + Panel Room (2.50 &times; 3.30 m); 250 mm brick walls; 6 RCC columns (250 &times; 250 mm); outer plan = 3.00 &times; 6.55 m. Clear wall height under beams = 3.10 m; slab = 0.10 m; roof beam = 0.50 m below slab; plinth beam = 0.45 m.</p>
+            <div class="table-scroll">
+              <table class="exam-table">
+                <tr><th>Item (Any Two Required)</th><th>Measurement &amp; Deductions</th><th>Net Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
+                <tr><td><strong>(a) Raj Nagar Marble Flooring</strong></td><td>Store (2.50&times;2.50 = 6.25) + Panel (2.50&times;3.30 = 8.25)</td><td><strong>14.50 m&sup2;</strong></td><td>1,993</td><td><strong>28,898.50</strong></td></tr>
+                <tr><td><strong>(b) Brickwork in Superstructure</strong></td><td>Clear panels between 6 cols: [3(2.50) + 2(5.80)] = 19.10 m &times; 0.25 &times; 3.10 = 14.803 m&sup3;; less Store opening (1.0&times;2.1&times;0.25 = 0.525), Panel opening (2.7&times;2.1&times;0.25 = 1.418), &amp; lintels (0.161)</td><td><strong>12.699 m&sup3;</strong></td><td>6,882</td><td><strong>87,392.80</strong></td></tr>
+                <tr><td><strong>(c) Internal Plaster (12 mm asked; 15 mm noted on drg)</strong></td><td>Perimeter [2(2.5+2.5) + 2(2.5+3.3)] = 21.60 m &times; 3.10 m = 66.96 m&sup2;; less IS 1200 Pt 12 deductions (0.5&times;2.10 + 5.67 = 6.72 m&sup2;)</td><td><strong>60.24 m&sup2;</strong></td><td>295</td><td><strong>17,770.80</strong></td></tr>
+                <tr><td><strong>(d-i) RCC up to Plinth (Cols + Footings)</strong></td><td>6 sloped footings: 6&times;[1.8&sup2;&times;0.15 + (0.45/3)(1.8&sup2;+0.25&sup2;+1.8&times;0.25)] = 6.293 m&sup3; + 6 col necks (6&times;0.25&times;0.25&times;0.80 = 0.300 m&sup3;). <em>(Plinth beam 20.60&times;0.25&times;0.45 = 2.318 m&sup3; itemised separately; zero overlap)</em></td><td><strong>6.593 m&sup3;</strong></td><td>8,000</td><td><strong>52,746.00</strong></td></tr>
+                <tr><td><strong>(d-ii) RCC above Plinth (Cols + Slab)</strong></td><td>6 columns to slab soffit (6&times;0.25&times;0.25&times;3.60 = 1.350 m&sup3;) + Roof slab (3.00&times;6.55&times;0.10 = 1.965 m&sup3;). <em>(Roof beams 19.10&times;0.25&times;0.50 = 2.388 m&sup3; itemised separately; zero overlap)</em></td><td><strong>3.315 m&sup3;</strong></td><td>10,000</td><td><strong>33,150.00</strong></td></tr>
+              </table>
+            </div>
+            <p><em>Exam Selection (Any Two):</em> e.g., (a) Flooring + (b) Brickwork = <strong>₹1,16,291.30</strong>; or (b) Brickwork + (d) RCC Cols &amp; Slab = <strong>₹1,73,288.80</strong>.</p>
+            <h3>Extracted Drawing Specifications (Page 10)</h3>
             <ul>
               <li><strong>Plan:</strong> Store Room (2.5m × 2.5m) + Panel Room (2.5m × 3.3m); 250mm brick walls; 6 RCC columns (250 × 250mm).</li>
               <li><strong>Section XX':</strong> 100mm RCC slab, 600mm roof beam, 3100mm clear wall height to beam soffit (3600mm to slab), 150mm lintel, 2100mm door height, 450mm plinth beam.</li>
@@ -2963,9 +2856,9 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
               <tr><td>4</td><td>Brickwork Super-structure (Gross)</td><td>52.80</td><td>0.30</td><td>3.00</td><td>47.520 Cum</td></tr>
               <tr><td>(-)</td><td>Deductions: 3×W1(2×1.2) + W2(1×0.6) + 2×D1(1×2.1) + 2×D2(0.8×2.1)</td><td>—</td><td>0.30</td><td>—</td><td>-4.608 Cum</td></tr>
               <tr><th colspan="5">Net Brickwork in Super-structure (@ ₹6,000/Cum = ₹2,57,472)</th><th>42.912 Cum</th></tr>
-              <tr><td>5</td><td>Flooring: Bed(20) + Dwg(25) + Kit(13.77) + Toi(10.53) + Sills(1.08)</td><td>—</td><td>—</td><td>—</td><td>70.38 Sqm</td></tr>
+              <tr><td>5</td><td>Flooring (Rooms Only): Bed(20.00) + Dwg(25.00) + Kit(13.77) + Toi(10.53)</td><td>—</td><td>—</td><td>—</td><td><strong>69.30 Sqm</strong></td></tr>
             </table>
-            <p><strong>Abstract Total:</strong> Sub (₹1,83,384) + Super (₹2,57,472) + Flooring (70.38 × ₹1,000 = ₹70,380) = <strong>₹5,11,236.00</strong>.</p>
+            <p><strong>Abstract Total:</strong> Sub (₹1,83,384) + Super (₹2,57,472) + Flooring (69.30 &times; ₹1,000 = ₹69,300) = <strong>₹5,10,156.00</strong>.<br><em>Conditional Separate Item:</em> Door sills (2&times;D1 + 2&times;D2 = 3.60 &times; 0.30 = 1.08 Sqm @ ₹1,000 = ₹1,080) are shown separately because Q1(a) does not specify sill finishing under Flooring (if included: 70.38 Sqm &rarr; ₹5,11,236.00).</p>
             <h3>Part (b): Centre-line vs Long-Wall Short-Wall</h3>
             <ul>
               <li><strong>Centre-line:</strong> Very fast for uniform walls; requires careful <code>B/2</code> deduction at T-junctions; tricky when footing widths vary.</li>
@@ -2977,7 +2870,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     
           <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting the 1.54 dry-volume factor for concrete or 1.33 for mortar, omitting 1.5% water charges, or forgetting 15% contractor profit &amp; overheads.</div>
           <div class="code-source">Source: CPWD Delhi Schedule of Rates (DSR) &amp; Analysis of Rates (DAR)</div>
-          <div class="key-chips"><span class="key-chip">Raw C/L 53.70m</span><span class="key-chip">6 T-Junctions</span><span class="key-chip">Net Super 42.912 Cum</span><span class="key-chip">Total ₹5,11,236</span></div>
+          <div class="key-chips"><span class="key-chip">Raw C/L 53.70m</span><span class="key-chip">6 T-Junctions</span><span class="key-chip">Net Super 42.912 Cum</span><span class="key-chip">Total ₹5,10,156</span></div>
           <hr class="ans-divider">
           <h4>12-b &mdash; SECTION-AA&#x27; (reference section drawing continued from page 1/2 for Question 1)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Read Section A-A' from <strong>bottom to top</strong>: PCC (1100×100) → Step 2 (900×150) → Step 1 (600×150) → Stem (300×750) → NGL → Plinth (300×450) → DPC (40mm) → Wall (300×3000) → Slab (150mm).</div>
@@ -2995,7 +2888,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">PCC 1100×100</span><span class="key-chip">DPC 40mm</span><span class="key-chip">Plinth +450</span><span class="key-chip">Wall 3000mm</span></div>
         </div>
@@ -3184,14 +3077,14 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>13-a &mdash; Based on the sketch enclosed prepare a detailed bill of quantity and Abstract of c...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Using rates from Sheet 3/4, work out <strong>any two</strong> items cleanly in Measurement + Abstract format.</div>
-    <div class="exam-answer"><h3>BOQ &amp; Abstract (Using Sheet 3/4 Rates)</h3>
+    <div class="exam-answer"><h3>BOQ &amp; Abstract (Using Sheet 3/4 Rates)</h3><p><span class="ep-tag ep-assumption">Rate-Table &amp; Drawing Notes</span> (1) Sheet 3/4 supplies <code>RCC 1:1.5:3 = ₹7,000/m&sup3;</code> (nominal M20), not an M25 design mix; it is used above as the closest supplied exam rate. (2) Steel (<code>₹64.05/kg</code>) and Shuttering (<code>₹400/m&sup2;</code>, if billed separately) are excluded from ₹7,000/m&sup3;. (3) *120 mm slab thickness and door/window sizes (D = 1.0&times;2.1 m, W = 1.5&times;1.2 m) are assumed as they are unprinted on Sheet 4/4.</p>
             <table class="exam-table">
               <tr><th>Item</th><th>Work Description</th><th>Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td>(a)</td><td>Earthwork in Excavation (6 col pits 1.3×1.3×1.0m + wall trenches)</td><td>~29.60 Cum</td><td>146.50</td><td>4,336.40</td></tr>
-              <tr><td>(b)</td><td>1st Class Brickwork in Superstructure CM(1:6) (Net of cols &amp; D/W)</td><td>~15.65 Cum</td><td>6,107.15</td><td>95,576.90</td></tr>
-              <tr><td>(c)</td><td>RCC in Foundation M25 (6 footings: 1.0×1.0×0.30 + sloped 0.15m)</td><td>~2.08 Cum</td><td>7,000.00</td><td>14,560.00</td></tr>
-              <tr><td>(d)</td><td>RCC M25 in Slab (7.69×6.46×0.12) &amp; 6 Cols (0.3×0.3×3.0) + Steel @115kg/Cum</td><td>~7.58 Cum + 872 kg</td><td>7,000 + 64.05/kg</td><td>1,08,911.60</td></tr>
-              <tr><td>(e)</td><td>1st Class Brickwork up to Plinth CM(1:6) (Stepped wall foundation)</td><td>~15.80 Cum</td><td>4,646.50</td><td>73,414.70</td></tr>
+              <tr><td><strong>(a)</strong></td><td>Earthwork in Excavation (6 col pits 1.3&times;1.3&times;1.0 = 10.14 + wall trenches 19.16&times;0.8&times;1.0 = 15.328)</td><td><strong>25.468 Cum</strong></td><td>146.50</td><td><strong>3,731.06</strong></td></tr>
+              <tr><td><strong>(b)</strong></td><td>1st Class Brickwork in Superstructure CM(1:6) (31.16 m clear &times; 0.23 &times; 2.88 m* &minus; 2D &minus; 2W assumed*)</td><td><strong>18.846 Cum</strong></td><td>6,107.15</td><td><strong>1,15,095.35</strong></td></tr>
+              <tr><td><strong>(c)</strong></td><td>RCC in Foundation M25* (6 sloped footings 6&times;0.3695 = 2.217 + 6 necks 0.405 = 2.622 Cum; Sheet 3/4 uses 1:1.5:3 rate)</td><td><strong>2.622 Cum</strong></td><td>7,000.00</td><td><strong>18,354.00</strong></td></tr>
+              <tr><td><strong>(d)</strong></td><td>RCC M25* in Slab (7.69&times;6.46&times;0.12 = 5.961) &amp; 6 Cols (0.3&times;0.3&times;2.88 = 1.555) + Steel @115 kg/Cum (864.34 kg &times; ₹64.05)</td><td><strong>7.516 Cum + 864.34 kg</strong></td><td>7,000 + 64.05/kg</td><td><strong>1,07,972.98</strong></td></tr>
+              <tr><td><strong>(e)</strong></td><td>1st Class Brickwork up to Plinth CM(1:6) (31.16 m &times; [0.6&times;0.3 + 0.5&times;0.3 + 0.4&times;0.6 = 0.57 m&sup2;])</td><td><strong>17.761 Cum</strong></td><td>4,646.50</td><td><strong>82,527.42</strong></td></tr>
             </table>
             <p><em>Exam Tip:</em> Attempt any two (e.g., (a) Excavation + (b) Superstructure Brickwork) with full No.×L×B×D rows.</p></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (7.69m × 6.46m) and show Sec A-A (stepped wall) & Sec B-B (sloped col footing).
@@ -3213,7 +3106,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Skipping IS 1200 opening deduction thresholds (&le; 0.1 m&sup2; brickwork; 0.5&ndash;3.0 m&sup2; plaster) or omitting T-junction (&minus;B/2) and cross-junction (&minus;B) centre-line deductions.</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Check exact question scope—apply IS 1200 opening/junction rules only to quantity take-off, BCI ratios (Current/Base) to cost index problems, and explicit CPWD/IS definitions to theory.</div>
           <div class="code-source">Source: IS 1200 Parts 1&ndash;12 (Method of Measurement of Building and Civil Engineering Works) &amp; CPWD DSR</div>
           <div class="key-chips"><span class="key-chip">Sheet 3/4</span><span class="key-chip">CPWD Rates</span><span class="key-chip">Carriage Included</span></div>
         </div>
@@ -3394,9 +3287,11 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
             <h3>2. Abstract of Cost (Option b: Superstructure Brickwork)</h3>
             <table class="exam-table">
               <tr><th>Item</th><th>Approx. Net Qty</th><th>Updated Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td>Brickwork in Superstructure (300mm walls, H=3.10m, less D, D1, W, V + Parapet 0.70m + Mumty)</td><td>~42.50 Cum</td><td>4,230.77</td><td>1,79,807.73</td></tr>
-              <tr><td>Add Contingencies @ 5%</td><td>5%</td><td>—</td><td>8,990.39</td></tr>
-              <tr><th colspan="3">Grand Total Estimate</th><th>₹1,88,798.12</th></tr>
+              <tr><td>1. GF Walls (Net C/L = 53.00 &minus; 10&times;0.15 = 51.50 m &times; 0.30 &times; 3.10 m = 47.895 m&sup3;)</td><td>47.895 Cum</td><td>—</td><td>—</td></tr>
+              <tr><td>2. Less Openings: 5D (1.2&times;2.1) + 1D1 (0.9&times;2.0) + 6W (1.5&times;1.4) + 3V (0.6&times;0.45) = 27.81 m&sup2; &times; 0.30</td><td>&minus;8.343 Cum</td><td>—</td><td>—</td></tr>
+              <tr><td>3. Net GF Walls + Parapet (~26.60&times;0.30&times;0.70 = 5.586) + Mumty (~12.80&times;0.30&times;2.50 less D,W = 8.214)</td><td><strong>53.352 Cum</strong></td><td>4,230.77</td><td><strong>2,25,720.04</strong></td></tr>
+              <tr><td>Add Contingencies @ 5%</td><td>5%</td><td>—</td><td>11,286.00</td></tr>
+              <tr><th colspan="3">Grand Total Estimate (Note: 300 mm inferred from Section AB vs &ldquo;30 mm&rdquo; Plan typo)</th><th>₹2,37,006.04</th></tr>
             </table>
             <p><em>Note:</em> For Option (a) Sub-structure, measure plinth (0.60m) + 3 foundation steps (0.40, 0.50, 0.60 × 0.30m) at ₹4,230.77/Cum + 5% contingencies.</p></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 5-room plan + Section A-B showing 0.70m parapet, 3.10m wall, 0.60m plinth, and 3 foundation steps.
@@ -3451,6 +3346,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="recall-banner">Answer hidden in Test Yourself mode — compute total centerline length, deduct 0.5 &times; wall width per T-junction, deduct openings (D1, D2, W1, W2), and multiply by 2025 rates.</div>
           <div class="mental-model"><strong>Mental Model:</strong> Using Drawing Room width <code>2.77 m</code> + Toilet/Kitchen width <code>1.77 m</code> + <code>0.23 m</code> walls: Horizontal C/L span = <code>2.77 + 0.23 + 1.77 + 0.23 = 5.00 m</code>. Vertical C/L span (taking <code>3.77 + 0.23 = 4.00 m</code>; Toilet <code>1.77</code> + mid wall <code>0.23</code> + Kitchen <code>2.00</code> = <code>4.00 m</code>!). Two T-junctions at the middle vertical wall &amp; two at the Toilet/Kitchen partition!</div>
           <div class="exam-answer">
+            <p><span class="ep-tag ep-unverified">Source Verification Needed</span> Original Dec 2025 drawing sheet is not in the local scanned archive; trench depth (900 mm), superstructure height (3.30 m), opening deduction (11.535 m&sup2;), slab thickness (120 mm), and DPC (50 mm) are retained as explicit assumptions.</p>
             <h3>1. Centerline Length Calculation (230 mm = 0.23 m walls)</h3>
             <ul>
               <li><strong>Outer Perimeter C/L:</strong> Top &amp; Bottom walls = <code>2 &times; (2.77 + 0.23 + 1.77 + 0.23) = 2 &times; 5.00 = 10.00 m</code>. Left &amp; Right vertical walls = <code>2 &times; (3.77 + 0.23) = 2 &times; 4.00 = 8.00 m</code>.</li>
@@ -3463,7 +3359,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
             <table class="exam-table">
               <tr><th>Item</th><th>Dimensions / Deductions</th><th>Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
               <tr><td><strong>(a) Earthwork in Excavation</strong></td><td>22.40 m &times; 0.80 m &times; 0.90 m (assumed trench)</td><td><strong>16.13 cum</strong></td><td>220</td><td><strong>3,549</strong></td></tr>
-              <tr><td><strong>(b) 1st Class Brickwork in Foundation</strong></td><td>Step 1 (0.60&times;0.30) + Step 2 (0.45&times;0.30) + Plinth (0.30&times;0.45); mean area = 0.45 m&sup2; &times; 23.10 m</td><td><strong>10.40 cum</strong></td><td>7,550</td><td><strong>78,520</strong></td></tr>
+              <tr><td><strong>(b) 1st Class Brickwork in Foundation</strong></td><td>Per-course C/L (4 T-junctions): 600 mm (22.80&times;0.60&times;0.30 = 4.104) + 450 mm (23.10&times;0.45&times;0.30 = 3.1185) + 300 mm plinth (23.40&times;0.30&times;0.45 = 3.159)</td><td><strong>10.3815 cum</strong></td><td>7,550</td><td><strong>78,380.33</strong></td></tr>
               <tr><td><strong>(c) 1st Class Brickwork in Superstructure</strong></td><td>Gross: 23.54 &times; 0.23 &times; 3.30 = 17.87 cum; Less openings (2 D1 + 1 D2 + 2 W1 + 1 W2 = 11.535 m&sup2; &times; 0.23 = 2.65 cum)</td><td><strong>15.22 cum</strong></td><td>7,550</td><td><strong>1,14,911</strong></td></tr>
               <tr><td><strong>(d) Flooring (Carpet Area)</strong></td><td>Drawing (2.77&times;3.77 = 10.44) + Toilet (1.77&times;1.77 = 3.13) + Kitchen (1.77&times;2.00 = 3.54)</td><td><strong>17.11 sqm</strong></td><td>2,275</td><td><strong>38,925</strong></td></tr>
               <tr><td><strong>(e) RCC in Slab (M-25)</strong></td><td>Outer Plan: 5.23 m &times; 4.23 m &times; 0.12 m (assumed 120 mm slab)</td><td><strong>2.65 cum</strong></td><td>8,775</td><td><strong>23,254</strong></td></tr>
@@ -3490,7 +3386,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
         </div>
       </section>
     
-      <footer class="subject-footer"><span>Last reviewed: Dec 2025 &middot; AR 5.06 Estimating &amp; Costing</span><a href="https://github.com/lobhasjaywant-png/barch-5th-sem-pyq-visualiser/issues/new?title=AR+5.06+Correction" target="_blank" rel="noopener">Report an error &rarr;</a></footer>
+      <footer class="subject-footer"><span>Last reviewed: Dec 2026 &middot; AR 5.06 Estimating &amp; Costing</span><a href="https://github.com/lobhasjaywant-png/barch-5th-sem-pyq-visualiser/issues/new?title=AR+5.06+Correction" target="_blank" rel="noopener">Report an error &rarr;</a></footer>
     </main>
   </div>
 
