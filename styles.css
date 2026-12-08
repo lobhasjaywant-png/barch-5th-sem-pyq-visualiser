@@ -420,8 +420,8 @@ body.is-drawer-open { overflow: hidden; }
 }
 
 /* View mode visibility */
-body[data-view-mode="guide"] #pyqBank { display: none; }
-body[data-view-mode="qa"] #studyGuide { display: none; }
+body[data-view-mode="guide"] #pyqBank, [data-view-mode="guide"] #questionBankPart { display: none; }
+body[data-view-mode="qa"] #studyGuide, [data-view-mode="qa"] #glossaryPart, [data-view-mode="qa"] #quickRevisionPart { display: none; }
 
 /* ==================== PART I: SYLLABUS STUDY GUIDE ==================== */
 .part-section {

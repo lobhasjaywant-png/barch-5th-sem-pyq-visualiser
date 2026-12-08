@@ -162,4 +162,10 @@ if errors:
     for e in errors:
         print(' -', e)
     sys.exit(1)
+for fn_chk in EXPECTED_SUBJECTS:
+    t_chk = open(os.path.join(BASE_DIR, fn_chk), encoding='utf-8').read()
+    if 'id="guideToc"' in t_chk:
+        chs = re.findall(r'class="[^"]*\bchapter\b[^"]*"[^>]*\bid="ch-', t_chk)
+        assert len(chs) > 0, f"{fn_chk}: #guideToc exists but no .chapter[id] elements found!"
+
 print('ALL REPO CHECKS PASSED!')
