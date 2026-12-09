@@ -3,715 +3,837 @@
     "id": "1-a",
     "cardId": "HOA-Q01",
     "title": "Match 10 Iconic Buildings to Their Architects (1874–1989)",
-    "paras": [
-      "Alright, let's dive right into 1-a: Match 10 Iconic Buildings to Their Architects (1874–1989). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Memory Hook: Group the 10 buildings into 4 buckets: 5 Colonial Indian (Mumbai=Scott, Madras=Chisholm, Jaipur=Jacob, Mysore=Irwin, Kolkata=Emerson), 2 European Early Modern (Fagus=Gropius, Schroder=Rietveld), 1 American Organic (Kaufmann=Wright), and 2 Late-20th C. (Portland=Graves, Church of Light=Ando).",
-      "Next up: Complete Answer Key & Architectural Hallmarks.",
-      "For 0.5-mark matching questions, write the letter, full building name, exact architect spelling, and year cleanly in a numbered list. Ignore the five distractor architects (Robert Venturi, Marcel Breuer, Edwin Lutyens, James Scott, Henry Bartle Frere).",
-      "a). Building & Location: Kaufmann House (Fallingwater), Pennsylvania. Architect: Frank Lloyd Wright. Movement / Year: Organic Architecture (1935–39). Key Architectural Hallmark: Cantilevered RCC trays anchored into sandstone cliff over Bear Run waterfall.",
-      "b). Building & Location: Victoria Memorial, Kolkata. Architect: William Emerson. Movement / Year: Indo-Classical / Beaux-Arts (1906–21). Key Architectural Hallmark: White Makrana marble monument pairing Renaissance dome with Mughal chhatris.",
-      "c). Building & Location: Church of the Light, Ibaraki, Japan. Architect: Tadao Ando. Movement / Year: Minimalist Concrete / Interpretive Critical Regionalism (1989). Key Architectural Hallmark: Cast-in-place board-formed concrete box pierced by a cruciform daylight slot.",
-      "d). Building & Location: Mysore Palace (Amba Vilas), Mysore. Architect: Henry Irwin. Movement / Year: Indo-Saracenic (1897–1912). Key Architectural Hallmark: Gilded central dome, Hoysala–Mughal cusped arches, and cast-iron Durbar colonnade.",
-      "e). Building & Location: Fagus Factory, Alfeld, Germany. Architect: Walter Gropius. Movement / Year: Early Modernism (1911–13). Key Architectural Hallmark: Suspended steel-and-glass curtain wall wrapping building corners without piers.",
-      "f). Building & Location: Albert Hall Museum, Jaipur. Architect: Samuel Swinton Jacob. Movement / Year: Indo-Saracenic (1876–87). Key Architectural Hallmark: Rajput chhatris, bangaldar roofs, and courtyard arcades in local sandstone.",
-      "g). Building & Location: Schröder House, Utrecht, Netherlands. Architect: Gerrit Rietveld. Movement / Year: De Stijl (1924). Key Architectural Hallmark: Sliding upper-floor partitions, primary-colour planes, and cornerless window.",
-      "h). Building & Location: Senate House, University of Madras, Chennai. Architect: Robert Chisholm. Movement / Year: Indo-Saracenic (1874–79). Key Architectural Hallmark: Byzantine-style central hall with corner onion-domed towers and polychrome stone.",
-      "i). Building & Location: Portland Municipal Services Building, Oregon. Architect: Michael Graves. Movement / Year: Post-Modernism (1982). Key Architectural Hallmark: Oversized terracotta keystone, classical pilasters, and polychrome stucco.",
-      "j). Building & Location: The University Hall, Mumbai. Architect: George Gilbert Scott. Movement / Year: Victorian Gothic Revival (1874). Key Architectural Hallmark: 13th-century French Gothic apse, rose window, and Porbandar limestone.",
-      "Quick sketching game plan for the exam hall: Exam Tip: For 0.5-mark matching questions, write the letter, full building name, and exact architect spelling cleanly in a numbered list. Ignore distractors (Venturi, Breuer, Lutyens, James Scott, Henry Bartle Frere).",
-      "Watch out for this classic exam trap! Failing to pair historical narrative with exact dates, architect names, and at least one labelled plan/section sketch.",
-      "And that wraps up 1-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Let's make this ten-building match effortless! Instead of memorizing a dry table, picture four visual buckets while you look at the photos right on your screen.",
+        "img": "./assets/img/hoa/t3/fallingwater.jpg",
+        "caption": "Fallingwater (1935–39) — Frank Lloyd Wright"
+      },
+      {
+        "text": "Bucket one is our five Colonial Indian landmarks. Look at Fallingwater first for context, then jump to Kolkata: William Emerson's Victoria Memorial from 1906 to 1921 pairs a white Makrana marble Renaissance dome with Mughal corner chhatris over wide reflecting pools.",
+        "img": "./assets/img/hoa/t2/victoria-memorial-kolkata.jpg",
+        "caption": "Victoria Memorial, Kolkata (1906–21) — William Emerson"
+      },
+      {
+        "text": "Next in Mysore, look at Henry Irwin's 1897 to 1912 Mysore Palace — a gilded central dome, Hoysala-Mughal cusped arches, and a cast-iron Durbar colonnade. Up in Jaipur, Samuel Swinton Jacob's Albert Hall Museum from 1876 to 1887 shows off Rajput sandstone chhatris and curved bangaldar roofs.",
+        "img": "./assets/img/hoa/plans/albert-hall-jaipur.jpg",
+        "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
+      },
+      {
+        "text": "Down on Chennai's Marina Beach, Robert Chisholm's Senate House from 1874 to 1879 crowns a Byzantine hall with four onion-domed towers. And in Mumbai, 1874, George Gilbert Scott's University Convocation Hall brings French Gothic rose windows and apses in creamy Porbandar limestone.",
+        "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
+        "caption": "Senate House, Madras (1874–79) — Robert Fellowes Chisholm"
+      },
+      {
+        "text": "Bucket two is European Early Modernism. Look at the Fagus Factory in Alfeld, 1911 to 1913, by Walter Gropius with Adolf Meyer — see how the glass-and-steel curtain wall wraps straight around the corner with zero masonry corner pier! And in 1924 Utrecht, Gerrit Rietveld's Schröder House looks like a three-dimensional Mondrian painting with sliding upper partitions.",
+        "img": "./assets/img/hoa/t3/fagus-factory.jpg",
+        "caption": "Fagus Factory, Alfeld (1911–13) — Walter Gropius & Adolf Meyer"
+      },
+      {
+        "text": "Bucket three is American Organic Architecture: Frank Lloyd Wright's 1935 to 1939 Fallingwater, where cantilevered concrete floor slabs hover directly over the Bear Run waterfall from a local sandstone core.",
+        "img": "./assets/img/hoa/t3/fallingwater.jpg",
+        "caption": "Fallingwater, Pennsylvania (1935–39) — Frank Lloyd Wright"
+      },
+      {
+        "text": "Finally, bucket four is Late Twentieth-Century rebellion and poetry. Look at Michael Graves's 1982 Portland Building in Oregon — Post-Modernism slapping an oversized terracotta keystone onto polychrome pilasters. And end with Tadao Ando's 1989 Church of the Light in Japan: raw board-formed concrete pierced by a glowing cross of daylight. Ignore the five distractor architects on the paper, list letter, building, architect, and year cleanly, and those five marks are yours!",
+        "img": "./assets/img/hoa/t4/church-of-the-light.jpg",
+        "caption": "Church of the Light, Ibaraki (1989) — Tadao Ando"
+      }
     ]
   },
   "1-b": {
     "id": "1-b",
     "cardId": "HOA-Q01",
     "title": "6 Illustrated Landmarks & Movements",
-    "paras": [
-      "Alright, let's dive right into 1-b: 6 Illustrated Landmarks & Movements. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: All 6 are classic 5-mark illustrated notes: 3 Indian colonial landmarks (Chisholm's Madras Senate, Emerson's Victoria Memorial, Stevens' VT Bombay) + 3 European/American Modernist icons (Rietveld 1924, Wright 1935, Corbusier 1929).",
-      "(a) The Senate House, Madras (Robert Fellowes Chisholm, 1874–79): Landmark of Indo-Saracenic synthesis — Byzantine/Romanesque massing with Mughal bulbous onion domes, polychrome brick-and-stone bands, deep shaded verandahs, and stained-glass clerestories over the Great Convocation Hall.",
-      "(b) De Stijl & Rietveld Schröder House, Utrecht (Gerrit Rietveld, 1924): Dutch neoplasticism reducing architecture to intersecting horizontal/vertical planes, asymmetrical balance, and primary colours (red, blue, yellow) + white/grey/black. Upper floor uses sliding partitions to transform from one open loft into separate rooms.",
-      "(c) Fallingwater, Bear Run, Pennsylvania (Frank Lloyd Wright, 1935–39): Epitome of Organic Architecture — cantilevered reinforced-concrete trays anchored into natural sandstone ledges directly over a waterfall, paired with local Pottsville stone hearth and corner-less steel-framed glass windows.",
-      "(d) Victoria Memorial, Calcutta (William Emerson, 1906–21): White Makrana marble memorial blending Neo-Classical/Renaissance dome & porticos with subtle Mughal chhatris, corner cupolas, and symmetrical reflecting pools in Maidan gardens.",
-      "(e) Victoria Terminus (CSMT), Bombay (Frederick William Stevens, 1878–88): High Victorian Gothic Revival fused with Indian craftsmanship (Sir J.J. School of Art) — central masonry dome, polychrome basalt/sandstone pointed arches, flying buttresses, turrets, and carved peacock/monkey/lion gargoyles.",
-      "(f) Villa Savoye, Poissy, France (Le Corbusier, 1928–31): Manifesto of the Five Points of Architecture — (1) Pilotis lifting the box, (2) Free Plan, (3) Free Facade, (4) Ribbon Windows, (5) Roof Garden/Solarium linked by a central architectural promenade ramp.",
-      "Madras Senate House. Architect / Year: Robert Chisholm, 1874–79. 1-Line Exam Key: Indo-Saracenic pioneer; 4 corner towers & stained-glass clerestory.",
-      "CSMT / Victoria Terminus. Architect / Year: F. W. Stevens, 1878–88. 1-Line Exam Key: Polychromatic Venetian Gothic + octagonal ribbed dome.",
-      "Viceroy’s House. Architect / Year: Edwin Lutyens, 1912–29. 1-Line Exam Key: Classical colonnade + chhajjas, chhatris & Sanchi copper dome.",
-      "De Stijl / Schröder House. Architect / Year: Gerrit Rietveld, 1924. 1-Line Exam Key: Floating primary-colour planes + disappearing corner window.",
-      "Fallingwater. Architect / Year: F. L. Wright, 1935–39. 1-Line Exam Key: Pottsville sandstone core + cantilevered RCC floor slabs over Bear Run.",
-      "Villa Savoye. Architect / Year: Le Corbusier, 1928–31. 1-Line Exam Key: Complete Five Points + central ramp promenade architecturale.",
-      "Quick sketching game plan for the exam hall: Sketch quick elevation/axonometric thumbnails for the 4 chosen landmarks: (b) Schröder House floating planes, (c) Fallingwater cantilevers, (f) Villa Savoye pilotis + ramp + roof garden.",
-      "Watch out for this classic exam trap! Failing to pair historical narrative with exact dates, architect names, and at least one labelled plan/section sketch.",
-      "And that wraps up 1-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "For 1-b, examiners want short, crisp illustrated notes — meaning each landmark needs its architect, year, movement, and two or three clear visual features you can sketch in thirty seconds.",
+        "img": "./assets/img/hoa/plans/hoa-plan-senate-victoria-csmt.jpg",
+        "caption": "Study Plate: Senate House, Victoria Memorial & CSMT"
+      },
+      {
+        "text": "Start with the Senate House in Madras by Robert Chisholm, 1874 to 1879. Look at the elevation: a tall Byzantine-style Great Convocation Hall surrounded by deep shaded verandahs, anchored at the four corners by polychrome onion-domed towers.",
+        "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
+        "caption": "Senate House, Madras (1874–79)"
+      },
+      {
+        "text": "Second, Gerrit Rietveld's 1924 Schröder House in Utrecht — pure Dutch Neoplasticism. Look at the photo and upper plan: intersecting horizontal and vertical planes in primary red, blue, yellow plus white, grey, and black, with sliding partitions turning one open loft into bedrooms at night.",
+        "img": "./assets/img/hoa/t3/schroder-house.jpg",
+        "caption": "Rietveld Schröder House, Utrecht (1924)"
+      },
+      {
+        "text": "Third, Fallingwater by Frank Lloyd Wright, 1935 to 1939. In the photo, notice how the rough Pottsville sandstone vertical core anchors horizontal reinforced-concrete floor slabs cantilevered right over the waterfall, framed by cornerless steel windows.",
+        "img": "./assets/img/hoa/t3/fallingwater.jpg",
+        "caption": "Fallingwater, Bear Run (1935–39)"
+      },
+      {
+        "text": "Fourth, William Emerson's Victoria Memorial in Calcutta, 1906 to 1921 — white Makrana marble blending an Italian Renaissance central dome and Classical porticos with Mughal corner chhatris and reflecting pools.",
+        "img": "./assets/img/hoa/t2/victoria-memorial-kolkata.jpg",
+        "caption": "Victoria Memorial, Kolkata (1906–21)"
+      },
+      {
+        "text": "Fifth, F. W. Stevens's Victoria Terminus or CSMT in Bombay, 1878 to 1888: High Victorian Gothic Revival fused with Indian stone carving by Sir J. J. School of Art students — pointed arches, turrets, central masonry dome, and sculpted peacocks and lions.",
+        "img": "./assets/img/hoa/t2/csmt-bombay.jpg",
+        "caption": "Victoria Terminus / CSMT, Mumbai (1878–88)"
+      },
+      {
+        "text": "And sixth, Le Corbusier's Villa Savoye in Poissy, 1928 to 1931 — the textbook manifesto of his Five Points of Architecture: pilotis lifting the box, free plan, free facade, ribbon windows, and a rooftop garden linked by a central promenade ramp.",
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Villa Savoye, Poissy (1928–31)"
+      }
     ]
   },
   "2-a": {
     "id": "2-a",
     "cardId": "HOA-Q02",
     "title": "Iron, Steel & Glass: Emergence of Novel Built-Form Typologies",
-    "paras": [
-      "Alright, let's dive right into 2-a: Iron, Steel & Glass: Emergence of Novel Built-Form Typologies. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: 19th-century cast & wrought iron freed columns and roofs from masonry mass — from Darby's Coalbrookdale bridge to Labrouste's Sainte-Geneviève and Eiffel's 300 m lattice tower.",
-      "Next up: Introduction: Industrial Material Revolution.",
-      "The Industrial Revolution (late 18th–19th century) fundamentally broke architecture’s dependence on load-bearing stone, brick, and timber. Mass production of cast iron (high compressive strength, easily moulded into slender columns), wrought iron (high tensile strength for wide-span arches and trusses), puddled wrought iron (Eiffel Tower: 7,300 tonnes of iron) and later structural steel (lighter and stronger in tension and compression), and sheet/plate glass (affordable after the 1845 repeal of the British glass tax) allowed architects and civil engineers to enclose unprecedented column-free volumes flooded with natural light. This technological leap gave birth to entirely new civic and industrial building typologies that had no classical precedent.",
-      "Next up: a) Railway Station (The Split-Personality Typology).",
-      "Steam locomotion created an urgent need for vast, weatherproof, smoke-ventilated halls capable of sheltering multiple railway tracks, arrival/departure platforms, and crowds simultaneously. Because traditional stone vaults could neither span across multiple tracks nor vent locomotive exhaust, 19th-century stations developed a characteristic dualism: an ornate masonry Headhouse (housing ticket halls, waiting rooms, and hotels) fronting an unadorned, engineered iron-and-glass Train Shed at the rear.",
-      "Landmark Example — St Pancras Station, London (1868): Engineers William Henry Barlow designed the station and 73 m wrought-iron arch train shed (with R. M. Ordish assisting on ironwork engineering and G. G. Scott designing the fronting hotel), creating the world’s widest single-span roof at 73 m (240 ft) clear span and 30 m apex height, completely free of intermediate columns. The pointed wrought-iron lattice arch ribs sprang directly from platform level, while outward horizontal thrust was countered by iron tension tie-rods concealed beneath the track deck. Underneath, 690 cast-iron columns supported the elevated deck over a brick beer-storage undercroft. In stark contrast, Sir George Gilbert Scott wrapped the street front in the flamboyant Neo-Gothic Midland Grand Hotel.",
-      "Spatial & Functional Innovations: Continuous glazed roof panels provided glare-free daylight over platforms, ridge louvres exhausted coal smoke, and standardised prefabricated ribs allowed rapid assembly across Europe and colonial India (e.g., Paddington Station by I. K. Brunel, 1854; Victoria Terminus / CSMT Bombay by F. W. Stevens, 1888).",
-      "Next up: b) Glass House / Conservatory (Structure Dissolved into Light).",
-      "Botanical collecting across overseas empires created a demand for monumental hothouses that could sustain tropical flora in temperate European winters. Masonry walls were unusable because they blocked low-angle winter sunlight; therefore, the structural skeleton itself had to shrink to thin iron ribs acting simultaneously as load-bearing arches and glazing mullions.",
-      "Landmark Example — Palm House, Kew Gardens, London (1844–48): Architect Decimus Burton and ironfounder Richard Turner adapted shipbuilding technology to bend wrought-iron deck beams into a 110 m long curvilinear basilica profile rising 19 m at the central nave. Hollow cast-iron columns doubled as rainwater downspouts feeding underground cisterns, green-tinted sheet glass filtered harsh solar radiation to prevent leaf scorch, and coal-fired boilers circulated hot water through sub-floor gratings so no chimneys cluttered the glazed silhouette.",
-      "Architectural Significance: Kew proved that an entire monumental building could be factory-prefabricated out of metal and glass, serving as the iron-and-glass precedent (while Paxton’s own Great Conservatory at Chatsworth, 1836–40 was the direct structural forerunner of Crystal Palace) for Joseph Paxton’s Crystal Palace (1851).",
-      "Next up: c) Cultural Buildings (Libraries, Museums & Covered Arcades).",
-      "Urbanisation and civic reform democratised culture, creating public reading rooms, museums, and glazed shopping arcades that needed fireproof construction, minimal visual obstruction, and abundant daylight for hundreds of visitors. Progressive architects began exposing cast and wrought iron inside masonry shells as an honest rationalist language.",
-      "Landmark Example — Bibliothèque Sainte-Geneviève, Paris (1843–50): Architect Henri Labrouste designed a sober Neo-Renaissance limestone exterior (inscribed with 810 scholars’ names) that conceals a radical interior section. Visitors pass through a low, compressed ground-floor vestibule of book stacks before ascending to the vast upper Reading Room (85 m × 21 m), divided down its spine by 16 slender cast-iron Corinthian columns on stone pedestals. From these columns spring pierced wrought-iron semicircular ribs carrying twin plaster-and-mesh barrel vaults, while tall arched perimeter windows flood 420 reading desks with uniform daylight.",
-      "Parallel Cultural Works: Labrouste’s later Bibliothèque Nationale reading room (Paris, 1860–68, nine pendentive domes on 16 ultra-slender iron columns with glazed oculi) and Giuseppe Mengoni’s Galleria Vittorio Emanuele II (Milan, 1865–77, cruciform iron-and-glass urban arcade).",
-      "Next up: Conclusion & Comparative Summary.",
-      "Railway Station. Landmark & Year: St Pancras Train Shed, London (1868). Architect / Engineer: W. H. Barlow & R. M. Ordish. Key Structural & Spatial Innovation: 73 m single-span wrought-iron arch; sub-floor tension ties; masonry headhouse contrast.",
-      "Glass House. Landmark & Year: Palm House, Kew Gardens (1844–48). Architect / Engineer: Decimus Burton & Richard Turner. Key Structural & Spatial Innovation: Curvilinear ship-rib wrought-iron frame; hollow drainage columns; invisible floor heating.",
-      "Cultural Building. Landmark & Year: Bibliothèque Ste-Geneviève, Paris (1843–50). Architect / Engineer: Henri Labrouste. Key Structural & Spatial Innovation: Heavy stone stack base + light-filled upper hall; 16 cast-iron columns & pierced iron vaults.",
-      "Quick sketching game plan for the exam hall: (1) St Pancras Headhouse + 73 m arch + sub-floor tie rod; (2) Kew Palm House stepped curvilinear profile + under-floor heating duct; (3) Ste-Geneviève two-storey section showing central cast-iron column + twin vaults + perimeter windows.",
-      "Watch out for this classic exam trap! Failing to pair historical narrative with exact dates, architect names, and at least one labelled plan/section sketch.",
-      "And that wraps up 2-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Let's understand why the Industrial Revolution completely rewired architecture. Before 1800, stone and brick could only bridge short distances. Once cast iron gave slender compression columns, wrought and puddled iron brought high tensile strength, and sheet glass became affordable after the 1845 British glass tax repeal, architects could suddenly build vast, column-free, sunlit halls.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-iron-glass-sections.png",
+        "caption": "19th-Century Iron & Glass Structural Sections"
+      },
+      {
+        "text": "Look at the first brand-new building type: the Railway Station. Look at the photo and section of St. Pancras Station in London, 1868. Engineers William Henry Barlow and R. M. Ordish solved coal smoke and multi-track width with a 73-meter clear-span pointed wrought-iron arch train shed, tied beneath the tracks by hidden iron rods and 690 cast-iron columns over a beer-storage undercroft — while George Gilbert Scott wrapped the street front in an ornate Neo-Gothic hotel!",
+        "img": "./assets/img/hoa/t1/st-pancras-shed.jpg",
+        "caption": "St Pancras Train Shed, London (1868) — 73 m span"
+      },
+      {
+        "text": "Look at the section diagram: high glazed roof panels bring glare-free daylight down to the platforms while ridge louvres vent locomotive smoke. That same dualism — ornate stone headhouse in front, engineered iron shed behind — spread to Paddington Station and Bombay's CSMT.",
+        "img": "./assets/img/hoa/t1/st-pancras-section.jpg",
+        "caption": "St Pancras Station Structural Section"
+      },
+      {
+        "text": "Now look at the second typology: the Glass House or Conservatory. Masonry walls blocked winter sunlight, so at Kew Gardens Palm House, 1844 to 1848, Decimus Burton and Richard Turner adapted shipbuilding wrought-iron deck beams into a 110-meter-long curvilinear basilica rising 19 meters high — with hollow cast-iron columns doubling as rainwater downspouts and green-tinted glass preventing leaf scorch. Remember: Kew is a famous precedent, while Joseph Paxton's earlier Great Conservatory at Chatsworth was his direct forerunner to Crystal Palace.",
+        "img": "./assets/img/hoa/t1/kew-palm-house.jpg",
+        "caption": "Palm House, Kew Gardens (1844–48) — Burton & Turner"
+      },
+      {
+        "text": "Now look at the third typology: Cultural Buildings! Look inside Henri Labrouste's Bibliothèque Sainte-Geneviève in Paris, 1843 to 1850. From the street it reads like a calm Neo-Renaissance stone box, but step inside the reading room and sixteen ultra-slender cast-iron Corinthian columns carry pierced wrought-iron semicircular arches and twin barrel vaults flooded with clerestory light.",
+        "img": "./assets/img/hoa/t1/sainte-genevieve-reading-room.jpg",
+        "caption": "Bibliothèque Sainte-Geneviève Reading Room (1843–50)"
+      },
+      {
+        "text": "In your exam hall, sketch three quick sections side by side — St. Pancras's tied pointed arch, Kew's curvilinear iron ribs, and Labrouste's twin barrel vaults — and never confuse cast iron's compressive role with wrought iron's tensile arches!",
+        "img": "./assets/img/hoa/t1/sainte-genevieve-section.jpg",
+        "caption": "Bibliothèque Sainte-Geneviève Cross Section"
+      }
     ]
   },
   "2-b": {
     "id": "2-b",
     "cardId": "HOA-Q02",
     "title": "Industrial Exhibitions: Spectacular Display of Technology & Architecture",
-    "paras": [
-      "Alright, let's dive right into 2-b: Industrial Exhibitions: Spectacular Display of Technology & Architecture. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: International Exhibitions (Crystal Palace 1851, Galerie des Machines 1889) pioneered modular prefabrication, iron-glass clear spans, and rapid dry-jointed assembly.",
-      "Next up: Introduction: World’s Fairs as Architectural Laboratories.",
-      "Between 1851 and 1900, International Industrial Exhibitions (World’s Fairs) in London, Paris, Vienna, and Chicago served as global stages where industrialising nations showcased steam engines, telegraphs, and manufacturing prowess. Because exhibition halls were temporary structures demanding enormous column-free spans, rapid erection, abundant daylight, and post-fair dismantling, architects were freed from classical Beaux-Arts stone conventions. Consequently, the exhibition buildings themselves became the supreme technological spectacle—turning structural engineering, prefabrication, and spatial transparency into a new architectural aesthetic.",
-      "Next up: 1. Spatial & Stylistic Characteristics.",
-      "Continuous, Unbounded Volume: Instead of compartmentalised masonry rooms, exhibition halls created vast, fluid, light-filled interior landscapes where towering machines and international pavilions stood side by side.",
-      "Dissolution of Mass & Atmospheric Light: Thin metal skeletons wrapped in sheet glass dissolved the visual weight of walls and roofs, bathing interiors in uniform daylight and creating an unprecedented sense of weightlessness.",
-      "Modular Prefabrication & Kit-of-Parts Rhythm: Stylistically, ornament gave way to mathematical repetition. Standardised factory-cast columns, trusses, and glazing units were bolted on site in months and unbolted afterwards.",
-      "Kinetic & Choreographed Spectatorship: Multi-tier galleries, panoramic towers, and electrically driven overhead viewing bridges turned visitors into moving spectators surveying industrial scale from above.",
-      "Next up: 2. Landmark Examples.",
-      "The Crystal Palace, London (1851) — Joseph Paxton (with Fox & Henderson): Built in Hyde Park in just 9 months for the Great Exhibition, Paxton (a greenhouse designer) conceived a 563 m × 124 m stepped pavilion on a strict 24 ft (7.3 m) structural grid. Hollow cast-iron columns (which also carried rainwater), wrought-iron lattice girders, and 900,000 sq ft of ridge-and-furrow cylinder glass were prefabricated in Birmingham and bolted on site. A 33 m-high glazed barrel-vaulted transept arched over mature Hyde Park elm trees. After closing, it was dismantled and re-erected at Sydenham—proving architecture could be demountable and mass-produced.",
-      "Galerie des Machines, Paris Exposition Universelle (1889) — Ferdinand Dutert & Victor Contamin: Spanning an unprecedented 115 m clear width, ~420 m length, and ~45–48 m height, this hall was framed across 20 bays by 18 principal three-pinned iron arches (distinct from structural steel trusses). Inverting masonry logic, the trusses were deepest at the upper haunches (where bending moment peaked) and tapered dramatically to tiny pin hinges at the floor and crown—making the structure statically determinate against thermal expansion and giving the illusion of a colossal roof hovering on points. Two moving electric gantry bridges glided overhead so visitors could look down on the roaring machinery.",
-      "The Eiffel Tower, Paris (1889) — Gustave Eiffel: Designed as the 300 m triumphal entrance arch to the same 1889 Exposition, Eiffel’s wrought-iron lattice tower assembled 18,038 prefabricated parts with 2.5 million rivets. Its sweeping parabolic legs followed the exact mathematical curve of wind-load bending moments—turning pure structural calculation into the world’s most recognisable civic monument.",
-      "Next up: Conclusion: Legacy for 20th-Century Modernism.",
-      "Industrial Exhibitions demonstrated that factory prefabrication, long-span steel, and glass curtain skins could generate monumental architectural beauty without historical stone ornament—directly inspiring 20th-century Modernism (Walter Gropius, Mies van der Rohe) and late-20th-century High-Tech architecture (Centre Pompidou, Lloyd’s of London).",
-      "Quick sketching game plan for the exam hall: (1) Crystal Palace (1851): Stepped 3-tier elevation with the central barrel-vaulted transept + 24 ft modular bay; (2) Galerie des Machines (1889): Transverse section of the 115 m three-hinged steel arch showing all 3 pin hinges (2 floor + 1 crown) and overhead travelling bridge.",
-      "Watch out for this classic exam trap! Failing to pair historical narrative with exact dates, architect names, and at least one labelled plan/section sketch.",
-      "And that wraps up 2-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "World's Fairs were the architectural laboratories of the nineteenth century. Nations needed colossal, column-free halls built in months and dismantled right after — proving iron and glass weren't just for factories, they were a new monumental language.",
+        "img": "./assets/img/hoa/t1/crystal-palace-1851.jpg",
+        "caption": "Crystal Palace, Hyde Park, London (1851) — Joseph Paxton"
+      },
+      {
+        "text": "Look closely at Joseph Paxton's Crystal Palace for London's 1851 Great Exhibition. Notice its strict 24-foot modular grid of hollow cast-iron columns, wrought-iron trusses, and standardized 49-inch sheet glass panes, inspired by his ridge-and-furrow glazing at Chatsworth. Built in just nine months around Hyde Park's full-grown elm trees under a soaring barrel-vaulted transept, it proved architecture could become an industrialized kit of parts.",
+        "img": "./assets/img/hoa/buildings/chatsworth-conservatory.jpg",
+        "caption": "Great Conservatory, Chatsworth (1836–40) — Paxton's Forerunner"
+      },
+      {
+        "text": "Now jump to the 1889 Paris Exposition Universelle, and look at the Galerie des Machines by architect Ferdinand Dutert and engineer Victor Contamin. Look at how huge those people look beneath the roof: three-hinged wrought-iron and steel-era arches spanned an astonishing 115 meters wide and 420 meters long, tapering down to tiny pin joints at the floor so the vast hall could flex safely with temperature and wind!",
+        "img": "./assets/img/hoa/t1/galerie-des-machines-1889.jpg",
+        "caption": "Galerie des Machines, Paris (1889) — 115 m 3-hinged arch"
+      },
+      {
+        "text": "And standing right outside as the fair's entrance arch was Gustave Eiffel's 300-meter tower — built from 18,038 prefabricated pieces of puddled wrought iron joined by 2.5 million rivets in just two years! Mention how these exhibitions killed off the old masonry-only rulebook and paved the road for twentieth-century Modernism.",
+        "img": "./assets/img/hoa/t1/eiffel-tower-1889.jpg",
+        "caption": "Eiffel Tower, Paris (1889) — 7,300 tonnes of puddled iron"
+      }
     ]
   },
   "2-c": {
     "id": "2-c",
     "cardId": "HOA-Q02",
     "title": "Iron, Glass & RCC in 19th-Century Europe",
-    "paras": [
-      "Alright, let's dive right into 2-c: Iron, Glass & RCC in 19th-Century Europe. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Industrialization broke masonry's span limit: Cast/Wrought Iron enabled train sheds & towers; Cylinder/Plate Glass turned roofs into daylight vaults; RCC (Monier, Hennebique, Perret) birthed the monolithic frame.",
-      "Next up: (a) Iron (Cast Iron → Wrought Iron → Steel).",
-      "Characteristics & Typologies: High compressive (cast iron) and tensile (wrought iron) strength enabled prefabricated columns, slender trusses, and unprecedented clear spans for bridges, railway sheds, markets, and exhibition halls.",
-      "Key Examples: Iron Bridge at Coalbrookdale (1779, Abraham Darby III); Bibliothèque Sainte-Geneviève, Paris (1843–50, Henri Labrouste — slender cast-iron columns & barrel-vault ribs); Galerie des Machines & Eiffel Tower, Paris (1889, 300 m wrought-iron lattice).",
-      "Next up: (b) Glass.",
-      "Characteristics & Typologies: Cylinder-blown sheet glass & cast plate glass paired with iron glazing bars created weather-tight, daylit winter gardens, arcades, and exhibition pavilions.",
-      "Key Examples: Crystal Palace, London (1851, Joseph Paxton — 900,000 sq ft modular cast-iron + glass ridge-and-furrow hall erected in 9 months); Galleria Vittorio Emanuele II, Milan (1865–77, Giuseppe Mengoni — iron-and-glass cruciform shopping arcade).",
-      "Next up: (c) Reinforced Cement Concrete (RCC).",
-      "Characteristics & Typologies: Combined concrete's compression with steel's tension into fireproof, mouldable monolithic frames (François Hennebique's 1892 stirrup-beam patent).",
-      "Key Examples: 25 bis Rue Franklin Apartments, Paris (1903, Auguste Perret — exposed structural RCC frame freeing interior partitions); Church of Notre-Dame du Raincy (1922, Perret); Tony Garnier's Cité Industrielle (1904–17) proposing standardized RCC housing & cantilevers.",
-      "Quick sketching game plan for the exam hall: Draw (a) Crystal Palace ridge-and-furrow iron-glass module, (b) Labrouste's cast-iron reading-room arch, and (c) Perret's Rue Franklin exposed RCC frame + U-plan court.",
-      "Watch out for this classic exam trap! Failing to pair historical narrative with exact dates, architect names, and at least one labelled plan/section sketch.",
-      "And that wraps up 2-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "This short-note question asks you to compare three structural revolutions cleanly: Iron, Glass, and Reinforced Cement Concrete. Look at the very first milestone in the photo: Abraham Darby's 1779 Iron Bridge at Coalbrookdale — the world's first major cast-iron arch bridge, assembled with mortise-and-tenon carpentry joints before metal bolting even existed!",
+        "img": "./assets/img/hoa/buildings/iron-bridge-coalbrookdale.jpg",
+        "caption": "Iron Bridge, Coalbrookdale (1779) — First cast-iron arch"
+      },
+      {
+        "text": "Keep your iron timeline crystal clear: cast iron handles compression in columns, puddled and wrought iron take tension in long-span arches like the Eiffel Tower and Galerie des Machines, and Bessemer steel brings ultra-strong skyscraper frames. Meanwhile, sheet and plate glass turned external walls from dark barriers into transparent curtains, as seen at Crystal Palace.",
+        "img": "./assets/img/hoa/t1/crystal-palace-1851.jpg",
+        "caption": "Crystal Palace (1851) — Modular sheet-glass enclosure"
+      },
+      {
+        "text": "Now look at the concrete breakthrough in the photo of 25 bis Rue Franklin in Paris, 1903. François Hennebique patented the monolithic RCC beam-and-slab system in 1892, and Auguste Perret made concrete architecturally honest — exposing the slender reinforced-concrete structural frame right on the apartment facade with recessed terraces and large windows, later culminating in his luminous 1922 church at Notre-Dame du Raincy.",
+        "img": "./assets/img/hoa/buildings/25-bis-rue-franklin.jpg",
+        "caption": "25 bis Rue Franklin, Paris (1903) — Auguste Perret"
+      }
     ]
   },
   "2-d": {
     "id": "2-d",
     "cardId": "HOA-Q02",
     "title": "Industrialization: Impact on Society, Habitats, Architecture & Consequent Outcomes",
-    "paras": [
-      "Alright, let's dive right into 2-d: Industrialization: Impact on Society, Habitats, Architecture & Consequent Outcomes. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Industrialization (mid-18th c. Britain) transformed Society & Habitats (rural-to-urban migration, slums, cholera) → forced New Architecture (factories, stations, iron/steel/glass, prefabrication) → triggered 3 Outcomes (Arts & Crafts, Garden City, Modern Movement + colonial railway termini in India).",
-      "Next up: 1. Impact on Society & Habitats.",
-      "Shift from agrarian, handicraft economy to mechanised factory production (mid-18th c. Britain).",
-      "Mass rural-to-urban migration into mill towns and industrial cities; rapid unplanned urbanisation created overcrowding, slums, poor sanitation, and cholera epidemics, triggering public health & housing reform movements.",
-      "Next up: 2. Impact on Architecture.",
-      "New Typologies: Factories, mills, warehouses, railway stations, exhibition halls, and department stores.",
-      "New Materials & Prefabrication: Cast iron, wrought iron, steel, and plate glass enabled wide spans, standardization, and engineer-architect collaboration (Crystal Palace, 1851) alongside historical revivalism (Gothic Revival / Neo-Classicism).",
-      "Next up: 3. Consequent Outcomes.",
-      "Arts & Crafts (William Morris): Reaction against mass production championing hand-craftsmanship and honest materials.",
-      "Garden City (Ebenezer Howard): Town-planning response combining town and country living.",
-      "Modern Movement & Colonial Transfer: Structural honesty (“form follows function”) and imported iron-and-glass engineering in colonial termini like Victoria Terminus, Bombay.",
-      "And that wraps up 2-d completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Watch out for the common exam mix-up here! When asked about the impact of industrialization on society and habitats, start with what actually happened on the ground: millions left rural farms for factory cities like Manchester and London, creating overcrowded back-to-back tenements, smoke-choked streets, poor sanitation, and cholera outbreaks.",
+        "img": "./assets/img/hoa/t1/crystal-palace-1851.jpg",
+        "caption": "Industrial Mass Production & Urban Transformation"
+      },
+      {
+        "text": "How did architecture respond? Mass prefabrication, standardized iron-and-glass components, and entirely new typologies — factories, railway termini like CSMT, department stores, and exhibition halls — replaced slow hand-carved stone.",
+        "img": "./assets/img/hoa/t2/csmt-bombay.jpg",
+        "caption": "Victoria Terminus / CSMT — Industrial Rail Typology in India"
+      },
+      {
+        "text": "And then explain the consequent reform movements as a response to those urban evils: William Morris's Arts and Crafts Movement championed honest handcraft against soulless factories, while Ebenezer Howard's 1898 Garden City model proposed self-contained green-belted towns linking city jobs with countryside health — an idea that directly shaped New Delhi's leafy avenues!",
+        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "caption": "Urban Reform & Colonial Garden-City Planning"
+      }
     ]
   },
   "3-a": {
     "id": "3-a",
     "cardId": "HOA-Q03",
     "title": "Colonial Settlement Typologies: Cantonment, Civil Lines & Hill Stations",
-    "paras": [
-      "Alright, let's dive right into 3-a: Colonial Settlement Typologies: Cantonment, Civil Lines & Hill Stations. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Colonial Indian settlements enforced spatial segregation by race and rank: Civil Lines bungalows, Cantonment grids, and Hill Station ridge-vs-bazaar elevation.",
-      "Next up: a) Cantonment (Military Enclave & Sanitized Grid).",
-      "Cantonments were permanent military stations established to garrison British and Indian troops near strategic cities and railway junctions (e.g., Meerut, Ambala, Pune, Secunderabad, Bangalore). Following the 1857 Revolt and the Royal Sanitary Commission (1859–63), cantonments were rigidly zoned for internal security and disease prevention:.",
-      "Cordon Sanitaire (Buffer Zone): Placed 1–3 km away from the crowded Native Town across an open maidan, railway embankment, or river—providing clear lines of artillery fire and blocking epidemic transmission.",
-      "Orthogonal Zoning: Organised around a vast central Parade Ground. British infantry barracks occupied breezy, elevated ground; officers lived in low-density bungalows in spacious walled compounds; Indian sepoy lines and the Sadar Bazaar (supply market) sat at the edge.",
-      "Civic Spine: Included a Garrison Church, military hospital, cemetery, and Racecourse/Club.",
-      "Next up: b) Civil Lines / Civil Station (Administrative Enclave).",
-      "While Cantonments housed the army, the Civil Lines (or Civil Station) housed British civilian administrators—District Collectors, Judges, Police Superintendents, and Engineers—adjacent to major Indian towns (e.g., Allahabad, Delhi, Lucknow, Nagpur).",
-      "Street & Plot Morphology: Planned with wide, shaded, rectilinear or radial avenues lined with avenues of neem, banyan, and gulmohar trees. Large walled residential compounds created a tranquil, semi-rural “garden suburb” contrasting sharply with the high-density indigenous city.",
-      "Key Institutions: Anchored by the Collectorate, District Courts, Treasury, Circuit House, Anglican Church, Post Office, and Gymkhana Club—expressing British bureaucratic order and racial/social hierarchy.",
-      "Next up: c) Hill Stations (Summer Capitals & Sanatoria).",
-      "Developed between 1815 and 1880 at altitudes of 1,500–2,300 m (e.g., Shimla [summer capital of India from 1864], Darjeeling, Mussoorie, Nainital, Ootacamund / Ooty), Hill Stations served as summer retreats from plains heat, malaria, and cholera, as well as strategic mountain outposts.",
-      "Contour-Hugging Picturesque Plan: Unlike the flat grid-iron of Cantonments, Hill Stations followed mountain topography. The civic spine ran along the sunlit upper Ridge and winding Mall Road, anchored by an English parish church (e.g., Christ Church, Shimla) and Town Hall.",
-      "Social Stratification by Altitude: Viceroys, governors, and British elites occupied commanding hilltops (e.g., Henry Irwin’s Viceregal Lodge on Observatory Hill, Shimla, 1888) in timber-framed Tudor/Swiss-chalet or stone cottages, whereas the congested Lower Bazaar for Indian clerks and porters clung to steeper, shadowed slopes below.",
-      "Cantonment. Primary Function: Military garrison & internal security. Street & Form Logic: Strict orthogonal grid + Parade Ground + cordon sanitaire. Indian Examples: Meerut, Pune, Secunderabad, Bangalore.",
-      "Civil Lines. Primary Function: Civil administration & judiciary. Street & Form Logic: Wide tree-lined avenues + spacious walled bungalow compounds. Indian Examples: Allahabad, Delhi, Lucknow, Nagpur.",
-      "Hill Station. Primary Function: Summer capital & health sanatorium. Street & Form Logic: Organic contour-hugging Ridge & Mall Road + cottages. Indian Examples: Shimla, Darjeeling, Ooty, Mussoorie.",
-      "Quick sketching game plan for the exam hall: Draw 3 crisp schematic plan diagrams side-by-side: (1) Native Town | Cordon Sanitaire | Cantonment Parade Ground & Barracks; (2) Civil Lines Avenue Grid with Courts/Club/Bungalows; (3) Hill Station Ridge/Mall Road contour plan with Church at crest and Lower Bazaar below.",
-      "Watch out for this classic exam trap! Describing the bungalow purely aesthetically without its passive climatic section (raised plinth, high clerestory hall & shaded verandah) or Anthony King’s global diffusion.",
-      "And that wraps up 3-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the colonial urbanism diagram on screen: after the 1857 uprising, British planners reshaped Indian towns around spatial separation — splitting the dense, organic Native City from spacious European enclaves across a wide open buffer zone called a cordon sanitaire.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "caption": "Colonial Settlement Anatomy: Cantonment, Civil Lines & Hill Station"
+      },
+      {
+        "text": "First is the Cantonment — cities like Meerut, Pune, Secunderabad, and Bangalore. Notice its military logic in the diagram: straight orthogonal parade grounds, ventilated barracks aligned to breezes, officers' bungalows, and a tightly regulated Sadar Bazaar, keeping troops healthy, disciplined, and ready to deploy.",
+        "img": "./assets/img/hoa/t2/colonial-bungalow-india.jpg",
+        "caption": "Cantonment & Civil-Lines Bungalow Compound"
+      },
+      {
+        "text": "Second is the Civil Lines or Civil Station — seen in Allahabad, Delhi, Lucknow, and Nagpur — built for British judges, collectors, and administrators. Wide tree-lined avenues, large walled residential compounds, clubs, churches, and courts projected calm imperial authority.",
+        "img": "./assets/img/hoa/plans/lutyens-bungalow-delhi.jpg",
+        "caption": "Garden-City Bungalow Layout & Compound Hierarchy"
+      },
+      {
+        "text": "Third are the Hill Stations — Shimla, Ooty, Darjeeling, and Mussoorie — built as summer capitals and sanatoria in the hills. Look at Shimla's skyline: winding contour-hugging Mall Roads connect Gothic Christ Church and Tudor-style Viceregal Lodge along the sunny upper ridge, while local workers and markets were pushed down to the crowded Lower Bazaar.",
+        "img": "./assets/img/hoa/t2/shimla-hill-station.jpg",
+        "caption": "Shimla Hill Station — Ridge, Mall Road & Sloped Zoning"
+      }
     ]
   },
   "3-b": {
     "id": "3-b",
     "cardId": "HOA-Q03",
     "title": "Origin, Evolution & Climatic Logic of the Bungalow in India",
-    "paras": [
-      "Alright, let's dive right into 3-b: Origin, Evolution & Climatic Logic of the Bungalow in India. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Bungalow = Bengali bangla curved-roof hut + 360° shaded verandah + 4.5–5.5 m clerestory hall + 1–5 acre sanitary compound → exported globally to Britain (Westgate-on-Sea), USA (California Craftsman & Sears kits), and Australia.",
-      "Next up: 1. Etymology & Indigenous Origin.",
-      "The word “bungalow” derives from the Hindi/Bengali term bangla (or bangolo), literally meaning “of Bengal.” It originally referred to the rural Bengali peasant hut: a single-storey rectangular timber-and-mud dwelling topped by a steeply pitched, curved bamboo-and-thatch roof with wide overhanging eaves that shed heavy monsoon rain and shaded a narrow front porch. Early British East India Company officers in 17th–18th-century Bengal adopted this low-cost, ventilated shelter for temporary camp houses and dak (postal/rest) bungalows.",
-      "Next up: 2. Four-Stage Evolution in British Hands.",
-      "Vernacular Prototype (pre-1750): Simple mud/bamboo hut with curved thatch roof and raised plinth to avoid dampness and snakes.",
-      "Early Anglo-Indian Thatched Bungalow (1750–1800): The British enlarged the plan into a central living/dining room surrounded by bedrooms and a continuous wrap-around verandah under a single pyramidal thatch roof.",
-      "Classical Masonry Bungalow (1800–1857): As British rule solidified, thatch and mud gave way to brick, lime plaster (chunam), and flat terraced or tiled roofs. Influenced by Palladian Classicism, officers added Tuscan/Doric verandah colonnades and a projecting porte-cochère (carriage porch) at the entrance.",
-      "Standardised Cantonment & Victorian Bungalow (1857–1947): Codified by the Public Works Department (PWD) with pitched Mangalore-tile roofs, cast-iron brackets, monkey-top window hoods, and a raised central clerestory roof over the main hall—later becoming the global suburban prototype across Britain, America, and Australia.",
-      "Next up: 3. Why & How It Became the Preferred Shelter Typology.",
-      "Climatic Mastery (Passive Cooling): Deep Wrap-Around Verandah (2.5–4 m): Acted as a thermal buffer zone, shading interior brick walls from direct solar radiation while serving as an informal shaded living space. High Ceilings & Clerestory Stack Effect: Central rooms rose 4.5–5.5 m high, taller than the surrounding verandah roofs, with clerestory ventilators that exhausted hot rising air. Thick Masonry & Evaporative Cooling: 450 mm brick walls provided thermal time-lag; openings were fitted with wetted khas-khas grass screens (tatties) and ceiling-hung cloth fans (punkahs) pulled by attendants.",
-      "Sanitary & Cultural Insulation: Set inside a large 1–5 acre walled compound (derived from the Malay kampung) with a sweeping driveway, the bungalow isolated British families from the dust, noise, and epidemics of the Native Town, recreating the English country-house ideal in the tropics.",
-      "Social & Imperial Hierarchy: Kitchens, stables, and servant quarters were physically detached at the rear of the compound; the spacious, symmetrical, whitewashed house signalled the authority and racial separation of the colonial officer.",
-      "Global Popularization (Anthony King’s Diffusion Thesis): Because a single-storey verandahed house needed no staircase and offered easy indoor–outdoor living, returning officers popularized it in Britain (Westgate-on-Sea, 1869–70; R. A. Briggs’s 1891 pattern book), in the United States as the California Craftsman Bungalow (Greene & Greene, 1908) and Sears mail-order kit homes, and in Australia as the Federation/Californian suburban bungalow.",
-      "Next up: Conclusion.",
-      "By hybridising the Bengali bangla roof, the tropical verandah, European classical symmetry, and the walled garden compound, the British engineered an extraordinarily successful climatic and ideological house type—one that defined Indian Cantonments, Civil Lines, and Lutyens’ New Delhi, and eventually migrated worldwide as the modern single-family detached house.",
-      "Quick sketching game plan for the exam hall: (1) Bengali bangla hut with curved thatch eaves; (2) Bungalow-in-compound plan (gate, drive, porte-cochère, verandah ring, central hall, detached kitchen at rear); (3) Cross-section showing raised plinth, 4.5 m central hall, clerestory vents (stack arrows), and lower sloping verandah roofs.",
-      "Watch out for this classic exam trap! Describing the bungalow purely aesthetically without its passive climatic section (raised plinth, high clerestory hall & shaded verandah) or Anthony King’s global diffusion.",
-      "And that wraps up 3-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "The Indian bungalow is one of the best exam questions because it's a pure story of climatic intelligence! First, nail its origin: the word comes from 'bangla' — the rural Bengali single-storey pavilion with a curved thatch roof, raised mud plinth, and shaded porch.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "caption": "From Bengali Bangla Hut to Classical Colonial Bungalow"
+      },
+      {
+        "text": "Trace its four-stage evolution while looking at the compound plate. Stage one: the indigenous rural bangla hut before 1750. Stage two: early Anglo-Indian thatched bungalows adding a deep wrap-around verandah. Stage three: grand Classical masonry bungalows from 1800 to 1857 featuring brick walls, stucco columns, and a carriage porch called a porte-cochère. Stage four: standardized Victorian cantonment bungalows with pitched tile roofs and hooded 'monkey-top' windows.",
+        "img": "./assets/img/hoa/t2/colonial-bungalow-india.jpg",
+        "caption": "Colonial Bungalow — Wrap-Around Verandah & Porte-Cochère"
+      },
+      {
+        "text": "Now look at the section diagram and explain why the British loved it: it worked as a passive cooling machine! Deep verandahs shaded the main walls from fierce glare; high ceilings and clerestory ventilators exhausted hot air by stack effect; wet khas-khas grass mats cooled incoming breezes; and hand-pulled punkah fans kept air moving.",
+        "img": "./assets/img/hoa/plans/lutyens-bungalow-delhi.jpg",
+        "caption": "Bungalow Compound Zoning & Detached Servant Quarters"
+      },
+      {
+        "text": "In the exam, draw both a plan showing the central hall ringed by bedrooms and verandahs with detached rear servant quarters inside a walled compound, and a cross-section showing clerestory stack ventilation — and note that verandah widths and plot sizes varied by region and rank rather than following one rigid universal number.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "caption": "Exam Sketch: Bungalow Plan & Clerestory Stack Section"
+      }
     ]
   },
   "3-c": {
     "id": "3-c",
     "cardId": "HOA-Q03",
     "title": "Colonial Hill Stations: Race, Class & Wealth",
-    "paras": [
-      "Alright, let's dive right into 3-c: Colonial Hill Stations: Race, Class & Wealth. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: In colonial hill stations like Shimla, altitude = status: European elite & Viceroy occupied sunlit upper ridges (The Mall, Jakhoo, Observatory Hill), while Indian clerks, coolies, and indigenous commercial and service quarters (such as Shimla’s Lower Bazaar) occupied steeper, denser lower slopes beneath the European Mall and Ridge.",
-      "Next up: Case Study: Shimla (British Summer Capital, est. 1820s–1864).",
-      "Topographic Racial & Class Stratification: The crest spine (The Ridge & Upper Mall, ~2,200 m) housed Christ Church, Town Hall, Gaiety Theatre, Viceregal Lodge (Observatory Hill), and sprawling English-cottage estates with panoramic south views.",
-      "The Lower Bazaar (Native Quarter): Immediately below the Mall, cramped multi-storey timber-and-stone dhajji-dewari shops and tenements housed Indian merchants, domestic servants, and rikshaw pullers on steep, poorly lit slopes.",
-      "Access & Mobility Policing: For decades, Indians (except liveried servants or passes) were barred from promenading on Upper Mall Road or riding horses/rickshaws there; separate water reservoirs and sanitation standards served the European vs. native zones.",
-      "Wealth & Cantonment Enclaves: Senior ICS officers and Indian princes built palatial villas on Jakhoo/Chota Shimla, while British troops occupied Jutogh/Annandale cantonments as a secure buffer.",
-      "Quick sketching game plan for the exam hall: Draw a cross-sectional ridge profile of Shimla showing Viceregal Lodge & Upper Mall Cottages on the sunlit crest, Christ Church on The Ridge, and the dense Lower Bazaar stepped down the steep slope below.",
-      "Watch out for this classic exam trap! Describing the bungalow purely aesthetically without its passive climatic section (raised plinth, high clerestory hall & shaded verandah) or Anthony King’s global diffusion.",
-      "And that wraps up 3-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the photo of Shimla's hillside: colonial hill stations weren't just about escaping summer heat — topography itself was used to map race, rank, and wealth!",
+        "img": "./assets/img/hoa/t2/shimla-hill-station.jpg",
+        "caption": "Shimla — Vertical Stratification Along Ridge & Slopes"
+      },
+      {
+        "text": "At the top, along the sunny, gently sloped Ridge and Upper Mall Road, sat the British elite: Viceregal Lodge — designed by Henry Irwin in 1888 in Scottish Baronial stone — along with Christ Church, Gaiety Theatre, and private European cottages.",
+        "img": "./assets/img/hoa/t2/viceregal-lodge-shimla.jpg",
+        "caption": "Viceregal Lodge, Shimla (1888) — Henry Irwin"
+      },
+      {
+        "text": "Meanwhile, tucked down on the steeper, shaded lower slopes sat the dense Lower Bazaar housing Indian clerks, artisans, and porters who kept the summer capital running — a stark reminder of how access control, land allocation, and altitude reinforced colonial hierarchy.",
+        "img": "./assets/img/hoa/buildings/christ-church-shimla.jpg",
+        "caption": "Christ Church on Shimla Ridge — Upper Mall Focal Point"
+      }
     ]
   },
   "4-a": {
     "id": "4-a",
     "cardId": "HOA-Q04",
     "title": "Bombay as “Urbs Prima in Indis”: Urban Transformation & Two Landmarks",
-    "paras": [
-      "Alright, let's dive right into 4-a: Bombay as “Urbs Prima in Indis”: Urban Transformation & Two Landmarks. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Bombay's Urbs Prima in Indis fused Victorian Gothic Revival (Stevens' VT, Gilbert Scott's Univ. Hall & Rajabai Tower) with local Malad/basalt stone and Indian craft.",
-      "Next up: 1. Meaning of “Urbs Prima in Indis”.",
-      "Urbs Prima in Indis is a Latin motto meaning “First City in India” (or “Primary City of India”), officially adopted in 1877 (commemorated on the allegorical figure at the Bombay Municipal Corporation [BMC] Headquarters by F. W. Stevens; distinct from the Gateway of India, which commemorates the 1911 royal visit). It proclaimed that Bombay had surpassed Calcutta as the British Empire’s foremost commercial, maritime, financial, and architectural metropolis on the Indian subcontinent.",
-      "Next up: 2. How Bombay Became the First City (Economic & Urban Catalysts).",
-      "The Cotton Boom (1861–65): When the American Civil War cut off Southern cotton exports to Lancashire mills, global demand shifted overnight to western India. Unprecedented wealth poured into Bombay merchants (Parsis, Bhatias, Baghdadi Jews, British firms), who funded civic buildings and colleges.",
-      "Demolition of the Fort Ramparts (1862): Under visionary Governor Sir Bartle Frere, the cramped 18th-century Fort walls were demolished. This released vast central land for the Horniman (Elphinstone) Circle commercial precinct and created an unbroken 1.5 km ceremonial esplanade facing the Oval and Azad Maidans.",
-      "Railways & Suez Canal (1869): Starting with India’s first railway line (Bombay–Thane, 1853), the Great Indian Peninsula Railway (GIPR) connected Deccan cotton fields to Bombay’s docks; the opening of the Suez Canal (1869) then made Bombay India’s closest deep-water gateway to Europe.",
-      "Land Reclamation & Polychrome Stone Craft: Successive reclamation and causeway projects (Hornby Vellard, Sion/Mahim causeways, and later Back Bay reclamation) unified the seven islands, while local Kurla basalt, Malad yellow sandstone, and Porbandar limestone enabled a monumental Victorian Gothic skyline built by Indian master stonemasons.",
-      "Next up: 3. Two Architectural Examples Proving the Title.",
-      "Example 1 — Victoria Terminus (Chhatrapati Shivaji Maharaj Terminus), 1878–88 (Architect: F. W. Stevens): Built as the headquarters and terminus of the GIPR, VT was the most opulent railway building in the British Empire. Stevens fused High Victorian Italianate Gothic (pointed arches, flying buttresses, polychrome stone banding, stained glass) with indigenous Indian details (central octagonal ribbed masonry dome crowned by Progress, peacock/monkey/flora carvings by students of the Sir J. J. School of Art under Lockwood Kipling). Its C-shaped plan fronted a massive iron-and-glass train shed behind—symbolising Bombay’s supremacy in imperial trade and engineering.",
-      "Example 2 — Bombay High Court (1871–78, Architect: Col. James A. Fuller): Standing along the Oval Maidan civic ensemble, this 171 m-long Early English Gothic judicial palace used rugged dark-blue Kurla basalt trimmed with white Porbandar stone. Steep-pitched roofs, flanked octagonal corner stair turrets topped by statues of Justice and Mercy, deep shaded perimeter arcades, and soaring central gables projected the dignity and permanence of British law in India’s premier metropolis.",
-      "Next up: Conclusion.",
-      "Through the convergence of global cotton capital, Bartle Frere’s post-Fort urban plan, maritime-rail connectivity, and an extraordinary Victorian Gothic ensemble crafted by British architects and Indian artisans (now a UNESCO World Heritage Site), Bombay genuinely earned its title as Urbs Prima in Indis.",
-      "Quick sketching game plan for the exam hall: (1) Schematic map of Old Fort demolished walls → Horniman Circle → Oval Maidan → High Court & University → Victoria Terminus at Bori Bunder; (2) Elevation/massing sketch of Victoria Terminus showing central dome, symmetrical gabled wings & pointed arcades; (3) Bombay High Court facade with central steep roof + twin octagonal turrets.",
-      "Watch out for this classic exam trap! Listing only decorative motifs without explaining the post-1857 political synthesis of European engineering with Mughal/Rajput ornament.",
-      "And that wraps up 4-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Let's clear up the number-one accuracy point right away: 'Urbs Prima in Indis' means First City in India. Bombay officially adopted this motto in 1877, and the allegorical figure holding it is on F. W. Stevens's Municipal Corporation headquarters — NOT the Gateway of India!",
+        "img": "./assets/img/hoa/buildings/bmc-building-mumbai.jpg",
+        "caption": "BMC Headquarters, Mumbai (1888–93) — F. W. Stevens"
+      },
+      {
+        "text": "How did seven swampy fishing islands earn that title? Look at the Bombay Fort plan: successive reclamation causeways like Hornby Vellard stitched the islands together; the 1861–65 American Civil War triggered a massive cotton boom; Governor Sir Bartle Frere demolished the cramped Fort ramparts in 1862 to open Horniman Circle and the breezy Oval and Azad Maidans; and the 1869 Suez Canal plus railways turned Bombay into India's mercantile gateway.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-bombay-fort.png",
+        "caption": "1862 Fort Demolition, Oval Maidan & Civic Ensemble"
+      },
+      {
+        "text": "Now prove that civic pride with two Gothic landmarks! Look at Victoria Terminus, today's CSMT, built by Frederick William Stevens between 1878 and 1888. See how it fuses High Victorian Italianate Gothic — pointed arches, turrets, and a monumental central masonry dome — with Indian craftsmanship from Sir J. J. School of Art students who carved peacocks, monkeys, lions, and tropical foliage into polychrome stone.",
+        "img": "./assets/img/hoa/t2/csmt-bombay.jpg",
+        "caption": "Victoria Terminus / CSMT, Mumbai (1878–88) — F. W. Stevens"
+      },
+      {
+        "text": "And look at the second landmark along the Oval Maidan: Col. James A. Fuller's Bombay High Court, 1871 to 1878. Built in rugged dark Kurla basalt with Porbandar limestone trim, its deep arcaded verandahs, steep monsoon roofs, and twin octagonal towers turned European Gothic into a climate-smart tropical courthouse.",
+        "img": "./assets/img/hoa/t2/bombay-high-court.jpg",
+        "caption": "Bombay High Court (1871–78) — Col. James A. Fuller"
+      }
     ]
   },
   "4-b": {
     "id": "4-b",
     "cardId": "HOA-Q04",
     "title": "University Hall & Library (Rajabai Clock Tower), Bombay",
-    "paras": [
-      "Alright, let's dive right into 4-b: University Hall & Library (Rajabai Clock Tower), Bombay. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Sir George Gilbert Scott designed Bombay University Hall & Rajabai Clock Tower in Venetian-French Gothic with local Porbandar/Kurla stone and climate-adapted arcades.",
-      "Next up: 1. Historical Context & Architect.",
-      "Built between 1869 and 1878 along the Oval Maidan in Bombay’s Fort campus, the University Convocation Hall and Library (with the Rajabai Clock Tower) were designed in London by the eminent English Gothic Revival architect Sir George Gilbert Scott—remarkably, without him ever visiting India—and executed on site by Royal Engineer Col. James A. Fuller. Both buildings are now part of Mumbai’s UNESCO World Heritage Victorian Gothic Ensemble.",
-      "Next up: 2. Sir Cowasji Jehangir Convocation Hall (1869–74).",
-      "Patronage & Style: Funded by Parsi philanthropist Sir Cowasji Jehangir Readymoney; designed in French 15th-century Decorated Gothic adapted for tropical monsoon conditions.",
-      "Plan & Massing: An elongated basilican hall terminating in a semicircular apse at the eastern dais, entered via a projecting vaulted carriage porch on the west. Two tiers of deep, pointed-arch shaded verandahs wrap the long elevations, while external circular stone spiral staircases lead up to cantilevered galleries.",
-      "Materiality & Fenestration: Built in alternating courses of cream Porbandar limestone, yellow Malad sandstone, and grey Kurla basalt (polychromy). The west gable features a monumental circular stained-glass rose window depicting the 12 signs of the Zodiac under a steep tiled roof flanked by twin pinnacled turrets.",
-      "Next up: 3. University Library & Rajabai Clock Tower (1869–78).",
-      "Patronage & Style: Funded by businessman Premchand Roychand (named after his blind mother, Rajabai); inspired by Venetian Gothic (akin to Giotto’s Campanile in Florence) and Big Ben.",
-      "Spatial Organisation: A horizontal, two-storey Library wing with deep pointed-arch reading loggias and teak-timbered ceilings acts as a calm base for the soaring 85 m (280 ft) central Clock Tower—the tallest structure in 19th-century Bombay.",
-      "Vertical Composition & Craft: The tower rises from a square stone shaft (pierced by lancet windows and a grand 4-faced clock) through an octagonal lantern stage with open colonnettes into a carved stone spire. Sculpted stone niches at mid-height depict figures of diverse western Indian communities carved by local artisans.",
-      "Quick sketching game plan for the exam hall: (1) Convocation Hall: Apsidal floor plan with flanking 2-tier verandahs + west gable elevation showing the Zodiac rose window; (2) Library & Rajabai Tower: Elevation showing the horizontal 2-storey library arcade supporting the 85 m 3-tier tapering clock tower & spire.",
-      "Watch out for this classic exam trap! Listing only decorative motifs without explaining the post-1857 political synthesis of European engineering with Mughal/Rajput ornament.",
-      "And that wraps up 4-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Right across the Oval Maidan stands one of the most famous ensembles in colonial India: the University of Bombay's Convocation Hall and Rajabai Clock Tower, designed in London by Sir George Gilbert Scott — who never even visited India — and executed on site by Col. James Fuller!",
+        "img": "./assets/img/hoa/t2/university-hall-mumbai.jpg",
+        "caption": "Sir Cowasji Jehangir Convocation Hall (1869–74) — G. G. Scott"
+      },
+      {
+        "text": "Look first at the Sir Cowasji Jehangir Convocation Hall, 1869 to 1874. Its Creamy Porbandar limestone facade channels fifteenth-century French Decorated Gothic: a semi-circular apsidal hall, deep two-storey shaded verandahs against Mumbai glare, spiral stair turrets, and a luminous stained-glass rose window.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-bombay-fort.png",
+        "caption": "Oval Maidan Civic Lineup & Gothic Massing"
+      },
+      {
+        "text": "Now look up at the University Library and 85-meter Rajabai Clock Tower next door, built 1869 to 1878 with funds donated by broker Premchand Roychand in memory of his blind mother. Notice the Venetian Gothic polychrome stone, tall pointed lancets, and twenty-four carved statues of Indian communities encircling the octagonal spire — proving local craft and Gothic silhouette could stand proudly side by side.",
+        "img": "./assets/img/hoa/t2/rajabai-tower-library.jpg",
+        "caption": "Rajabai Clock Tower & Library (1869–78) — 85 m spire"
+      }
     ]
   },
   "5-a": {
     "id": "5-a",
     "cardId": "HOA-Q05",
-    "title": "Indo-Saracenic Architecture: Definition, Characteristics & Two Colonial Examples",
-    "paras": [
-      "Alright, let's dive right into 5-a: Indo-Saracenic Architecture: Definition, Characteristics & Two Colonial Examples. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Indo-Saracenic = European Structural Engineering & Civic Plan + Mughal / Rajput / Deccani / Hindu Surface Vocabulary (built c. 1870–1920s to legitimize British rule post-1857).",
-      "Next up: 1. Political & Ideological Context (1870–1915).",
-      "After the 1857 uprising and Crown takeover, British administrators sought an architectural idiom that projected imperial legitimacy while appearing rooted in Indian traditions. Indo-Saracenic architecture paired European Victorian/Beaux-Arts structural plans (courts, museums, railway stations, universities) with an exterior vocabulary drawn from Mughal, Rajput, Sultanate, and Deccani monuments.",
-      "Next up: 2. Key Architectural Characteristics.",
-      "Roofline & Silhouette: Bulbous Mughal/Rajput onion domes crowned with lotus finials, octagonal corner chhatris, bangaldar curved eaves, and towering minarets or clock towers.",
-      "Climatic Envelope: Deep cantilevered stone chajjas on carved brackets, shaded perimeter verandahs, and perforated sandstone jaalis tempering glare and monsoon rain.",
-      "Arches & Polychromy: Pointed, trefoil, and multifoil cusped arches executed in alternating red Agra/Dholpur sandstone, cream limestone, and local basalt.",
-      "Modern Core Behind Heritage Skin: Beneath the carved masonry sat wrought-iron trusses, cast-iron columns, jack-arch ceilings, and symmetrical Western institutional corridors.",
-      "Next up: 3. Three Exemplar Buildings.",
-      "Senate House, Madras (Robert Chisholm, 1874–79): Byzantine-Saracenic hall with four tall onion-domed corner towers, polychrome stone arcades, and deep shaded verandahs facing Marina Beach.",
-      "Albert Hall Museum, Jaipur (Samuel Swinton Jacob, 1876–87): Rajput courtyard museum dressed in chhatris, jharokhas, and bangaldar pavilions.",
-      "Mysore Palace (Henry Irwin, 1897–1912): Monumental synthesis of gilded domes, Hoysala–Mughal cusped arches, and a cast-iron Durbar colonnade.",
-      "Quick sketching game plan for the exam hall: Annotated elevation kit-of-parts (Onion Dome + Finial, Chhatri, Chajja on brackets, Cusped Arch, Jaali) + silhouette of Mysore Palace or Madras High Court.",
-      "Watch out for this classic exam trap! Listing only decorative motifs without explaining the post-1857 political synthesis of European engineering with Mughal/Rajput ornament.",
-      "And that wraps up 5-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "title": "Indo-Saracenic Architecture: Definition, Characteristics & Colonial Examples",
+    "segments": [
+      {
+        "text": "After the 1857 uprising, when the British Crown replaced the East India Company, colonial architects faced an ideological question: should public colleges, museums, and courts look purely European, or dress like an Indian empire? Out of that debate came Indo-Saracenic architecture, roughly between 1870 and 1915.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-indosaracenic-kit.png",
+        "caption": "Indo-Saracenic Architectural Kit-of-Parts"
+      },
+      {
+        "text": "Look at the kit-of-parts drawing: beneath the surface, Indo-Saracenic buildings used modern British institutional plans, masonry, and iron roof trusses — while above, architects composed regional Indian silhouettes with bulbous onion domes, rooftop chhatris, pointed cusped arches, deep bracketed chhajjas for monsoon shade, pierced stone jaalis, and polychrome masonry.",
+        "img": "./assets/img/hoa/plans/albert-hall-jaipur.jpg",
+        "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
+      },
+      {
+        "text": "Notice how it wasn't one uniform style — it varied by region! In Jaipur, Samuel Swinton Jacob's Albert Hall Museum, 1876 to 1887, celebrated local Rajput sandstone, projecting jharokhas, and curved bangaldar roofs. Down in Mysore, Henry Irwin's Mysore Palace, 1897 to 1912, fused gilded domes and Hoysala-Mughal cusped arches with a cast-iron Durbar colonnade. And in Madras, Robert Chisholm's Senate House launched the entire movement!",
+        "img": "./assets/img/hoa/plans/mysore-palace-facade.jpg",
+        "caption": "Mysore Palace (1897–1912) — Henry Irwin"
+      }
     ]
   },
   "5-b": {
     "id": "5-b",
     "cardId": "HOA-Q05",
     "title": "The Senate House, University of Madras, Chennai — Robert Chisholm (1874–79)",
-    "paras": [
-      "Alright, let's dive right into 5-b: The Senate House, University of Madras, Chennai — Robert Chisholm (1874–79). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Built by Robert Fellowes Chisholm (1874–79) on Chennai's Marina Beach, the Senate House is an iconic Byzantine + Indo-Saracenic landmark—marrying a Romanesque/Byzantine Great Hall with 4 Mughal-domed corner towers and deep tropical verandahs.",
-      "Next up: 1. Historical Role & Architect (1874–79).",
-      "Designed by Robert Fellowes Chisholm—Consulting Architect to the Madras Government and pioneer of the Indo-Saracenic movement—the Senate House of the University of Madras (facing Marina Beach) was built as a grand convocation and examination hall celebrating cultural synthesis in colonial South India.",
-      "Next up: 2. Spatial Plan & Architectural Vocabulary.",
-      "Monumental Central Hall: A lofty double-height central hall (40 m × 16 m) is flanked on both long sides by deep, shaded two-storey arcaded verandahs that protect the interior from Chennai's intense coastal glare and heat.",
-      "Byzantine–Saracenic Skyline: Four towering square corner turrets crowned with bulbous onion domes frame a central clerestory-lit hall, blending Byzantine massing with Mughal–Deccani silhouettes.",
-      "Polychrome Craftsmanship: Exposed red brick, cream sandstone, painted timber ceilings, stained-glass rose windows, and carved stone brackets showcase local South Indian masonry alongside wrought-iron roof trusses.",
-      "Next up: 3. Climatic & Historical Significance.",
-      "Its deep perimeter verandahs, clerestory stack vents, and massive masonry thermal inertia set the climatic template for civic Indo-Saracenic architecture across Madras Presidency.",
-      "Quick sketching game plan for the exam hall: (1) Front elevation facing Marina Beach showing 4 onion-domed towers, central gable/rose window, and arched verandah; (2) Rectangular plan showing central Great Hall surrounded by perimeter verandah and 4 corner square towers.",
-      "Watch out for this classic exam trap! Listing only decorative motifs without explaining the post-1857 political synthesis of European engineering with Mughal/Rajput ornament.",
-      "And that wraps up 5-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the photo and plan plate of the Senate House on Chennai's Marina Beach, designed by Robert Fellowes Chisholm in the 1870s — note that while construction ran across 1874 to 1879, some UGC records cite an 1873 completion milestone, so state your convention clearly!",
+        "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
+        "caption": "Senate House, University of Madras — Marina Beach Elevation"
+      },
+      {
+        "text": "Look at its spatial logic: Chisholm placed a monumental, Byzantine-proportioned Great Convocation Hall at the center on a high plinth to catch sea breezes, wrapped it in two-storey arcaded verandahs to block harsh Madras glare, and anchored all four corners with polychrome brick-and-stone towers crowned with Mughal onion domes.",
+        "img": "./assets/img/hoa/plans/hoa-plan-senate-victoria-csmt.jpg",
+        "caption": "Senate House Plan & Dome Section"
+      },
+      {
+        "text": "Inside, stained-glass clerestory windows wash the hall in cool, glare-free light. Sketch both the Marina Beach elevation with its four corner domes and the central hall plan ringed by shaded verandahs — and remember not to reduce Indo-Saracenic to mere decoration, because those verandahs and high clerestories solve tropical climate brilliantly!",
+        "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
+        "caption": "Polychrome Stone Bands & Onion-Domed Corner Towers"
+      }
     ]
   },
   "6-a": {
     "id": "6-a",
     "cardId": "HOA-Q06",
     "title": "New Delhi as an 'Imperial City' Built for Eternity — Realization in the Plan",
-    "paras": [
-      "Alright, let's dive right into 6-a: New Delhi as an 'Imperial City' Built for Eternity — Realization in the Plan. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: New Delhi = Baroque Imperial Axis (like Rome/Versailles/Washington D.C.) + Howard's Garden City (green avenues & bungalows) + Indo-Classical Monumentality (European classical massing dressed in Mughal/Buddhist stone elements).",
-      "Next up: 1. The 'Rome Built for Eternity' Mandate.",
-      "At the Delhi Durbar of December 1911, King George V announced the transfer of British India's capital from Calcutta to Delhi to anchor colonial rule in the historic seat of the Mauryan, Sultanate, and Mughal empires. Appointed chief architects in 1912, Sir Edwin Lutyens and Sir Herbert Baker (1912–1931) rejected Victorian Gothic and pure Indo-Saracenic as insufficiently sovereign, crafting an Indo-Classical monumentality built in enduring stone—intended, like Imperial Rome, to project permanence for centuries.",
-      "Next up: 2. Realization in the New Delhi Town Plan.",
-      "Raisina Hill Acropolis: Echoing Rome's Capitoline Hill, Raisina Hill was leveled to elevate Viceroy's House (Rashtrapati Bhavan, Lutyens) and Baker's twin North & South Secretariats above the Yamuna plain, visually asserting supreme state authority.",
-      "Baroque Ceremonial Axis (Kingsway / Kartavya Path): A 3-km east–west processional avenue flanked by lawns and reflecting water channels leads directly from Raisina Hill through the All-India War Memorial (India Gate, 1931) and visually toward the historic ramparts of Purana Qila.",
-      "Hexagonal & 30°/60° Radial Geometry: Inspired by L'Enfant's Washington D.C. and Wren's London, triangular and hexagonal grids linked imperial power nodes: Viceroy's House, Parliament House (Baker), Connaught Place (colonial commercial circus) (linked visually rather than directly tethered into one rigid imperial node geometry), while Robert Tor Russell designed Connaught Place (1929–33) as the commercial circus.",
-      "Garden City Spatial Hierarchy: Broad tree-lined avenues housed low-density Lutyens Bungalow Zone plots strictly graded by colonial civil and military rank, enforcing spatial segregation.",
-      "Indo-Classical Stone Synthesis: Red and buff Dholpur sandstone walls combined Corinthian/Tuscan orders with a Sanchi-stupa copper dome, Mughal chhatris, deep sun-shading chajjas, and carved stone jaalis.",
-      "Quick sketching game plan for the exam hall: (1) Plan showing Raisina Hill → Kingsway → India Gate hexagon + 60° radials to Connaught Place & Parliament; (2) Elevation silhouette of Rashtrapati Bhavan showing Stupa dome, chhatris, and chajja.",
-      "Watch out for this classic exam trap! Omitting the 1911 Delhi Durbar rationale, the City Beautiful + Garden City plan synthesis, or Baker’s Secretariat ramp gradient feud.",
-      "And that wraps up 6-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "In December 1911 at the Delhi Durbar, King George V announced that India's capital would shift from Calcutta to historic Delhi — pitching New Delhi as an imperial city 'like Rome, built for eternity.'",
+        "img": "./assets/img/hoa/drawings/hoa-draw-newdelhi-plan.png",
+        "caption": "New Delhi Town Plan — Raisina Hill, Kingsway & Radial Grid"
+      },
+      {
+        "text": "Look at how Edwin Lutyens and Herbert Baker realized that mandate on the plan: first, they anchored the monumental acropolis around the elevated terrain of Raisina Hill, placing Viceroy's House — now Rashtrapati Bhavan — at the summit, flanked by Baker's twin North and South Secretariat blocks.",
+        "img": "./assets/img/hoa/t2/rashtrapati-bhavan-delhi.jpg",
+        "caption": "Viceroy's House (Rashtrapati Bhavan) atop Raisina Hill"
+      },
+      {
+        "text": "Second, trace the grand three-kilometer ceremonial spine — Kingsway, today's Kartavya Path — marching straight from Raisina Hill down to India Gate, crossed at right angles by Queensway, Janpath. Around it, Lutyens wove a hexagonal and radial road network connected to Robert Tor Russell's white-colonnaded Connaught Place, with lush Garden-City bungalow avenues graded strictly by official rank!",
+        "img": "./assets/img/hoa/t2/india-gate-rajpath.jpg",
+        "caption": "Kingsway / Kartavya Path Ceremonial Axis to India Gate"
+      }
     ]
   },
   "6-b": {
     "id": "6-b",
     "cardId": "HOA-Q06",
     "title": "Selection of Delhi as Raj Capital (1911) & Sir Edwin Lutyens' Town Plan",
-    "paras": [
-      "Alright, let's dive right into 6-b: Selection of Delhi as Raj Capital (1911) & Sir Edwin Lutyens' Town Plan. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Part 1 (Why Delhi): Centrality + Political safety (away from Calcutta) + Historic imperial aura + Shimla proximity. Part 2 (Lutyens' Plan): Raisina Hill acropolis + Kingsway/Queensway cross-axes + 60°/30° hexagonal Garden City grid.",
-      "Next up: 1. Historical Genesis: 1911 Delhi Durbar.",
-      "Following King George V's 1911 proclamation moving India's capital from Calcutta to Delhi, Sir Edwin Lutyens and Sir Herbert Baker designed New Delhi (1912–1931) as an imperial city uniting Baroque urban grandeur with British Garden City planning and Indian stonecraft.",
-      "Next up: 2. Key Urban & Architectural Principles.",
-      "Raisina Hill Acropolis: Raising Viceroy's House and twin Secretariats on an elevated stone plinth created a commanding silhouette over the Yamuna plain.",
-      "Baroque Ceremonial Axis (Kingsway): A 3-km axial vista with water channels connected Raisina Hill to the All-India War Memorial (India Gate) and historic Purana Qila.",
-      "60°/30° Hexagonal Grid: Radial avenues linked Imperial nodes—Viceroy's House, Parliament, Connaught Place, and Jama Masjid—creating dramatic terminated vistas.",
-      "Indo-Classical Synthesis: Classical colonnades were adapted to Delhi's 45 °C summer using red/buff Dholpur sandstone, deep projecting chajjas, chhatris, and a Sanchi-stupa dome.",
-      "Next up: 3. Long-Term Impact on Post-Independence Indian Urbanism.",
-      "Monumental Civic Spine: Set the precedent for grand state axes in post-1947 capitals (such as Chandigarh's Capitol Complex and Bhubaneswar's civic core).",
-      "Garden City Bungalow Typology: Inspired low-density tree-lined government housing colonies across India, though later criticized for unsustainable land consumption and socio-spatial segregation from dense indigenous cities like Shahjahanabad.",
-      "Quick sketching game plan for the exam hall: (1) Map/diagram showing Shahjahanabad (North) vs. New Delhi (South) along the Yamuna; (2) Lutyens' triangular/hexagonal plan with Kingsway, Queensway, Raisina Hill, Connaught Place, and India Gate; (3) Sectional sightline along Kingsway up Raisina Hill.",
-      "Watch out for this classic exam trap! Omitting the 1911 Delhi Durbar rationale, the City Beautiful + Garden City plan synthesis, or Baker’s Secretariat ramp gradient feud.",
-      "And that wraps up 6-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Why leave Calcutta for Delhi in 1911? Not because Delhi sits in the geographic center of India — avoid saying that! Rather, rising Bengali political unrest after the 1905 Partition of Bengal, plus Delhi's unmatched prestige as the historic seat of the Delhi Sultanate and Mughal Empire, gave the Crown both political calm and imperial continuity.",
+        "img": "./assets/img/hoa/plans/secretariat-north-block.jpg",
+        "caption": "Secretariat Blocks, Raisina Hill — Sir Herbert Baker"
+      },
+      {
+        "text": "Look at the photo of Connaught Place alongside the Secretariat blocks: Lutyens paired Baroque City Beautiful axial vistas with Ebenezer Howard's Garden City green avenues, creating clear spatial hierarchy between the acropolis, the executive Secretariats, the legislative Parliament House, and Russell's commercial Connaught Place circus.",
+        "img": "./assets/img/hoa/buildings/connaught-place-delhi.jpg",
+        "caption": "Connaught Place, New Delhi — Robert Tor Russell"
+      },
+      {
+        "text": "And for the third part of the question — long-term impact — Lutyens's Bungalow Zone and the Kartavya Path civic spine became independent India's national ceremonial heart, even as modern planners debate its ultra-low-density sprawl inside a megacity.",
+        "img": "./assets/img/hoa/buildings/parliament-house-delhi.jpg",
+        "caption": "Parliament House (Sansad Bhavan) — Baker & Lutyens"
+      }
     ]
   },
   "6-c": {
     "id": "6-c",
     "cardId": "HOA-Q06",
     "title": "New Delhi: Imperial Power, Planning & Architecture",
-    "paras": [
-      "Alright, let's dive right into 6-c: New Delhi: Imperial Power, Planning & Architecture. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: New Delhi (1911–31, Edwin Lutyens & Herbert Baker) fused Baroque City Beautiful axes + Ebenezer Howard's Garden City + Classical Imperialism dressed in red/buff sandstone chhajjas, jaalis, and a Sanchi-inspired dome.",
-      "Next up: 1. Urban Layout & Spatial Hierarchy.",
-      "Raisina Hill Acropolis & Vista: Viceroy's House (Rashtrapati Bhavan) & Twin Secretariats sit elevated on Raisina Hill overlooking the monumental 3 km Kingsway (Rajpath) axis toward India Gate and Purana Qila, visually linking British rule to Delhi's historic empires.",
-      "Garden City Hexagonal Geometry: Broad tree-lined radial avenues, roundabouts (Connaught Place commercial ring), and low-density lush greenery projected Western sanitary & scientific order in sharp contrast to Shahjahanabad's dense organic lanes.",
-      "Racial & Rank Segregation: Bungalow plot sizes (1–5 acres), height, and proximity to Viceroy's House strictly encoded bureaucratic rank, separating European officials from Indian clerks in Paharganj/Gole Market.",
-      "Next up: 2. Building Design & Architectural Synthesis.",
-      "Western Classical Order + Indian Motifs: Monumental colonnades, symmetry, and axial domes (\"Western civilization\") tempered by climate-responsive chhajjas (deep sandstone cornices), jaalis, chhatris, and Rashtrapati Bhavan's Buddhist Sanchi Stupa-inspired copper dome.",
-      "Baker's Secretariats & Council House: Symmetrical flanking blocks framing the ascent, plus the circular colonnaded Parliament House (Sansad Bhavan).",
-      "Quick sketching game plan for the exam hall: Draw the New Delhi triangular/hexagonal plan: Raisina Hill (Viceroy's House + Secretariats) → Rajpath × Janpath → India Gate hexagon → Connaught Place.",
-      "Watch out for this classic exam trap! Omitting the 1911 Delhi Durbar rationale, the City Beautiful + Garden City plan synthesis, or Baker’s Secretariat ramp gradient feud.",
-      "And that wraps up 6-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "When an exam asks how New Delhi expressed imperial power through both urban planning and building design, link the map directly to the stone details! On the urban scale, look at how Raisina Hill elevates the seat of government above the surrounding plain, while Kingsway stages a theatrical approach.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-newdelhi-plan.png",
+        "caption": "Raisina Hill & Kingsway Processional Vista"
+      },
+      {
+        "text": "And remember the famous Lutyens–Baker feud: Herbert Baker insisted on a steeper slope between the Secretariat blocks, so as you walked up Kingsway, the Viceroy's dome partially vanished behind the rise — a visual setback Lutyens famously called his 'Bakerloo'!",
+        "img": "./assets/img/hoa/plans/secretariat-north-block.jpg",
+        "caption": "Secretariat Blocks Flanking the Raisina Ramp"
+      },
+      {
+        "text": "On the architectural scale, Lutyens blended Western Classical symmetry with Indian climate elements: red and cream Dholpur sandstone, deep overhanging chhajjas, pierced stone jaalis, rooftop chhatris, and the copper dome echoing Sanchi.",
+        "img": "./assets/img/hoa/t2/rashtrapati-bhavan-delhi.jpg",
+        "caption": "Rashtrapati Bhavan — Dholpur Sandstone & Sanchi-Inspired Dome"
+      }
     ]
   },
   "6-d": {
     "id": "6-d",
     "cardId": "HOA-Q06",
     "title": "Viceroy’s House (Rashtrapati Bhavan): Historical Continuum Essay",
-    "paras": [
-      "Alright, let's dive right into 6-d: Viceroy’s House (Rashtrapati Bhavan): Historical Continuum Essay. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Lutyens wrapped a Classical Palladian H-plan in a Buddhist Sanchi-stupa copper dome, Mughal chhajjas & rooftop chattris, Rajasthani jaalis, and red/cream Dholpur sandstone — creating an imperial yet unmistakably Indian historical continuum.",
-      "Next up: 1. Architectural Synthesis & Historical Continuum.",
-      "Classical Western Frame: Symmetrical H-plan with 340 rooms, grand Corinthian/Delhi-Order colonnade (with carved stone bells that could not ring, symbolising permanent rule), and axial approach up Raisina Hill.",
-      "Buddhist & Hindu Continuity: The central copper-clad dome sits on a high drum modelled directly on the Great Stupa at Sanchi, ringed by Buddhist-style stone railings.",
-      "Mughal & Rajput Elements: Deep projecting chhajjas (stone eaves casting deep monsoon/sun shadows), rooftop chattris, carved sandstone jaalis, and the Mughal Gardens (charbagh water channels) behind the palace.",
-      "Critical Evaluation: While politically conceived to legitimize British rule as the heir to Ashoka and Akbar, architecturally it succeeded in forging a monumental Indo-Classical synthesis rooted in Indian climate, craft, and red/cream Dholpur sandstone.",
-      "And that wraps up 6-d completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look closely at the H-plan and dome section plate of Rashtrapati Bhavan! Why do historians call Viceroy's House a 'historical continuum' of Indian architecture rather than a copied English palace?",
+        "img": "./assets/img/hoa/plans/hoa-plan-vanna-portland-rashtrapati.jpg",
+        "caption": "H-Plan & Dome/Colonnade Section: Rashtrapati Bhavan"
+      },
+      {
+        "text": "Because Lutyens fused a massive symmetrical Classical H-plan with four major Indian traditions: first, the copper-clad central dome's profile and railing come straight from the Buddhist Great Stupa at Sanchi; second, red and cream Dholpur sandstone, chhajjas, jaalis, and rooftop chhatris echo Mughal Agra and Fatehpur Sikri; third, his 'Delhi Order' columns carve silent Indian temple bells into Classical capitals; and fourth, the geometric terraced Mughal Gardens extend the palace into water and shade.",
+        "img": "./assets/img/hoa/t2/rashtrapati-bhavan-delhi.jpg",
+        "caption": "Rashtrapati Bhavan — Indo-Classical Synthesis"
+      }
     ]
   },
   "7-a": {
     "id": "7-a",
     "cardId": "HOA-Q07",
     "title": "De Stijl Movement, Schröder House & Café de Unie",
-    "paras": [
-      "Alright, let's dive right into 7-a: De Stijl Movement, Schröder House & Café de Unie. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: De Stijl (\"The Style\", 1917, Netherlands) translated Piet Mondrian's 2D Neoplasticism into 3D space—dissolving the enclosed box into dynamic, asymmetric intersecting planes painted in pure primary colors.",
-      "Next up: 1. De Stijl Movement & Neoplasticism (1917–31).",
-      "Founded in Leiden in 1917 by Theo van Doesburg (founder & editor of the journal De Stijl), with Piet Mondrian as principal artistic theorist and member, De Stijl sought universal visual harmony through total abstraction: horizontal and vertical lines meeting at right angles, asymmetrical balance, and a strict palette of primary colours (red, blue, yellow) plus non-colours (white, grey, black). Architecture dissolved the traditional enclosed \"box\" into intersecting floating planes.",
-      "Next up: 2. Rietveld Schröder House, Utrecht (1924).",
-      "3D Manifestation of a Mondrian Painting: Designed by Gerrit Rietveld for Truus Schröder, the two-storey house replaces load-bearing facade mass with detached white, grey, and black stucco planes, cantilevered balconies, and crisp red, yellow, and blue steel I-beams.",
-      "Transformable Upper-Floor Free Plan: The upper living level (piano nobile) has no permanent interior walls; sliding and folding painted partitions radiate from the central stair core, opening into a single sunlit loft by day and closing into three private bedrooms at night.",
-      "Dematerialized Corner Window: At the main living corner, casement windows meet at 90° with zero corner mullion—when swung open, the wall corner vanishes completely, merging interior and exterior space.",
-      "Quick sketching game plan for the exam hall: (1) Axonometric of Schroder House showing protruding vertical/horizontal planes; (2) Upper-floor plan showing dotted sliding partition tracks.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 7-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "In 1917 neutral Holland, Theo van Doesburg founded the journal De Stijl — 'The Style' — joined by principal artistic theorist Piet Mondrian and architect Gerrit Rietveld. Mondrian's Neoplasticism stripped art down to pure universal truth: only horizontal and vertical lines, asymmetrical balance, primary red, blue, and yellow, plus white, grey, and black.",
+        "img": "./assets/img/hoa/t3/schroder-house.jpg",
+        "caption": "Rietveld Schröder House, Utrecht (1924) — 3D Neoplasticism"
+      },
+      {
+        "text": "Now look at the photo and upper floor plan of Gerrit Rietveld's 1924 Schröder House in Utrecht! Instead of a heavy brick box, intersecting stucco planes and slim steel lines float in space. Look at the famous corner window: when opened, there is zero corner mullion — the corner of the house literally disappears!",
+        "img": "./assets/img/hoa/plans/schroder-house-plan.jpg",
+        "caption": "Schröder House — Transformable Sliding Upper-Floor Plan"
+      },
+      {
+        "text": "And trace the sliding partitions on the plan: by day, Mrs. Schröder had one open loft; by night, tracks slid out to form private bedrooms. Pair it with your second example: J. J. P. Oud's 1925 Café de Unie in Rotterdam, turning an urban infill facade into an asymmetrical Neoplasticist composition of primary-colored rectangles and crisp lettering.",
+        "img": "./assets/img/hoa/buildings/cafe-de-unie-rotterdam.jpg",
+        "caption": "Café de Unie, Rotterdam (1925) — J. J. P. Oud"
+      }
     ]
   },
   "8-a": {
     "id": "8-a",
     "cardId": "HOA-Q08",
     "title": "Role of the Bauhaus Movement & \"Form Follows Function\" (with Examples)",
-    "paras": [
-      "Alright, let's dive right into 8-a: Role of the Bauhaus Movement & \"Form Follows Function\" (with Examples). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Founded by Walter Gropius (1919), the Bauhaus dissolved the barrier between fine art, craft, and industrial manufacturing. Each wing's facade was tailored directly to its interior function—making \"Form Follows Function\" a built reality.",
-      "Next up: 1. Bauhaus Philosophy & Functionalism (1919–33).",
-      "Founded by Walter Gropius in Weimar (1919) and relocated to Dessau (1925–26), the Bauhaus unified fine arts, craft, and industrial mass production. Rather than imposing Beaux-Arts axial symmetry, Gropius articulated each functional program as a distinct architectural volume calibrated for daylight, circulation, and structural honesty.",
-      "Next up: 2. Bauhaus Dessau (Walter Gropius, 1925–26).",
-      "Pinwheel (Z-Shaped) Plan: Three asymmetric wings radiate around a central circulation hub so no single facade dominates as a \"front\"; the building can only be grasped by walking around it in space-time.",
-      "Workshop Wing (Glass Curtain Wall): A three-storey steel-and-glass curtain wall hangs completely outside the recessed RCC floor slabs and columns, flooding craft studios with shadowless daylight and turning the corner transparently.",
-      "Bridge Administration Wing: A two-storey RCC volume bridges across the campus street, linking the Workshop wing to the municipal Technical School.",
-      "Prellerhaus Student Studio Wing: A five-storey dormitory block featuring projecting white cantilevered balconies, crisp steel railings, and communal rooftop terraces.",
-      "Quick sketching game plan for the exam hall: Pinwheel L/Z-shaped plan of Bauhaus Dessau labeling Workshop Wing, Admin Bridge, School Wing, and Dormitory Wing + section of the cantilevered glass curtain wall.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 8-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Let's get the Bauhaus timeline crystal clear so you never lose marks! Walter Gropius founded the Bauhaus in Weimar in 1919 — and originally his 1919 manifesto called for uniting arts and crafts under architecture like a medieval guild, starting students in the Vorkurs preliminary course. Only around 1923 did Gropius pivot toward industrial mass production with the famous motto: 'Art and Technology: A New Unity!'",
+        "img": "./assets/img/hoa/t3/bauhaus-dessau.jpg",
+        "caption": "Bauhaus Dessau Workshop Wing (1925–26) — Walter Gropius"
+      },
+      {
+        "text": "Look at the photo and pinwheel plan of Bauhaus Dessau, 1925 to 1926! Notice how Gropius rejected symmetrical facades and arranged three distinct wings in a Z-shaped pinwheel: the Prellerhaus student studios, the two-storey Bridge wing spanning the road for administration, and the three-storey Workshop Wing wrapped in a continuous glass curtain wall over a recessed iron-and-concrete frame.",
+        "img": "./assets/img/hoa/plans/bauhaus-dessau-plan.jpg",
+        "caption": "Bauhaus Dessau Pinwheel Plan — Function-Driven Zoning"
+      },
+      {
+        "text": "Link this directly to Louis Sullivan's 1896 maxim 'Form Follows Function': Sullivan meant a building's exterior should honestly express its internal structure and human purpose, and the Bauhaus turned that principle into a total design pedagogy — before political pressure forced its move under Hannes Meyer and Mies van der Rohe until its 1933 closure.",
+        "img": "./assets/img/hoa/t3/fagus-factory.jpg",
+        "caption": "Fagus Factory (1911–13) — Proto-Bauhaus Curtain Wall"
+      }
     ]
   },
   "8-b": {
     "id": "8-b",
     "cardId": "HOA-Q08",
     "title": "Modern Architecture: Meaning, Essential Features, Beliefs & Examples",
-    "paras": [
-      "Alright, let's dive right into 8-b: Modern Architecture: Meaning, Essential Features, Beliefs & Examples. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Modern Architecture (c. 1900–1960s) was an ideological break from historical revivalism, seeking an honest expression of the Industrial Machine Age through steel, RCC, glass, functionalism, and spatial flow.",
-      "Next up: 1. Definition & Origin of the International Style (1920s–50s).",
-      "Coined by Henry-Russell Hitchcock and Philip Johnson for their landmark 1932 MoMA Exhibition in New York, the International Style distilled European Modernism into three formal rules: (1) Architecture as Volume (weightless taut skins over skeletal frames, not solid masonry mass), (2) Regularity over Axial Symmetry (structural grid rhythm), and (3) Absence of Applied Ornament (beauty from proportion and industrial materials alone).",
-      "Next up: 2. Core Characteristics.",
-      "Materials & Tectonics: Exposed steel I-beams, reinforced concrete slabs, and floor-to-ceiling plate-glass curtain walls.",
-      "Universalism: Flat roofs, crisp rectilinear geometry, and open free plans designed to function identically anywhere on Earth—regardless of local climate or culture.",
-      "Next up: 3. Exemplar Buildings.",
-      "Barcelona Pavilion (Mies van der Rohe, 1929): Eight cruciform chrome-plated steel columns carry a wafer-thin flat roof above a travertine plinth, allowing freestanding green Tinian marble and golden onyx planes to guide movement fluidly (\"Less is More\").",
-      "Farnsworth House, Plano (Mies van der Rohe, 1945–51): Two white-painted steel-channel slabs float effortlessly between eight exterior wide-flange I-columns above the Fox River floodplain, enclosing a single transparent glass box.",
-      "Villa Savoye (Le Corbusier, 1931) & Bauhaus Dessau (Walter Gropius, 1926): Exemplify weightless stucco volumes on pilotis and suspended factory glass curtain walls.",
-      "Quick sketching game plan for the exam hall: (1) Farnsworth House elevation (floating slab on white steel I-columns); (2) Curtain wall vs. load-bearing wall section; (3) Villa Savoye or Bauhaus Dessau massing.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 8-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "In 1932, Henry-Russell Hitchcock and Philip Johnson curated the famous MoMA exhibition in New York that named the 'International Style.' Look at the architectural plate: they distilled Modernism into three crisp principles — architecture as weightless enclosed volume rather than heavy load-bearing mass, regularity rather than rigid axial symmetry, and complete avoidance of applied ornament.",
+        "img": "./assets/img/hoa/qb/hoa-lec-15a-international-style.jpg",
+        "caption": "International Style — Volume, Regularity & Zero Ornament"
+      },
+      {
+        "text": "Look at Mies van der Rohe's 'Less is More' in two iconic photos: his 1929 Barcelona Pavilion floats thin chrome cruciform columns and rich onyx and travertine planes around calm reflecting pools; and his 1945 to 1951 Farnsworth House in Plano suspends two pure white steel-channel floor and roof slabs effortlessly above a river meadow.",
+        "img": "./assets/img/hoa/plans/barcelona-pavilion.jpg",
+        "caption": "Barcelona Pavilion (1929) — Mies van der Rohe"
+      },
+      {
+        "text": "Pair those with Le Corbusier's Villa Savoye and Gropius's Bauhaus Dessau — and finish with a sharp critical evaluation: while universal Modernism celebrated industrialization and hygiene, its one-size-fits-all glass boxes later drew fierce criticism for ignoring local climate and culture!",
+        "img": "./assets/img/hoa/plans/farnsworth-house.jpg",
+        "caption": "Farnsworth House, Plano (1945–51) — Elevated Steel & Glass"
+      }
     ]
   },
   "8-c": {
     "id": "8-c",
     "cardId": "HOA-Q08",
     "title": "Gropius's Bauhaus Manifesto & Dessau Campus",
-    "paras": [
-      "Alright, let's dive right into 8-c: Gropius's Bauhaus Manifesto & Dessau Campus. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: 1919 Manifesto = erase the barrier between artist & craftsman (\"Art & Technology: A New Unity\"). 1925–26 Bauhaus Dessau = spatial embodiment of that vision via an asymmetrical pinwheel plan, suspended glass curtain wall, and industrial-design workshops.",
-      "Next up: 1. The 1919 Bauhaus Manifesto & Pedagogy.",
-      "Unification of Arts under Architecture: Gropius called for architects, painters, and sculptors to return to craft workshops (\"let us create a new guild of craftsmen without class distinctions\"), making the total building (Gesamtkunstwerk) the ultimate synthesis.",
-      "1923 Shift — \"Art & Technology: A New Unity\": Moved from expressionist craft toward standardized mass-production prototypes (steel-tube furniture by Breuer, lighting by Brandt), anchored by the Vorkurs (preliminary material/form course).",
-      "Next up: 2. Representation in the Dessau School (1925–26).",
-      "Asymmetrical Pinwheel Plan: Rejected axial Beaux-Arts symmetry; three functional wings (Workshop, Vocational School, Studio Dormitories) linked by a two-storey administration bridge over the road — demanding circulation around the building.",
-      "Glass Curtain Wall & Structural Honesty: The 3-storey Workshop wing wrapped a recessed RCC frame in a continuous, mullioned glass curtain wall, symbolizing transparency, daylighting, and industrial precision.",
-      "Integrated Living–Making Community: On-campus student dormitories (Prellerhaus with cantilevered balconies), auditorium, and canteen linked directly to workshops, enacting Gropius's collaborative guild ideal.",
-      "Quick sketching game plan for the exam hall: Draw the Dessau Bauhaus pinwheel plan (3 wings + admin bridge) and a perspective/section of the 3-storey glass curtain-wall workshop wing.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 8-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Think of 8-c as connecting Bauhaus pedagogy directly to the Dessau campus geometry! In 1919 Weimar, the Vorkurs taught by Itten, Moholy-Nagy, and Albers trained students in raw materials, geometry, and color theory, paired with workshop masters before the 1923 shift toward industrial prototypes.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
+        "caption": "De Stijl & Bauhaus Dessau Z-Pinwheel Study Plate"
+      },
+      {
+        "text": "When the school moved to Dessau in 1925, Gropius translated that curriculum directly into stone, steel, and glass: instead of hiding behind one monumental palace front, the pinwheel Z-plan gives every function its own legible volume — workshops behind transparent curtain glass, offices bridging the street, and student dorms stacked with crisp cantilevered balconies.",
+        "img": "./assets/img/hoa/t3/bauhaus-dessau.jpg",
+        "caption": "Bauhaus Dessau — Glazed Three-Storey Workshop Facade"
+      }
     ]
   },
   "9-a": {
     "id": "9-a",
     "cardId": "HOA-Q09",
-    "title": "Le Corbusier's Evolution: Maison Dom-Ino (1914–15) to Villa Savoye (1927–31) & Fiv...",
-    "paras": [
-      "Alright, let's dive right into 9-a: Le Corbusier's Evolution: Maison Dom-Ino (1914–15) to Villa Savoye (1927–31) & Fiv.... Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Dom-Ino (1914) was the raw structural DNA (post-WWI mass housing kit); Villa Savoye (1927–31) turned that dry concrete skeleton into spatial poetry through the Five Points and the Promenade Architecturale.",
-      "Next up: 1. Maison Dom-Ino (1914–15): The Structural Premise.",
-      "Designed during WWI to mass-produce postwar housing in Flanders, Maison Dom-Ino stripped architecture down to a pure reinforced-concrete structural skeleton: three flat RCC slabs supported by six slender square columns set back from the slab edges, linked by a cantilevered concrete stair. By removing load-bearing masonry walls and perimeter beams, Dom-Ino proved that structure, enclosure, and interior partitions could operate independently.",
-      "Next up: 2. Evolution to Villa Savoye, Poissy (1927–31).",
-      "Between 1915 and 1927, Le Corbusier refined this skeletal freedom through the Purist villas (Maison La Roche, Villa Stein at Garches), culminating in Villa Savoye—a weekend house outside Paris that turned the Dom-Ino diagram into a poetic spatial promenade (promenade architecturale) celebrating reinforced concrete, sunlight, and machine-age geometry.",
-      "Next up: 3. How Villa Savoye Codified the Five Points of Architecture.",
-      "1. Pilotis: Slender cylindrical concrete columns lift the white living box off the damp meadow, letting lawn and curved automobile driveways pass uninterrupted underneath.",
-      "2. Free Plan (Plan Libre): Because the structural grid carries all loads, non-structural curved and straight partitions wrap freely around the central spiral ramp and stair.",
-      "3. Free Facade (Facade Libre): Setback columns allow the thin stucco outer skin to cantilever as a taut, non-load-bearing membrane.",
-      "4. Ribbon Windows (Fenêtre en Longueur): Horizontal strip windows run edge-to-edge across all four facades without structural piers, flooding interiors with uniform daylight.",
-      "5. Roof Garden (Toit-Jardin): Replacing the pitched roof, a flat terraced solarium with curved windbreak walls returns the ground footprint to nature and insulates the slab.",
-      "Quick sketching game plan for the exam hall: (1) Axonometric of Maison Dom-Ino (3 slabs + 6 columns + stair); (2) Section/Elevation of Villa Savoye clearly labeling all 5 Points and the central ramp.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 9-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "title": "Le Corbusier's Evolution: Maison Dom-Ino (1914–15) to Villa Savoye (1927–31) & Five Points",
+    "segments": [
+      {
+        "text": "Look at the top-to-bottom progression in the Maison Dom-Ino to Villa Savoye drawing plate! In 1914, Le Corbusier drew Maison Dom-Ino for wartime mass housing: three flat reinforced-concrete slabs, six slender columns, one staircase, and zero load-bearing walls. That single structural skeleton freed architecture from stone masonry.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "caption": "Evolution Plate: Maison Dom-Ino (1914) → Villa Savoye (1931)"
+      },
+      {
+        "text": "Twelve years later at Poissy outside Paris, Villa Savoye, 1928 to 1931, turned that structural DNA into his Five Points of Architecture. Look at the photo and trace all five: Pilotis lift the living box off the damp lawn over a curved ground-floor driveway shaped for the family's automobile turning radius; Plan Libre lets interior partitions curve freely; Facade Libre hangs outer walls like a thin skin; continuous horizontal Ribbon Windows bring even daylight; and a sunlit Roof Garden gives back the meadow!",
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Villa Savoye, Poissy (1928–31) — Five Points Realized"
+      }
     ]
   },
   "9-b": {
     "id": "9-b",
     "cardId": "HOA-Q09",
     "title": "The Villa Savoye, Poissy, near Paris — Le Corbusier (1928–31)",
-    "paras": [
-      "Alright, let's dive right into 9-b: The Villa Savoye, Poissy, near Paris — Le Corbusier (1928–31). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: 3-Level Logic: Ground = Machine/Car Arrival (curved glass under pilotis) → 1st Floor = Living + Hanging Garden → Roof = Nature/Sky Solarium, all stitched together by the central ramp.",
-      "Next up: 1. Context & Concept: 'Machine for Living In'.",
-      "Completed in 1931 in Poissy near Paris, Villa Savoye is Le Corbusier's manifesto of Purist Modernism—treating the weekend house as a precision machine-age object hovering above a green meadow. Within its regular structural pilotis grid, the glazed ground-floor entry curves inward to follow an arriving automobile’s turning path, launching the central ramp’s vertical architectural promenade.",
-      "Next up: 2. The Five Points of Architecture Realized.",
-      "1. Pilotis: Slender RCC columns raise the main living level off the damp earth, freeing the ground plane for traffic and lawn.",
-      "2. Free Plan: Setback columns liberate interior rooms to flow around a central spiral stair and gentle ramp.",
-      "3. Free Facade: Non-load-bearing stucco walls hang cleanly from cantilevered slab edges.",
-      "4. Ribbon Windows: Uninterrupted horizontal strip glazing wraps all four elevations, eliminating corner glare and framing panoramic meadow views.",
-      "5. Roof Garden: A flat terraced solarium with sculptural curved windbreak screens restores the building's footprint as outdoor living space.",
-      "Next up: 3. Promenade Architecturale.",
-      "A continuous 1:6 inclined ramp threads vertically from the dark, mechanical entry hall up through the sunlit piano nobile courtyard to the open sky of the roof solarium—turning circulation into spatial theatre.",
-      "Quick sketching game plan for the exam hall: (1) Front/side elevation showing pilotis, white floating box, continuous ribbon window, and curved roof solarium; (2) First-floor plan showing the 4.75m column grid, central ramp, and L-shaped living zone around the hanging garden.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 9-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "If you get a dedicated 10-mark short note on Villa Savoye alone, explain it through its three-level spatial experience! Corbusier called the house a 'Machine for Living In,' and the ground floor actually welcomes the motorcar: a curved glazed lobby wraps inside the pilotis.",
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Villa Savoye — Ground Pilotis & Horizontal Ribbon Windows"
+      },
+      {
+        "text": "Then trace the heart of the house on the drawing plate: the Promenade Architecturale — a gentle central ramp rising smoothly from the ground arrival lobby, up through the L-shaped main living floor and sunlit terrace courtyard, all the way to the curved windbreak solarium on the roof garden! Sketch the plan, section with the central ramp, and elevation together for full marks.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "caption": "Villa Savoye — Promenade Architecturale Ramp & 3-Level Section"
+      }
     ]
   },
   "9-c": {
     "id": "9-c",
     "cardId": "HOA-Q09",
     "title": "Unité d’Habitation, Marseille (1947–52) & Notre Dame du Haut, Ronchamp (1950–55)",
-    "paras": [
-      "Alright, let's dive right into 9-c: Unité d’Habitation, Marseille (1947–52) & Notre Dame du Haut, Ronchamp (1950–55). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "Unité d’Habitation, Marseille (1947–52): Prototypical “vertical garden city” housing 1,600 residents in 337 interlocking duplex apartments along internal “streets in the air” every third floor. Raised on sculptural béton brut pilotis with brise-soleil facades, mid-level shops, and a communal roof terrace proportioned by the Modulor.",
-      "Notre Dame du Haut, Ronchamp (1950–55): Post-war sculptural pilgrimage chapel with a crab-shell cantilevered concrete roof floating slightly above thick whitewashed masonry walls pierced by deep, splayed stained-glass light cannons.",
-      "And that wraps up 9-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "After World War Two, Le Corbusier surprised everyone by leaving smooth white stucco behind for raw, board-formed concrete — béton brut! Look at the photo and section of Unité d'Habitation in Marseille, 1947 to 1952: a vertical garden city for 1,600 residents lifted on massive sculpted pilotis, packing 337 interlocking duplex apartments along internal 'streets,' proportioned by his human-scale Modulor system, and crowned by a rooftop running track and nursery.",
+        "img": "./assets/img/hoa/qb/unite-habitation.jpg",
+        "caption": "Unité d'Habitation, Marseille (1947–52) — Béton Brut & Modulor"
+      },
+      {
+        "text": "And look at the dramatic curveball in the second photo: Notre Dame du Haut at Ronchamp, 1950 to 1955! Gone are orthogonal grids — instead, a heavy dark crab-shell concrete roof hovers on a thin sliver of light over thick sculpted white walls punched with deep, jewel-toned stained-glass light cannons. Showing how Corbusier moved from machine purity to spiritual plasticity always impresses examiners!",
+        "img": "./assets/img/hoa/qb/ronchamp-chapel.jpg",
+        "caption": "Notre Dame du Haut, Ronchamp (1950–55) — Sculptural Roof"
+      }
     ]
   },
   "10-a": {
     "id": "10-a",
     "cardId": "HOA-Q10",
     "title": "Frank Lloyd Wright — Fallingwater & Organic Architecture",
-    "paras": [
-      "Alright, let's dive right into 10-a: Frank Lloyd Wright — Fallingwater & Organic Architecture. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Instead of building opposite the waterfall to look at it, Wright built directly over the waterfall so the Kaufmanns lived with the sound and geometry of the cascading rock ledges.",
-      "Next up: 1. Context & Organic Philosophy (1935–39).",
-      "Built for Edgar Kaufmann over Bear Run stream in rural Pennsylvania, Fallingwater is Frank Lloyd Wright's supreme expression of Organic Architecture—a building that grows out of its site geology rather than sitting atop it. Instead of facing the waterfall from across the bank, Wright anchored the house directly above the falls so occupants hear the rushing water continuously.",
-      "Next up: 2. Structural & Spatial Execution.",
-      "Anchored Stone Hearth Core: A massive vertical chimney core built from locally quarried Bear Run Pottsville sandstone anchors the house into the rock cliff and forms the spiritual hearth of the living room.",
-      "Cantilevered Concrete Terraces: Cantilevered reinforced-concrete floor slabs anchored into a Pottsville sandstone core project over the stream at perpendicular angles, counterbalanced by deep upturned beams and reinforced concrete bolsters tied back into the stone ledge.",
-      "Suspended Stair to Stream: From the main living room, a glass-enclosed steel-and-concrete stair hangs down on tension rods directly to a platform hovering inches above the flowing water.",
-      "Next up: 3. Materiality, Light & Legacy.",
-      "Cornerless Cherokee-red steel casement windows dissolve the boundary between the flagstone-paved living room and the surrounding hemlock forest, establishing a timeless benchmark for site-integrated Modernism.",
-      "Quick sketching game plan for the exam hall: (1) Side/front perspective or section showing the 3 staggered horizontal concrete trays over the waterfall + vertical stone chimney; (2) Main floor plan showing stone hearth core, cantilevered terraces, and cross-axis flow.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 10-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the photo of Fallingwater in Bear Run, Pennsylvania, 1935 to 1939. When Edgar Kaufmann asked for a weekend cabin facing the waterfall, Frank Lloyd Wright famously replied: 'I want you to live with the waterfall, not just look at it.' That idea defines Organic Architecture — not copying natural shapes, but uniting site, material, structure, and human experience into one living whole.",
+        "img": "./assets/img/hoa/t3/fallingwater.jpg",
+        "caption": "Fallingwater, Pennsylvania (1935–39) — Frank Lloyd Wright"
+      },
+      {
+        "text": "Now trace the cross-section drawing carefully! Notice how Wright anchored a rugged vertical stone hearth and masonry core built from local Pottsville sandstone straight into the rocky cliffside. Extending from that central stone anchor, cantilevered reinforced-concrete floor slabs thrust boldly over the rushing stream — with natural rock boulders emerging right inside the living-room floor beside the hearth.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-fallingwater.png",
+        "caption": "Fallingwater Section — Stone Core Anchor & Cantilevered Slabs"
+      },
+      {
+        "text": "Notice the mitered, corner-less Cherokee-red steel windows that dissolve the boundary into the hemlock forest, plus the suspended stair dropping straight to touch the water! And add one smart critical note: the audacious cantilevers later sagged and were strengthened with post-tensioned cables in 2002.",
+        "img": "./assets/img/hoa/t3/fallingwater.jpg",
+        "caption": "Cantilevered Concrete Floor Slabs & Cornerless Glazing"
+      }
     ]
   },
   "10-b": {
     "id": "10-b",
     "cardId": "HOA-Q10",
     "title": "Darwin D. Martin House (Buffalo, 1903–05) & Unity Temple (Illinois, 1905–08)",
-    "paras": [
-      "Alright, let's dive right into 10-b: Darwin D. Martin House (Buffalo, 1903–05) & Unity Temple (Illinois, 1905–08). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "Darwin D. Martin House, Buffalo (1903–05): Masterpiece of Wright’s Prairie Style — a horizontal composition of low-pitched hipped roofs, deep eaves, Roman brick, and art-glass windows (“Tree of Life”) linking main house, pergola, conservatory, and carriage house into one landscape-hugging estate.",
-      "Unity Temple, Oak Park, Illinois (1905–08): Early landmark in poured-in-place reinforced concrete. Rejecting Gothic spires, Wright created a windowless cubic sanctuary lit from above by a coffered amber skylight, with a bi-nuclear plan separating worship hall and parish house.",
-      "And that wraps up 10-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Before Fallingwater, Frank Lloyd Wright revolutionized American housing and concrete churches in two landmark early buildings! Look first at the Darwin D. Martin House in Buffalo, 1903 to 1905 — the crowning masterpiece of his Prairie Style.",
+        "img": "./assets/img/hoa/buildings/darwin-martin-house.jpg",
+        "caption": "Darwin D. Martin House, Buffalo (1903–05) — Prairie Style"
+      },
+      {
+        "text": "Notice how it hugs the Midwest prairie horizon: low-pitched hipped roofs, deep overhanging eaves, elongated Roman brick piers, glowing art-glass windows, and a flowing open plan linked by a sunlit pergola to a conservatory and carriage house.",
+        "img": "./assets/img/hoa/qb/martin-house-drawing.jpg",
+        "caption": "Martin House — Horizontal Prairie Composition & Pergola"
+      },
+      {
+        "text": "Now look at Unity Temple in Oak Park, Illinois, 1905 to 1908 — and trace its plan plate! On a tight budget beside a noisy streetcar line, Wright poured monolithic reinforced concrete right on site, creating a windowless, inward-looking cubic sanctuary that blocks street noise while flooding the tiered room from above through an amber coffered glass skylight!",
+        "img": "./assets/img/hoa/plans/hoa-plan-unite-ronchamp-unity.jpg",
+        "caption": "Unity Temple, Oak Park (1905–08) — Poured Concrete Sanctuary Plan"
+      }
     ]
   },
   "11-a": {
     "id": "11-a",
     "cardId": "HOA-Q11",
     "title": "Louis I. Kahn — Philosophy, Served vs. Servant & Exemplars",
-    "paras": [
-      "Alright, let's dive right into 11-a: Louis I. Kahn — Philosophy, Served vs. Servant & Exemplars. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: 1. Served vs. Servant Spaces (clear hierarchy), 2. Silence & Light (form is shaped by shadow and natural light), 3. Truth to Materials (\"What does a brick want to be? — An arch!\").",
-      "Next up: 1. Kahn's Concept: 'Served' vs. 'Servant' Spaces.",
-      "Louis I. Kahn rejected the Modernist open-plan cliché where mechanical ducts, stairs, and toilets were hidden behind cheap dropped gypsum ceilings. He argued that architecture gains clarity and dignity when 'Served' spaces (primary human realms: reading rooms, laboratories, sanctuaries) are tectonically separated from 'Servant' spaces (circulation cores, HVAC shafts, fume exhausts, structural piers, and plumbing risers), giving servant zones their own monumental form.",
-      "Next up: 2. Exemplar 1: Phillips Exeter Academy Library, New Hampshire (1965–72).",
-      "Concentric Three-Square Hierarchy: Kahn organized the library into three nested zones: an inner 70-ft-high concrete-and-oak central atrium flooded by clerestory light (\"arrival/served\"), a middle concrete structural doughnut housing open book stacks, and a perimeter load-bearing brick ring containing sunlit wooden reading carrels (\"intimate served\").",
-      "Corner Servant Towers: Fire stairs, elevators, mechanical risers, and restrooms are pulled cleanly into the four chamfered corner brick towers, keeping the reading rooms completely quiet and legible.",
-      "Next up: 3. Exemplar 2: Richards Medical Labs (1957–65) & Salk Institute (1965).",
-      "Richards Medical Research Laboratories, Philadelphia: Kahn clustered three glazed, column-free precast-concrete laboratory towers (served) around a central service core and flanked them with tall, windowless brick shafts (servant) housing fresh-air intakes, noxious fume exhausts, and exit stairs.",
-      "Salk Institute, La Jolla: Kahn evolved the concept vertically by inserting full-height Vierendeel truss servant mechanical floors above every served research lab, allowing effortless re-piping without disrupting scientists below.",
-      "Quick sketching game plan for the exam hall: (1) Concentric 3-square plan of Exeter Library; (2) Brick circular/relieving arch with concrete tie-beam detail from IIM Ahmedabad.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 11-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "By the 1950s, slick glass boxes felt weightless and anonymous. Louis I. Kahn brought monumentality, shadow, and honesty back through three core ideas: Served versus Servant spaces, Silence and Light, and Truth to Materials — famously asking a brick what it wanted to be, and hearing 'an arch.'",
+        "img": "./assets/img/hoa/drawings/hoa-draw-kahn-served-servant.png",
+        "caption": "Kahn's Served vs. Servant Spatial Diagram & Exeter Atrium"
+      },
+      {
+        "text": "Look at the diagram and photo of Phillips Exeter Academy Library in New Hampshire, 1965 to 1972. Imagine three concentric squares: an outer warm brick ring with sunlit wooden reading carrels, a middle concrete ring holding the book stacks, and a soaring sky-lit concrete central atrium pierced by giant circular cutouts that reveal every floor of books at once!",
+        "img": "./assets/img/hoa/plans/exeter-library-kahn.jpg",
+        "caption": "Phillips Exeter Academy Library (1965–72) — Three-Square Hierarchy"
+      },
+      {
+        "text": "Look at how Kahn pushed stairs, exhaust shafts, and mechanical floors out into dedicated 'Servant' towers at the Richards Medical Labs in Philadelphia, 1957, and full-height interstitial truss floors at the Salk Institute in La Jolla, 1965 — framing a timeless travertine plaza split by a single water channel pointing to the Pacific horizon. And in India, his red brick arches and circular cutouts at IIM Ahmedabad tame Gujarat's fierce sun with deep shadow.",
+        "img": "./assets/img/hoa/plans/salk-institute-kahn.jpg",
+        "caption": "Salk Institute, La Jolla (1965) — Teak, Concrete & Ocean Plaza"
+      }
     ]
   },
   "12-a": {
     "id": "12-a",
     "cardId": "HOA-Q12",
     "title": "Failure of Modern Architecture & Rise of Critical Regionalism (with 2 Buildings)",
-    "paras": [
-      "Alright, let's dive right into 12-a: Failure of Modern Architecture & Rise of Critical Regionalism (with 2 Buildings). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Modernism failed because it treated every site like a blank sheet (universal glass boxes, social alienation, high energy waste). Critical Regionalism (coined by Tzonis & Lefaivre, 1981; popularized by Kenneth Frampton, 1983) uses modern engineering while rooting form in local climate, light, terrain, and craft.",
-      "Next up: 1. Why Modern Architecture Failed.",
-      "Placelessness & Cultural Erasure: The International Style treated every site as a blank sheet, exporting identical sealed steel-and-glass boxes from temperate Europe to hot-dry Rajasthan and humid Mumbai.",
-      "Climatic & Energy Breakdown: Unshaded curtain-wall facades created severe solar heat gain and glare, forcing buildings into total dependence on energy-intensive mechanical HVAC.",
-      "Social Alienation & Urban Decay: Tabula-rasa superblock housing (most famously Minoru Yamasaki's Pruitt-Igoe, St. Louis, 1955—dynamited in 1972) destroyed human-scale streets, courtyards, and community surveillance.",
-      "Semantic Sterility: Stripping away ornament, symbolism, and tactile craft left civic buildings illegible and emotionally cold to ordinary users.",
-      "Next up: 2. Critical Regionalism: Theory & Principles.",
-      "Coined by Alexander Tzonis & Liane Lefaivre (1981) and codified by Kenneth Frampton (\"Towards a Critical Regionalism\", 1983), it is an \"architecture of resistance\" that rejects both placeless corporate modernism and nostalgic pastiche. It pairs modern structural engineering with local climate response, natural daylight, topography, tactile materiality, and regional craft.",
-      "Next up: 3. Two Exemplar Indian Buildings.",
-      "Jawahar Kala Kendra, Jaipur (Charles Correa, 1986–92): Planned on the nine-square Navagraha (Vastu Purusha) Mandala, with one corner square displaced to mirror Sawai Jai Singh's historic Jaipur city plan. Modern RCC gallery boxes are clad in local red Dholpur sandstone with carved jaalis, planetary reliefs, and a shaded stepped kund courtyard that cools desert air.",
-      "Sangath, Ahmedabad (B.V. Doshi, 1979–81): Doshi's semi-subterranean studio uses earth-berming and double-layered ferrocement barrel vaults clad in broken white china-mosaic to deflect Gujarat's 45 °C sun. Cascading rainwater channels, stepped grass amphitheaters, and shaded pergolas reinterpret traditional Gujarati vavs (stepwells) in cast concrete.",
-      "Quick sketching game plan for the exam hall: (1) 9-square Mandala plan of Jawahar Kala Kendra with shifted corner square; (2) Section of Sangath showing sunken floor, earth berm, and china-mosaic barrel vault deflecting sun rays.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 12-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the iconic 1972 demolition photo of the Pruitt-Igoe housing towers in St. Louis. Charles Jencks famously called it 'the day Modern Architecture died' — though historian Katharine Bristol later showed in 'The Pruitt-Igoe Myth' that underfunded public housing policy, poverty, and segregation drove its collapse, not flat roofs alone! Still, Pruitt-Igoe became the powerful symbol of Modernism's crisis: placeless glass boxes, poor climatic response, and social alienation.",
+        "img": "./assets/img/hoa/plans/pruitt-igoe-demolition.jpg",
+        "caption": "Pruitt-Igoe Demolition, St. Louis (1972) — Symbol of Housing Crisis"
+      },
+      {
+        "text": "Instead of retreating into nostalgic ornament, Critical Regionalism — coined by Tzonis and Lefaivre and championed by Kenneth Frampton in 1983 — fused modern construction with local climate, topography, natural light, and regional craft.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-jkk-sangath.png",
+        "caption": "Critical Regionalism Plate: Jawahar Kala Kendra & Sangath"
+      },
+      {
+        "text": "Look at India's two finest exemplars! First, Charles Correa's Jawahar Kala Kendra in Jaipur, 1986 to 1992: nine red-sandstone squares reinterpreting Jaipur's ancient Navagraha cosmic mandala around open-to-sky courtyards. Second, B. V. Doshi's Sangath studio in Ahmedabad, 1979 to 1981: sunken earth-bermed ferrocement vaults clad in broken white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels!",
+        "img": "./assets/img/hoa/plans/jawahar-kala-kendra.jpg",
+        "caption": "Jawahar Kala Kendra, Jaipur (1986–92) — Charles Correa"
+      }
     ]
   },
   "12-b": {
     "id": "12-b",
     "cardId": "HOA-Q12",
     "title": "Failure of Modern Architecture & Rise of Post-Modernism (with 2 Buildings)",
-    "paras": [
-      "Alright, let's dive right into 12-b: Failure of Modern Architecture & Rise of Post-Modernism (with 2 Buildings). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Mies said \"Less is More\" → Robert Venturi replied \"Less is a Bore\". Post-Modernism (1970s–80s) restored meaning, symbolism, color, and historical reference via Double Coding.",
-      "Next up: 1. Crisis of Modernism & Rise of Post-Modernism.",
-      "By the 1960s–70s, corporate glass boxes and alienated Modernist housing slabs (like Pruitt-Igoe, demolished 1972) provoked a sharp reaction. Led by Robert Venturi's 1966 manifesto \"Complexity and Contradiction in Architecture\" (\"Less is a Bore\"), Post-Modernism restored historical memory, wit, ornament, colour, and civic symbolism.",
-      "Next up: 2. Core Characteristics.",
-      "Double-Coding (Charles Jencks): Buildings speak simultaneously to architects (via ironic classical geometry) and the public (via familiar gables, arches, and bold colour).",
-      "Applied Signage & Fragmented Classicism: Oversized keystones, split pediments, garlands, and polychrome stucco replace Modernist structural austerity.",
-      "Next up: 3. Two Exemplar Buildings.",
-      "Vanna Venturi House, Philadelphia (Robert Venturi, 1964): A suburban house that subverts traditional domesticity—a monumental green gable roof is split down the centre to expose an oversized chimney, while a thin decorative arch and square \"hole-in-the-wall\" windows celebrate contradiction over purism.",
-      "Portland Municipal Services Building, Oregon (Michael Graves, 1982): A cubic civic office block dressed in oversized terracotta keystones, giant flattened pilasters, stylized blue ribbons, and small punched square windows—deliberately rejecting the adjacent glass-curtain-wall skyline.",
-      "Quick sketching game plan for the exam hall: (1) Front elevation of Vanna Venturi House (broken gable + central slot + off-center chimney); (2) Facade of Portland Building (stepped base, pilasters, giant keystone); (3) Simple diagram contrasting Miesian glass box vs. Post-Modern symbolic facade.",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 12-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "If Critical Regionalism answered Modernism through climate and place, Post-Modernism answered with wit, color, symbolism, and 'Double-Coding' — architecture speaking to both everyday people and architectural history!",
+        "img": "./assets/img/hoa/drawings/hoa-draw-intl-vs-pomo.png",
+        "caption": "Post-Modernism vs. International Style Comparison Plate"
+      },
+      {
+        "text": "In 1966, Robert Venturi published 'Complexity and Contradiction in Architecture,' championing ambiguity and the 'both-and' richness of history, and famously quipping 'Less is a bore' in response to Mies's 'Less is more' — followed in 1972 by 'Learning from Las Vegas' with Denise Scott Brown and Steven Izenour.",
+        "img": "./assets/img/hoa/plans/vanna-venturi-house.jpg",
+        "caption": "Vanna Venturi House, Philadelphia (1964) — Robert Venturi"
+      },
+      {
+        "text": "Look at the two must-sketch exemplars: first, Venturi's 1964 Vanna Venturi House in Philadelphia — notice the cheekily split triangular gable, off-center chimney, and decorative arch over a flat lintel! Second, Michael Graves's 1982 Portland Municipal Services Building in Oregon, dressing a municipal office cube in giant polychrome pilasters, garland motifs, and an oversized terracotta keystone.",
+        "img": "./assets/img/hoa/t4/portland-building.jpg",
+        "caption": "Portland Building, Oregon (1982) — Michael Graves"
+      }
     ]
   },
   "12-c": {
     "id": "12-c",
     "cardId": "HOA-Q12",
     "title": "Critique of Modernism & Post-Modernist Reactions",
-    "paras": [
-      "Alright, let's dive right into 12-c: Critique of Modernism & Post-Modernist Reactions. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: High Modernism (\"Less is more\", universal glass boxes) faced backlash by the 1960s–70s (Pruitt-Igoe demolition, 1972) for alienating public memory and local climate. Post-Modernism replied with Venturi's \"Less is a bore\" — reviving irony, colour, historical ornament, and symbolism.",
-      "Next up: 1. Reception & Crisis of High Modernism.",
-      "While early Modernism promised egalitarian light, hygiene, and structural honesty, its corporate International Style progeny produced repetitive, placeless glass towers and alienating mass housing (symbolized by the 1972 demolition of Pruitt-Igoe, St. Louis).",
-      "Next up: 2. Post-Modernist Ideology & Key Architects.",
-      "Robert Venturi & Denise Scott Brown: Complexity and Contradiction in Architecture (1966) & Learning from Las Vegas — embraced ambiguity, \"decorated sheds\", and popular vernacular (e.g., Vanna Venturi House, 1964: split gable, symbolic chimney, non-structural arch).",
-      "Michael Graves: Bold polychromy and abstracted classical motifs (e.g., Portland Building, Oregon, 1982 — giant terracotta pilasters, blue base, keystone ornament).",
-      "Philip Johnson: AT&T (Sony) Building, New York (1984) — crowned a granite skyscraper with a Chippendale broken pediment.",
-      "Charles Moore: Piazza d'Italia, New Orleans (1978) — theatrical neon-lit classical colonnades celebrating cultural memory.",
-      "Parallel Indian Reaction (Critical Regionalism): Rather than ironic ornament, Charles Correa (Jawahar Kala Kendra) and B.V. Doshi (Sangath) fused modernist tectonics with climate, courtyards, and craft.",
-      "Quick sketching game plan for the exam hall: Draw side-by-side comparison: International Style glass box (\"Less is more\") vs. Vanna Venturi House (split gable + arch) & AT&T Chippendale top (\"Less is a bore\").",
-      "Watch out for this classic exam trap! Writing biography instead of sketching the spatial diagram (Dom-Ino, Five Points, Fallingwater cantilevers, or Kahn’s Served/Servant plan).",
-      "And that wraps up 12-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "12-c ties together the full critique of High Modernism with all four major Post-Modernist voices! Start with why sterile megaprojects symbolized by Pruitt-Igoe triggered backlash: semantic emptiness, thermal glare in unshaded glass towers, and erasure of urban street life.",
+        "img": "./assets/img/hoa/plans/hoa-plan-vanna-portland-rashtrapati.jpg",
+        "caption": "Post-Modernist Elevation & Synthesis Diagrams"
+      },
+      {
+        "text": "Then compare the four Post-Modernist reactions visually: Robert Venturi and Denise Scott Brown embracing complexity and everyday Las Vegas signage; Michael Graves reviving polychrome Classical keystones at the Portland Building; Philip Johnson crowning New York's 1984 AT&T Building with a giant Chippendale broken pediment; and Charles Moore staging neon-lit Roman columns around a map of Italy at Piazza d'Italia in New Orleans!",
+        "img": "./assets/img/hoa/buildings/att-sony-building.jpg",
+        "caption": "AT&T / Sony Building, NYC (1984) — Philip Johnson"
+      },
+      {
+        "text": "Finish your essay by contrasting Post-Modernism's playful surface irony against Critical Regionalism's deeper tectonic response in Correa's Jawahar Kala Kendra and Doshi's Sangath — showing examiners you grasp the full debate.",
+        "img": "./assets/img/hoa/buildings/sangath-ahmedabad.jpg",
+        "caption": "Sangath, Ahmedabad (1979–81) — B. V. Doshi"
+      }
     ]
   },
   "13-a": {
     "id": "13-a",
     "cardId": "qb-1",
     "title": "Town Planning of Early British Calcutta (Est. 1690)",
-    "paras": [
-      "Alright, let's dive right into 13-a: Town Planning of Early British Calcutta (Est. 1690). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Fort William (defensive anchor) → Maidan & Esplanade (open cannon-fire buffer) → White Town (Chowringhee/Esplanade) & Dalhousie Square / B.B.D. Bagh (administrative core) vs. Black Town (north Indian quarters).",
-      "Next up: 1. Town Planning & Spatial Structure.",
-      "Origins (1690): Job Charnock of the EIC established a trading post on the Hooghly, amalgamating Sutanuti, Kalikata, and Govindpur.",
-      "Fortified Nucleus & Buffer: Fort William anchored trade; the Maidan & Esplanade remained open as a defensive buffer and ceremonial ground.",
-      "Segregation & Core: White Town (European Chowringhee/Esplanade) vs. Black Town (north Indian quarters), with Dalhousie Square (B.B.D. Bagh) as the administrative-commercial hub.",
-      "Next up: 2. Building Typologies & Two Significant Buildings.",
-      "Typologies: Administrative, religious, commercial, European mansions, memorials, and educational institutions.",
-      "Government House / Raj Bhavan (1799–1803, Charles Wyatt): Modelled on Kedleston Hall; Neo-Classical central dome linked by curved corridors to four wings.",
-      "Writers’ Building (1777): Built for EIC junior clerks (“writers”); remodelled in the 1880s with a long Classical/Baroque facade, Corinthian pilasters, and rooftop Roman deity statues (now WB Secretariat).",
-      "And that wraps up 13-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Look at the Calcutta and Madras colonial urbanism plate! Quick historical precision first: while Job Charnock is conventionally tied to the 1690 English trading settlement, Calcutta actually grew out of three pre-existing villages — Sutanuti, Kalikata, and Govindapur!",
+        "img": "./assets/img/hoa/qb/hoa-draw-calcutta-madras.jpg",
+        "caption": "Presidency Towns Study Plate: Calcutta & Madras"
+      },
+      {
+        "text": "After 1757, the East India Company rebuilt Fort William and cleared a vast open green buffer around it — the Maidan and Esplanade — creating a clear defensive and social divide between the Neo-Classical 'White Town' centered around Dalhousie Square, today's B. B. D. Bagh, and the dense Indian 'Black Town' to the north.",
+        "img": "./assets/img/hoa/buildings/government-house-calcutta.jpg",
+        "caption": "Government House / Raj Bhavan, Calcutta (1799–1803)"
+      },
+      {
+        "text": "Look at Calcutta's two signature civic landmarks: first, Charles Wyatt's Government House or Raj Bhavan, 1799 to 1803 — a grand four-winged Neo-Classical palace modeled on Kedleston Hall in England with curved corridors catching Bengal breezes; and second, Writers' Building, originally built in 1777 by Thomas Lyon as plain clerk quarters before receiving its Victorian French-Renaissance terracotta facade a century later.",
+        "img": "./assets/img/hoa/buildings/writers-building-calcutta.jpg",
+        "caption": "Writers' Building, Dalhousie Square — Later Classical Facade"
+      }
     ]
   },
   "13-b": {
     "id": "13-b",
     "cardId": "qb-1",
     "title": "Town Planning of Early British Madras (Est. 1639)",
-    "paras": [
-      "Alright, let's dive right into 13-b: Town Planning of Early British Madras (Est. 1639). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Fort St. George (1639) on the coast → linear coastal growth → White Town inside/around the fort vs. Black Town (George Town) outside, expanding along Mount Road.",
-      "Next up: 1. Town Planning, Typologies & Two Significant Buildings.",
-      "Planning (1639): Founded around Fort St. George; split into White Town (inside/around fort) and Black Town (George Town) with linear coastal growth along Mount Road.",
-      "Typologies: Fort/garrison, Anglican churches, civic/banqueting halls, High Court, University of Madras.",
-      "St. Mary’s Church (1680): Inside Fort St. George; oldest surviving Anglican church east of Suez in sturdy Classical style.",
-      "The Banqueting Hall / Rajaji Hall (1802, John Goldingham): Neo-Classical colonnaded hall commemorating Lord Cornwallis’s victories.",
-      "And that wraps up 13-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Madras was the British East India Company's earliest major Presidency Town, founded in 1639 when Francis Day acquired a coastal strip and built Fort St. George right on the Coromandel shore!",
+        "img": "./assets/img/hoa/buildings/fort-st-george-madras.jpg",
+        "caption": "Fort St. George, Madras (est. 1639) — Walled Nucleus"
+      },
+      {
+        "text": "Look at the photo of Fort St. George and St. Mary's Church, 1680 — the oldest Anglican church in India: inside the fortified walls sat the orthogonal streets of White Town, while outside to the north lay the bustling Indian weaving and merchant settlement of Black Town, later George Town.",
+        "img": "./assets/img/hoa/buildings/st-marys-church-madras.jpg",
+        "caption": "St. Mary's Church, Fort St. George (1680)"
+      },
+      {
+        "text": "And look at John Goldingham's 1802 Banqueting Hall — today's Rajaji Hall: a dazzling white Greek Doric temple raised on a high arched basement so sea breezes could cool grand state banquets, proving how Madras led India's early Neo-Classical wave.",
+        "img": "./assets/img/hoa/buildings/banqueting-hall-madras.jpg",
+        "caption": "Banqueting Hall / Rajaji Hall, Madras (1802) — John Goldingham"
+      }
     ]
   },
   "14-a": {
     "id": "14-a",
     "cardId": "qb-2",
     "title": "Chicago School of Architecture (1871–1910)",
-    "paras": [
-      "Alright, let's dive right into 14-a: Chicago School of Architecture (1871–1910). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: Post-1871 Great Chicago Fire + Elisha Otis safety elevator + structural steel frame → birth of the skyscraper and Louis Sullivan’s “Form Follows Function”.",
-      "Essential Features: Riveted structural steel-frame skeleton, terracotta fireproofing, non-load-bearing curtain walls, Chicago windows (fixed central pane + narrow operable side sashes), and tripartite base-shaft-cornice articulation.",
-      "Three Famous Buildings: (1) Home Insurance Building, Chicago (1885, William Le Baron Jenney) — world’s first metal-frame skyscraper; (2) Wainwright Building, St. Louis (1891, Adler & Sullivan) — vertical piers emphasizing soaring height; (3) Carson Pirie Scott Store, Chicago (1899, Louis Sullivan) — crisp white-terracotta horizontal Chicago windows above a cast-iron botanical base.",
-      "And that wraps up 14-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "After the Great Chicago Fire of 1871 wiped out the city's wooden core, skyrocketing downtown land prices forced architects to build up! Look at the photo of William Le Baron Jenney's 1885 Home Insurance Building — the breakthrough iron-and-steel skeleton skyscraper, paired with Elisha Otis's safety passenger elevator and hollow terracotta fireproofing.",
+        "img": "./assets/img/hoa/buildings/home-insurance-building.jpg",
+        "caption": "Home Insurance Building, Chicago (1885) — William Le Baron Jenney"
+      },
+      {
+        "text": "Now look at Louis Sullivan and Dankmar Adler's 1891 Wainwright Building in St. Louis alongside Carson Pirie Scott, 1899: Sullivan didn't just stack floors — he gave the skyscraper a Classical tripartite composition with a two-storey base, soaring vertical brick piers in the shaft, and a bold overhanging cornice, while wide three-part Chicago Windows flooded offices with daylight!",
+        "img": "./assets/img/hoa/qb/wainwright-building.jpg",
+        "caption": "Wainwright Building (1891) — Adler & Sullivan"
+      }
     ]
   },
   "14-b": {
     "id": "14-b",
     "cardId": "qb-2",
     "title": "The International Style (1932 MoMA, Hitchcock & Johnson)",
-    "paras": [
-      "Alright, let's dive right into 14-b: The International Style (1932 MoMA, Hitchcock & Johnson). Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "Three Defining Principles: (1) Architecture as Volume (thin taut skin enclosing space rather than heavy load-bearing mass); (2) Regularity (structural grid rhythm replacing axial symmetry); (3) Avoidance of Applied Ornament (beauty from proportion and pure materials).",
-      "Two Significant Architects: Le Corbusier (Villa Savoye, 1931 — white stucco volume on pilotis with ribbon windows) and Ludwig Mies van der Rohe (German Pavilion, Barcelona, 1929 & Seagram Building, 1958).",
-      "And that wraps up 14-b completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "In 1932, curator Henry-Russell Hitchcock and architect Philip Johnson launched the famous MoMA exhibition in New York, framing the International Style around three exact formal rules — look at the study plate comparing Villa Savoye, Barcelona Pavilion, and the Seagram Building!",
+        "img": "./assets/img/hoa/qb/hoa-lec-15a-international-style.jpg",
+        "caption": "International Style Principles — Volume, Regularity & Zero Ornament"
+      },
+      {
+        "text": "Rule one: architecture as enclosed light volume rather than heavy structural mass. Rule two: regularity of structural rhythm rather than rigid axial symmetry. Rule three: complete avoidance of applied ornament — relying on crisp proportions, machine-age glass, and steel, while keeping in mind that critics later challenged its universal application across different climates.",
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Villa Savoye (1928–31) — Volume & Structural Regularity"
+      }
     ]
   },
   "14-c": {
     "id": "14-c",
     "cardId": "qb-2",
     "title": "Ludwig Mies van der Rohe: Philosophy & Three Significant Buildings",
-    "paras": [
-      "Alright, let's dive right into 14-c: Ludwig Mies van der Rohe: Philosophy & Three Significant Buildings. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "First, lock this big picture in your head: “Less is More” & “God is in the details” — structural steel-and-glass “skin and bones” architecture creating flowing Universal Space.",
-      "1. German Pavilion, Barcelona (1929): Free-flowing asymmetrical planes of travertine, green Tinian marble, and onyx beneath a flat roof on 8 cruciform chrome-plated steel columns, with reflecting pools and the Barcelona Chair.",
-      "2. Farnsworth House, Plano, Illinois (1945–51): Minimalist single-room glass-and-white-steel weekend pavilion elevated 1.5 m above the Fox River floodplain on 8 wide-flange I-beams, with a central travertine utility core.",
-      "3. Seagram Building, New York (1958, with Philip Johnson): 38-storey bronze-and-amber-glass corporate tower set back behind a granite plaza; exposed non-structural bronze I-beams express structural rhythm on the curtain wall.",
-      "And that wraps up 14-c completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "Mies van der Rohe summed up his entire philosophy in two phrases: 'Less is More' and 'Universal Space' — creating clear-span steel-and-glass volumes where interior life flows without clutter. Let's walk through his three signature buildings!",
+        "img": "./assets/img/hoa/plans/barcelona-pavilion.jpg",
+        "caption": "1. German Pavilion, Barcelona (1929) — Free-Flowing Planes"
+      },
+      {
+        "text": "First, the 1929 Barcelona Pavilion: thin chrome-clad cruciform columns carry a flat roof slab while freestanding onyx, travertine, and tinted-glass planes glide past reflecting pools. Second, look at the Farnsworth House in Plano, Illinois, 1945 to 1951: two pure white steel floor and roof slabs hover five feet above a river floodplain on wide-flange I-columns.",
+        "img": "./assets/img/hoa/plans/farnsworth-house.jpg",
+        "caption": "2. Farnsworth House, Illinois (1945–51) — Elevated Glass Box"
+      },
+      {
+        "text": "And third, look up at the 1958 Seagram Building on Park Avenue, New York, designed with Philip Johnson: Mies pushed the bronze-and-amber-glass tower back to gift the city a serene granite plaza, attaching non-structural bronze I-beam mullions externally to express the hidden steel frame with crisp precision!",
+        "img": "./assets/img/hoa/qb/seagram-building.jpg",
+        "caption": "3. Seagram Building, NYC (1958) — Bronze I-Beam Curtain Wall"
+      }
     ]
   },
   "15-a": {
     "id": "15-a",
     "cardId": "qb-3",
     "title": "12 Colonial & Indo-Saracenic Landmarks Compendium",
-    "paras": [
-      "Alright, let's dive right into 15-a: 12 Colonial & Indo-Saracenic Landmarks Compendium. Here is the complete, exam-ready story with every single detail, sketch tip, and trap you need for full marks!",
-      "1. Government House, Calcutta. Year & Architect: 1799–1803 · Charles Wyatt. Style & Key Architectural Points: Neo-Classical: Modelled on Kedleston Hall; central domed block linked by curved corridors to 4 wings..",
-      "2. Writers’ Building, Calcutta. Year & Architect: 1777 (1880s remodel). Style & Key Architectural Points: Classical / Baroque: Built for EIC clerks; Corinthian pilasters, central pediment, rooftop Roman statues..",
-      "3. Victoria Memorial, Calcutta. Year & Architect: 1906–21 · William Emerson (arch.) & Vincent J. Esch (supervising arch.). Style & Key Architectural Points: Italian Classical Renaissance + Indian Synthesis: White Makrana marble, Renaissance massing fused with Mughal-inspired central dome & corner chattris..",
-      "4. Senate Building, Madras. Year & Architect: 1874–79 · R. F. Chisholm. Style & Key Architectural Points: Indo-Saracenic: Polychrome brick-and-stone banding, Byzantine/Islamic/Hindu motifs, minaret-like towers..",
-      "5. Banquet Hall (Rajaji Hall), Madras. Year & Architect: 1802 · John Goldingham. Style & Key Architectural Points: Neo-Classical: Colonnaded portico & Classical proportions commemorating Lord Cornwallis’s victories..",
-      "6. High Court Building, Madras. Year & Architect: 1892 · Henry Irwin & J. W. Brassington. Style & Key Architectural Points: Indo-Saracenic: Red brick complex combining domes, minarets, and a lighthouse tower..",
-      "7. Victoria Terminus (CST), Bombay. Year & Architect: 1878–88 · F. W. Stevens. Style & Key Architectural Points: High Victorian Gothic: Pointed arches & turrets blended with Indian peacocks & elephants; UNESCO site..",
-      "8. University Hall & Library (Rajabai), Bombay. Year & Architect: 1869–78 · Sir Gilbert Scott. Style & Key Architectural Points: Venetian / French Gothic: 85 m Rajabai Clock Tower (Premchand Roychand) + Convocation Hall..",
-      "9. Taj Mahal Hotel, Mumbai. Year & Architect: 1903 · W. A. Chambers (arch.), S. K. Vaidya & D. N. Mirza (eng.), Jamsetji Tata (patron). Style & Key Architectural Points: Indo-Saracenic + Moorish: Iconic harbour-facing dome symbolising Indian enterprise..",
-      "10. High Court Building, Bombay. Year & Architect: 1878 · Col. James A. Fuller. Style & Key Architectural Points: Early English Gothic: Oval Maidan precinct; massive symmetrical stone facade with central octagonal tower..",
-      "11. Lakshmi Vilas Palace, Baroda. Year & Architect: 1890 · Maj. Charles Mant & R. F. Chisholm. Style & Key Architectural Points: Indo-Saracenic: Built for Maharaja Sayajirao Gaekwad III; 4× size of Buckingham Palace, combining Rajput jharokhas, Mughal domes, Maratha arches & European stained glass/steelwork..",
-      "12. India Gate, New Delhi. Year & Architect: 1921–31 · Sir Edwin Lutyens. Style & Key Architectural Points: Imperial Classical War Memorial: 42 m Bharatpur/Dholpur sandstone triumphal arch anchoring Kingsway (Kartavya Path), inscribed with 13,300+ WWI/Afghan war names..",
-      "And that wraps up 15-a completely — every landmark, date, sketch tip, and exam detail locked in!"
+    "segments": [
+      {
+        "text": "QB-03 is your twelve-building colonial lightning round across Calcutta, Madras, Bombay, Baroda, and Delhi! Let's spotlight the landmarks unique to this list first while reinforcing the rest with their exact architects and dates.",
+        "img": "./assets/img/hoa/buildings/madras-high-court.jpg",
+        "caption": "Madras High Court (1892) — Brassington & Henry Irwin"
+      },
+      {
+        "text": "In Calcutta: Government House, 1799 to 1803 by Charles Wyatt; Writers' Building, 1777 origin by Thomas Lyon; and Victoria Memorial, 1906 to 1921 by William Emerson with supervising architect Vincent Esch. In Madras: Chisholm's 1870s Senate House, Goldingham's 1802 Greek Doric Banqueting Hall, and look at this photo of the Madras High Court, 1892 — begun by J. W. Brassington and finished by Henry Irwin, crowned by an Indo-Saracenic onion dome that literally housed a working lighthouse!",
+        "img": "./assets/img/hoa/buildings/taj-mahal-palace-hotel.jpg",
+        "caption": "Taj Mahal Palace Hotel, Mumbai (1903) — W. A. Chambers"
+      },
+      {
+        "text": "In Bombay: F. W. Stevens's CSMT, 1878 to 1888; George Gilbert Scott's Convocation Hall and 85-meter Rajabai Tower, 1869 to 1878; Col. Fuller's Bombay High Court, 1871 to 1878; and look at the Taj Mahal Palace Hotel, 1903 — remember Jamsetji Tata was the patron, while architect W. A. Chambers with Indian engineers Sitaram Khanderao Vaidya and D. N. Mirza built its iconic Indo-Saracenic red dome!",
+        "img": "./assets/img/hoa/qb/lakshmi-vilas-baroda.jpg",
+        "caption": "Lakshmi Vilas Palace, Baroda (1890) — Major Mant & Chisholm"
+      },
+      {
+        "text": "And finish with two monumental icons: Lakshmi Vilas Palace in Baroda, completed 1890 by Major Charles Mant and Robert Chisholm — four times the size of Buckingham Palace in exuberant Indo-Saracenic stone — and Sir Edwin Lutyens's 42-meter Classical India Gate in New Delhi, 1921 to 1931!",
+        "img": "./assets/img/hoa/t2/india-gate-rajpath.jpg",
+        "caption": "India Gate, New Delhi (1921–31) — Sir Edwin Lutyens"
+      }
     ]
   }
 }
