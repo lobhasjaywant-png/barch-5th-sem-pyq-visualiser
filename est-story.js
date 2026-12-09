@@ -154,7 +154,7 @@
 
     if (seg.svgId) {
       var wrap = document.createElement('div');
-      wrap.className = 'hsb-svg-stage';
+      wrap.className = 'hsb-svg-stage vis-stage';
       var srcStage = document.getElementById(seg.svgId);
       if (srcStage) {
         var srcSvg = srcStage.querySelector('svg');
