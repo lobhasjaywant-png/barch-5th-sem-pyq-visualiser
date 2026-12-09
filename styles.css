@@ -2947,3 +2947,211 @@ body.hoa-presenting { overflow: hidden; }
   .hoa-story-bar, .hoa-story-btn { display: none !important; }
 }
 
+/* ==================== E&C MOTION, CAD SVGs & 8-DECK ROADMAP ==================== */
+.est-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.est-line-draw {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  transition: stroke-dashoffset 420ms var(--ease-in-out);
+}
+.vis-stage:not([data-steps]) .est-line-draw,
+.vis-stage.vis-show-all .est-line-draw,
+[data-step].step-active .est-line-draw,
+[data-step].step-past .est-line-draw {
+  stroke-dashoffset: 0;
+}
+
+.est-reveal {
+  clip-path: inset(0 100% 0 0);
+  opacity: 0;
+  transition: clip-path 260ms var(--ease-out), opacity 220ms var(--ease-out);
+}
+.vis-stage:not([data-steps]) .est-reveal,
+.vis-stage.vis-show-all .est-reveal,
+[data-step].step-active .est-reveal,
+[data-step].step-past .est-reveal {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+}
+
+.est-stagger-1 { transition-delay: 0ms; }
+.est-stagger-2 { transition-delay: 45ms; }
+.est-stagger-3 { transition-delay: 90ms; }
+.est-stagger-4 { transition-delay: 135ms; }
+.est-stagger-5 { transition-delay: 180ms; }
+
+.est-slide-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 220ms var(--ease-out), opacity 200ms var(--ease-out);
+}
+.est-slide-stage.est-slide-enter-next {
+  transform: translateX(16px);
+  opacity: 0;
+}
+.est-slide-stage.est-slide-enter-prev {
+  transform: translateX(-16px);
+  opacity: 0;
+}
+
+.hsb-svg-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+.hsb-svg-stage svg {
+  width: 100%;
+  height: 100%;
+  max-height: 220px;
+}
+.hoa-story-bar.is-fullscreen .hsb-svg-stage svg {
+  max-height: 100%;
+}
+
+.est-roadmap {
+  margin: 0 0 28px;
+  padding: 20px 22px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.est-roadmap-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+}
+.est-roadmap-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.est-roadmap-title {
+  margin: 2px 0 0;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--ink);
+}
+.est-roadmap-sub {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+}
+.est-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 960px) {
+  .est-roadmap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .est-roadmap-grid { grid-template-columns: 1fr; }
+}
+.est-deck-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 13px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: transform 140ms var(--ease-out), border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+.est-deck-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.est-deck-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.est-deck-covers {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+.est-deck-btn {
+  align-self: flex-start;
+  margin-top: 2px;
+  transition: transform 120ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+.est-deck-btn:active {
+  transform: scale(0.985);
+}
+
+.est-repeat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  margin: 4px 0 10px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+.est-repeat-chip a {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .est-deck-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    background: var(--bg-elevated);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .est-line-draw {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    transition: opacity 160ms ease;
+  }
+  .est-reveal {
+    clip-path: none;
+    transition: opacity 160ms ease;
+  }
+  .est-stagger-1, .est-stagger-2, .est-stagger-3, .est-stagger-4, .est-stagger-5 {
+    transition-delay: 0ms;
+  }
+  .est-slide-stage,
+  .est-slide-stage.est-slide-enter-next,
+  .est-slide-stage.est-slide-enter-prev {
+    transform: none;
+    transition: opacity 160ms ease;
+  }
+  .est-deck-card,
+  .est-deck-btn {
+    transform: none;
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+}
+

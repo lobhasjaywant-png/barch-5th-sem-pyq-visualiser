@@ -1,0 +1,241 @@
+{
+  "deck-01": {
+    "id": "deck-01",
+    "title": "Deck 01 · Area Rules & Estimate Types (EST-Q01, Q02, Q06)",
+    "covers": "IS 3861:2002 vs RERA §2(k) · Plinth / Floor / Carpet · Preliminary vs Detailed Estimates",
+    "segments": [
+      {
+        "svgId": "est-svg-areas",
+        "svgStep": 1,
+        "caption": "Plinth Area (IS 3861:2002) — Outer-to-Outer Footprint",
+        "text": "Welcome to Deck One — covering building area definitions and estimate types across EST-Q01, Q02, and Q06. Look at the diagram on screen: Plinth Area under IS 3861:2002 is always measured outer-to-outer of external walls at floor level. It includes internal walls, internal shafts up to 2 square meters, staircases, and 100 percent of covered balconies — whereas open, unprotected balconies count at 50 percent, and open courtyards or chhajjas are excluded."
+      },
+      {
+        "svgId": "est-svg-areas",
+        "svgStep": 2,
+        "caption": "Floor Area = Plinth Area Minus All Wall Thicknesses",
+        "text": "Step two shows Floor Area: simply Plinth Area minus the area occupied by all external and internal walls. Remember that Floor Area still includes corridors, lobbies, and staircases, making it the architect's starting check before deducting non-habitable circulation."
+      },
+      {
+        "svgId": "est-svg-areas",
+        "svgStep": 3,
+        "caption": "RERA Act 2016 §2(k) vs IS 3861:2002 Carpet Area",
+        "text": "Here is the number-one exam distinction you must never blur: RERA Act 2016 Section 2(k) statutory Carpet Area INCLUDES internal partition walls, kitchens, and bathrooms, while excluding external walls, service shafts, and exclusive balconies. By contrast, IS 3861:2002 Carpet Area deducts ALL walls as well as kitchens, bathrooms, stores, and corridors. Always state which standard you are applying!"
+      },
+      {
+        "svgId": "est-svg-areas",
+        "svgStep": 4,
+        "caption": "Worked 2-Room Check & Preliminary vs Detailed Estimates",
+        "text": "In a 2-room plan of 3 by 6 meters and 4 by 6 meters with 230 millimeter walls, outer dimensions are 7.69 by 6.46 meters, giving a Plinth Area of 49.68 square meters and a Carpet Area of 42.00 square meters — 84.5 percent efficiency. Use Plinth Area × PAR for quick Preliminary Estimates (roughly ±15 to 20 percent accuracy), and full item-by-item BOQ quantities for Detailed Estimates (±3 to 5 percent) before tendering."
+      }
+    ]
+  },
+  "deck-02": {
+    "id": "deck-02",
+    "title": "Deck 02 · Sanctions, BOQ & Abstracts (EST-Q03)",
+    "covers": "Admin Approval vs Tech Sanction · Revised vs Supplementary · BOQ vs Abstract",
+    "segments": [
+      {
+        "img": "./assets/img/est/papers/crops/dec2023-q2-q5.jpg",
+        "caption": "Dec 2023 Q2–Q5 — Sanctions, BOQ & Abstract Distinctions",
+        "text": "Deck Two covers EST-Q03: project sanctions, BOQ versus Abstract, and Revised versus Supplementary estimates. Think of government project approvals as two sequential gates. First comes Administrative Approval — given by the client or user department accepting the preliminary estimate, scope, and budget ceiling."
+      },
+      {
+        "img": "./assets/img/est/papers/crops/dec2022-q2-q3.jpg",
+        "caption": "Technical Sanction & Detailed Engineering Verification",
+        "text": "Second comes Technical Sanction — issued by the competent engineering authority (such as the CPWD Chief or Executive Engineer) AFTER checking detailed working drawings, structural calculations, specifications, and item-wise BOQ rates. No tender can be invited without Technical Sanction."
+      },
+      {
+        "img": "./assets/img/est/papers/crops/dec2019-q3-q6.jpg",
+        "caption": "BOQ (Measurement Quantities) vs Abstract of Cost (₹ Summary)",
+        "text": "Next, never confuse a Bill of Quantities with an Abstract of Cost. The BOQ is the itemized measurement schedule listing Item Number, Description, Numbers, Length, Breadth, Height/Depth, Deductions, and Net Quantity in cubic meters, square meters, or kilograms. The Abstract of Cost takes those net quantities, multiplies each by its unit rate, and adds contingencies (typically 3 to 5 percent) and work-charged establishment (1.5 to 2 percent) to yield total project cost."
+      },
+      {
+        "svgId": "est-svg-bci",
+        "svgStep": 3,
+        "caption": "Revised Estimate (>5% Overrun) vs Supplementary Estimate (New Scope)",
+        "text": "Finally, compare Revised versus Supplementary Estimates cleanly: prepare a Revised Estimate when original sanctioned quantities stay the same, but material/labour price escalation or design changes push total cost over the sanctioned amount by more than 5 percent (or above departmental thresholds). Prepare a Supplementary Estimate when brand-new additional items not in the original sanction — such as an extra wing or lift — are added during execution."
+      }
+    ]
+  },
+  "deck-03": {
+    "id": "deck-03",
+    "title": "Deck 03 · Building Cost Index & PAR (EST-Q04, Q05)",
+    "covers": "Base Year 100 · City Index · Typology Impact · CPWD Drawbacks · 15-Storey ₹93.75/96 Cr",
+    "segments": [
+      {
+        "svgId": "est-svg-bci",
+        "svgStep": 1,
+        "caption": "Base Year Reference (Index = 100) & Basket Weights",
+        "text": "Deck Three unpacks EST-Q04 and Q05 — Building Cost Index and Preliminary Plinth Area Rate estimates. A Building Cost Index measures inflation in construction cost over time or across cities relative to a chosen Base Year set to 100 — selected for economic stability, reliable price data, and absence of wartime or pandemic price spikes."
+      },
+      {
+        "svgId": "est-svg-bci",
+        "svgStep": 2,
+        "caption": "Why BCI Varies by City & Building Typology",
+        "text": "Why does BCI differ from Delhi to Mumbai or Guwahati? Because local quarry haulage distances, brick availability, regional wage minimums, terrain, and seismic zone detailing shift material and labour costs. Building typology also matters: an RCC framed hospital with heavy MEP services has a very different steel-to-masonry weightage than a load-bearing low-rise school."
+      },
+      {
+        "svgId": "est-svg-bci",
+        "svgStep": 3,
+        "caption": "Drawbacks of Standard CPWD BCI & Updating PAR",
+        "text": "To score full marks on drawbacks of CPWD's standard BCI, note four points: fixed basket weights lag behind modern facades and MEP systems, wholesale index lags sudden local market spikes, city centers misrepresent remote rural sites, and contractor market premiums during booms aren't captured. To update a base PAR to today's date, multiply PAR_base by (Current CI divided by Base CI), then add services and contingencies."
+      },
+      {
+        "svgId": "est-svg-bci",
+        "svgStep": 4,
+        "caption": "Dec 2024 15-Storey SPA Estimate: Both Cases (₹93.75 Cr vs ₹96.00 Cr)",
+        "text": "Look at the Dec 2024 15-storey SPA numerical: 15 floors times 2,500 square meters equals 37,500 square meters, with 3.9 meter floor-to-floor height. Because the question wording already states 3.9 meters beside the ₹25,000 per square meter rate, always show BOTH interpretations clearly: Case A (rate already includes 3.9 m height) gives ₹93.75 Crore; Case B (adding ₹450 per 300 mm above 3.5 m, i.e., +₹600/m²) gives ₹96.00 Crore."
+      }
+    ]
+  },
+  "deck-04": {
+    "id": "deck-04",
+    "title": "Deck 04 · Rate Analysis & CPWD OM 2024 (EST-Q07, Q08)",
+    "covers": "Bare Cost W · +1% Water · +15% CP&OH · +1% Labour Cess · +18% GST · Brickwork & PCC",
+    "segments": [
+      {
+        "svgId": "est-svg-rate-waterfall",
+        "svgStep": 1,
+        "caption": "Step 1: Bare Cost W (Material + Labour + Carriage + T&P)",
+        "text": "Deck Four covers EST-Q07 and Q08: Rate Analysis theory and worked calculations. Rate Analysis determines the unit cost of one unit of finished work — such as 1 cubic meter of brickwork or PCC — by summing material cost at site (including carriage and wastage), skilled and unskilled labour outputs, and tools, plant, and sundries into the Bare Cost W."
+      },
+      {
+        "svgId": "est-svg-rate-waterfall",
+        "svgStep": 2,
+        "caption": "Step 2: Water Charges (+1% under CPWD OM 09 Aug 2024)",
+        "text": "Here is a critical CPWD update: under the Office Memorandum dated 09 August 2024, Water Charges are 1 percent of Bare Cost W to give WC = 1.01 × W (replacing older textbook 1.5 percent assumptions). Remember: if an exam paper supplies 1.5 percent explicitly, follow the paper's rate while noting the current CPWD OM 2024 1 percent rule."
+      },
+      {
+        "svgId": "est-svg-rate-waterfall",
+        "svgStep": 3,
+        "caption": "Step 3: Contractor's Profit & Overheads (+15% on WC)",
+        "text": "Next, Contractor's Profit and Overheads — 15 percent — is compounded on WC (AFTER adding water charges, NOT on bare W!), giving Q = 1.15 × WC. Watch out for legacy textbook solutions like EST-Q08a where ₹5,127.94 was taken on bare ₹34,186.29 instead of ₹34,699.08; always show the exact compounding base."
+      },
+      {
+        "svgId": "est-svg-rate-waterfall",
+        "svgStep": 5,
+        "caption": "Steps 4 & 5: +1% Labour Cess & +18% GST (Gross Total)",
+        "text": "Finally, add 1 percent Labour Cess on Q to get S = 1.01 × Q, and then apply applicable works-contract GST (18 percent under the August 2024 OM) on S to reach the Gross Rate. Distinguish clearly between CPWD OM 2024 mode and legacy university exam questions that omit GST or Labour Cess."
+      }
+    ]
+  },
+  "deck-05": {
+    "id": "deck-05",
+    "title": "Deck 05 · Material Constants, Mixes & MCQs (EST-Q09, Q10)",
+    "covers": "500 Bricks/m³ · 1.54 & 1.33 Dry Factors · M20/M25 Mixes · 12 mm Plaster · Dec 22/23 MCQs",
+    "segments": [
+      {
+        "svgId": "est-svg-materials",
+        "svgStep": 1,
+        "caption": "500 Bricks/m³: Actual (190×90×90) + 10 mm Mortar = Nominal (200×100×100)",
+        "text": "Deck Five covers EST-Q09 and Q10 — material quantification and MCQs. First, why do we take 500 modular bricks per cubic meter? Because an actual burnt clay brick measures 190 by 90 by 90 millimeters. Adding a 10 millimeter mortar joint gives a nominal brick of 200 by 100 by 100 millimeters, or 0.002 cubic meters — and 1 divided by 0.002 equals exactly 500 bricks per cubic meter, with roughly 22 to 25 percent wet mortar."
+      },
+      {
+        "svgId": "est-svg-materials",
+        "svgStep": 2,
+        "caption": "Concrete Dry Factor 1.54 & Nominal vs Design Mix (IS 456)",
+        "text": "Second, concrete dry volume: because aggregates have voids filled by sand and cement paste when mixed with water, 1 cubic meter of wet concrete requires approximately 1.54 cubic meters of dry ingredients. Divide 1.54 by the sum of ratio parts — for 1:2:4 (sum 7), cement is 0.22 cubic meters or 6.34 bags of 50 kg (since 1 cubic meter of cement equals 28.8 bags). Remember IS 456: 1:1.5:3 is a nominal mix for M20 under ordinary conditions, whereas M25 and above require a laboratory Design Mix."
+      },
+      {
+        "svgId": "est-svg-materials",
+        "svgStep": 3,
+        "caption": "Mortar Dry Factor 1.33 & 12 mm Plaster Allowances",
+        "text": "Third, cement mortar uses a 1.33 dry-to-wet estimating factor. For 100 square meters of 12 millimeter plaster, the geometric wet volume is 1.20 cubic meters. Always separate surface unevenness and masonry joint filling (20 to 30 percent) from the 1.33 dry-volume factor so you never double-count blindly."
+      },
+      {
+        "img": "./assets/img/est/papers/dec2022-p2-q6-mcqs.jpg",
+        "caption": "Dec 2022 & Dec 2023 MCQs Rapid Check",
+        "text": "Quickly lock in high-yield MCQ answers from EST-Q10: a ₹1 crore building with 5 percent contingencies adds ₹5 lakh; 100 cubic meters of 1:2:4 concrete needs roughly 633 to 640 cement bags; and 30 cubic meters of 1:4 mortar needs 7.98 cubic meters of cement (~230 bags) and 31.92 cubic meters of sand."
+      }
+    ]
+  },
+  "deck-06": {
+    "id": "deck-06",
+    "title": "Deck 06 · Take-Off Methods & IS 1200 Rules (Ch. 04)",
+    "covers": "Centre-Line T/L/Cross Junctions · Long-Wall / Short-Wall · IS 1200 Opening Deductions",
+    "segments": [
+      {
+        "svgId": "est-svg-takeoff-methods",
+        "svgStep": 1,
+        "caption": "Trace Total Centre-Line Axis (ΣC/L) Along All Walls",
+        "text": "Deck Six builds your bulletproof foundation for every 20-mark Quantity Take-Off problem. In the Centre-Line method, first trace and sum the centre-to-centre lengths of all external and internal walls into a gross total ΣC/L."
+      },
+      {
+        "svgId": "est-svg-takeoff-methods",
+        "svgStep": 3,
+        "caption": "L-Junctions Cancel (= 0) vs T-Junctions (−B/2 per Course!)",
+        "text": "Why do symmetrical L-corners need zero deduction? Because the +B/2 overlap on the outer corner cancels the −B/2 gap on the inner corner. Every T-junction, however, overlaps the main wall by half its breadth (−B/2), and every cross-junction overlaps by −B. Crucially, B changes at EVERY foundation step — 800 mm trench, 600 mm footing, 450 mm footing, and 230 mm superstructure — so you MUST recompute Net C/L for each course!"
+      },
+      {
+        "svgId": "est-svg-takeoff-methods",
+        "svgStep": 4,
+        "caption": "Long-Wall (c/c + B) & Short-Wall (c/c − B) Equivalence",
+        "text": "In the Long-Wall / Short-Wall method, Long Wall length equals centre-to-centre plus item breadth B (out-to-out), while Short Wall length equals centre-to-centre minus item breadth B (in-to-in). Applied course by course, both methods give the exact same cubic volume."
+      },
+      {
+        "svgId": "est-svg-is1200",
+        "svgStep": 4,
+        "caption": "IS 1200 Part 2, 3 & 12 Opening Deduction Thresholds",
+        "text": "Finally, memorize IS 1200 opening deductions: for brickwork and concrete (Parts 2 & 3), ignore openings up to 0.10 square meters and deduct larger ones in full. For plastering (Part 12): up to 0.50 m², zero deduction; from 0.50 to 3.00 m², deduct ONE face only (the second face pays for jambs and soffits); and above 3.00 m², deduct BOTH faces and measure jambs, soffits, and sills separately."
+      }
+    ]
+  },
+  "deck-07": {
+    "id": "deck-07",
+    "title": "Deck 07 · 20-Mark BOQ: Dec 2023 & Dec 2024 (EST-Q11, Q12)",
+    "covers": "Dec 2023 Store/Panel Room · Dec 2024 4-Room Residence · 69.30 vs 70.38 m² Flooring Audit",
+    "segments": [
+      {
+        "img": "./assets/img/est/papers/dec2023-p3-q1-drawing.jpg",
+        "caption": "Dec 2023 Q1 — Store & Panel Room Plan & Section",
+        "text": "Deck Seven walks through the two heavyweight 20-mark take-offs from Dec 2023 and Dec 2024. In Dec 2023 Q1 (EST-Q11), you estimate a Store and Panel Room with 200 mm walls and RCC columns. Always list all 10 standard BOQ columns: Item Description, Drawing Ref, Nos, Length, Breadth, Height/Depth, Deductions, Net Quantity, Unit, and Abstract Cost."
+      },
+      {
+        "svgId": "est-svg-is1200",
+        "svgStep": 3,
+        "caption": "EST-Q11 Plastering & RCC Check (12 mm Internal Plaster)",
+        "text": "For EST-Q11 12 mm internal plastering, calculate perimeter of each room times clear height, then apply IS 1200 Part 12: doors and windows between 0.50 and 3.00 square meters deduct one face only per side, never blindly subtracting both faces unless the opening exceeds 3.00 square meters."
+      },
+      {
+        "img": "./assets/img/est/papers/crops/dec2024-q1-plan.jpg",
+        "caption": "Dec 2024 Q1 — 4-Room Residence (8.60 m × 9.90 m) & Stepped Footing",
+        "text": "Now look at Dec 2024 Q1 (EST-Q12): an 8.60 by 9.90 meter 4-room residence. Substructure brickwork totals 30.564 cubic meters and superstructure brickwork (after deducting doors and windows above 0.10 square meters) totals 42.912 cubic meters."
+      },
+      {
+        "svgId": "est-svg-areas",
+        "svgStep": 2,
+        "caption": "Dec 2024 Flooring Audit: 69.30 m² (Clean) vs 70.38 m² (With Sills)",
+        "text": "Watch the Dec 2024 flooring check! Summing the four rooms gives 20 + 25 + 13.77 + 10.53 = 69.30 square meters. Adding 1.08 square meters of window sills silently pushes it to 70.38 square meters. Unless the paper specifies sill finishing inside flooring, keep flooring at 69.30 square meters (₹69,300 at ₹1,000/m², Abstract = ₹5,10,156) and show sill finishing as a separate BOQ line!"
+      }
+    ]
+  },
+  "deck-08": {
+    "id": "deck-08",
+    "title": "Deck 08 · 20-Mark BOQ: Dec 2019, 2022 & 2025 (EST-Q13, Q14, Q15)",
+    "covers": "Dec 2025 5-Room C/L Course-by-Course · Dec 2022 2-Room BOQ · Dec 2019 Bedroom/Toilet",
+    "segments": [
+      {
+        "img": "./assets/img/est/papers/crops/dec2025-q1-boq.jpg",
+        "caption": "Dec 2025 Q1 (EST-Q15) — 5-Room Plan (24.00 m Gross C/L, 4 T-Junctions)",
+        "text": "Deck Eight covers the remaining three 20-mark BOQ problems: EST-Q13, Q14, and Q15. Start with Dec 2025 (EST-Q15): a 5-room layout with 24.00 meters gross centre-line and 4 T-junctions. Never apply the 800 millimeter trench net centre-line (22.40 m) to all footing courses!"
+      },
+      {
+        "svgId": "est-svg-takeoff-methods",
+        "svgStep": 3,
+        "caption": "Course-by-Course Net C/L for 4 T-Junctions (800, 600, 450, 230 mm)",
+        "text": "Compute each layer with its own breadth B using Net C/L = 24.00 minus (4 × B/2): 800 mm trench gives 22.40 m; 600 mm footing gives 22.80 m (× 0.60 × 0.30 = 4.104 m³); 450 mm footing gives 23.10 m; and 230 mm superstructure wall gives 23.54 m. Every millimeter of overlap is accounted for cleanly."
+      },
+      {
+        "img": "./assets/img/est/papers/dec2022-p4-plan-sections.jpg",
+        "caption": "Dec 2022 Q1 (EST-Q13) — 2-Room Plan & Supplied Rate Sheet",
+        "text": "In Dec 2022 Q1 (EST-Q13), a 2-room building (3×6 m and 4×6 m) compares Long-Wall / Short-Wall directly against Centre-Line. With 2 T-junctions at the shared partition wall, both methods produce identical excavation, PCC bed, footing brickwork, and superstructure volumes before multiplying by the supplied Sheet 3/4 rates."
+      },
+      {
+        "img": "./assets/img/est/papers/dec2019-p3-plan-section.jpg",
+        "caption": "Dec 2019 Q1 (EST-Q14) — Bedroom (4.2×3.2 m) & Toilet BOQ + Abstract",
+        "text": "Finally, in Dec 2019 Q1 (EST-Q14), trace the Bedroom (4.2×3.2 m) + Toilet plan with 500 mm chhajjas and doors D and D1. Deduct door and window openings above 0.10 m² from superstructure brickwork, tabulate all items cleanly, and total your Abstract of Cost with 3 to 5 percent contingencies."
+      }
+    ]
+  }
+}
