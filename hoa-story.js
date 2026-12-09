@@ -390,8 +390,15 @@
 
     var myQid = state.qid;
     var myIdx = idx;
+    var segStart = Date.now();
     utt.onend = function () {
       if (!state.playing || state.qid !== myQid || state.segIdx !== myIdx || state.paused) return;
+      if (Date.now() - segStart < 150) {
+        state.playing = false;
+        state.paused = false;
+        updateButtons();
+        return;
+      }
       playSegment(myIdx + 1);
     };
     utt.onerror = function () {
