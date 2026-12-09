@@ -47,6 +47,15 @@
         <span class="toc-heading">Part II &middot; 15 merged master PYQs</span>
         <div id="jumpList" class="jump-list"></div>
       </div>
+      <div class="toc-group">
+        <span class="toc-heading">Part III &middot; Pre-Exam Cheat Sheet</span>
+        <div id="revisionToc" class="jump-list">
+          <a class="jump-item" href="#rev-areas"><span class="jump-code">R1</span><span class="jump-title">IS 3861 vs RERA &sect;2(k)</span></a>
+          <a class="jump-item" href="#rev-sanctions-bci"><span class="jump-code">R2</span><span class="jump-title">Estimates, Sanctions &amp; BCI</span></a>
+          <a class="jump-item" href="#rev-takeoff-is1200"><span class="jump-code">R3</span><span class="jump-title">C/L &amp; IS 1200 Thresholds</span></a>
+          <a class="jump-item" href="#rev-mixes-rates"><span class="jump-code">R4</span><span class="jump-title">Mixes &amp; Rate Analysis OM 2024</span></a>
+        </div>
+      </div>
     </aside>
 
     <main class="main-col">
@@ -260,6 +269,19 @@
           <h4>4.3 BOQ vs. Abstract of Cost vs. BOM &amp; 5D BIM Take-Off</h4>
           <p><strong>BOQ</strong> lists item descriptions, dimensions (Nos., L, B, H, Deductions), net quantities, and units. <strong>Abstract of Cost</strong> multiplies BOQ quantities by DSR/market unit rates and sums subtotals + contingencies. <strong>BOM (Bill of Materials)</strong> converts BOQ quantities into raw procurement materials (cement bags, steel MT, bricks). <strong>5D BIM</strong> (Revit/Navisworks) automates parametric quantity extraction directly from 3D models, updating BOQs dynamically on design edits while still requiring QS validation against IS 1200 rules.</p>
 
+
+          <h4>4.4 Interactive Centre-Line &amp; Opening Deduction Practice Tool</h4>
+          <div class="formula-box">
+            <strong>Live Take-Off Check (20-Mark Q1 Practice):</strong>
+            Gross C/L (m) <input id="clGross" type="number" step="0.1" value="24.0" style="width:64px;padding:2px 4px;">
+            Wall B (m) <input id="clB" type="number" step="0.01" value="0.23" style="width:60px;padding:2px 4px;">
+            T-Junctions <input id="clT" type="number" step="1" value="4" style="width:48px;padding:2px 4px;">
+            Height (m) <input id="clH" type="number" step="0.1" value="3.30" style="width:56px;padding:2px 4px;">
+            Openings (m&sup2;) <input id="clOp" type="number" step="0.1" value="11.54" style="width:62px;padding:2px 4px;">
+            Rate (&#8377;/m&sup3;) <input id="clRate" type="number" step="10" value="7550" style="width:68px;padding:2px 4px;">
+            <button type="button" class="btn btn-sm" onclick="var netL=(+clGross.value)-(+clT.value)*0.5*(+clB.value);var grossV=netL*(+clB.value)*(+clH.value);var opV=(+clOp.value)*(+clB.value);var netV=Math.max(0,grossV-opV);var cost=netV*(+clRate.value);clOut.textContent='Net C/L '+netL.toFixed(2)+' m | Gross '+grossV.toFixed(2)+' m³ − Op '+opV.toFixed(2)+' m³ = Net '+netV.toFixed(2)+' m³ (₹'+Math.round(cost).toLocaleString('en-IN')+')';">Calculate</button>
+            <div id="clOut" style="margin-top:6px;font-weight:700;">Net C/L 23.54 m | Gross 17.87 m&sup3; &minus; Op 2.65 m&sup3; = Net 15.22 m&sup3; (&#8377;1,14,863)</div>
+          </div>
           <div class="plate-grid">
             <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Long-Wall / Short-Wall vs. Centre-Line T-Junction Method" loading="lazy"><figcaption>Long-Wall / Short-Wall vs. Centre-Line T-Junction Method</figcaption></figure>
             <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Load-Bearing Wall Section Take-Off Sequence" loading="lazy"><figcaption>Load-Bearing Wall Section Take-Off Sequence</figcaption></figure>
@@ -435,15 +457,10 @@
           <div class="q-data-box"><strong>1-e (Dec 2022 · 10 Marks):</strong> What is cost estimation? Explain its need in construction projects. What are the advantages of detailed estimates over preliminary estimates?</div>
           <div class="q-data-box"><strong>1-f (Dec 2019 · 5 Marks):</strong> (attempt any two)<br>What is a cost estimation ? what is the need for a cost estimation</div>
           <div class="q-data-box"><strong>1-g (Dec 2019 · 5 Marks):</strong> What are the benefits of a detailed estimate over preliminary estimate?</div>
-          <div class="q-data-box"><strong>1-h (Dec 2025 · Q2 · 10 Marks (5&times;2)):</strong> Write a short note on any FIVE with example: (a) Plinth Area Rate, (b) Detailed Estimate, (c) Cost Index, (d) Built-up Area, (e) Carpet Area / Super Built-up Area, (f) Contingencies.</div>
+          <div class="q-data-box"><strong>1-h (Dec 2025 · Q2 · 10 Marks (5&times;2)):</strong> Write a short note on any FIVE with example: (a) Plinth Area Rate, (b) Detailed Cost Estimate, (c) Cost Index, (d) Built up area, (e) Center line method and its pros and cons, (f) Circulation area, (g) FAR.</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="BOQ, BOM, Tender & Sanction Workflow" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>BOQ, BOM, Tender & Sanction Workflow</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2023 Paper (p.1/3 — Q2)" loading="lazy"><figcaption>Original Scan: Dec 2023 Paper (p.1/3 — Q2) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Paper (p.2/2 — Q4)" loading="lazy"><figcaption>Original Scan: Dec 2024 Paper (p.2/2 — Q4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p2-q2-to-q6.jpg" alt="Original Scan: Dec 2019 Paper (p.2/3 — Q3)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.2/3 — Q3) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2025-q2-notes.jpg" alt="Dec 2025 Q2 Scan (5×2 Short Notes)" loading="lazy"><figcaption>Dec 2025 Q2 Scan (5×2 Short Notes) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q2-q4.jpg" alt="Dec 2024 Q4 Scan (PAR vs Detailed Estimate)" loading="lazy"><figcaption>Dec 2024 Q4 Scan (PAR vs Detailed Estimate) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q2-q5.jpg" alt="Dec 2023 Q2 Scan (Cost Estimation)" loading="lazy"><figcaption>Dec 2023 Q2 Scan (Cost Estimation) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q4-q5.jpg" alt="Dec 2022 Q4 Scan (Cost Estimation)" loading="lazy"><figcaption>Dec 2022 Q4 Scan (Cost Estimation) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q3-q6.jpg" alt="Dec 2019 Q3 Scan (Estimation & Sanctions)" loading="lazy"><figcaption>Dec 2019 Q3 Scan (Estimation & Sanctions) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>1-b / 1-e / 1-f &mdash; What is Cost Estimation? Explain its need in construction projects. (Dec 2023, Dec 2022, Dec 2019)</h4>
@@ -512,7 +529,7 @@
           <div class="key-chips"><span class="key-chip">Concept &rarr; PAR</span><span class="key-chip">Tender &rarr; Detailed</span><span class="key-chip">Project Cycle</span></div>
           <hr class="ans-divider">
 
-          <h4>1-h &mdash; Short Notes (Any Five &times; 2 = 10 Marks): PAR, Detailed Estimate, Cost Index, Built-up Area, Carpet / Super Built-up Area, Contingencies (Dec 2025 Q2)</h4>
+          <h4>1-h &mdash; Short Notes (Any Five &times; 2 = 10 Marks): PAR, Detailed Cost Estimate, Cost Index, Built-up Area, Center Line Method, Circulation Area, FAR (Dec 2025 Q2)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> For 2 marks each, write <strong>Exact Definition + Formula/Code + Worked Number</strong>.</div>
           <div class="exam-answer">
             <ul>
@@ -520,8 +537,9 @@
               <li><strong>(b) Detailed Estimate:</strong> Most accurate pre-tender estimate prepared item-by-item from working drawings in two stages: (1) Measurement Sheet (BOQ) &amp; (2) Abstract of Cost using DSR/market rates + contingencies.</li>
               <li><strong>(c) Cost Index (BCI):</strong> Dimensionless ratio tracking escalation in material, labour, and carriage costs over a base year (Base = 100). <em>Example:</em> Base 100 &rarr; BCI 143 multiplies base cost by 1.43.</li>
               <li><strong>(d) Built-up Area (BUA):</strong> Commercial real-estate convention (not an IS 3861 term) = RERA Carpet Area + external walls + exclusive balcony/utility (e.g., 85 m&sup2; carpet &rarr; ~102 m&sup2; BUA).</li>
-              <li><strong>(e) Carpet Area vs. Super Built-up Area:</strong> Under <strong>RERA &sect;2(k)</strong>, Carpet Area is net usable floor area inside an apartment <em>including internal partition walls</em>, kitchens &amp; bathrooms, but excluding external walls, shafts &amp; exclusive balconies (note: <strong>IS 3861:2002</strong> excludes all walls, kitchens &amp; bathrooms). <em>Super Built-up Area</em> is a commercial convention adding proportionate common areas (lobbies, stairs, lifts) to Built-up Area.</li>
-              <li><strong>(f) Contingencies:</strong> Reserve allowance (typically 3&ndash;5% in PWD/CPWD practice) added to an estimate to absorb minor unforeseen site variations without fresh administrative approval.</li>
+              <li><strong>(e) Center Line Method (Pros &amp; Cons):</strong> Sums centre-line lengths of uniform walls and deducts <code>0.5 &times; B</code> per T-junction (e.g., 24.00 m &minus; 4&times;0.115 = 23.54 m). <em>Pros:</em> fastest for symmetrical uniform plans. <em>Cons:</em> error-prone when junctions are miscounted or wall/footing widths vary.</li>
+              <li><strong>(f) Circulation Area:</strong> Non-habitable horizontal (corridors, lobbies) + vertical (stairs, lifts, ramps) movement space (e.g., 160 m&sup2; corridor + stair core in a 1,000 m&sup2; plinth plate = 16%).</li>
+              <li><strong>(g) FAR (Floor Area Ratio):</strong> Zoning density ratio = <code>Total Covered Area of All Floors &divide; Plot Area</code> (e.g., 2,000 m&sup2; built on a 1,000 m&sup2; plot &rarr; FAR = 2.0).</li>
             </ul>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw nested rectangles comparing RERA Carpet Area, Built-up Area, and Super Built-up Area.</div>
@@ -557,11 +575,7 @@
           <div class="q-data-box"><strong>2-i (Dec 2019 · 5 Marks):</strong> What are the various types of Areas in a building which are important for an Architect?</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2023 Paper (p.1/3 — Q5)" loading="lazy"><figcaption>Original Scan: Dec 2023 Paper (p.1/3 — Q5) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q3a)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q3a) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p1-q1-q2.jpg" alt="Original Scan: Dec 2019 Paper (p.1/3 — Q2a)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.1/3 — Q2a) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q2-q5.jpg" alt="Dec 2023 Q5 Scan (Area Definitions)" loading="lazy"><figcaption>Dec 2023 Q5 Scan (Area Definitions) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q2-q3.jpg" alt="Dec 2022 Q3a Scan (Building Areas)" loading="lazy"><figcaption>Dec 2022 Q3a Scan (Building Areas) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q1-q2.jpg" alt="Dec 2019 Q2a Scan (Areas for Architects)" loading="lazy"><figcaption>Dec 2019 Q2a Scan (Areas for Architects) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/internal-p1-areas-bci.jpg" alt="SPA Internal Paper Scan (Apartment Area Plan)" loading="lazy"><figcaption>SPA Internal Paper Scan (Apartment Area Plan) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>2-b &mdash; Short Note: Plinth Area (IS 3861:2002) (Dec 2023)</h4>
@@ -702,12 +716,7 @@
           <div class="q-data-box"><strong>3-g (Dec 2019 · 10 Marks):</strong> (Attempt any four)<br>Write short notes on:<br>i. FAR vs PAR<br>ii. Contractor’s profit vs Departmental charges<br>iii. Built up area vs Super built up area<br>iv. DSR vs DAR<br>v. Administrative approval vs expenditure sanction<br>vi. Carpet area vs circulation area</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-boq-bom-bim.png" alt="Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison" loading="lazy"><figcaption>Exam Sketch Ref: BOQ vs. Abstract of Cost & BOM Comparison</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-valuation-depreciation.png" alt="Valuation, Depreciation & Sinking Fund Methods" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Valuation, Depreciation & Sinking Fund Methods</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p2-q6-q7-mcqs.jpg" alt="Original Scan: Dec 2023 Paper (p.2/3 — Q6)" loading="lazy"><figcaption>Original Scan: Dec 2023 Paper (p.2/3 — Q6) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q5)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q5) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p2-q2-to-q6.jpg" alt="Original Scan: Dec 2019 Paper (p.2/3 — Q3c & Q6)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.2/3 — Q3c & Q6) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q6-q7.jpg" alt="Dec 2023 Q6 Scan (Differentiate)" loading="lazy"><figcaption>Dec 2023 Q6 Scan (Differentiate) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q4-q5.jpg" alt="Dec 2022 Q5 Scan (Short Notes a–f)" loading="lazy"><figcaption>Dec 2022 Q5 Scan (Short Notes a–f) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q3-q6.jpg" alt="Dec 2019 Q3c & Q6 Scan (Pairs i–vi)" loading="lazy"><figcaption>Dec 2019 Q3c & Q6 Scan (Pairs i–vi) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>3-b &mdash; Differentiate: Bill of Quantities (BOQ) vs. Abstract of Cost (Dec 2023)</h4>
@@ -837,11 +846,7 @@
           <div class="q-data-box"><strong>4-i (Dec 2019 · 5 Marks):</strong> How the standard PAR is made applicable for construction at a particular date and place ?</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2023 Paper (p.1/3 — Q4)" loading="lazy"><figcaption>Original Scan: Dec 2023 Paper (p.1/3 — Q4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Paper (p.2/2 — Q5)" loading="lazy"><figcaption>Original Scan: Dec 2024 Paper (p.2/2 — Q5) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p2-q2-to-q6.jpg" alt="Original Scan: Dec 2019 Paper (p.2/3 — Q4)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.2/3 — Q4) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q2-q5.jpg" alt="Dec 2023 Q4 Scan (Cost Index)" loading="lazy"><figcaption>Dec 2023 Q4 Scan (Cost Index) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q5-q6.jpg" alt="Dec 2024 Q5 Scan (BCI 22% × 7%)" loading="lazy"><figcaption>Dec 2024 Q5 Scan (BCI 22% × 7%) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q3-q6.jpg" alt="Dec 2019 Q4 Scan (BCI & Base Year)" loading="lazy"><figcaption>Dec 2019 Q4 Scan (BCI & Base Year) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           
@@ -997,11 +1002,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="q-data-box"><strong>5-d (Dec 2025 · Q4 · 10 Marks):</strong> What is cost index? What are the factors that affect the cost index? (a) Building cost Rs. 3,90,00,000.00 in Delhi as per CPWD DSR 2023 (01.04.2023). (b) Present Cost Index today is 143 based on Cost Index 100 as CPWD schedule of rates on 01.04.2025. Find the present-day cost of the building as on 30.10.2025.</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-estimate-types-par-bci.png" alt="Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)" loading="lazy"><figcaption>Exam Sketch Ref: Estimate Types, Sanctions & CPWD Building Cost Index (BCI)</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Paper (p.2/2 — Q6a)" loading="lazy"><figcaption>Original Scan: Dec 2024 Paper (p.2/2 — Q6a) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p1-q1-q2.jpg" alt="Original Scan: Dec 2019 Paper (p.1/3 — Q2c)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.1/3 — Q2c) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Original Scan: Dec 2019 Drawing Sheet (p.3/3)" loading="lazy"><figcaption>Original Scan: Dec 2019 Drawing Sheet (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2025-q4-bci.jpg" alt="Dec 2025 Q4 Scan (BCI 143 vs 100)" loading="lazy"><figcaption>Dec 2025 Q4 Scan (BCI 143 vs 100) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2025-q3-par.jpg" alt="Dec 2025 Q3 Scan (PAR Preliminary Cost)" loading="lazy"><figcaption>Dec 2025 Q3 Scan (PAR Preliminary Cost) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q5-q6.jpg" alt="Dec 2024 Q6a Scan (15-Storey PAR)" loading="lazy"><figcaption>Dec 2024 Q6a Scan (15-Storey PAR) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q1-q2.jpg" alt="Dec 2019 Q2c Scan (Preliminary Estimate)" loading="lazy"><figcaption>Dec 2019 Q2c Scan (Preliminary Estimate) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Dec 2019 Drawing Sheet (p.3/3)" loading="lazy"><figcaption>Dec 2019 Drawing Sheet (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>5-a &mdash; The School of Planning and Architecture is constructing a new 15-story building, h...</h4>
@@ -1109,11 +1110,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="q-data-box"><strong>6-b (Dec 2019 · 5 Marks):</strong> Find the Plinth area and the carpet area in the enclosed sketch<br><em>Details / Data:</em> <strong>Drawing / Data Reference:</strong> References the enclosed architectural sketch on page 33.</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-area-definitions.png" alt="Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan" loading="lazy"><figcaption>Exam Sketch Ref: Plinth, Floor, Carpet & Circulation Area Plan</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q3b)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q3b) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p4-plan-sections.jpg" alt="Original Scan: Dec 2022 Drawing Sheet (p.4/4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Drawing Sheet (p.4/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Original Scan: Dec 2019 Drawing Sheet (p.3/3)" loading="lazy"><figcaption>Original Scan: Dec 2019 Drawing Sheet (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q2-q3.jpg" alt="Dec 2022 Q3b Scan (Area & PAR Numerical)" loading="lazy"><figcaption>Dec 2022 Q3b Scan (Area & PAR Numerical) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p4-plan-sections.jpg" alt="Dec 2022 Plan & Sections (p.4/4)" loading="lazy"><figcaption>Dec 2022 Plan & Sections (p.4/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q1-q2.jpg" alt="Dec 2019 Q2b Scan (Plinth & Carpet Area)" loading="lazy"><figcaption>Dec 2019 Q2b Scan (Plinth & Carpet Area) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Dec 2019 Plan & Section (p.3/3)" loading="lazy"><figcaption>Dec 2019 Plan & Section (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>6-a &mdash; Plinth, Floor, Carpet Area &amp; Preliminary Estimate of Enclosed Sketch (Dec 2022 Q3b &middot; 5 Marks)</h4>
@@ -1192,11 +1189,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="q-data-box"><strong>7-j (Dec 2019 · 10 Marks):</strong> What are the factors affecting the Analysis of rates ?</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2023 Paper (p.1/3 — Q3)" loading="lazy"><figcaption>Original Scan: Dec 2023 Paper (p.1/3 — Q3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Paper (p.2/2 — Q2 & Q3)" loading="lazy"><figcaption>Original Scan: Dec 2024 Paper (p.2/2 — Q2 & Q3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q2a-b)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q2a-b) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p2-q2-to-q6.jpg" alt="Original Scan: Dec 2019 Paper (p.2/3 — Q5a-b)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.2/3 — Q5a-b) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q2-q5.jpg" alt="Dec 2023 Q3 Scan (Rate Analysis)" loading="lazy"><figcaption>Dec 2023 Q3 Scan (Rate Analysis) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q2-q4.jpg" alt="Dec 2024 Q2 & Q3 Scan (Short Notes & Rate Analysis)" loading="lazy"><figcaption>Dec 2024 Q2 & Q3 Scan (Short Notes & Rate Analysis) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q2-q3.jpg" alt="Dec 2022 Q2a-b Scan (Major & Minor Factors)" loading="lazy"><figcaption>Dec 2022 Q2a-b Scan (Major & Minor Factors) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q3-q6.jpg" alt="Dec 2019 Q5a-b Scan (Rate Analysis)" loading="lazy"><figcaption>Dec 2019 Q5a-b Scan (Rate Analysis) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>7-b / 7-e / 7-g / 7-i &mdash; What is Rate Analysis? What is its purpose and importance? (Dec 2024, Dec 2023, Dec 2022, Dec 2019)</h4>
@@ -1289,12 +1282,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="q-data-box"><strong>8-b (Dec 2025 · Q5 · 10 Marks):</strong> Provide Rate Analysis for 1 cum plain cement concrete (1:2:4) using given coefficients &amp; rates: Cement 0.32 t @ &#8377;6,500/t, 20 mm agg 0.67 cum @ &#8377;2,200, 10 mm agg 0.22 cum @ &#8377;2,100, Coarse sand 0.45 cum @ &#8377;1,300; Mason 0.10 day, Beldar 1.65 day, Bhisti 0.70 day, Concrete Mixer 0.07 day, Vibrator 0.07 day. Include 1% Water charges, 15% COP, and 12% GST.</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-rate-analysis-breakdown.png" alt="Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)" loading="lazy"><figcaption>Exam Sketch Ref: CPWD Rate Analysis Breakdown (Materials + Labour + 15% CP&OH)</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Dry-to-Wet Material Quantification" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Dry-to-Wet Material Quantification</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Paper (p.1/4 — Q2c)" loading="lazy"><figcaption>Original Scan: Dec 2022 Paper (p.1/4 — Q2c) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p3-rates-table.jpg" alt="Original Scan: Dec 2022 Rates for Estimation (p.3/4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Rates for Estimation (p.3/4) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2025-q5-rate.jpg" alt="Dec 2025 Q5 Scan (PCC 1:2:4 Rate Table)" loading="lazy"><figcaption>Dec 2025 Q5 Scan (PCC 1:2:4 Rate Table) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q2-q3.jpg" alt="Dec 2022 Q2c Scan (FPS Brickwork CM 1:4)" loading="lazy"><figcaption>Dec 2022 Q2c Scan (FPS Brickwork CM 1:4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p3-rates-table.jpg" alt="Dec 2022 Rates for Estimation (p.3/4)" loading="lazy"><figcaption>Dec 2022 Rates for Estimation (p.3/4) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>8-a &mdash; Work out the Rate Analysis for the following item of works: Brick work with common...</h4>
@@ -1391,11 +1379,7 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="q-data-box"><strong>9-b (Dec 2019 · 10 Marks):</strong> Find the amount of cement, sand and aggregate required for 15 cum of RCC (1:1:2)?</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios" loading="lazy"><figcaption>Exam Sketch Ref: Dry-to-Wet Concrete (1.54), Mortar (1.33) & Mix Ratios</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Paper (p.2/2 — Q6b)" loading="lazy"><figcaption>Original Scan: Dec 2024 Paper (p.2/2 — Q6b) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p2-q2-to-q6.jpg" alt="Original Scan: Dec 2019 Paper (p.2/3 — Q5c)" loading="lazy"><figcaption>Original Scan: Dec 2019 Paper (p.2/3 — Q5c) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q5-q6.jpg" alt="Dec 2024 Q6b Scan (150 mm Slab Concrete)" loading="lazy"><figcaption>Dec 2024 Q6b Scan (150 mm Slab Concrete) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q3-q6.jpg" alt="Dec 2019 Q5c Scan (15 cum RCC 1:1:2)" loading="lazy"><figcaption>Dec 2019 Q5c Scan (15 cum RCC 1:1:2) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>9-a &mdash; Calculate the volume of concrete required for an RCC slab on each floor, assuming:...</h4>
@@ -1462,11 +1446,7 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
           <div class="q-data-box"><strong>10-i (Dec 2022 · 10 Marks):</strong> Select one answer for each question:<br>i) Mix Design of M20 Grade Concrete is closest to which of the following:<br>(a) 1:2:4 (b) 1:1.5:3 (c) 1:1:2<br>ii) After how many days is concrete tested for average compressive strength:<br>(a) 27 days (b) 28 days (c) 30 days<br>iii) For nominal concrete mix of 1:3:6, number 3 refers to which of the following:<br>(a) Sand (b) Water (c) Coarse aggregate<br>iv) For schedules of rates, one would use which standard:<br>(a) CPWD schedule (b) National Building Code (c) Bye-laws<br>v) For the initial Design Stage of the Project, the project estimate (cost) would be derived from which of the following:<br>(a) Detailed estimate rates<br>(b) Preliminary estimate rates<br>(c) Market prices of material<br>vi) Rates and units for measurement for 230mm thick brickwork or 200mm cement concrete blockwork are to be taken:<br>(a) in square meter in elevation<br>(b) in cubic meter<br>(c) in square meter in plan<br>vii) The current Cost Index (over base 100) declared by CPWD is based on plinth area rates of:<br>(a) 01/01/2018 (b) 01/03/2014 (c) 01/10/2012<br>viii) CPWD commonly means which of the following:<br>(a) Central Public Works Department<br>(b) Civil Procedure for Working Drawings<br>(c) Cost Per Work Definition<br>ix) DSR rate for concrete work for a 3-storied building specified<br>(a) is the same rate for all locations<br>(b) is different for every successive floor<br>(c) is different for foundation work &amp; superstructure<br>x) Normally, External Plaster for brickwork is specified as following manner:<br>(a) 1: 4 (1 cement : 4 coarse sand)<br>(b) 1: 4: 2 (1 cement : 4 coarse sand : 2 water)<br>(c) 1: 2: 4 (1 cement : 4 coarse sand : 2 coarse aggregate)</div>
         </div>
         
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-material-quantification.png" alt="Dry-to-Wet Material Quantification" loading="lazy" style="background:#fff;object-fit:contain;max-height:360px;"><figcaption>Dry-to-Wet Material Quantification</figcaption></figure>
-          </div>
-        
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p2-q6-q7-mcqs.jpg" alt="Original Scan: Dec 2023 MCQs (p.2/3 — Q7)" loading="lazy"><figcaption>Original Scan: Dec 2023 MCQs (p.2/3 — Q7) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p2-q6-mcqs.jpg" alt="Original Scan: Dec 2022 MCQs (p.2/4 — Q6)" loading="lazy"><figcaption>Original Scan: Dec 2022 MCQs (p.2/4 — Q6) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q6-q7.jpg" alt="Dec 2023 Q7 Scan (MCQs a–g)" loading="lazy"><figcaption>Dec 2023 Q7 Scan (MCQs a–g) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p2-q6-mcqs.jpg" alt="Dec 2022 Q6 Scan (MCQs i–x)" loading="lazy"><figcaption>Dec 2022 Q6 Scan (MCQs i–x) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>10-a &mdash; Multiple Choice Question, choose the right answer (Any FIVE)</h4>
@@ -2172,12 +2152,8 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     </div>
     <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click any element in the drawing sheet to inspect its exact dimensions.</div>
   </div>
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-is1200-deductions.png" alt="Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds" loading="lazy"><figcaption>Exam Sketch Ref: IS 1200 Units & Opening Deduction Thresholds</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-bbs-bar-shapes.png" alt="Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight" loading="lazy"><figcaption>Exam Sketch Ref: RCC & BBS Cutting Length / Unit Weight</figcaption></figure>
-          </div>
         
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2023-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2023 Q1 & Item Rates (p.1/3)" loading="lazy"><figcaption>Original Scan: Dec 2023 Q1 & Item Rates (p.1/3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2023-p3-q1-drawing.jpg" alt="Original Scan: Dec 2023 Q1 Plan, Section XX' & Column Sec. (p.3/3)" loading="lazy"><figcaption>Original Scan: Dec 2023 Q1 Plan, Section XX' & Column Sec. (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2023-q1-rates.jpg" alt="Dec 2023 Q1 & Item Rates Scan (p.1/3)" loading="lazy"><figcaption>Dec 2023 Q1 & Item Rates Scan (p.1/3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2023-p3-q1-drawing.jpg" alt="Dec 2023 Q1 Plan, Section XX' & Col Sec. (p.3/3)" loading="lazy"><figcaption>Dec 2023 Q1 Plan, Section XX' & Col Sec. (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>11-a &mdash; Estimate the Cost as per Drawing and Table provided: (Any Two) Table: Item Rate 1 ...</h4>
@@ -2477,12 +2453,8 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     </div>
     <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click each footing course in Section A-A' to see its width and depth.</div>
   </div>
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
-          </div>
         
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2024-p1-q1-plan.jpg" alt="Original Scan: Dec 2024 Q1 & Plan (p.1/2)" loading="lazy"><figcaption>Original Scan: Dec 2024 Q1 & Plan (p.1/2) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2024-p2-section-q2-to-q6.jpg" alt="Original Scan: Dec 2024 Section A-A' (p.2/2)" loading="lazy"><figcaption>Original Scan: Dec 2024 Section A-A' (p.2/2) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q1-plan.jpg" alt="Dec 2024 Q1 & Plan Scan (p.1/2)" loading="lazy"><figcaption>Dec 2024 Q1 & Plan Scan (p.1/2) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/crops/dec2024-q1-sec.jpg" alt="Dec 2024 Section A-A' Scan (p.2/2)" loading="lazy"><figcaption>Dec 2024 Section A-A' Scan (p.2/2) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>12-a &mdash; (a) Estimate the Brick Work in Sub-Structure as well as in Superstructure; and Flo...</h4>
@@ -2711,12 +2683,8 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     </div>
     <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click any cost block to see how Sheet 3/4 rates feed into BOQ &amp; Rate Analysis.</div>
   </div>
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
-          </div>
         
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2022-p1-q1-to-q5.jpg" alt="Original Scan: Dec 2022 Q1 Prompt (p.1/4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Q1 Prompt (p.1/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p3-rates-table.jpg" alt="Original Scan: Dec 2022 Rates for Estimation (p.3/4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Rates for Estimation (p.3/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p4-plan-sections.jpg" alt="Original Scan: Dec 2022 Plan & Sections A-A / B-B (p.4/4)" loading="lazy"><figcaption>Original Scan: Dec 2022 Plan & Sections A-A / B-B (p.4/4) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q1-boq.jpg" alt="Dec 2022 Q1 Prompt Scan (p.1/4)" loading="lazy"><figcaption>Dec 2022 Q1 Prompt Scan (p.1/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p3-rates-table.jpg" alt="Dec 2022 Rates for Estimation (p.3/4)" loading="lazy"><figcaption>Dec 2022 Rates for Estimation (p.3/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p4-plan-sections.jpg" alt="Dec 2022 Plan & Sections A-A / B-B (p.4/4)" loading="lazy"><figcaption>Dec 2022 Plan & Sections A-A / B-B (p.4/4) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>13-a &mdash; Based on the sketch enclosed prepare a detailed bill of quantity and Abstract of c...</h4>
@@ -2918,12 +2886,8 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     </div>
     <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click any room, Mumty, or Section A-B layer to inspect dimensions.</div>
   </div>
-        <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section" loading="lazy"><figcaption>Exam Sketch Ref: Sub-Structure to Super-Structure Take-Off Section</figcaption></figure>
-            <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement" loading="lazy"><figcaption>Exam Sketch Ref: Centre-Line & Long-Wall/Short-Wall Measurement</figcaption></figure>
-          </div>
         
-        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/dec2019-p1-q1-q2.jpg" alt="Original Scan: Dec 2019 Q1 Prompt & BCI Data (p.1/3)" loading="lazy"><figcaption>Original Scan: Dec 2019 Q1 Prompt & BCI Data (p.1/3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Original Scan: Dec 2019 Plan, Terrace Plan & Section A-B (p.3/3)" loading="lazy"><figcaption>Original Scan: Dec 2019 Plan, Terrace Plan & Section A-B (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2019-q1-q2.jpg" alt="Dec 2019 Q1 Prompt & BCI Data (p.1/3)" loading="lazy"><figcaption>Dec 2019 Q1 Prompt & BCI Data (p.1/3) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2019-p3-plan-section.jpg" alt="Dec 2019 Plan, Terrace Plan & Section A-B (p.3/3)" loading="lazy"><figcaption>Dec 2019 Plan, Terrace Plan & Section A-B (p.3/3) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>14-a &mdash; Prepare an cost estimate using Bill of Quantity and Abstract of cost format for th...</h4>
@@ -2989,11 +2953,13 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
             <figure class="plate"><img src="./assets/img/est/drawings/est-draw-longwall-centreline.png" alt="Centerline Method & T-Junction Deduction" loading="lazy"><figcaption>Centerline Method &amp; T-Junction Deduction</figcaption></figure>
             <figure class="plate"><img src="./assets/img/est/drawings/est-draw-wall-section-takeoff.png" alt="Wall Section Take-Off (Foundation to Slab)" loading="lazy"><figcaption>Wall Section Take-Off (Foundation to Slab)</figcaption></figure>
           </div>
+        
+        <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2025-q1-boq.jpg" alt="Dec 2025 Q1 Prompt & Unit Rates Scan (p.1/3)" loading="lazy"><figcaption>Dec 2025 Q1 Prompt & Unit Rates Scan (p.1/3) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — compute total centerline length, deduct 0.5 &times; wall width per T-junction, deduct openings (D1, D2, W1, W2), and multiply by 2025 rates.</div>
           <div class="mental-model"><strong>Mental Model:</strong> Using Drawing Room width <code>2.77 m</code> + Toilet/Kitchen width <code>1.77 m</code> + <code>0.23 m</code> walls: Horizontal C/L span = <code>2.77 + 0.23 + 1.77 + 0.23 = 5.00 m</code>. Vertical C/L span (taking <code>3.77 + 0.23 = 4.00 m</code>; Toilet <code>1.77</code> + mid wall <code>0.23</code> + Kitchen <code>2.00</code> = <code>4.00 m</code>!). Two T-junctions at the middle vertical wall &amp; two at the Toilet/Kitchen partition!</div>
           <div class="exam-answer">
-            <p><span class="ep-tag ep-unverified">Source Verification Needed</span> Original Dec 2025 drawing sheet is not in the local scanned archive; trench depth (900 mm), superstructure height (3.30 m), opening deduction (11.535 m&sup2;), slab thickness (120 mm), and DPC (50 mm) are retained as explicit assumptions.</p>
+            <p><span class="ep-tag ep-unverified">Source Verification Needed</span> Dec 2025 Q1 prompt &amp; unit rates are verified against the original exam scan (<code>dec2025-q1-boq.jpg</code>); <em>fig. 1</em> drawing sheet (p.3/3) is not in the local archive, so trench depth (900 mm), wall height (3.30 m), opening deduction (11.535 m&sup2;), and slab thickness (120 mm) remain explicit assumptions.</p>
             <h3>1. Centerline Length Calculation (230 mm = 0.23 m walls)</h3>
             <ul>
               <li><strong>Outer Perimeter C/L:</strong> Top &amp; Bottom walls = <code>2 &times; (2.77 + 0.23 + 1.77 + 0.23) = 2 &times; 5.00 = 10.00 m</code>. Left &amp; Right vertical walls = <code>2 &times; (3.77 + 0.23) = 2 &times; 4.00 = 8.00 m</code>.</li>
@@ -3032,13 +2998,70 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           No questions match your current filters. Try clearing the search box or switching to "All".
         </div>
       </section>
-    
+
+      <!-- ==================== PART III: PRE-EXAM QUICK REVISION & FORMULA SHEET ==================== -->
+      <section id="quickRevisionPart" class="part-section">
+        <div class="part-header">
+          <div>
+            <span class="part-label">Part III &middot; Pre-Exam Cheat Sheet</span>
+            <h2>Last-Minute Formula &amp; Code Reference (SPA AR 5.06)</h2>
+          </div>
+        </div>
+
+        <article class="chapter" id="rev-areas">
+          <span class="chapter-num">Revision 01</span>
+          <h3>IS 3861:2002 vs. RERA &sect;2(k) Area Matrix</h3>
+          <div class="table-scroll">
+            <table class="ref-table">
+              <thead><tr><th>Component</th><th>IS 3861 Plinth Area</th><th>IS 3861 Carpet Area</th><th>RERA &sect;2(k) Carpet Area</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Habitable Rooms (Bed/Living/Dining)</strong></td><td>Included</td><td>Included</td><td>Included</td></tr>
+                <tr><td><strong>Kitchens, Pantries, Bathrooms, WCs</strong></td><td>Included</td><td><strong>Excluded</strong></td><td><strong>Included</strong></td></tr>
+                <tr><td><strong>Internal Partition Walls</strong></td><td>Included</td><td><strong>Excluded</strong></td><td><strong>Included</strong></td></tr>
+                <tr><td><strong>External Walls</strong></td><td>Included</td><td>Excluded</td><td>Excluded</td></tr>
+                <tr><td><strong>Balconies / Verandahs</strong></td><td>100% covered / 50% open</td><td>Excluded</td><td>Excluded (disclosed separately)</td></tr>
+                <tr><td><strong>Corridors, Stairs, Lift Wells</strong></td><td>Included (at floor level)</td><td>Excluded</td><td>Excluded</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="chapter" id="rev-sanctions-bci">
+          <span class="chapter-num">Revision 02</span>
+          <h3>Estimates, Sanctions &amp; Building Cost Index (BCI)</h3>
+          <div class="formula-box">
+            <strong>Updated PAR / DSR:</strong> <code>Updated Cost = Base Cost &times; (Current BCI / Base BCI)</code><br>
+            <strong>Revised Estimate Trigger (CPWD):</strong> Cost overrun <strong>&gt; 5%</strong> or major material deviation <strong>&gt; 10%</strong> (same scope) &nbsp;|&nbsp; <strong>Supplementary:</strong> Added new scope.<br>
+            <strong>Sanction Chain:</strong> Administrative Approval (User Dept) &rarr; Expenditure Sanction (Finance) &rarr; Technical Sanction (Engg. Authority).<br>
+            <strong>FAR vs. PAR:</strong> <code>FAR = Total Covered Area / Plot Area</code> (zoning) &nbsp;|&nbsp; <code>PAR = &#8377;/m&sup2;</code> (costing).
+          </div>
+        </article>
+
+        <article class="chapter" id="rev-takeoff-is1200">
+          <span class="chapter-num">Revision 03</span>
+          <h3>Centre-Line vs. Long-Wall &amp; IS 1200 Opening Thresholds</h3>
+          <div class="formula-box">
+            <strong>Long-Wall = C/L + B</strong> &nbsp;|&nbsp; <strong>Short-Wall = C/L &minus; B</strong> &nbsp;|&nbsp; <strong>Uniform C/L:</strong> <code>Net C/L = &Sigma;C/L &minus; (n<sub>T</sub> &times; B/2) &minus; (n<sub>+</sub> &times; B)</code><br>
+            <strong>IS 1200 Deductions:</strong> Brick/Concrete (Pt 2/3): ignore &le; <strong>0.10 m&sup2;</strong> | Formwork (Pt 5): ignore &le; <strong>0.40 m&sup2;</strong> | Plaster (Pt 12): &le; <strong>0.50 m&sup2;</strong> nil, <strong>0.50&ndash;3.00 m&sup2;</strong> deduct 50% (1 face), &gt; <strong>3.00 m&sup2;</strong> deduct 100% + add reveals.
+          </div>
+        </article>
+
+        <article class="chapter" id="rev-mixes-rates">
+          <span class="chapter-num">Revision 04</span>
+          <h3>Material Constants &amp; Rate Analysis Cascade</h3>
+          <div class="formula-box">
+            <strong>Conventions:</strong> Concrete dry factor &approx; <strong>1.54</strong> | Mortar dry factor &approx; <strong>1.33</strong> | 1 m&sup3; Cement = <strong>28.8 bags</strong> (50 kg) | <strong>500 bricks/m&sup3;</strong> (nominal 200&times;100&times;100 mm; actual 190&times;90&times;90 + 10 mm joint).<br>
+            <strong>CPWD OM (08/09 Aug 2024):</strong> Bare Cost <code>W</code> &rarr; <strong>+1% Water</strong> (<code>WC</code>) &rarr; <strong>+15% CP&amp;OH</strong> (<code>Q</code>) &rarr; <strong>+1% Labour Cess</strong> (<code>S</code>) &rarr; <strong>+18% GST</strong> (<code>Gross</code>); 0.973 factor on pre-OM DSR/DAR 2023.
+          </div>
+        </article>
+      </section>
+
       <footer class="subject-footer"><span>Last reviewed: Dec 2026 &middot; AR 5.06 Estimating &amp; Costing</span><a href="https://github.com/lobhasjaywant-png/barch-5th-sem-pyq-visualiser/issues/new?title=AR+5.06+Correction" target="_blank" rel="noopener">Report an error &rarr;</a></footer>
     </main>
   </div>
 
   <script src="./annotate.js?v=20261208i"></script>
-  <script src="./core.js?v=20261208i"></script>
+  <script src="./core.js?v=20261209a"></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'estimating-costing' });
   </script>
