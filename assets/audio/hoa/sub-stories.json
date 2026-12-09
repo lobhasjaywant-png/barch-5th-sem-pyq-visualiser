@@ -130,13 +130,13 @@
       },
       {
         "text": "Now look at the second typology: the Glass House or Conservatory.",
-        "img": "./assets/img/hoa/t1/kew-palm-house.jpg",
-        "caption": "Palm House, Kew Gardens (1844–48) — Burton & Turner"
+        "img": "./assets/img/hoa/t2/chatsworth-conservatory.jpg",
+        "caption": "Great Conservatory, Chatsworth (1836–40) — Paxton's Glasshouse Precedent"
       },
       {
         "text": "Masonry walls blocked winter sunlight, so at Kew Gardens Palm House, 1844 to 1848, Decimus Burton and Richard Turner adapted shipbuilding wrought-iron deck beams into a 110-meter-long curvilinear basilica rising 19 meters high — with hollow cast-iron columns doubling as rainwater downspouts and green-tinted glass preventing leaf scorch. Remember: Kew is a famous precedent, while Joseph Paxton's earlier Great Conservatory at Chatsworth was his direct forerunner to Crystal Palace.",
-        "img": "./assets/img/hoa/buildings/chatsworth-conservatory.jpg",
-        "caption": "Great Conservatory, Chatsworth (1836–40) — Paxton"
+        "img": "./assets/img/hoa/t2/kew-palm-house.jpg",
+        "caption": "Palm House, Kew Gardens (1844–48) — Burton & Turner's Wrought-Iron Frame"
       },
       {
         "text": "Now look at the third typology: Cultural Buildings! Look inside Henri Labrouste's Bibliothèque Sainte-Geneviève in Paris, 1843 to 1850. From the street it reads like a calm Neo-Renaissance stone box, but step inside the reading room and sixteen ultra-slender cast-iron Corinthian columns carry pierced wrought-iron semicircular arches and twin barrel vaults flooded with clerestory light.",
@@ -199,8 +199,8 @@
       },
       {
         "text": "Now look at the concrete breakthrough in the photo of 25 bis Rue Franklin in Paris, 1903.",
-        "img": "./assets/img/hoa/buildings/bibliotheque-nationale-paris.jpg",
-        "caption": "Bibliothèque Nationale, Paris — Slender Cast-Iron Columns"
+        "img": "./assets/img/hoa/t2/25-rue-franklin-paris.jpg",
+        "caption": "25 bis Rue Franklin, Paris (1903) — Auguste Perret's Exposed RCC Frame"
       },
       {
         "text": "François Hennebique patented the monolithic RCC beam-and-slab system in 1892, and Auguste Perret made concrete architecturally honest — exposing the slender reinforced-concrete structural frame right on the apartment facade with recessed terraces and large windows, later culminating in his luminous 1922 church at Notre-Dame du Raincy.",
@@ -670,8 +670,8 @@
       },
       {
         "text": "Sketch the plan, section with the central ramp, and elevation together for full marks.",
-        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
-        "caption": "Exam Sketch: Plan, Ramp Section & Elevation"
+        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "caption": "Villa Savoye — Plan, Promenade Ramp Section & Five Points Plate"
       }
     ]
   },
@@ -981,13 +981,13 @@
       },
       {
         "text": "In Calcutta: Government House, 1799 to 1803 by Charles Wyatt; Writers' Building, 1777 origin by Thomas Lyon; and Victoria Memorial, 1906 to 1921 by William Emerson with supervising architect Vincent Esch. In Madras: Chisholm's 1870s Senate House, Goldingham's 1802 Greek Doric Banqueting Hall, and look at this photo of the Madras High Court, 1892 — begun by J. W. Brassington and finished by Henry Irwin, crowned by an Indo-Saracenic onion dome that literally housed a working lighthouse!",
-        "img": "./assets/img/hoa/buildings/taj-mahal-palace-hotel.jpg",
-        "caption": "Taj Mahal Palace Hotel, Mumbai (1903) — W. A. Chambers"
+        "img": "./assets/img/hoa/t2/government-house-calcutta.jpg",
+        "caption": "Government House / Raj Bhavan, Calcutta (1799–1803) — Charles Wyatt"
       },
       {
         "text": "In Bombay: F. W. Stevens's CSMT, 1878 to 1888; George Gilbert Scott's Convocation Hall and 85-meter Rajabai Tower, 1869 to 1878; Col. Fuller's Bombay High Court, 1871 to 1878; and look at the Taj Mahal Palace Hotel, 1903 — remember Jamsetji Tata was the patron, while architect W. A. Chambers with Indian engineers Sitaram Khanderao Vaidya and D. N. Mirza built its iconic Indo-Saracenic red dome!",
-        "img": "./assets/img/hoa/qb/lakshmi-vilas-baroda.jpg",
-        "caption": "Lakshmi Vilas Palace, Baroda (1890) — Major Mant & Chisholm"
+        "img": "./assets/img/hoa/t2/csmt-bombay.jpg",
+        "caption": "Victoria Terminus / CSMT, Bombay (1878–88) — F. W. Stevens"
       },
       {
         "text": "And finish with two monumental icons: Lakshmi Vilas Palace in Baroda, completed 1890 by Major Charles Mant and Robert Chisholm — four times the size of Buckingham Palace in exuberant Indo-Saracenic stone — and Sir Edwin Lutyens's 42-meter Classical India Gate in New Delhi, 1921 to 1931!",
