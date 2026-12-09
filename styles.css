@@ -2602,3 +2602,113 @@ html[data-theme="dark"] .exam-over-pill {
   flex-shrink: 0;
 }
 
+/* HOA Story Narrator Bar (only active on history-of-architecture.html) */
+.hoa-story-btn.is-speaking {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.hoa-story-bar {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 950;
+  width: min(440px, calc(100vw - 24px));
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong, var(--border));
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+  padding: 12px 14px;
+  color: var(--ink);
+}
+.hsb-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.hsb-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-weight: 700;
+}
+.hsb-title {
+  display: block;
+  font-size: 13px;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+.hsb-head-btns {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.hsb-script {
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.hsb-line {
+  margin: 0 0 8px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+.hsb-line:last-child { margin-bottom: 0; }
+.hsb-line:hover { opacity: 1; }
+.hsb-line.is-active {
+  opacity: 1;
+  background: rgba(164, 58, 36, 0.10);
+  border-left: 3px solid var(--accent);
+  font-weight: 500;
+}
+html[data-theme="dark"] .hsb-line.is-active {
+  background: rgba(217, 107, 79, 0.16);
+}
+.hsb-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hsb-btns, .hsb-opts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.hsb-label {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.hsb-select {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 3px 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.hsb-voice-select {
+  max-width: 175px;
+}
+@media print {
+  .hoa-story-bar, .hoa-story-btn { display: none !important; }
+}
+
