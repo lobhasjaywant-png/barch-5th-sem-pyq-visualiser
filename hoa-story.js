@@ -143,13 +143,102 @@
         'Rebellion Two — part A: Critical Regionalism! Coined by Alexander Tzonis and Liane Lefaivre and championed by Kenneth Frampton in 1983, Critical Regionalism rejected BOTH cold universal glass boxes AND cheesy Post-Modern theme-park pastiche! Instead, it fuses modern technology with local climate, topography, natural daylight, and tactile regional craft.',
         'And India gave the world its finest masterpieces! First, Charles Correa’s Jawahar Kala Kendra in Jaipur, 1986 to 1992 — reimagining Jaipur’s ancient nine-square Navagraha mandala in red sandstone, open-to-sky courtyards, and cosmic symbolism. Second, B. V. Doshi’s Sangath studio in Ahmedabad, 1979 to 1981 — sunken earth-bermed vaults tiled in sparkling white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels. Modern spirit, deeply rooted in Indian soil — and that wraps all twelve HOA PYQs!'
       ]
+    },
+    'QB-01': {
+      title: '13. Calcutta & Madras: The Two OG Presidency Towns',
+      covers: 'Covers QB-01 (13-a Calcutta 1690 + Raj Bhavan + Writers’ Building & 13-b Madras 1639 + Fort St. George + Rajaji Hall)',
+      text: [
+        'Before Bombay stole the Gothic spotlight, the East India Company’s first urban experiments happened in Madras and Calcutta! Question Bank One splits into two crisp Presidency Town stories.',
+        'Stop one, part B: Madras, 1639! Francis Day acquires a strip of Coromandel coast and builds Fort St. George. Notice the classic colonial split: inside the fort sat White Town with neat straight streets, St. Mary’s Church from 1680 — the oldest Anglican church in India — and thick masonry walls; outside lay Black Town, later George Town, buzzing with Indian merchants and weavers.',
+        'Right on the edge rises John Goldingham’s 1802 Banqueting Hall, today’s Rajaji Hall: imagine a blazing white Greek Doric temple set on a high vaulted basement so sea breezes sweep through, turning Classical antiquity into an imperial trophy hall!',
+        'Stop two, part A: Calcutta, 1690! Quick accuracy save: while Job Charnock is traditionally tied to the 1690 English trading post, Calcutta actually grew out of three older villages — Sutanuti, Kalikata, and Govindapur! After 1757, the British rebuilt Fort William and cleared a massive grassy buffer around it — the Maidan and Esplanade — separating White Town around Dalhousie Square, now B. B. D. Bagh, from bustling Black Town to the north.',
+        'Star buildings of Calcutta: Charles Wyatt’s Government House, today’s Raj Bhavan, built 1799 to 1803 — a sweeping four-winged Neo-Classical palace modeled directly on Kedleston Hall in Derbyshire, England, with curved corridors catching Bengal breezes! And Thomas Lyon’s Writers’ Building from 1777, originally a plain row of clerk offices around Dalhousie Square before getting its grand Victorian French-Renaissance terracotta facade a century later. Two Presidency Towns, one blueprint of trade turning into empire!'
+      ]
+    },
+    'QB-02': {
+      title: '14. Chicago Skyscrapers, International Style & Mies van der Rohe',
+      covers: 'Covers QB-02 (14-a Chicago School + 14-b International Style + 14-c Mies’s 3 Masterpieces)',
+      text: [
+        'Question Bank Two is the ultimate skyscraper-to-glass-box sprint, linking nineteenth-century Chicago straight to Mies van der Rohe’s twentieth-century perfection!',
+        'Part A: Chicago, 1871! A catastrophic fire wipes out the wooden city — handing architects a blank slate and sky-high land prices! Four inventions team up to shoot buildings skyward: William Le Baron Jenney’s structural steel skeleton in the 1885 Home Insurance Building, Elisha Otis’s safety passenger elevator, hollow terracotta tile fireproofing wrapping the steel, and the wide three-part Chicago Window flooding offices with daylight.',
+        'Enter Louis Sullivan and Dankmar Adler! At the 1891 Wainwright Building in St. Louis, Sullivan gave the skyscraper a three-part Classical grammar — a grand entry base, soaring vertical piers in the shaft, and an ornate overhanging attic cornice — and at Carson Pirie Scott in 1899 he wrapped the street corner in lush cast-iron botanical ornament while keeping the upper grid razor-clean!',
+        'Part B: 1932 New York! Henry-Russell Hitchcock and Philip Johnson curate the MoMA exhibition that names the International Style with three strict rules: architecture as light enclosed volume rather than heavy mass; regularity rather than rigid axial symmetry; and zero applied ornament.',
+        'And Part C: Ludwig Mies van der Rohe — the master of "Less is More" and "Universal Space," where a single clear-span steel roof lets life flow freely underneath! Nail his three unforgettable icons: first, the 1929 German Pavilion in Barcelona — chrome cruciform columns, floating marble and onyx walls, and reflecting pools; second, the 1945 to 1951 Farnsworth House in Illinois — a serene white steel-and-glass temple hovering five feet above a river floodplain; and third, the 1958 Seagram Building in New York with Philip Johnson, stepping back behind a granite plaza and wearing sleek bronze I-beams on its facade like tailored pinstripes!'
+      ]
+    },
+    'QB-03': {
+      title: '15. Twelve Colonial & Indo-Saracenic Landmarks — Lightning Round!',
+      covers: 'Covers QB-03 (All 12 Colonial Short Notes: Calcutta, Madras, Bombay, Baroda & New Delhi)',
+      text: [
+        'Welcome to Question Bank Three — twelve high-yield colonial landmarks in one lightning round! Many overlap with earlier stories, so let’s lock in the exact architect, style, and secret exam hook for every single one, especially the four gems exclusive to this list!',
+        'First stop, Calcutta! Landmark one: Government House, 1799 to 1803 by Charles Wyatt — Neo-Classical, modeled on Kedleston Hall. Landmark two: Writers’ Building, 1777 origin by Thomas Lyon — clerk barracks later dressed in Corinthian columns and red brick. Landmark three: Victoria Memorial, 1906 to 1921 by William Emerson with Vincent Esch — white Makrana marble Italian Renaissance dome crowned with Mughal chhatris!',
+        'Next stop, Madras! Landmark four: Senate House, 1870s by Robert Fellowes Chisholm — Byzantine hall with four onion-domed towers. Landmark five: Banqueting Hall or Rajaji Hall, 1802 by John Goldingham — Greek Doric temple on a vaulted plinth. Landmark six — QB-03 exclusive! Madras High Court, 1892, begun by J. W. Brassington and completed by Henry Irwin — an exuberant Indo-Saracenic red-brick skyline whose tallest onion dome literally houses a working lighthouse!',
+        'Now swing to Bombay! Landmark seven: Victoria Terminus or CSMT, 1878 to 1888 by F. W. Stevens — High Victorian Gothic with J. J. School of Art carvings. Landmark eight: University Convocation Hall and 85-meter Rajabai Clock Tower, 1869 to 1878 by Sir George Gilbert Scott. Landmark nine — QB-03 exclusive! The Taj Mahal Palace Hotel, 1903 — remember Jamsetji Tata was the PATRON, while architect W. A. Chambers and Indian engineers Sitaram Khanderao Vaidya and D. N. Mirza built its Indo-Saracenic red dome overlooking the sea! Landmark ten: Bombay High Court, 1871 to 1878 by Col. James A. Fuller in rugged Kurla basalt.',
+        'Grand finale! Landmark eleven — QB-03 exclusive! Lakshmi Vilas Palace in Baroda, completed 1890 by Major Charles Mant and Robert Fellowes Chisholm — an Indo-Saracenic royal complex four times the size of Buckingham Palace, boasting Venetian mosaics, Maratha arches, and a towering clock spire! And landmark twelve: India Gate in New Delhi, 1921 to 1931 by Sir Edwin Lutyens — a 42-meter Classical triumphal arch anchoring Kingsway. Twelve landmarks, zero blanks left on exam day!'
+      ]
+    },
+    'QB-04': {
+      title: '16. Four Unasked Essay Wildcards: Reforms, Continuum & Master Late Works',
+      covers: 'Covers QB-04 (QB-4a Arts & Crafts / Garden City + QB-4b Viceroy Continuum + QB-4c Unité & Ronchamp + QB-4d Martin House & Unity Temple)',
+      text: [
+        'Question Bank Four collects four sneaky "wildcard" essays that SPA loves to spring as fresh questions — so let’s lock all four in sixty seconds flat!',
+        'Wildcard A: How did reformers fight industrial misery? William Morris launched the Arts and Crafts Movement — famously hating smoky mass factories and championing honest handcraft, medieval guilds, and truth to wood and brick, starting with Philip Webb’s Red House in 1859. Meanwhile, Ebenezer Howard’s 1898 Garden City diagram — realized at Letchworth and Welwyn — solved overcrowding by surrounding compact, green-belted towns of thirty-two thousand people with farms and clean rail links!',
+        'Wildcard B: Why is Rashtrapati Bhavan called a "historical continuum" of Indian architecture? Because Edwin Lutyens refused to paste fake arches onto a British palace; instead, he distilled two thousand years of Indian spatial wisdom — a Buddhist Sanchi Stupa profile for the copper dome, carved Indian temple bells on the Delhi Order capitals, overhanging stone chhajjas, pierced jaalis, rooftop chhatris, and red Dholpur sandstone!',
+        'Wildcard C: Le Corbusier’s dramatic post-war plot twist! After World War Two, he traded smooth white stucco for muscular raw concrete, Béton Brut: lifting sixteen hundred residents into his vertical village, Unité d’Habitation in Marseille, 1947 to 1952, on his Modulor human grid — and sculpting the floating crab-shell roof and stained-glass light cannons of Notre Dame du Haut at Ronchamp, 1950 to 1955!',
+        'Wildcard D: Frank Lloyd Wright’s two early Prairie and Concrete breakthroughs! At the 1903 Darwin D. Martin House in Buffalo, sweeping horizontal eaves, Roman brick, and art-glass pergolas erased cramped Victorian rooms. And at the 1905 Unity Temple in Oak Park, Illinois, Wright poured monolithic reinforced concrete right on site to carve an inward-looking sanctuary flooded with golden skylight. Four wildcards, completely tamed!'
+      ]
+    },
+    'CH-09': {
+      title: 'Lecture 9: Futurism (Sant’Elia), De Stijl & Chicago Skyscrapers',
+      covers: 'Covers Ch.9 (Italian Futurism / La Città Nuova + De Stijl Schröder House + Chicago School)',
+      text: [
+        'Lecture Nine is where early twentieth-century architects stopped looking backward at Greece and Rome and fell madly in love with speed, electricity, and machines!',
+        'First up — the wildest visionary of 1914: Italian Futurism and Antonio Sant’Elia! Even though Sant’Elia died young in World War One and never saw his megastructures built, his 1914 Manifesto of Futurist Architecture and ink drawings for La Città Nuova — The New City — shook every architect in Europe. Picture stepped skyscraper towers linked by multi-level highways, roaring hydroelectric power stations, and dramatic external diagonal glass elevator shafts racing up buildings like rockets! His battle cry? "Every generation must build its own city" — zero nostalgia, pure dynamic motion!',
+        'Second up — 1917 Holland: De Stijl! While Sant’Elia dreamed of roaring futuristic cities, Theo van Doesburg, Piet Mondrian, and Gerrit Rietveld boiled space down to floating primary-colored planes and pure horizontal-vertical balance. At the 1924 Schröder House in Utrecht, Rietveld turned a Mondrian canvas into sliding upstairs walls and a corner window with zero corner pillar — while J. J. P. Oud gave Rotterdam the graphic Café de Unie facade.',
+        'Third up — across the ocean in Chicago after the 1871 Great Fire! William Le Baron Jenney’s 1885 Home Insurance Building swapped thick masonry piers for a fireproofed steel skeleton, Elisha Otis’s elevator unlocked vertical height, and Louis Sullivan’s 1891 Wainwright Building and 1899 Carson Pirie Scott gave skyscrapers honest vertical proportions and wide Chicago Windows. Futurist dreams, De Stijl planes, and Chicago steel — three rebellions that built the modern skyline!'
+      ]
+    },
+    'CH-10': {
+      title: 'Lecture 10: Deutscher Werkbund, Fagus Factory & The Bauhaus',
+      covers: 'Covers Ch.10 (1907 Werkbund, Behrens AEG, 1911 Fagus Factory & 1919–33 Bauhaus Pedagogy)',
+      text: [
+        'Lecture Ten traces Germany’s journey from Victorian craft nostalgia straight to the world’s most famous design school: the Bauhaus!',
+        'Act One starts in 1907 with the Deutscher Werkbund — founded by Hermann Muthesius — uniting artists and industrialists to raise the quality of German mass-produced goods! Watch Peter Behrens design the 1909 AEG Turbine Factory in Berlin like a sleek steel-and-glass temple for industry.',
+        'Act Two brings in a young Walter Gropius collaborating with Adolf Meyer on the 1911 to 1913 Fagus Factory in Alfeld — a shoe-last factory with a jaw-dropping trick! Instead of heavy brick corners holding up the roof, Gropius pulled the structural columns back inside and wrapped a continuous three-storey steel-and-glass curtain wall right around completely dematerialized, transparent glass corners!',
+        'Act Three: 1919 to 1933 — the Bauhaus itself! Nail the exact chronology so you never trip in an exam: in 1919 Weimar, Gropius’s manifesto originally called for uniting arts and crafts under architecture like a cathedral guild, launching the hands-on Vorkurs preliminary course with Itten, Moholy-Nagy, and Albers. Then in 1923, the school pivoted to mass production with the famous motto: "Art and Technology: A New Unity!"',
+        'In 1925 to 1926, Gropius built the iconic Bauhaus Dessau campus on an asymmetrical Z-shaped pinwheel plan — separating the Prellerhaus student studios, the hovering Bridge admin wing, and the three-storey glass curtain-wall Workshop wing. Under Hannes Meyer in 1928 it turned fiercely social; under Mies van der Rohe in 1930 it refined minimalist steel-and-glass discipline until the Nazis forced its closure in 1933. Werkbund, Fagus, Bauhaus — one crystal-clear German evolution!'
+      ]
     }
   };
 
   var ORDER = [
     'HOA-Q01', 'HOA-Q02', 'HOA-Q03', 'HOA-Q04', 'HOA-Q05', 'HOA-Q06',
-    'HOA-Q07', 'HOA-Q08', 'HOA-Q09', 'HOA-Q10', 'HOA-Q11', 'HOA-Q12'
+    'HOA-Q07', 'HOA-Q08', 'HOA-Q09', 'HOA-Q10', 'HOA-Q11', 'HOA-Q12',
+    'QB-01', 'QB-02', 'QB-03', 'QB-04', 'CH-09', 'CH-10'
   ];
+
+  var CHAPTER_MAP = {
+    'ch-1':  { qid: 'HOA-Q02', seg: 0, label: 'Story Voice' },
+    'ch-2':  { qid: 'HOA-Q03', seg: 0, label: 'Story Voice' },
+    'ch-3':  { qid: 'HOA-Q03', seg: 3, label: 'Bungalow Story' },
+    'ch-4':  { qid: 'QB-01',   seg: 0, label: 'Story Voice' },
+    'ch-5':  { qid: 'HOA-Q04', seg: 0, label: 'Story Voice' },
+    'ch-6':  { qid: 'HOA-Q03', seg: 5, label: 'Hill Station Story' },
+    'ch-7':  { qid: 'HOA-Q05', seg: 0, label: 'Story Voice' },
+    'ch-8':  { qid: 'HOA-Q06', seg: 0, label: 'Story Voice' },
+    'ch-9':  { qid: 'CH-09',   seg: 0, label: 'Story Voice' },
+    'ch-10': { qid: 'CH-10',   seg: 0, label: 'Story Voice' },
+    'ch-11': { qid: 'HOA-Q10', seg: 0, label: 'Story Voice' },
+    'ch-12': { qid: 'QB-02',   seg: 0, label: 'Story Voice' },
+    'ch-13': { qid: 'HOA-Q12', seg: 0, label: 'Story Voice' }
+  };
+
+  var QB_MAP = {
+    'qb-1': 'QB-01',
+    'qb-2': 'QB-02',
+    'qb-3': 'QB-03',
+    'qb-4': 'QB-04'
+  };
 
   // Precompute normalized cumulative paragraph boundaries (0..1) for smooth script sync
   var FRACS = {};
@@ -168,6 +257,7 @@
   var state = {
     qid: null,
     segIdx: 0,
+    pendingSeg: null,
     rate: 1.0,
     autoNext: true,
     showScript: true
@@ -189,7 +279,18 @@
     audio.id = 'hoaStoryAudio';
     audio.preload = 'metadata';
     audio.addEventListener('timeupdate', onTimeUpdate);
-    audio.addEventListener('loadedmetadata', onTimeUpdate);
+    audio.addEventListener('loadedmetadata', function () {
+      if (state.pendingSeg !== null && state.qid && FRACS[state.qid] && isFinite(audio.duration) && audio.duration > 0) {
+        var seg = state.pendingSeg;
+        state.pendingSeg = null;
+        if (seg > 0 && seg < FRACS[state.qid].length) {
+          audio.currentTime = FRACS[state.qid][seg] * audio.duration;
+          state.segIdx = seg;
+          highlightLine(seg);
+        }
+      }
+      onTimeUpdate();
+    });
     audio.addEventListener('play', updateButtons);
     audio.addEventListener('pause', updateButtons);
     audio.addEventListener('ended', function () {
@@ -370,9 +471,10 @@
     }
     document.querySelectorAll('.hoa-story-btn').forEach(function (btn) {
       var qid = btn.getAttribute('data-story-qid');
+      var baseLabel = btn.getAttribute('data-base-label') || 'Story Voice';
       var isThis = isPlaying && state.qid === qid;
       btn.classList.toggle('is-speaking', isThis);
-      btn.innerHTML = isThis ? '&#128266; Playing Story' : '&#128214; Story Voice';
+      btn.innerHTML = isThis ? '&#128266; Playing Story' : '&#128214; ' + baseLabel;
     });
   }
 
@@ -387,17 +489,24 @@
     updateButtons();
   }
 
-  function playStory(qid) {
+  function playStory(qid, startSeg) {
     if (!STORIES[qid]) return;
     ensureBar();
     bar.hidden = false;
+    var seg = typeof startSeg === 'number' ? startSeg : 0;
     var changed = state.qid !== qid;
     state.qid = qid;
     if (changed) {
-      state.segIdx = 0;
+      state.segIdx = seg;
+      state.pendingSeg = seg > 0 ? seg : null;
       renderScript();
       audio.src = './assets/audio/hoa/' + qid + '.mp3?v=2';
       audio.load();
+    } else if (seg >= 0 && isFinite(audio.duration) && audio.duration > 0 && FRACS[qid]) {
+      state.pendingSeg = null;
+      state.segIdx = seg;
+      audio.currentTime = FRACS[qid][seg] * audio.duration;
+      highlightLine(seg);
     }
     audio.playbackRate = state.rate;
     audio.play().catch(function () {});
@@ -412,32 +521,65 @@
     playStory(qid);
   }
 
+  function makeStoryBtn(qid, seg, baseLabel, titleText) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-sm hoa-story-btn';
+    btn.setAttribute('data-story-qid', qid);
+    btn.setAttribute('data-base-label', baseLabel);
+    btn.innerHTML = '&#128214; ' + baseLabel;
+    btn.title = titleText || 'Listen to this topic explained playfully as a story';
+    btn.addEventListener('click', function () {
+      ensureAudio();
+      if (state.qid === qid && !audio.paused && (!seg || state.segIdx === seg)) {
+        audio.pause();
+      } else if (state.qid === qid && audio.paused && audio.src && (!seg || state.segIdx === seg)) {
+        audio.playbackRate = state.rate;
+        audio.play().catch(function () {});
+      } else {
+        playStory(qid, seg || 0);
+      }
+    });
+    return btn;
+  }
+
   function initHoaStories() {
     if (!document.getElementById('HOA-Q01')) return;
 
-    ORDER.forEach(function (qid) {
+    // Part II: PYQs (HOA-Q01 .. HOA-Q12)
+    ORDER.slice(0, 12).forEach(function (qid) {
       var card = document.getElementById(qid);
       if (!card) return;
       var actions = card.querySelector('.q-actions');
       if (!actions || actions.querySelector('.hoa-story-btn')) return;
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'btn btn-sm hoa-story-btn';
-      btn.setAttribute('data-story-qid', qid);
-      btn.innerHTML = '&#128214; Story Voice';
-      btn.title = 'Listen to all sub-questions in this PYQ explained playfully as a story';
-      btn.addEventListener('click', function () {
-        ensureAudio();
-        if (state.qid === qid && !audio.paused) {
-          audio.pause();
-        } else if (state.qid === qid && audio.paused && audio.src) {
-          audio.playbackRate = state.rate;
-          audio.play().catch(function () {});
-        } else {
-          playStory(qid);
-        }
-      });
-      actions.insertBefore(btn, actions.firstChild);
+      actions.insertBefore(
+        makeStoryBtn(qid, 0, 'Story Voice', 'Listen to all sub-questions in this PYQ explained playfully as a story'),
+        actions.firstChild
+      );
+    });
+
+    // Part I: Syllabus Chapters (ch-1 .. ch-13)
+    Object.keys(CHAPTER_MAP).forEach(function (cid) {
+      var ch = document.getElementById(cid);
+      if (!ch) return;
+      var head = ch.querySelector('.chapter-head');
+      if (!head || head.querySelector('.hoa-story-btn')) return;
+      var cfg = CHAPTER_MAP[cid];
+      var btn = makeStoryBtn(cfg.qid, cfg.seg, cfg.label, 'Listen to this lecture explained playfully as a story');
+      btn.classList.add('ch-story-btn');
+      head.appendChild(btn);
+    });
+
+    // Part III: Unasked Question Bank (qb-1 .. qb-4)
+    Object.keys(QB_MAP).forEach(function (qbid) {
+      var qb = document.getElementById(qbid);
+      if (!qb) return;
+      var head = qb.querySelector('.q-head');
+      if (!head || head.querySelector('.hoa-story-btn')) return;
+      var qid = QB_MAP[qbid];
+      var btn = makeStoryBtn(qid, 0, 'Story Voice', 'Listen to this Question Bank topic explained playfully as a story');
+      btn.classList.add('qb-story-btn');
+      head.appendChild(btn);
     });
 
     var topActions = document.querySelector('.topbar-actions');
@@ -446,12 +588,12 @@
       topBtn.id = 'hoaStoryAllBtn';
       topBtn.type = 'button';
       topBtn.className = 'btn btn-sm';
-      topBtn.innerHTML = '&#127911; PYQ Stories';
-      topBtn.title = 'Listen to all 12 HOA PYQ answers explained playfully as stories';
+      topBtn.innerHTML = '&#127911; Story Mode (18)';
+      topBtn.title = 'Listen to all HOA Lectures, PYQs & Question Bank stories';
       topBtn.addEventListener('click', function () {
         ensureBar();
         if (bar.hidden) {
-          playStory(state.qid || 'HOA-Q01');
+          playStory(state.qid || 'HOA-Q01', 0);
         } else {
           stopAudio();
           bar.hidden = true;

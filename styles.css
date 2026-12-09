@@ -2608,6 +2608,9 @@ html[data-theme="dark"] .exam-over-pill {
   color: #fff;
   border-color: var(--accent);
 }
+.ch-story-btn, .qb-story-btn {
+  margin-top: 8px;
+}
 .hoa-story-bar {
   position: fixed;
   right: 18px;
