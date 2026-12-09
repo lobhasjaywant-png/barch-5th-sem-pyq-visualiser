@@ -689,9 +689,11 @@
 (function () {
   var DECK_ORDER = [
     'hoa-deck-01', 'hoa-deck-02', 'hoa-deck-03', 'hoa-deck-04',
-    'hoa-deck-05', 'hoa-deck-06', 'hoa-deck-07', 'hoa-deck-08'
+    'hoa-deck-05', 'hoa-deck-06', 'hoa-deck-07', 'hoa-deck-08',
+    'hoa-deck-09', 'hoa-deck-10', 'hoa-deck-11', 'hoa-deck-12',
+    'hoa-deck-13', 'hoa-deck-14', 'hoa-deck-15', 'hoa-deck-16'
   ];
-  var CACHE_VER = '20261209g';
+  var CACHE_VER = '20261209i';
   var decksPromise = null;
   var modal = null;
   var audio = null;
@@ -784,6 +786,7 @@
           '<button type="button" class="hsb-btn" id="hoaNextDeck">Next Deck »</button>' +
         '</div>' +
         '<div class="hsb-meta-row">' +
+          '<label class="hsb-speed-wrap"><input type="checkbox" id="hoaDeckAutoNext" checked> Auto-next deck</label>' +
           '<label class="hsb-speed-wrap">Speed ' +
             '<select id="hoaDeckSpeed">' +
               '<option value="0.85">0.85×</option>' +
@@ -845,7 +848,13 @@
     audio.addEventListener('pause', updatePlayBtn);
     audio.addEventListener('ended', function () {
       updatePlayBtn();
-      renderSlide(0, 'none');
+      var autoEl = modal && modal.querySelector('#hoaDeckAutoNext');
+      if (autoEl && autoEl.checked) {
+        var next = (currentDeckIdx + 1) % DECK_ORDER.length;
+        openDeck(DECK_ORDER[next]);
+      } else {
+        renderSlide(0, 'none');
+      }
     });
 
     document.addEventListener('keydown', function (e) {
@@ -1045,15 +1054,27 @@
       deck.segments.forEach(function (seg, i) {
         var dot = document.createElement('button');
         dot.type = 'button';
-        dot.className = 'hsb-thumb';
+        dot.className = 'hsb-thumb' + (seg.img ? ' hsb-thumb-img' : '');
         dot.setAttribute('aria-label', 'Slide ' + (i + 1) + ': ' + (seg.caption || ''));
-        dot.textContent = String(i + 1);
-        dot.style.width = '34px';
-        dot.style.height = '28px';
-        dot.style.fontFamily = 'var(--font-mono)';
-        dot.style.fontSize = '12px';
-        dot.style.color = 'var(--ink)';
-        dot.style.background = 'var(--bg-subtle)';
+        if (seg.img) {
+          var thImg = document.createElement('img');
+          thImg.src = seg.img;
+          thImg.alt = '';
+          thImg.loading = 'lazy';
+          var numPill = document.createElement('span');
+          numPill.className = 'hsb-thumb-num';
+          numPill.textContent = String(i + 1);
+          dot.appendChild(thImg);
+          dot.appendChild(numPill);
+        } else {
+          dot.textContent = String(i + 1);
+          dot.style.width = '34px';
+          dot.style.height = '28px';
+          dot.style.fontFamily = 'var(--font-mono)';
+          dot.style.fontSize = '12px';
+          dot.style.color = 'var(--ink)';
+          dot.style.background = 'var(--bg-subtle)';
+        }
         dot.addEventListener('click', function () {
           manualSeekUntil = Date.now() + 400;
           renderSlide(i, i > activeSegIdx ? 'next' : 'prev');
