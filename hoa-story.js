@@ -117,12 +117,12 @@
 
   function loadAllStories() {
     if (loadedPromise) return loadedPromise;
-    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209a')
+    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209b')
       .then(function (r) { return r.json(); })
       .then(function (data) {
         Object.keys(data).forEach(function (sid) {
           var item = data[sid];
-          item.audioUrl = './assets/audio/hoa/sub/' + sid + '.mp3?v=20261209a';
+          item.audioUrl = './assets/audio/hoa/sub/' + sid + '.mp3?v=20261209b';
           STORIES[sid] = item;
           computeFracs(sid, item.paras);
         });
@@ -155,7 +155,7 @@
       if (state.autoNext && state.sid) {
         var cur = ORDER.indexOf(state.sid);
         if (cur >= 0 && cur + 1 < ORDER.length) {
-          playStory(ORDER[cur + 1]);
+          playStory(ORDER[cur + 1], true);
           return;
         }
       }
@@ -232,12 +232,12 @@
     bar.querySelector('#hsbPrev').addEventListener('click', function () {
       var idx = ORDER.indexOf(state.sid);
       var prevId = ORDER[(idx - 1 + ORDER.length) % ORDER.length];
-      playStory(prevId);
+      playStory(prevId, true);
     });
     bar.querySelector('#hsbNext').addEventListener('click', function () {
       var idx = ORDER.indexOf(state.sid);
       var nextId = ORDER[(idx + 1) % ORDER.length];
-      playStory(nextId);
+      playStory(nextId, true);
     });
     bar.querySelector('#hsbSpeed').addEventListener('change', function (e) {
       state.rate = parseFloat(e.target.value) || 1.0;
@@ -298,7 +298,9 @@
     var s = STORIES[state.sid];
     bar.querySelector('#hsbTitle').textContent = state.sid + ' · ' + s.title;
     var cov = bar.querySelector('#hsbCovers');
-    if (cov) cov.textContent = (s.cardId ? s.cardId.toUpperCase() + ' · ' : '') + s.paras.length + ' story segments';
+    var trackIdx = ORDER.indexOf(state.sid);
+    var trackStr = trackIdx >= 0 ? ('Track ' + (trackIdx + 1) + ' / ' + ORDER.length + ' · ') : '';
+    if (cov) cov.textContent = trackStr + (s.cardId ? s.cardId.toUpperCase() + ' · ' : '') + s.paras.length + ' segments';
     var box = bar.querySelector('#hsbScript');
     box.hidden = !state.showScript;
     box.innerHTML = s.paras.map(function (para, i) {
@@ -346,7 +348,14 @@
     updateButtons();
   }
 
-  function playStory(sid) {
+  function scrollToStory(sid, s) {
+    var target = document.querySelector('.sub-story-btn[data-story-sid="' + sid + '"]') || (s && s.cardId && document.getElementById(s.cardId));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  function playStory(sid, shouldScroll) {
     ensureBar();
     bar.hidden = false;
     loadAllStories().then(function () {
@@ -359,6 +368,7 @@
         renderScript();
         audio.src = s.audioUrl;
         audio.load();
+        if (shouldScroll) scrollToStory(sid, s);
       }
       audio.playbackRate = state.rate;
       audio.play().catch(function () {});
