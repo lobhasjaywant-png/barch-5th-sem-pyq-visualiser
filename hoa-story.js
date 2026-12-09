@@ -226,6 +226,25 @@
     return audio;
   }
 
+  function setPresent(on, fromNative) {
+    if (!bar) return;
+    bar.classList.toggle('is-fullscreen', !!on);
+    document.body.classList.toggle('hoa-presenting', !!on);
+    var btn = bar.querySelector('#hsbFullscreen');
+    if (btn) btn.innerHTML = on ? '&#x2715; Exit' : '&#x26F6; Present';
+    if (on) {
+      state.showScript = true;
+      bar.querySelector('#hsbScript').hidden = false;
+      if (bar.requestFullscreen) {
+        bar.requestFullscreen().catch(function () {});
+      }
+    } else if (!fromNative && document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(function () {});
+    }
+    var active = bar.querySelector('.hsb-line.is-active');
+    if (active) active.scrollIntoView({ block: 'nearest' });
+  }
+
   function ensureBar() {
     if (bar) return bar;
     ensureAudio();
@@ -242,19 +261,24 @@
           '<span id="hsbCovers" class="hsb-covers"></span>' +
         '</div>' +
         '<div class="hsb-head-btns">' +
+          '<button type="button" class="btn btn-sm" id="hsbFullscreen" title="Full-screen presentation (F)">&#x26F6; Present</button>' +
           '<button type="button" class="btn btn-sm" id="hsbToggleScript" title="Show/Hide Notes">Notes</button>' +
           '<button type="button" class="btn btn-sm" id="hsbClose" aria-label="Close Player">&times;</button>' +
         '</div>' +
       '</div>' +
-      '<div id="hsbVisual" class="hsb-visual" hidden>' +
-        '<img id="hsbImg" src="" alt="">' +
-        '<span id="hsbImgCap" class="hsb-img-cap"></span>' +
+      '<div class="hsb-stage">' +
+        '<div id="hsbVisual" class="hsb-visual" hidden>' +
+          '<img id="hsbImg" src="" alt="">' +
+          '<span id="hsbImgCap" class="hsb-img-cap"></span>' +
+        '</div>' +
+        '<div class="hsb-notes-col">' +
+          '<div class="hsb-progress-wrap">' +
+            '<input type="range" id="hsbSeek" class="hsb-seek" min="0" max="1000" value="0" aria-label="Seek audio">' +
+            '<span id="hsbTime" class="hsb-time">0:00 / 0:00</span>' +
+          '</div>' +
+          '<div id="hsbScript" class="hsb-script"></div>' +
+        '</div>' +
       '</div>' +
-      '<div class="hsb-progress-wrap">' +
-        '<input type="range" id="hsbSeek" class="hsb-seek" min="0" max="1000" value="0" aria-label="Seek audio">' +
-        '<span id="hsbTime" class="hsb-time">0:00 / 0:00</span>' +
-      '</div>' +
-      '<div id="hsbScript" class="hsb-script"></div>' +
       '<div class="hsb-controls">' +
         '<div class="hsb-btns">' +
           '<button type="button" class="btn btn-sm" id="hsbPrev" title="Previous Sub-Question">&laquo; Prev</button>' +
@@ -289,7 +313,34 @@
       }
     });
 
+    bar.querySelector('#hsbFullscreen').addEventListener('click', function () {
+      setPresent(!bar.classList.contains('is-fullscreen'));
+    });
+    document.addEventListener('fullscreenchange', function () {
+      if (!document.fullscreenElement && bar.classList.contains('is-fullscreen')) {
+        setPresent(false, true);
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!bar || bar.hidden || !bar.classList.contains('is-fullscreen')) return;
+      var tag = (e.target && e.target.tagName || '').toLowerCase();
+      if (tag === 'select') return;
+      if (e.key === ' ' || e.code === 'Space') {
+        e.preventDefault();
+        bar.querySelector('#hsbPlayPause').click();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        bar.querySelector('#hsbNext').click();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        bar.querySelector('#hsbPrev').click();
+      } else if (e.key === 'Escape' || e.key === 'f' || e.key === 'F') {
+        e.preventDefault();
+        setPresent(false);
+      }
+    });
     bar.querySelector('#hsbClose').addEventListener('click', function () {
+      setPresent(false);
       stopAudio();
       bar.hidden = true;
     });
