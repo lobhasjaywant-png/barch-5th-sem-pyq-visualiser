@@ -2953,9 +2953,9 @@ body.hoa-presenting { overflow: hidden; }
 }
 
 .est-line-draw {
-  stroke-dasharray: 1400;
-  stroke-dashoffset: 1400;
-  transition: stroke-dashoffset 420ms var(--ease-in-out);
+  stroke-dasharray: 1800;
+  stroke-dashoffset: 1800;
+  transition: stroke-dashoffset 680ms var(--ease-in-out);
 }
 .vis-stage:not([data-steps]) .est-line-draw,
 .vis-stage.vis-show-all .est-line-draw,
@@ -2963,11 +2963,14 @@ body.hoa-presenting { overflow: hidden; }
 [data-step].step-past .est-line-draw {
   stroke-dashoffset: 0;
 }
+[data-step].step-entering .est-line-draw {
+  stroke-dashoffset: 1800;
+}
 
 .est-reveal {
   clip-path: inset(0 100% 0 0);
   opacity: 0;
-  transition: clip-path 260ms var(--ease-out), opacity 220ms var(--ease-out);
+  transition: clip-path 380ms var(--ease-out), opacity 260ms var(--ease-out);
 }
 .vis-stage:not([data-steps]) .est-reveal,
 .vis-stage.vis-show-all .est-reveal,
@@ -2976,12 +2979,84 @@ body.hoa-presenting { overflow: hidden; }
   clip-path: inset(0 0 0 0);
   opacity: 1;
 }
+[data-step].step-entering .est-reveal {
+  clip-path: inset(0 100% 0 0);
+  opacity: 0;
+}
+
+.est-bar-grow {
+  transform-box: fill-box;
+  transform-origin: left center;
+  transform: scaleX(0.02);
+  opacity: 0;
+  transition: transform 460ms var(--ease-out), opacity 240ms var(--ease-out);
+}
+.vis-stage:not([data-steps]) .est-bar-grow,
+.vis-stage.vis-show-all .est-bar-grow,
+[data-step].step-active .est-bar-grow,
+[data-step].step-past .est-bar-grow {
+  transform: scaleX(1);
+  opacity: 1;
+}
+[data-step].step-entering .est-bar-grow {
+  transform: scaleX(0.02);
+  opacity: 0;
+}
+
+.est-rise {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  transform: scaleY(0.04);
+  opacity: 0;
+  transition: transform 440ms var(--ease-out), opacity 240ms var(--ease-out);
+}
+.vis-stage:not([data-steps]) .est-rise,
+.vis-stage.vis-show-all .est-rise,
+[data-step].step-active .est-rise,
+[data-step].step-past .est-rise {
+  transform: scaleY(1);
+  opacity: 1;
+}
+[data-step].step-entering .est-rise {
+  transform: scaleY(0.04);
+  opacity: 0;
+}
+
+.est-pop {
+  transform-box: fill-box;
+  transform-origin: center center;
+  transform: scale(0.92);
+  opacity: 0;
+  transition: transform 280ms var(--ease-out), opacity 220ms var(--ease-out);
+}
+.vis-stage:not([data-steps]) .est-pop,
+.vis-stage.vis-show-all .est-pop,
+[data-step].step-active .est-pop,
+[data-step].step-past .est-pop {
+  transform: scale(1);
+  opacity: 1;
+}
+[data-step].step-entering .est-pop {
+  transform: scale(0.92);
+  opacity: 0;
+}
+
+@keyframes estPulseRing {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.25); opacity: 0.45; }
+}
+.est-pulse-ring {
+  transform-box: fill-box;
+  transform-origin: center center;
+  animation: estPulseRing 2s var(--ease-in-out) infinite;
+}
 
 .est-stagger-1 { transition-delay: 0ms; }
-.est-stagger-2 { transition-delay: 45ms; }
-.est-stagger-3 { transition-delay: 90ms; }
-.est-stagger-4 { transition-delay: 135ms; }
-.est-stagger-5 { transition-delay: 180ms; }
+.est-stagger-2 { transition-delay: 70ms; }
+.est-stagger-3 { transition-delay: 140ms; }
+.est-stagger-4 { transition-delay: 210ms; }
+.est-stagger-5 { transition-delay: 280ms; }
+.est-stagger-6 { transition-delay: 350ms; }
 
 .est-slide-stage {
   width: 100%;
@@ -3139,7 +3214,17 @@ body.hoa-presenting { overflow: hidden; }
     clip-path: none;
     transition: opacity 160ms ease;
   }
-  .est-stagger-1, .est-stagger-2, .est-stagger-3, .est-stagger-4, .est-stagger-5 {
+  .est-bar-grow, .est-rise, .est-pop,
+  [data-step].step-entering .est-bar-grow,
+  [data-step].step-entering .est-rise,
+  [data-step].step-entering .est-pop {
+    transform: none;
+    transition: opacity 160ms ease;
+  }
+  .est-pulse-ring {
+    animation: none;
+  }
+  .est-stagger-1, .est-stagger-2, .est-stagger-3, .est-stagger-4, .est-stagger-5, .est-stagger-6 {
     transition-delay: 0ms;
   }
   .est-slide-stage,

@@ -192,52 +192,115 @@
             </tbody>
           </table>
 
-          <div class="vis-stage" id="est-svg-areas" data-steps="4" data-step-ms="2400">
+          <div class="vis-stage" id="est-svg-areas" data-steps="5" data-step-ms="2600">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive: IS 3861:2002 vs RERA §2(k) Area Nesting</span>
+              <span class="vis-title">Interactive CAD Plan: IS 3861:2002 vs RERA §2(k) &amp; EST-Q06 Solver</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
-                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <span class="vis-step-badge est-num">Step 1 / 5</span>
                 <button type="button" class="btn btn-sm vis-next">Next</button>
                 <button type="button" class="btn btn-sm vis-play">Play</button>
                 <button type="button" class="btn btn-sm vis-all">Show All</button>
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-areas-title est-svg-areas-desc">
-                <title id="est-svg-areas-title">IS 3861:2002 vs RERA Section 2(k) Building Area Nesting</title>
-                <desc id="est-svg-areas-desc">Interactive nested diagram comparing Super Built-up Area, Plinth Area, Floor Area, RERA Carpet Area, and IS 3861 Carpet Area.</desc>
-                <g data-step="1" data-hotspot="plinth" data-title="1. Plinth Area (IS 3861:2002)" data-desc="Measured outer-to-outer of external walls. Includes internal walls, shafts ≤ 2 m², stairs, and 100% covered / 50% open balconies.">
-                  <rect x="18" y="16" width="320" height="224" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-                  <text x="178" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">IS 3861 NESTING (2-ROOM PLAN)</text>
-                  <rect x="44" y="48" width="268" height="162" fill="var(--amber-soft)" stroke="var(--ink)" stroke-width="3" class="est-reveal"/>
-                  <text x="178" y="64" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--amber)">Plinth Area (Outer-to-Outer)</text>
+              <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-areas-title est-svg-areas-desc">
+                <title id="est-svg-areas-title">IS 3861:2002 vs RERA Section 2(k) Building Area Nesting &amp; EST-Q06</title>
+                <desc id="est-svg-areas-desc">Scaled 2-Bedroom apartment plan showing Plinth Area outer-to-outer trace, Floor Area wall deduction, RERA vs IS 3861 Carpet Area, and EST-Q06 2-room numerical calculation.</desc>
+                <!-- Base architectural plan always visible -->
+                <rect x="16" y="14" width="388" height="292" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+                <text x="210" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">SCALED APARTMENT PLAN (230 mm EXT · 115 mm INT)</text>
+                <!-- Rooms backdrop -->
+                <rect x="52" y="56" width="316" height="186" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="6"/>
+                <!-- Balcony projection (bottom left) -->
+                <rect x="52" y="242" width="140" height="36" fill="var(--bg-elevated)" stroke="var(--ink-muted)" stroke-width="1.8" stroke-dasharray="5 3"/>
+                <text x="122" y="264" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ink-muted)">Balcony (50% open / 100% cov.)</text>
+                <!-- Service shaft (top right corner) -->
+                <rect x="320" y="59" width="45" height="42" fill="var(--border-strong)" stroke="var(--ink)" stroke-width="1.5"/>
+                <line x1="320" y1="59" x2="365" y2="101" stroke="var(--ink-muted)" stroke-width="1"/>
+                <line x1="365" y1="59" x2="320" y2="101" stroke="var(--ink-muted)" stroke-width="1"/>
+                <text x="342" y="113" text-anchor="middle" font-size="8" font-weight="700" fill="var(--ink-muted)">Shaft</text>
+                <!-- Internal 115 mm partitions -->
+                <line x1="210" y1="56" x2="210" y2="242" stroke="var(--ink)" stroke-width="3.2"/>
+                <line x1="210" y1="152" x2="368" y2="152" stroke="var(--ink)" stroke-width="3.2"/>
+                <line x1="52" y1="168" x2="176" y2="168" stroke="var(--ink)" stroke-width="3.2"/>
+                <!-- Room labels -->
+                <text x="130" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Living / Dining</text>
+                <text x="130" y="208" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Bedroom</text>
+                <text x="268" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Kitchen</text>
+                <text x="289" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Bath / WC</text>
+                <text x="193" y="210" text-anchor="middle" font-size="8.5" font-weight="600" fill="var(--ink-muted)" transform="rotate(-90 193 210)">Corridor</text>
+
+                <g data-step="1" data-hotspot="plinth" data-title="Step 1 · Plinth Area (IS 3861:2002)" data-desc="Measured outer-to-outer of external walls (red CAD trace). Includes all walls, shafts ≤ 2 m², stairs, 100% covered balconies &amp; 50% open balconies.">
+                  <rect x="48" y="52" width="324" height="194" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-dasharray="10 4" class="est-line-draw"/>
+                  <rect x="422" y="16" width="322" height="288" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="438" y="42" font-size="12" font-weight="700" fill="var(--accent)">1. Plinth Area (Outer-to-Outer)</text>
+                  <text x="438" y="66" font-size="10.5" fill="var(--ink)">✓ Measured at floor level to outer face of ext. walls</text>
+                  <text x="438" y="86" font-size="10.5" fill="var(--ink)">✓ Includes all wall thicknesses + shafts ≤ 2 m²</text>
+                  <text x="438" y="106" font-size="10.5" fill="var(--ink)">✓ Balconies: 100% if covered, 50% if open</text>
+                  <text x="438" y="126" font-size="10.5" fill="var(--ink-muted)">✗ Excludes open courtyards, chhajjas &amp; mumty</text>
+                  <rect x="438" y="148" width="290" height="44" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow"/>
+                  <text x="583" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)" class="est-num">Base for Preliminary Estimate = PA × PAR</text>
                 </g>
-                <g data-step="2" data-hotspot="floor" data-title="2. Floor Area = PA − Walls" data-desc="Deducts all external and internal wall footprints from Plinth Area. Still includes corridors, lobbies, kitchens & toilets.">
-                  <rect x="58" y="72" width="240" height="124" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.8" class="est-reveal"/>
-                  <line x1="178" y1="72" x2="178" y2="196" stroke="var(--ink)" stroke-width="4" class="est-line-draw"/>
-                  <text x="118" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--blue)">Floor Area</text>
-                  <text x="238" y="88" text-anchor="middle" font-size="9" fill="var(--ink-muted)">(= PA − Walls)</text>
+
+                <g data-step="2" data-hotspot="floor" data-title="Step 2 · Floor Area = PA − Wall Area" data-desc="Deducts all external (230 mm) and internal (115 mm) walls from Plinth Area. Still includes corridors, stairs, kitchens &amp; bathrooms.">
+                  <rect x="56" y="60" width="308" height="178" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.5" class="est-reveal"/>
+                  <rect x="422" y="16" width="322" height="288" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="438" y="42" font-size="12" font-weight="700" fill="var(--blue)">2. Floor Area = PA − All Walls</text>
+                  <text x="438" y="68" font-size="10.5" fill="var(--ink)">• Deducts external + internal wall footprints</text>
+                  <text x="438" y="88" font-size="10.5" fill="var(--ink)">• Still INCLUDES circulation (corridors, lobbies)</text>
+                  <text x="438" y="108" font-size="10.5" fill="var(--ink-muted)">• Indicative rule of thumb: Walls ≈ 10–15% PA,</text>
+                  <text x="438" y="124" font-size="10.5" fill="var(--ink-muted)">  leaving Floor Area ≈ 85–90% of Plinth Area</text>
+                  <rect x="438" y="148" width="290" height="44" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow"/>
+                  <text x="583" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)" class="est-num">FA = PA − Σ(Wall Length × Thickness)</text>
                 </g>
-                <g data-step="3" data-hotspot="rera" data-title="3. RERA §2(k) Carpet Area" data-desc="Statutory Real Estate definition: INCLUDES internal partition walls, kitchens & bathrooms; EXCLUDES external walls, shafts, balconies & terraces.">
-                  <rect x="356" y="16" width="316" height="106" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-reveal est-stagger-1"/>
-                  <text x="372" y="38" font-size="11" font-weight="700" fill="var(--ok)">RERA Act 2016 §2(k) Carpet Area</text>
-                  <text x="372" y="58" font-size="10" fill="var(--ink)">✓ Includes: Living, Bedrooms, Kitchen, Bath</text>
-                  <text x="372" y="75" font-size="10" font-weight="700" fill="var(--ok)">✓ INCLUDES Internal Partition Walls</text>
-                  <text x="372" y="92" font-size="10" fill="var(--ink-muted)">✗ Excludes: External walls, shafts, balconies</text>
-                  <text x="372" y="109" font-size="9.5" fill="var(--ink-muted)">Built-up = RERA Carpet + Ext. Walls + Balcony</text>
+
+                <g data-step="3" data-hotspot="rera" data-title="Step 3 · RERA §2(k) Statutory Carpet Area" data-desc="INCLUDES Living, Bedrooms, Kitchen, Bath AND internal 115 mm partition walls! EXCLUDES external walls, shaft &amp; balcony.">
+                  <rect x="56" y="60" width="262" height="178" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2" class="est-reveal"/>
+                  <rect x="212" y="102" width="152" height="136" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="1.5" class="est-reveal est-stagger-2"/>
+                  <line x1="210" y1="56" x2="210" y2="242" stroke="var(--ok)" stroke-width="4" class="est-line-draw"/>
+                  <rect x="422" y="16" width="322" height="288" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-pop"/>
+                  <text x="438" y="42" font-size="12" font-weight="700" fill="var(--ok)">3. RERA Act 2016 §2(k) Carpet Area</text>
+                  <text x="438" y="68" font-size="10.5" font-weight="700" fill="var(--ok)">✓ INCLUDES Internal 115 mm Partition Walls</text>
+                  <text x="438" y="88" font-size="10.5" fill="var(--ink)">✓ INCLUDES Living, Bedroom, Kitchen &amp; Bath</text>
+                  <text x="438" y="108" font-size="10.5" fill="var(--accent)">✗ EXCLUDES External 230 mm Walls</text>
+                  <text x="438" y="128" font-size="10.5" fill="var(--accent)">✗ EXCLUDES Service Shafts &amp; Balconies</text>
+                  <rect x="438" y="152" width="290" height="58" rx="6" fill="var(--bg-elevated)" stroke="var(--ok)" class="est-bar-grow"/>
+                  <text x="583" y="175" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Built-up = RERA Carpet + Ext Walls + Balcony</text>
+                  <text x="583" y="195" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Super Built-up = Built-up + Proportionate Common</text>
                 </g>
-                <g data-step="4" data-hotspot="is3861" data-title="4. IS 3861:2002 Carpet Area" data-desc="Traditional measurement standard: EXCLUDES all walls, corridors, kitchens, bathrooms, WCs, stores & verandahs.">
-                  <rect x="356" y="134" width="316" height="106" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" class="est-reveal est-stagger-2"/>
-                  <text x="372" y="156" font-size="11" font-weight="700" fill="var(--accent)">IS 3861:2002 Carpet Area</text>
-                  <text x="372" y="176" font-size="10" fill="var(--ink)">✓ Only habitable rooms (between inner faces)</text>
-                  <text x="372" y="193" font-size="10" font-weight="700" fill="var(--accent)">✗ EXCLUDES ALL Walls + Kitchens + WCs</text>
-                  <text x="372" y="210" font-size="10" fill="var(--ink-muted)">✗ Excludes corridors, stairs &amp; verandahs</text>
-                  <text x="372" y="227" font-size="9.5" fill="var(--ink-muted)">Rentable = Carpet + added-back lease spaces</text>
+
+                <g data-step="4" data-hotspot="is3861" data-title="Step 4 · IS 3861:2002 Carpet Area (Strict)" data-desc="ONLY Living &amp; Bedroom clear inner floor area. EXCLUDES all internal walls, Kitchen, Bath/WC, Corridor, Shaft &amp; Balcony.">
+                  <rect x="56" y="60" width="151" height="105" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2" class="est-reveal est-stagger-1"/>
+                  <rect x="56" y="171" width="118" height="67" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2" class="est-reveal est-stagger-2"/>
+                  <rect x="422" y="16" width="322" height="288" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-pop"/>
+                  <text x="438" y="42" font-size="12" font-weight="700" fill="var(--amber)">4. IS 3861:2002 Carpet Area</text>
+                  <text x="438" y="68" font-size="10.5" fill="var(--ink)">✓ ONLY habitable rooms (Living + Bedroom)</text>
+                  <text x="438" y="88" font-size="10.5" font-weight="700" fill="var(--accent)">✗ EXCLUDES ALL Walls (Ext + Int)</text>
+                  <text x="438" y="108" font-size="10.5" font-weight="700" fill="var(--accent)">✗ EXCLUDES Kitchen, Bath/WC, Stores</text>
+                  <text x="438" y="128" font-size="10.5" fill="var(--ink-muted)">✗ EXCLUDES Corridors, Stairs &amp; Verandahs</text>
+                  <rect x="438" y="152" width="290" height="58" rx="6" fill="var(--bg-elevated)" stroke="var(--amber)" class="est-bar-grow"/>
+                  <text x="583" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Exam Trap: Never write RERA &amp; IS 3861</text>
+                  <text x="583" y="196" text-anchor="middle" font-size="9.5" fill="var(--accent)">as identical — partition rule flips!</text>
                 </g>
+
+                <g data-step="5" data-hotspot="q06" data-title="Step 5 · EST-Q06 Worked 2-Room Numerical" data-desc="Room 1 (3×6m) + Room 2 (4×6m) with 230 mm walls: Outer = 7.69×6.46m → PA = 49.68 m², CA = 42.00 m², Wall Area = 7.68 m² (84.5% eff.).">
+                  <rect x="422" y="16" width="322" height="288" rx="8" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="1.5" class="est-pop"/>
+                  <text x="438" y="42" font-size="11.5" font-weight="700" fill="var(--blue)">5. EST-Q06 Numerical (3×6m + 4×6m)</text>
+                  <rect x="438" y="58" width="290" height="44" rx="6" fill="var(--bg-subtle)" stroke="var(--border)" class="est-bar-grow est-stagger-1"/>
+                  <text x="450" y="77" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">Outer L = 0.23 + 3.0 + 0.23 + 4.0 + 0.23 = 7.69 m</text>
+                  <text x="450" y="93" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">Outer B = 0.23 + 6.0 + 0.23 = 6.46 m</text>
+                  <rect x="438" y="110" width="290" height="40" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-2"/>
+                  <text x="450" y="134" font-size="10.5" font-weight="700" fill="var(--ink)" class="est-num">Plinth Area = 7.69 × 6.46 = 49.68 m²</text>
+                  <rect x="438" y="158" width="290" height="40" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-3"/>
+                  <text x="450" y="182" font-size="10.5" font-weight="700" fill="var(--ok)" class="est-num">Carpet Area = (3×6)+(4×6) = 42.00 m² (84.5%)</text>
+                  <rect x="438" y="206" width="290" height="40" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-4"/>
+                  <text x="450" y="230" font-size="10.5" font-weight="700" fill="var(--blue)" class="est-num">Wall Area = 49.68 − 42.00 = 7.68 m²</text>
+                </g>
+                <g stroke="var(--ink-muted)" stroke-width="1"><line x1="52" y1="290" x2="52" y2="298"/><line x1="368" y1="290" x2="368" y2="298"/><line x1="52" y1="294" x2="368" y2="294"/><polygon points="52,294 57,291.5 57,296.5" fill="var(--ink-muted)" stroke="none"/><polygon points="368,294 363,291.5 363,296.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="176.0" y="287" width="68" height="14" rx="2" fill="var(--bg-elevated)" opacity="0.92"/><text x="210.0" y="297.5" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ink-muted)" class="est-num">Outer-to-Outer Length</text>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through or click any box to compare IS 3861:2002 vs RERA §2(k).</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the scaled apartment plan to compare IS 3861:2002, RERA §2(k), and the EST-Q06 worked calculation.</div>
           </div>
 
           <h4>1.3 Worked Exam Example (2-Room Plan, 230 mm Walls)</h4>
@@ -300,6 +363,116 @@
 
           
           <p class="code-source">Citations: CPWD Works Manual 2022; B.N. Dutta (Estimating &amp; Costing).</p>
+          <div class="vis-stage" id="est-svg-estimates" data-steps="4" data-step-ms="2400">
+            <div class="vis-toolbar">
+              <span class="vis-title">Interactive: Estimate Accuracy Funnel (Preliminary vs Detailed, EST-Q01)</span>
+              <div class="vis-controls">
+                <button type="button" class="btn btn-sm vis-prev">Prev</button>
+                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <button type="button" class="btn btn-sm vis-next">Next</button>
+                <button type="button" class="btn btn-sm vis-play">Play</button>
+                <button type="button" class="btn btn-sm vis-all">Show All</button>
+              </div>
+            </div>
+            <div class="vis-canvas-wrap">
+              <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-est-title est-svg-est-desc">
+                <title id="est-svg-est-title">Preliminary vs Detailed Cost Estimation Accuracy Funnel</title>
+                <desc id="est-svg-est-desc">Comparison of Preliminary Estimate (±15–20% accuracy) and Detailed Estimate (±3–5% accuracy) for EST-Q01.</desc>
+                <g data-step="1" data-hotspot="need" data-title="1. Need for Cost Estimation (EST-Q01)" data-desc="Establishes budget feasibility, secures Administrative Approval, controls material procurement &amp; enables fair tender comparison.">
+                  <rect x="18" y="16" width="724" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal"/>
+                  <text x="34" y="38" font-size="11" font-weight="700" fill="var(--accent)">WHY ESTIMATE? (EST-Q01)</text>
+                  <text x="34" y="56" font-size="10" fill="var(--ink)">1. Budget Feasibility &amp; Sanctions  |  2. Tender Invitations  |  3. Material/Labour Scheduling (BOM)  |  4. Cost Control</text>
+                </g>
+                <g data-step="2" data-hotspot="prelim" data-title="2. Preliminary / Rough Estimate (±15–20%)" data-desc="Prepared at concept stage using Plinth Area × PAR × (BCI/100) + services (12–20%) + contingencies (3–5%).">
+                  <rect x="18" y="82" width="352" height="170" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-1"/>
+                  <text x="34" y="106" font-size="11.5" font-weight="700" fill="var(--amber)">PRELIMINARY ESTIMATE (±15–20%)</text>
+                  <text x="34" y="130" font-size="10" fill="var(--ink)" class="est-num">• Basis: Plinth Area × PAR × (CI_curr / CI_base)</text>
+                  <text x="34" y="150" font-size="10" fill="var(--ink)">• Stage: Concept sketch (before working dwgs)</text>
+                  <text x="34" y="170" font-size="10" fill="var(--ink)">• Purpose: Administrative Approval</text>
+                  <text x="34" y="190" font-size="10" fill="var(--ink-muted)">• Variants: Cube-Rate, Service-Unit (per bed/seat)</text>
+                  <text x="34" y="216" font-size="10" font-weight="700" fill="var(--accent)">✗ Cannot be used to invite binding tenders</text>
+                </g>
+                <g data-step="3" data-hotspot="detailed" data-title="3. Detailed Estimate (±3–5% Accuracy)" data-desc="Prepared after working drawings &amp; structural design: IS 1200 item-wise BOQ take-off + CPWD DAR Rate Analysis + Abstract of Cost.">
+                  <rect x="390" y="82" width="352" height="170" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-2"/>
+                  <text x="406" y="106" font-size="11.5" font-weight="700" fill="var(--ok)">DETAILED ESTIMATE (±3–5%)</text>
+                  <text x="406" y="130" font-size="10" fill="var(--ink)">• Basis: Working dwgs + IS 1200 item-wise BOQ</text>
+                  <text x="406" y="150" font-size="10" fill="var(--ink)">• Rates: CPWD DSR / DAR + market rates</text>
+                  <text x="406" y="170" font-size="10" fill="var(--ink)">• Gate: Technical Sanction &amp; Tendering</text>
+                  <text x="406" y="190" font-size="10" fill="var(--ink-muted)">• Add: 3–5% Contingencies + 1.5–2% WCE</text>
+                  <text x="406" y="216" font-size="10" font-weight="700" fill="var(--ok)">✓ Binding baseline for contractor billing &amp; variations</text>
+                </g>
+                <g data-step="4" data-hotspot="far" data-title="4. FAR vs PAR (EST-Q01h / EST-Q03g)" data-desc="FAR (Floor Area Ratio) = Total Covered Area of All Floors ÷ Plot Area (zoning ratio). PAR (Plinth Area Rate) = Cost ÷ Plinth Area (₹/m²).">
+                  <rect x="190" y="226" width="380" height="28" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-pop"/>
+                  <text x="380" y="244" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">FAR = ΣFloor Area ÷ Plot Area  |  PAR = Cost ÷ Plinth Area (₹/m²)</text>
+                </g>
+              </svg>
+            </div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any block to compare Preliminary vs Detailed Estimates and FAR vs PAR.</div>
+          </div>
+
+          <div class="vis-stage" id="est-svg-sanctions" data-steps="5" data-step-ms="2500">
+            <div class="vis-toolbar">
+              <span class="vis-title">Interactive: Project Sanctions, BOQ vs Abstract, Revised vs Supplementary &amp; Sub/Super-Structure</span>
+              <div class="vis-controls">
+                <button type="button" class="btn btn-sm vis-prev">Prev</button>
+                <span class="vis-step-badge est-num">Step 1 / 5</span>
+                <button type="button" class="btn btn-sm vis-next">Next</button>
+                <button type="button" class="btn btn-sm vis-play">Play</button>
+                <button type="button" class="btn btn-sm vis-all">Show All</button>
+              </div>
+            </div>
+            <div class="vis-canvas-wrap">
+              <svg viewBox="0 0 760 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-sanc-title est-svg-sanc-desc">
+                <title id="est-svg-sanc-title">CPWD Project Sanctions, BOQ vs Abstract, Revised vs Supplementary &amp; Sub-Structure Cut</title>
+                <desc id="est-svg-sanc-desc">5-step animated workflow covering Administrative Approval, 10-column BOQ, Technical Sanction + Abstract of Cost, Revised vs Supplementary Estimate triggers, and Sub-Structure vs Super-Structure cut section.</desc>
+                <g data-step="1" data-hotspot="aa" data-title="1. Gate 1: Administrative Approval" data-desc="Formal acceptance by the Client / User Department approving project scope, Preliminary Estimate &amp; funds before detailed engineering.">
+                  <rect x="18" y="16" width="218" height="72" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" class="est-pop"/>
+                  <text x="127" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">GATE 1: ADMIN APPROVAL</text>
+                  <text x="127" y="56" text-anchor="middle" font-size="9.5" fill="var(--ink)">Client / User Dept approves</text>
+                  <text x="127" y="72" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Preliminary Estimate + Scope</text>
+                </g>
+                <g data-step="2" data-hotspot="boq" data-title="2. BOQ vs Abstract of Cost (EST-Q03b)" data-desc="BOQ = 10-column physical measurement sheet (m³, m², kg). Abstract = Net Qty × Unit Rate (₹) + Contingencies + WCE.">
+                  <path d="M236,52 L268,52" stroke="var(--ink)" stroke-width="2" marker-end="url(#arr-blue)" class="est-line-draw"/>
+                  <rect x="272" y="16" width="222" height="72" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-reveal"/>
+                  <text x="383" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="var(--amber)">BOQ (Quantities Only)</text>
+                  <text x="383" y="56" text-anchor="middle" font-size="9.5" fill="var(--ink)">Item · Nos · L · B · H · Deduct · Net</text>
+                  <text x="383" y="72" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Units: m³, m², Rmt, kg (No ₹ total)</text>
+                </g>
+                <g data-step="3" data-hotspot="ts" data-title="3. Gate 2: Technical Sanction &amp; Abstract" data-desc="Issued by Chief / Executive Engineer after verifying working drawings, structural calcs &amp; Abstract of Cost (₹). Mandatory before tendering.">
+                  <path d="M494,52 L526,52" stroke="var(--ink)" stroke-width="2" marker-end="url(#arr-ok)" class="est-line-draw"/>
+                  <rect x="530" y="16" width="212" height="72" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-pop"/>
+                  <text x="636" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ok)">GATE 2: TECH SANCTION</text>
+                  <text x="636" y="56" text-anchor="middle" font-size="9.5" fill="var(--ink)">Engineering Authority verifies</text>
+                  <text x="636" y="72" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Abstract (Qty × Rate + 3–5% Cont.)</text>
+                </g>
+                <g data-step="4" data-hotspot="revsupp" data-title="4. Revised vs Supplementary Estimate (EST-Q03e/f)" data-desc="Revised = cost overrun &gt; 5% on original items (no new scope). Supplementary = brand-new additional items not in original sanction.">
+                  <rect x="18" y="106" width="352" height="162" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal"/>
+                  <text x="34" y="128" font-size="11" font-weight="700" fill="var(--ink)">EXECUTION VARIATION TRIGGERS</text>
+                  <rect x="34" y="142" width="320" height="52" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" class="est-bar-grow est-stagger-1"/>
+                  <text x="46" y="162" font-size="10.5" font-weight="700" fill="var(--accent)">Revised Estimate (&gt; 5% Overrun)</text>
+                  <text x="46" y="180" font-size="9.5" fill="var(--ink)">Same scope, higher rates/material deviation (&gt;10%)</text>
+                  <rect x="34" y="204" width="320" height="52" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="46" y="224" font-size="10.5" font-weight="700" fill="var(--teal)">Supplementary Estimate (New Scope)</text>
+                  <text x="46" y="242" font-size="9.5" fill="var(--ink)">New extra items (e.g. lift/wing) + fresh Abstract</text>
+                </g>
+                <g data-step="5" data-hotspot="subsuper" data-title="5. Sub-Structure vs Super-Structure (EST-Q03d)" data-desc="DPC / Plinth Level divides Sub-Structure (excavation, PCC bed, stepped footing below plinth) from Super-Structure (walls, columns, slab above plinth).">
+                  <rect x="386" y="106" width="356" height="162" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="564" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">SUB-STRUCTURE vs SUPER-STRUCTURE</text>
+                  <!-- Wall & Stepped Footing Section -->
+                  <rect x="444" y="140" width="24" height="52" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.8" class="est-rise est-stagger-2"/>
+                  <line x1="406" y1="192" x2="520" y2="192" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="6 3"/>
+                  <text x="526" y="195" font-size="9.5" font-weight="700" fill="var(--accent)">Plinth / DPC Level (Boundary)</text>
+                  <rect x="436" y="192" width="40" height="20" fill="var(--amber-soft)" stroke="var(--ink)" stroke-width="1.5" class="est-rise est-stagger-1"/>
+                  <rect x="424" y="212" width="64" height="20" fill="var(--amber-soft)" stroke="var(--ink)" stroke-width="1.5" class="est-rise est-stagger-1"/>
+                  <rect x="414" y="232" width="84" height="18" fill="var(--border-strong)" stroke="var(--ink)" stroke-width="1.5"/>
+                  <text x="526" y="166" font-size="10" font-weight="700" fill="var(--blue)">Super-Structure: Walls, Cols, Slab</text>
+                  <text x="526" y="226" font-size="10" font-weight="700" fill="var(--amber)">Sub-Structure: Trench, PCC, Footing</text>
+                </g>
+              </svg>
+            </div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any gate or section to inspect Administrative Approval, Technical Sanction, Revised/Supplementary &amp; Sub-Structure rules.</div>
+          </div>
+
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
             <div class="chapter-check-item"><div class="chapter-check-q"><span>When is a Revised Estimate required vs. a Supplementary Estimate?</span><button type="button" class="btn btn-sm chapter-check-toggle">Reveal</button></div><div class="chapter-check-ans">Revised Estimate: when cost exceeds sanctioned amount by &gt; 5% (or &gt; 10% material deviation) within the same scope. Supplementary Estimate: when completely new/additional items of work are added mid-project.</div></div>
@@ -324,55 +497,94 @@
             <li><strong>Drawbacks of Standard CPWD BCI:</strong> (1) Rigid fixed basket weightages ignore AAC blocks, structural steel, and façade glazing; (2) Excludes MEP/HVAC/elevator volatility; (3) Lags behind sudden spot-market price spikes; (4) Single city index misses local soil/dewatering anomalies.</li>
           </ul>
 
-          <div class="vis-stage" id="est-svg-bci" data-steps="4" data-step-ms="2400">
+          <div class="vis-stage" id="est-svg-bci" data-steps="5" data-step-ms="2600">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive: Building Cost Index (BCI) &amp; 15-Storey PAR Check</span>
+              <span class="vis-title">Interactive: Building Cost Index (BCI), Typology &amp; 15-Storey PAR Solver</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
-                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <span class="vis-step-badge est-num">Step 1 / 5</span>
                 <button type="button" class="btn btn-sm vis-next">Next</button>
                 <button type="button" class="btn btn-sm vis-play">Play</button>
                 <button type="button" class="btn btn-sm vis-all">Show All</button>
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-bci-title est-svg-bci-desc">
-                <title id="est-svg-bci-title">Building Cost Index and Plinth Area Rate Adjustment</title>
-                <desc id="est-svg-bci-desc">Step-by-step Building Cost Index scaling from Base Year 100 to current city index and 15-storey PAR dual interpretation.</desc>
-                <g data-step="1" data-hotspot="base" data-title="1. Base Year Reference (Index = 100)" data-desc="CPWD PAR books publish standard ₹/m² rates anchored to a Base Year & Delhi reference (Index = 100).">
-                  <rect x="18" y="16" width="206" height="96" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-1"/>
-                  <text x="32" y="38" font-size="10.5" font-weight="700" fill="var(--ink)">1. Base PAR (Index = 100)</text>
-                  <text x="32" y="60" font-size="11" font-weight="700" fill="var(--teal)" class="est-num">PAR_base @ Delhi (100)</text>
-                  <text x="32" y="80" font-size="9.5" fill="var(--ink-muted)">Weighted basket: cement, steel,</text>
-                  <text x="32" y="95" font-size="9.5" fill="var(--ink-muted)">bricks, labour &amp; POL</text>
+              <svg viewBox="0 0 760 288" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-bci-title est-svg-bci-desc">
+                <title id="est-svg-bci-title">Building Cost Index Basket, Typology Impact &amp; 15-Storey PAR Numerical</title>
+                <desc id="est-svg-bci-desc">5-step animated diagram showing Base Year 100 weighted basket, city &amp; typology variation + CPWD drawbacks, CI=143 scaling, 15-storey SPA tower elevation, and ₹93.75 Cr vs ₹96.00 Cr calculation.</desc>
+                <g data-step="1" data-hotspot="base" data-title="1. Base Year Reference (Index = 100) &amp; Weighted Basket" data-desc="Base Year (e.g. 2012 or 2021 = 100) requires economic stability &amp; reliable price data. CPWD tracks a weighted basket of Cement, Steel, Bricks, Sand, Aggregate &amp; Labour.">
+                  <rect x="16" y="14" width="356" height="258" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="32" y="36" font-size="11" font-weight="700" fill="var(--ink)">1. CPWD BCI WEIGHTED BASKET (BASE = 100)</text>
+                  <text x="32" y="56" font-size="9.5" fill="var(--ink-muted)">Criteria: Normal price stability · Full data · No shock/war</text>
+                  <rect x="32" y="74" width="210" height="22" rx="4" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="40" y="89" font-size="9.5" font-weight="700" fill="var(--blue)" class="est-num">Steel &amp; Cement (~40–45%)</text>
+                  <rect x="32" y="104" width="168" height="22" rx="4" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="40" y="119" font-size="9.5" font-weight="700" fill="var(--teal)" class="est-num">Skilled &amp; Unskilled Labour (~25–30%)</text>
+                  <rect x="32" y="134" width="136" height="22" rx="4" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-3"/>
+                  <text x="40" y="149" font-size="9.5" font-weight="700" fill="var(--amber)" class="est-num">Bricks, Sand, Agg (~20%)</text>
+                  <rect x="32" y="164" width="96" height="22" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" class="est-bar-grow est-stagger-4"/>
+                  <text x="40" y="179" font-size="9.5" font-weight="700" fill="var(--accent)" class="est-num">Timber / POL (~10%)</text>
+                  <text x="32" y="216" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">BCI = Σ(Weight_i × Price_curr / Price_base) × 100</text>
+                  <text x="32" y="236" font-size="9.5" fill="var(--ink-muted)">Purpose: Adjusts Delhi PAR to any city &amp; current date</text>
                 </g>
-                <g data-step="2" data-hotspot="curr" data-title="2. Current City BCI (e.g. 143)" data-desc="Regional market survey updates material & wage prices to produce City Cost Index CI_curr.">
-                  <rect x="242" y="16" width="206" height="96" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal est-stagger-2"/>
-                  <text x="256" y="38" font-size="10.5" font-weight="700" fill="var(--blue)">2. City Cost Index (CI)</text>
-                  <text x="256" y="60" font-size="11" font-weight="700" fill="var(--ink)" class="est-num">CI_curr = 143 (+43%)</text>
-                  <text x="256" y="80" font-size="9.5" fill="var(--ink-muted)">Accounts for local quarry lead,</text>
-                  <text x="256" y="95" font-size="9.5" fill="var(--ink-muted)">local wage rates &amp; inflation</text>
+                <g data-step="2" data-hotspot="city" data-title="2. City Variation, Typology Impact &amp; CPWD Drawbacks" data-desc="Cities differ by quarry lead, wages &amp; seismic zone. Hospitals/Labs have high MEP share vs Schools. Drawbacks: fixed basket lags modern facades, urban bias, ignores boom market premiums.">
+                  <rect x="388" y="14" width="356" height="258" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="404" y="36" font-size="11" font-weight="700" fill="var(--accent)">2. CITY &amp; TYPOLOGY + CPWD DRAWBACKS</text>
+                  <rect x="404" y="52" width="170" height="20" rx="4" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-1"/>
+                  <text x="412" y="66" font-size="9" font-weight="700" fill="var(--ok)" class="est-num">Delhi Base = 100 (Load-bearing)</text>
+                  <rect x="404" y="78" width="244" height="20" rx="4" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-2"/>
+                  <text x="412" y="92" font-size="9" font-weight="700" fill="var(--blue)" class="est-num">Metro / Hill Station = 128–143 (Lead+Seismic)</text>
+                  <rect x="404" y="104" width="290" height="20" rx="4" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-3"/>
+                  <text x="412" y="118" font-size="9" font-weight="700" fill="var(--amber)" class="est-num">Hospital / Lab Typology (High MEP + HVAC)</text>
+                  <text x="404" y="148" font-size="10" font-weight="700" fill="var(--accent)">4 CPWD BCI Drawbacks (EST-Q04d/h):</text>
+                  <text x="404" y="166" font-size="9.5" fill="var(--ink)">1. Fixed basket weights ignore modern glass/MEP</text>
+                  <text x="404" y="182" font-size="9.5" fill="var(--ink)">2. Urban survey bias (misses remote/rural haulage)</text>
+                  <text x="404" y="198" font-size="9.5" fill="var(--ink)">3. Quarterly lag behind sudden steel/cement spikes</text>
+                  <text x="404" y="214" font-size="9.5" fill="var(--ink)">4. Ignores contractor tender premiums in peak booms</text>
                 </g>
-                <g data-step="3" data-hotspot="formula" data-title="3. Updated Preliminary Estimate" data-desc="Updated Cost = Plinth Area × PAR_base × (CI_curr / CI_base), plus water/sanitary/electrification & contingencies.">
-                  <rect x="466" y="16" width="206" height="96" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" class="est-reveal est-stagger-3"/>
-                  <text x="480" y="38" font-size="10.5" font-weight="700" fill="var(--accent)">3. Scaled PAR Formula</text>
-                  <text x="480" y="60" font-size="10.5" font-weight="700" fill="var(--ink)" class="est-num">PAR_now = PAR × (CI / 100)</text>
-                  <text x="480" y="80" font-size="9.5" fill="var(--ink-muted)">Add: Services (+12–20%)</text>
-                  <text x="480" y="95" font-size="9.5" fill="var(--ink-muted)">+ Contingencies (3–5%)</text>
+                <g data-step="3" data-hotspot="q05d" data-title="3. EST-Q05d · Scaling PAR by Cost Index (143 vs 100)" data-desc="To bring a Base PAR (Index 100) to current date (Index 143): PAR_curr = PAR_base × (143 / 100) = 1.43 × PAR_base.">
+                  <rect x="16" y="14" width="356" height="258" rx="8" fill="var(--bg-elevated)" stroke="var(--teal)" stroke-width="1.5" class="est-pop"/>
+                  <text x="32" y="38" font-size="11.5" font-weight="700" fill="var(--teal)">3. EST-Q05d · UPDATING PAR BY COST INDEX</text>
+                  <rect x="32" y="56" width="324" height="44" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-1"/>
+                  <text x="44" y="75" font-size="10" font-weight="700" fill="var(--teal)" class="est-num">PAR_updated = PAR_base × (CI_curr ÷ CI_base)</text>
+                  <text x="44" y="91" font-size="9.5" fill="var(--ink)" class="est-num">Example: CI = 143 vs 100 → Multiplier = 1.43× (+43%)</text>
+                  <rect x="32" y="112" width="324" height="58" rx="6" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-2"/>
+                  <text x="44" y="132" font-size="10" font-weight="700" fill="var(--ink)">EST-Q05b/c Sketch Estimate (Dec 2019 / Dec 2025):</text>
+                  <text x="44" y="150" font-size="9.5" fill="var(--ink)" class="est-num">Plinth Cost + 12.5% Elec + 12% WS/San + 3% Cont.</text>
+                  <text x="44" y="164" font-size="10" font-weight="700" fill="var(--ok)" class="est-num">= ₹20,00,856.00 (verified sketch abstract)</text>
                 </g>
-                <g data-step="4" data-hotspot="spa15" data-title="4. Dec 2024 15-Storey Exam Ambiguity" data-desc="15 floors × 2,500 m² = 37,500 m². If ₹25,000/m² already includes 3.9 m height → ₹93.75 Cr. If base is 3.5 m + ₹450/0.3m → ₹96.00 Cr.">
-                  <rect x="18" y="128" width="654" height="102" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-4"/>
-                  <text x="34" y="150" font-size="11" font-weight="700" fill="var(--ink)">4. Dec 2024 PYQ (15 Storeys × 2,500 m² = 37,500 m², h = 3.9 m) — Show BOTH Cases:</text>
-                  <rect x="34" y="162" width="302" height="54" rx="6" fill="var(--ok-soft)" stroke="var(--ok)"/>
-                  <text x="46" y="182" font-size="10" font-weight="700" fill="var(--ok)" class="est-num">Case A (Rate @ 3.9m): ₹25,000 × 37,500</text>
-                  <text x="46" y="202" font-size="11.5" font-weight="700" fill="var(--ink)" class="est-num">= ₹93.75 Crore</text>
-                  <rect x="354" y="162" width="302" height="54" rx="6" fill="var(--amber-soft)" stroke="var(--amber)"/>
-                  <text x="366" y="182" font-size="10" font-weight="700" fill="var(--amber)" class="est-num">Case B (+₹450/0.3m over 3.5m = +₹600)</text>
-                  <text x="366" y="202" font-size="11.5" font-weight="700" fill="var(--ink)" class="est-num">= ₹96.00 Crore</text>
+                <g data-step="4" data-hotspot="tower" data-title="4. EST-Q05a · 15-Storey SPA Tower Elevation" data-desc="15 floors × 2,500 m²/floor = 37,500 m² total plinth area. Floor-to-floor height = 3.9 m (+400 mm above standard 3.5 m).">
+                  <rect x="388" y="14" width="356" height="258" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+                  <text x="566" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">4. DEC 2024: 15-STOREY SPA TOWER</text>
+                  <!-- Rising 15-storey schematic tower -->
+                  <g class="est-rise est-stagger-1">
+                    <rect x="424" y="54" width="84" height="196" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="2"/>
+                    <path d="M424,67 h84 M424,80 h84 M424,93 h84 M424,106 h84 M424,119 h84 M424,132 h84 M424,145 h84 M424,158 h84 M424,171 h84 M424,184 h84 M424,197 h84 M424,210 h84 M424,223 h84 M424,236 h84" stroke="var(--blue)" stroke-width="1"/>
+                  </g>
+                  <text x="466" y="264" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">2,500 m² / floor</text>
+                  <rect x="524" y="64" width="204" height="60" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-pop est-stagger-2"/>
+                  <text x="536" y="85" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">ΣPA = 15 × 2,500 m²</text>
+                  <text x="536" y="106" font-size="11.5" font-weight="700" fill="var(--ink)" class="est-num">= 37,500 m² Total</text>
+                  <rect x="524" y="138" width="204" height="60" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-pop est-stagger-3"/>
+                  <text x="536" y="159" font-size="10" font-weight="700" fill="var(--amber)" class="est-num">Storey Height = 3.90 m</text>
+                  <text x="536" y="179" font-size="9.5" fill="var(--ink)" class="est-num">(+400 mm over 3.50 m std)</text>
+                </g>
+                <g data-step="5" data-hotspot="dual" data-title="5. EST-Q05a Dual-Case Resolution (₹93.75 Cr vs ₹96.00 Cr)" data-desc="Question wording is ambiguous: show Case A (₹25,000 already covers 3.9 m → ₹93.75 Cr) AND Case B (base 3.5 m + ₹450/300 mm = +₹600/m² → ₹96.00 Cr).">
+                  <rect x="388" y="14" width="356" height="258" rx="8" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.5" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--accent)">5. EXAM RULE: SHOW BOTH INTERPRETATIONS</text>
+                  <rect x="404" y="56" width="324" height="86" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-1"/>
+                  <text x="418" y="78" font-size="10.5" font-weight="700" fill="var(--ok)">Case A · Literal Rate Already for 3.9 m</text>
+                  <text x="418" y="98" font-size="10" fill="var(--ink)" class="est-num">37,500 m² × ₹25,000/m² = ₹93,75,00,000</text>
+                  <text x="418" y="120" font-size="12" font-weight="700" fill="var(--ok)" class="est-num">= ₹93.75 Crore</text>
+                  <rect x="404" y="156" width="324" height="96" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-2"/>
+                  <text x="418" y="178" font-size="10.5" font-weight="700" fill="var(--amber)">Case B · Height Extra Over 3.5 m Base</text>
+                  <text x="418" y="198" font-size="9.5" fill="var(--ink)" class="est-num">Extra = (400/300) × ₹450 = +₹600/m² → ₹25,600</text>
+                  <text x="418" y="216" font-size="10" fill="var(--ink)" class="est-num">37,500 × ₹25,600 = ₹96,00,00,000</text>
+                  <text x="418" y="238" font-size="12" font-weight="700" fill="var(--accent)" class="est-num">= ₹96.00 Crore</text>
                 </g>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any block to inspect CPWD BCI formulas and the Dec 2024 dual-interpretation check.</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the BCI basket, CI=143 formula, and 15-storey tower dual-case solution.</div>
           </div>
           <p class="code-source">Citations: CPWD Plinth Area Rates (PAR); CPWD Building Cost Index (BCI) Methodology.</p>
           <div class="chapter-check">
@@ -431,60 +643,103 @@
             <button type="button" class="btn btn-sm" onclick="var box=this.parentElement;var g=+box.querySelector('#clGross').value,b=+box.querySelector('#clB').value,t=+box.querySelector('#clT').value,h=+box.querySelector('#clH').value,op=+box.querySelector('#clOp').value,r=+box.querySelector('#clRate').value;var netL=g-t*0.5*b;var grossV=netL*b*h;var opV=op*b;var netV=Math.max(0,grossV-opV);var cost=netV*r;box.querySelector('#clOut').textContent='Net C/L '+netL.toFixed(2)+' m | Gross '+grossV.toFixed(2)+' m³ − Op '+opV.toFixed(2)+' m³ = Net '+netV.toFixed(2)+' m³ (₹'+Math.round(cost).toLocaleString('en-IN')+')';">Calculate</button>
             <div id="clOut" style="margin-top:6px;font-weight:700;">Net C/L 23.54 m | Gross 17.87 m&sup3; &minus; Op 2.65 m&sup3; = Net 15.22 m&sup3; (&#8377;1,14,863)</div>
           </div>
-          <div class="vis-stage" id="est-svg-takeoff-methods" data-steps="4" data-step-ms="2400">
+          <div class="vis-stage" id="est-svg-takeoff-methods" data-steps="5" data-step-ms="2600">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive CAD: Centre-Line Junctions vs Long-Wall / Short-Wall</span>
+              <span class="vis-title">Interactive CAD: Centre-Line Junctions vs Long-Wall / Short-Wall Equivalence</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
-                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <span class="vis-step-badge est-num">Step 1 / 5</span>
                 <button type="button" class="btn btn-sm vis-next">Next</button>
                 <button type="button" class="btn btn-sm vis-play">Play</button>
                 <button type="button" class="btn btn-sm vis-all">Show All</button>
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-takeoff-title est-svg-takeoff-desc">
-                <title id="est-svg-takeoff-title">Centre-Line Method vs Long-Wall and Short-Wall Method</title>
-                <desc id="est-svg-takeoff-desc">Animated CAD plan proving L-junction cancellation, T-junction B/2 deduction per footing course, and Long-Wall/Short-Wall equivalence.</desc>
-                <g data-step="1" data-hotspot="cl" data-title="1. Trace Total Centre-Line (ΣC/L)" data-desc="Draw centre-line along every wall axis. For Dec 2025 5-room plan, gross C/L = 24.00 m.">
-                  <rect x="16" y="14" width="324" height="222" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-                  <text x="178" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">CENTRE-LINE JUNCTION GEOMETRY</text>
-                  <rect x="52" y="54" width="252" height="128" fill="none" stroke="var(--ink)" stroke-width="14" opacity="0.18"/>
-                  <line x1="178" y1="54" x2="178" y2="182" stroke="var(--ink)" stroke-width="14" opacity="0.18"/>
-                  <rect x="52" y="54" width="252" height="128" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="8 4" class="est-line-draw"
-                  <line x1="178" y1="54" x2="178" y2="182" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="8 4" class="est-line-draw"
-                  <text x="178" y="204" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--accent)">Dashed Red = Centre-Line Axis (ΣC/L)</text>
+              <svg viewBox="0 0 760 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-takeoff-title est-svg-takeoff-desc">
+                <title id="est-svg-takeoff-title">Centre-Line Junction Deductions vs Long-Wall and Short-Wall Method</title>
+                <desc id="est-svg-takeoff-desc">5-step animated CAD diagram showing total centre-line trace, L-corner +B/2 - B/2 = 0 proof, T-junction -B/2 overlap per footing course, Long-Wall/Short-Wall sliding bars, and Cross-junction -B rule.</desc>
+                <rect x="16" y="14" width="356" height="254" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+                <text x="194" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">2-ROOM CAD PLAN (CENTRE-LINE &amp; JUNCTIONS)</text>
+                <!-- Masonry wall envelope -->
+                <rect x="52" y="58" width="284" height="142" fill="none" stroke="var(--ink)" stroke-width="16" opacity="0.18"/>
+                <line x1="176" y1="58" x2="176" y2="200" stroke="var(--ink)" stroke-width="16" opacity="0.18"/>
+
+                <g data-step="1" data-hotspot="cl" data-title="1. Trace Total Centre-Line Axis (ΣC/L)" data-desc="Sum centre-to-centre lengths of all outer walls and internal partition walls along their mid-axes.">
+                  <rect x="52" y="58" width="284" height="142" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="10 4" class="est-line-draw"/>
+                  <line x1="176" y1="58" x2="176" y2="200" stroke="var(--accent)" stroke-width="2.4" stroke-dasharray="10 4" class="est-line-draw"/>
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--accent)">1. GROSS CENTRE-LINE TRACE (ΣC/L)</text>
+                  <text x="404" y="64" font-size="10" fill="var(--ink)">• Trace the mid-axis of every wall segment</text>
+                  <text x="404" y="84" font-size="10" fill="var(--ink)">• Always check C/L dimensions from room clear span:</text>
+                  <text x="404" y="104" font-size="10.5" font-weight="700" fill="var(--blue)" class="est-num">  c/c = Clear Span + 2 × (Wall Thickness / 2)</text>
+                  <text x="404" y="134" font-size="10" fill="var(--ink-muted)">Next: inspect where wall breadths overlap at corners &amp; Ts.</text>
                 </g>
-                <g data-step="2" data-hotspot="ljunc" data-title="2. Why L-Junctions Cancel (= 0)" data-desc="At any symmetrical equal-width corner (L-junction), outer +B/2 overlap and inner −B/2 gap cancel out exactly.">
-                  <circle cx="52" cy="54" r="10" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2" class="anim-pulse"/>
-                  <text x="68" y="48" font-size="9" font-weight="700" fill="var(--ok)">L-Junction = 0</text>
-                  <circle cx="304" cy="54" r="10" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2"/>
+
+                <g data-step="2" data-hotspot="ljunc" data-title="2. Why Symmetrical L-Corners Equal Zero" data-desc="At an equal-width L-corner, the missing outer corner square (+B/2 × B/2) equals the double-counted inner corner square (−B/2 × B/2) → Net = 0.">
+                  <circle cx="52" cy="58" r="11" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2" class="est-pulse-ring"/>
+                  <circle cx="336" cy="58" r="11" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2"/>
+                  <text x="108" y="80" font-size="9.5" font-weight="700" fill="var(--ok)">L-Corner: +B/2 − B/2 = 0</text>
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--ok)">2. L-JUNCTION PROOF (= 0 FOR EQUAL B)</text>
+                  <rect x="414" y="58" width="90" height="90" fill="none" stroke="var(--ink)" stroke-width="18" opacity="0.22"/>
+                  <path d="M414,148 L414,58 L504,58" fill="none" stroke="var(--ok)" stroke-width="2.4" stroke-dasharray="6 3" class="est-line-draw"/>
+                  <rect x="405" y="49" width="9" height="9" fill="var(--ok)" opacity="0.8"/>
+                  <rect x="414" y="58" width="9" height="9" fill="var(--accent)" opacity="0.8"/>
+                  <text x="524" y="76" font-size="10" fill="var(--ink)">Outer corner gap (+B/2×B/2)</text>
+                  <text x="524" y="96" font-size="10" fill="var(--ink)">= Inner corner overlap (−B/2×B/2)</text>
+                  <text x="524" y="120" font-size="10.5" font-weight="700" fill="var(--ok)">Net Deduction = 0 (equal B only)</text>
                 </g>
-                <g data-step="3" data-hotspot="tjunc" data-title="3. T-Junction Deduction (−B/2 per course!)" data-desc="Each T-junction overlaps by half the item breadth (B/2). Must recalculate Net C/L for 800mm trench, 600mm, 450mm & 230mm wall!">
-                  <circle cx="178" cy="54" r="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2" class="anim-pulse"/>
-                  <circle cx="178" cy="182" r="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2"/>
-                  <text x="178" y="222" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">T-Junction = −B/2 | Cross (+) = −B</text>
+
+                <g data-step="3" data-hotspot="tjunc" data-title="3. T-Junction Overlap (−B/2) Changes at EVERY Course!" data-desc="Each T-junction double-counts half the item breadth (B/2). You MUST recalculate Net C/L for 800mm trench, 600mm, 450mm &amp; 230mm wall!">
+                  <circle cx="176" cy="58" r="11" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2" class="est-pulse-ring"/>
+                  <circle cx="176" cy="200" r="11" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.2" class="est-pulse-ring"/>
+                  <text x="194" y="232" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">T-Junction = −B/2 per junction at EVERY course!</text>
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.5" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--accent)">3. COURSE-BY-COURSE T-DEDUCTION</text>
+                  <text x="404" y="58" font-size="9.5" fill="var(--ink)" class="est-num">Example: Gross C/L = 24.00 m, 4 T-junctions:</text>
+                  <rect x="404" y="70" width="324" height="32" rx="4" fill="var(--border-strong)" class="est-bar-grow est-stagger-1"/>
+                  <text x="414" y="90" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">800 mm Trench: 24 − 4(0.40) = 22.40 m</text>
+                  <rect x="404" y="110" width="290" height="32" rx="4" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-2"/>
+                  <text x="414" y="130" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">600 mm Footing: 24 − 4(0.30) = 22.80 m</text>
+                  <rect x="404" y="150" width="260" height="32" rx="4" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-3"/>
+                  <text x="414" y="170" font-size="9.5" font-weight="700" fill="var(--blue)" class="est-num">450 mm Footing: 24 − 4(0.225) = 23.10 m</text>
+                  <rect x="404" y="190" width="230" height="32" rx="4" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-4"/>
+                  <text x="414" y="210" font-size="9.5" font-weight="700" fill="var(--ok)" class="est-num">230 mm Wall: 24 − 4(0.115) = 23.54 m</text>
                 </g>
-                <g data-step="4" data-hotspot="lwsw" data-title="4. Long-Wall / Short-Wall (Out-to-Out / In-to-In)" data-desc="Long Wall = c/c + B; Short Wall = c/c − B. Recalculate B at each footing course — gives identical volume to Centre-Line!">
-                  <rect x="356" y="14" width="318" height="222" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal"/>
-                  <text x="515" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)">LONG-WALL / SHORT-WALL EQUIVALENCE</text>
-                  <rect x="380" y="54" width="270" height="44" rx="6" fill="var(--blue-soft)" stroke="var(--blue)"/>
-                  <text x="515" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)" class="est-num">Long Wall (Out-to-Out) = c/c + B</text>
-                  <text x="515" y="90" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Includes corners on both ends</text>
-                  <rect x="380" y="110" width="270" height="44" rx="6" fill="var(--teal-soft)" stroke="var(--teal)"/>
-                  <text x="515" y="130" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)" class="est-num">Short Wall (In-to-In) = c/c − B</text>
-                  <text x="515" y="146" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Excludes already-counted corner breadths</text>
-                  <rect x="380" y="168" width="270" height="52" rx="6" fill="var(--ok-soft)" stroke="var(--ok)"/>
-                  <text x="515" y="190" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">Both methods yield IDENTICAL m³</text>
-                  <text x="515" y="207" text-anchor="middle" font-size="9" fill="var(--ink-muted)">when B changes per stepped footing course ✓</text>
+
+                <g data-step="4" data-hotspot="lwsw" data-title="4. Long-Wall (c/c + B) &amp; Short-Wall (c/c − B)" data-desc="Long Wall extends out-to-out (+B/2 each end = +B). Short Wall fits in-to-in (−B/2 each end = −B). Recalculate B for every footing step.">
+                  <rect x="44" y="42" width="300" height="10" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow"/>
+                  <text x="194" y="38" text-anchor="middle" font-size="9" font-weight="700" fill="var(--blue)">Long Wall = c/c + B (Out-to-Out)</text>
+                  <rect x="168" y="68" width="16" height="122" fill="var(--teal-soft)" stroke="var(--teal)" class="est-rise"/>
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--bg-subtle)" stroke="var(--blue)" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--blue)">4. LONG-WALL / SHORT-WALL METHOD</text>
+                  <rect x="404" y="58" width="324" height="54" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="416" y="80" font-size="10.5" font-weight="700" fill="var(--blue)" class="est-num">Long Wall = Centre-to-Centre + B</text>
+                  <text x="416" y="98" font-size="9.5" fill="var(--ink)">Out-to-out includes both corner half-breadths</text>
+                  <rect x="404" y="124" width="324" height="54" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="416" y="146" font-size="10.5" font-weight="700" fill="var(--teal)" class="est-num">Short Wall = Centre-to-Centre − B</text>
+                  <text x="416" y="164" font-size="9.5" fill="var(--ink)">In-to-in avoids double-counting corners</text>
+                  <text x="404" y="210" font-size="10" font-weight="700" fill="var(--ok)">✓ Both methods produce IDENTICAL volumes!</text>
+                </g>
+
+                <g data-step="5" data-hotspot="cross" data-title="5. Generalized Junction Formula (Cross &amp; Unequal Walls)" data-desc="For uniform breadth B: Net C/L = ΣC/L − n_T(B/2) − n_cross(B). When wall thicknesses differ (B₁ vs B₂), deduct actual B_main/2 at each intersection.">
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--amber)">5. GENERALIZED JUNCTION FORMULA</text>
+                  <rect x="404" y="58" width="324" height="56" rx="6" fill="var(--bg-elevated)" stroke="var(--amber)" class="est-reveal est-stagger-1"/>
+                  <text x="566" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)" class="est-num">Net C/L = ΣC/L − n_T·(B/2) − n_+·B</text>
+                  <text x="566" y="100" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">(Uniform breadth B across all walls)</text>
+                  <text x="404" y="144" font-size="10" font-weight="700" fill="var(--accent)">Unequal Walls (e.g. 230 mm + 115 mm):</text>
+                  <text x="404" y="166" font-size="9.5" fill="var(--ink)">• Never lump different wall/footing widths into one C/L!</text>
+                  <text x="404" y="186" font-size="9.5" fill="var(--ink)">• Group equal-thickness walls separately, and deduct</text>
+                  <text x="404" y="204" font-size="9.5" fill="var(--ink)">  exact B_crossed / 2 at each T-junction.</text>
                 </g>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any junction or method box to inspect the deduction rule.</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the CAD plan to see L-corner cancellation, T-junction course changes, and Long-Wall/Short-Wall equivalence.</div>
           </div>
-          <div class="vis-stage" id="est-svg-is1200" data-steps="4" data-step-ms="2400">
+          <div class="vis-stage" id="est-svg-is1200" data-steps="4" data-step-ms="2500">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive: IS 1200 Opening Deduction Thresholds</span>
+              <span class="vis-title">Interactive Elevation: IS 1200 Opening Deductions (Masonry Pt 2/3 &amp; Plaster Pt 12)</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
                 <span class="vis-step-badge est-num">Step 1 / 4</span>
@@ -494,48 +749,56 @@
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 226" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-is1200-title est-svg-is1200-desc">
-                <title id="est-svg-is1200-title">IS 1200 Opening Deduction Rules for Masonry and Plastering</title>
-                <desc id="est-svg-is1200-desc">Wall elevation showing IS 1200 deduction thresholds for brickwork/concrete (0.10 m²) and plastering (0.50 m² and 3.00 m²).</desc>
-                <g data-step="1" data-hotspot="brick" data-title="1. Brickwork &amp; Concrete (IS 1200 Pt 2 &amp; 3)" data-desc="Small openings ≤ 0.10 m² (vent pipes, small niches): NO deduction. Larger openings > 0.10 m²: deduct full L × H × t.">
-                  <rect x="18" y="16" width="154" height="194" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-1"/>
-                  <text x="95" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">Masonry / RCC</text>
-                  <rect x="65" y="64" width="60" height="44" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
-                  <text x="95" y="90" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)" class="est-num">≤ 0.10 m²</text>
-                  <text x="95" y="140" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">NO Deduction</text>
-                  <text x="95" y="162" text-anchor="middle" font-size="9" fill="var(--ink-muted)">&gt; 0.10 m²: Deduct</text>
-                  <text x="95" y="177" text-anchor="middle" font-size="9" fill="var(--ink-muted)">100% L × H × t</text>
+              <svg viewBox="0 0 760 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-is1200-title est-svg-is1200-desc">
+                <title id="est-svg-is1200-title">IS 1200 Architectural Wall Elevation Opening Deduction Thresholds</title>
+                <desc id="est-svg-is1200-desc">Architectural wall elevation with 4 opening sizes showing IS 1200 Part 2/3 masonry 0.10 m² rule and Part 12 plastering thresholds (0.50 m² and 3.00 m²).</desc>
+                <!-- Architectural Wall Elevation backdrop -->
+                <rect x="22" y="28" width="716" height="164" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="2.2"/>
+                <line x1="14" y1="192" x2="746" y2="192" stroke="var(--ink)" stroke-width="3"/>
+
+                <g data-step="1" data-hotspot="brick" data-title="1. Masonry &amp; Concrete ≤ 0.10 m² (IS 1200 Pt 2 &amp; 3)" data-desc="Small openings ≤ 0.10 m² (300×300 mm vent = 0.09 m²): NO deduction. Any door/window &gt; 0.10 m²: deduct 100% L × H × wall thickness.">
+                  <rect x="54" y="54" width="44" height="44" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2" class="est-pop"/>
+                  <text x="76" y="79" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--accent)" class="est-num">0.09 m²</text>
+                  <text x="76" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">Masonry Pt 2</text>
+                  <text x="76" y="133" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ok)">≤ 0.10 m²: NIL</text>
+                  <rect x="22" y="204" width="166" height="48" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" class="est-reveal"/>
+                  <text x="105" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">Brick / RCC (Pt 2 &amp; 3)</text>
+                  <text x="105" y="241" text-anchor="middle" font-size="9" fill="var(--ink)" class="est-num">≤ 0.10: Nil | &gt;0.10: 100%</text>
                 </g>
-                <g data-step="2" data-hotspot="p1" data-title="2. Plastering ≤ 0.50 m² (IS 1200 Pt 12)" data-desc="For openings up to 0.50 m² (small ventilators): NO deduction is made, and jambs/soffits/sills are NOT added separately.">
-                  <rect x="184" y="16" width="154" height="194" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-2"/>
-                  <text x="261" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)">Plaster ≤ 0.50 m²</text>
-                  <rect x="226" y="62" width="70" height="50" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
-                  <text x="261" y="91" text-anchor="middle" font-size="10" font-weight="700" fill="var(--teal)" class="est-num">≤ 0.50 m²</text>
-                  <text x="261" y="140" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">NIL Deduction</text>
-                  <text x="261" y="162" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Jambs &amp; sills</text>
-                  <text x="261" y="177" text-anchor="middle" font-size="9" fill="var(--ink-muted)">not measured extra</text>
+
+                <g data-step="2" data-hotspot="p1" data-title="2. Plastering ≤ 0.50 m² (IS 1200 Pt 12)" data-desc="Ventilator ≤ 0.50 m² (e.g. 600×600 mm = 0.36 m²): NIL deduction for plaster, and jambs/soffits/sills are NOT measured extra.">
+                  <rect x="196" y="48" width="66" height="58" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2" class="est-pop"/>
+                  <text x="229" y="81" text-anchor="middle" font-size="9" font-weight="700" fill="var(--teal)" class="est-num">0.36 m²</text>
+                  <text x="229" y="124" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--teal)">Plaster Pt 12</text>
+                  <text x="229" y="139" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ok)">≤ 0.50 m²: NIL</text>
+                  <rect x="198" y="204" width="166" height="48" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-reveal"/>
+                  <text x="281" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--teal)">Plaster ≤ 0.50 m²</text>
+                  <text x="281" y="241" text-anchor="middle" font-size="9" fill="var(--ink)">Nil ded. &amp; no jamb extra</text>
                 </g>
-                <g data-step="3" data-hotspot="p2" data-title="3. Plastering 0.50 – 3.00 m²" data-desc="Typical doors & windows: deduct for ONE face only (50% of 2-face area); the other face offsets jamb/reveal plastering.">
-                  <rect x="350" y="16" width="154" height="194" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal est-stagger-3"/>
-                  <text x="427" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)">Plaster 0.5–3.0 m²</text>
-                  <rect x="387" y="56" width="80" height="66" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="2"/>
-                  <text x="427" y="93" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">0.50–3.00 m²</text>
-                  <text x="427" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">Deduct 1 Face</text>
-                  <text x="427" y="164" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Other face pays</text>
-                  <text x="427" y="179" text-anchor="middle" font-size="9" fill="var(--ink-muted)">for jambs &amp; soffits</text>
+
+                <g data-step="3" data-hotspot="p2" data-title="3. Plastering 0.50 – 3.00 m² (Standard Doors/Windows)" data-desc="Window 1.5×1.2 m = 1.80 m² or Door 1.0×2.1 m = 2.10 m²: deduct ONE face only (50% of 2 faces). Un-deducted face compensates for jambs &amp; soffits.">
+                  <rect x="348" y="52" width="112" height="84" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="2.2" class="est-reveal"/>
+                  <line x1="404" y1="52" x2="404" y2="136" stroke="var(--blue)" stroke-width="1.4"/>
+                  <text x="404" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">1.80 m² Window</text>
+                  <text x="404" y="156" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--blue)">Deduct 1 Face Only</text>
+                  <rect x="374" y="204" width="176" height="48" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal"/>
+                  <text x="462" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--blue)">0.50 – 3.00 m²</text>
+                  <text x="462" y="241" text-anchor="middle" font-size="9" fill="var(--ink)">Deduct 1 face; jambs nil</text>
                 </g>
-                <g data-step="4" data-hotspot="p3" data-title="4. Plastering &gt; 3.00 m²" data-desc="Large openings (&gt; 3.00 m²): deduct BOTH faces (100%), AND add measured area of jambs, soffits, and sills separately.">
-                  <rect x="516" y="16" width="156" height="194" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-reveal est-stagger-4"/>
-                  <text x="594" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--amber)">Plaster &gt; 3.00 m²</text>
-                  <rect x="544" y="52" width="100" height="74" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="2.2"/>
-                  <text x="594" y="93" text-anchor="middle" font-size="10" font-weight="700" fill="var(--amber)" class="est-num">&gt; 3.00 m²</text>
-                  <text x="594" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">Deduct 2 Faces</text>
-                  <text x="594" y="164" text-anchor="middle" font-size="9" fill="var(--ink-muted)">+ Measure jambs,</text>
-                  <text x="594" y="179" text-anchor="middle" font-size="9" fill="var(--ink-muted)">soffits &amp; sills</text>
+
+                <g data-step="4" data-hotspot="p3" data-title="4. Plastering &gt; 3.00 m² (Large Glazing / Double Doors)" data-desc="Opening &gt; 3.00 m² (e.g. 2.0×2.1 m = 4.20 m²): deduct BOTH faces (100%), AND add measured area of jambs, soffits &amp; sills separately.">
+                  <rect x="536" y="46" width="160" height="146" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="2.6" class="est-reveal"/>
+                  <rect x="530" y="40" width="172" height="152" fill="none" stroke="var(--ok)" stroke-width="2" stroke-dasharray="6 3" class="est-line-draw"/>
+                  <line x1="616" y1="46" x2="616" y2="192" stroke="var(--amber)" stroke-width="1.4"/>
+                  <text x="616" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--amber)" class="est-num">4.20 m² (&gt; 3.0 m²)</text>
+                  <text x="616" y="132" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ok)">+ Jambs &amp; Soffit (green)</text>
+                  <rect x="560" y="204" width="178" height="48" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-reveal"/>
+                  <text x="649" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">&gt; 3.00 m² Opening</text>
+                  <text x="649" y="241" text-anchor="middle" font-size="9" fill="var(--ink)">Deduct 2 faces + add jambs</text>
                 </g>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any opening class to check IS 1200 Part 2, 3 &amp; 12 deduction thresholds.</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any opening on the wall elevation to inspect IS 1200 Part 2, 3 &amp; 12 deduction thresholds.</div>
           </div>
           <p class="code-source">Citations: IS 1200 Parts 1, 2, 3, 5, 8, 11, 12, 13 &amp; 15; B.N. Dutta.</p>
           <div class="chapter-check">
@@ -568,57 +831,87 @@
             </tbody>
           </table>
 
-          <div class="vis-stage" id="est-svg-materials" data-steps="4" data-step-ms="2400">
+          <div class="vis-stage" id="est-svg-materials" data-steps="5" data-step-ms="2600">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive: Brick Module (500/m³) &amp; Dry Volume Factors</span>
+              <span class="vis-title">Interactive: 3D Brick Module, Dry Factors (1.54/1.33), EST-Q09 &amp; EST-Q10 MCQs</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
-                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <span class="vis-step-badge est-num">Step 1 / 5</span>
                 <button type="button" class="btn btn-sm vis-next">Next</button>
                 <button type="button" class="btn btn-sm vis-play">Play</button>
                 <button type="button" class="btn btn-sm vis-all">Show All</button>
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-mat-title est-svg-mat-desc">
-                <title id="est-svg-mat-title">Modular Brick Dimensions and Concrete/Mortar Dry Volume Conversions</title>
-                <desc id="est-svg-mat-desc">Diagram explaining 190x90x90 mm brick plus 10 mm mortar equals 500 bricks per m³, concrete 1.54 dry factor, and mortar 1.33 dry factor.</desc>
-                <g data-step="1" data-hotspot="brick" data-title="1. Modular Brick: 500 Bricks / m³" data-desc="Actual brick = 190×90×90 mm. With 10 mm mortar joint → nominal 200×100×100 mm = 0.002 m³ → 1 / 0.002 = 500 bricks/m³.">
-                  <rect x="16" y="16" width="212" height="198" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-1"/>
-                  <text x="122" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">500 Bricks / m³ Derivation</text>
-                  <rect x="46" y="54" width="152" height="72" fill="var(--amber-soft)" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 3" class="est-line-draw"/>
-                  <rect x="54" y="62" width="136" height="56" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
-                  <text x="122" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)" class="est-num">190 × 90 × 90 mm</text>
-                  <text x="122" y="148" text-anchor="middle" font-size="9.5" fill="var(--ink)" class="est-num">+10 mm joint → 200×100×100</text>
-                  <text x="122" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ok)" class="est-num">1 ÷ 0.002 = 500 Nos/m³</text>
-                  <text x="122" y="192" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Mortar ≈ 22–25% of brickwork</text>
+              <svg viewBox="0 0 760 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-mat-title est-svg-mat-desc">
+                <title id="est-svg-mat-title">Modular Brick 3D Isometric, EST-Q09a/b &amp; EST-Q10 Concrete/Mortar Numericals</title>
+                <desc id="est-svg-mat-desc">5-step animated visualization: 190x90x90 mm brick + 10 mm mortar = 500 bricks/m³, 15 m³ RCC 1:1:2 (EST-Q09b), 150 mm slab concrete (EST-Q09a), 100 m³ &amp; 30 m³ dry splits (EST-Q10c/d), and MCQ summary.</desc>
+                <g data-step="1" data-hotspot="brick3d" data-title="1. Modular Brick: 500 Bricks / m³ Derivation" data-desc="Actual clay brick = 190×90×90 mm. Adding 10 mm mortar joint gives nominal 200×100×100 mm = 0.002 m³ → 1 ÷ 0.002 = 500 bricks/m³.">
+                  <rect x="16" y="14" width="356" height="254" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="194" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="var(--accent)">1. 3D MODULAR BRICK + 10 mm MORTAR</text>
+                  <!-- Outer nominal mortar jacket -->
+                  <polygon points="82,110 212,68 292,98 162,140" fill="var(--amber-soft)" stroke="var(--ink-muted)" stroke-width="1.4" stroke-dasharray="5 3" class="est-reveal est-stagger-1"/>
+                  <polygon points="82,110 162,140 162,196 82,166" fill="var(--amber-soft)" stroke="var(--ink-muted)" stroke-width="1.4" stroke-dasharray="5 3" class="est-reveal est-stagger-1"/>
+                  <polygon points="162,140 292,98 292,154 162,196" fill="var(--amber-soft)" stroke="var(--ink-muted)" stroke-width="1.4" stroke-dasharray="5 3" class="est-reveal est-stagger-1"/>
+                  <!-- Inner actual brick -->
+                  <polygon points="94,114 208,77 278,103 164,140" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2" class="est-pop est-stagger-2"/>
+                  <polygon points="94,114 164,140 164,186 94,160" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2" class="est-pop est-stagger-2"/>
+                  <polygon points="164,140 278,103 278,149 164,186" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2" class="est-pop est-stagger-2"/>
+                  <text x="194" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">Actual: 190×90×90 mm | Nominal: 200×100×100 mm</text>
+                  <text x="194" y="236" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ok)" class="est-num">1 ÷ 0.002 m³ = 500 Bricks / m³ (Mortar ≈ 22–25%)</text>
                 </g>
-                <g data-step="2" data-hotspot="conc" data-title="2. Concrete Dry Factor ≈ 1.54" data-desc="Voids in coarse & fine aggregates shrink when mixed with water. 1 m³ wet concrete ≈ 1.54 m³ dry ingredients (estimating convention).">
-                  <rect x="240" y="16" width="214" height="198" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal est-stagger-2"/>
-                  <text x="347" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)">Concrete: Wet × 1.54 = Dry</text>
-                  <text x="347" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">1 m³ Cement = 28.8 bags (50 kg)</text>
-                  <text x="256" y="98" font-size="9.5" fill="var(--ink)" class="est-num">• 1:1.5:3 (M20 nom.): ~8.0 bags/m³</text>
-                  <text x="256" y="120" font-size="9.5" fill="var(--ink)" class="est-num">• 1:2:4 (M15 / PCC): ~6.3 bags/m³</text>
-                  <text x="256" y="142" font-size="9.5" fill="var(--ink)" class="est-num">• 1:4:8 (PCC bed): ~3.4 bags/m³</text>
-                  <text x="347" y="182" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Note: M25+ requires IS 456</text>
-                  <text x="347" y="197" text-anchor="middle" font-size="9" fill="var(--ink-muted)">Design Mix, not fixed ratio.</text>
+                <g data-step="2" data-hotspot="q09b" data-title="2. EST-Q09b · 15 m³ RCC (1:1:2) Step-by-Step" data-desc="Dry vol = 15 × 1.54 = 23.10 m³ (Sum = 1+1+2 = 4). Cement = 23.10/4 = 5.775 m³ (166.3 bags); Sand = 5.775 m³; Agg = 11.55 m³.">
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="404" y="36" font-size="11" font-weight="700" fill="var(--blue)">2. EST-Q09b · 15 m³ RCC (1:1:2, SUM = 4)</text>
+                  <rect x="404" y="54" width="324" height="38" rx="5" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="416" y="77" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">Dry Vol = 15.0 × 1.54 = 23.10 m³</text>
+                  <rect x="404" y="102" width="160" height="38" rx="5" fill="var(--accent-soft)" stroke="var(--accent)" class="est-bar-grow est-stagger-2"/>
+                  <text x="416" y="125" font-size="10" font-weight="700" fill="var(--accent)" class="est-num">Cement: 5.775 m³ (≈ 167 bags)</text>
+                  <rect x="404" y="150" width="160" height="38" rx="5" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-3"/>
+                  <text x="416" y="173" font-size="10" font-weight="700" fill="var(--amber)" class="est-num">Sand: 5.775 m³ (1 part)</text>
+                  <rect x="404" y="198" width="324" height="44" rx="5" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-4"/>
+                  <text x="416" y="224" font-size="10.5" font-weight="700" fill="var(--ok)" class="est-num">Coarse Agg (2 parts): 11.55 m³ (2 × 5.775)</text>
                 </g>
-                <g data-step="3" data-hotspot="mortar" data-title="3. Mortar Dry Factor ≈ 1.33" data-desc="Fine sand voids require ~33% extra dry volume: 1 m³ wet mortar ≈ 1.33 m³ dry cement + sand.">
-                  <rect x="466" y="16" width="208" height="94" rx="8" fill="var(--teal-soft)" stroke="var(--teal)" class="est-reveal est-stagger-3"/>
-                  <text x="570" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)">Mortar: Wet × 1.33 = Dry</text>
-                  <text x="570" y="62" text-anchor="middle" font-size="10" fill="var(--ink)" class="est-num">CM 1:4 → ~7.6 bags/m³ wet</text>
-                  <text x="570" y="82" text-anchor="middle" font-size="10" fill="var(--ink)" class="est-num">CM 1:6 → ~5.5 bags/m³ wet</text>
+                <g data-step="3" data-hotspot="q09a" data-title="3. EST-Q09a · 150 mm RCC Slab Concrete Volume" data-desc="Slab Volume/Floor = Plinth Area × 0.15 m. On 2,500 m² floor plate → 375 m³/floor (or 500 m² → 75 m³/floor); 15 storeys = 5,625 m³ total.">
+                  <rect x="16" y="14" width="356" height="254" rx="8" fill="var(--bg-elevated)" stroke="var(--teal)" stroke-width="1.5" class="est-pop"/>
+                  <text x="32" y="38" font-size="11" font-weight="700" fill="var(--teal)">3. EST-Q09a · 150 mm RCC SLAB SOLVER</text>
+                  <g class="est-rise est-stagger-1">
+                    <rect x="44" y="64" width="300" height="24" rx="3" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
+                    <text x="194" y="80" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--teal)" class="est-num">Slab Thickness t = 150 mm (0.15 m)</text>
+                  </g>
+                  <rect x="32" y="106" width="324" height="58" rx="6" fill="var(--bg-subtle)" stroke="var(--border)" class="est-bar-grow est-stagger-2"/>
+                  <text x="44" y="128" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">V_floor = Plinth Area × 0.15 m</text>
+                  <text x="44" y="148" font-size="10" fill="var(--ink)" class="est-num">For PA = 2,500 m² → 375.0 m³ / floor</text>
+                  <rect x="32" y="176" width="324" height="62" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-3"/>
+                  <text x="44" y="198" font-size="10" font-weight="700" fill="var(--ok)" class="est-num">15 Floors = 15 × 375 = 5,625 m³ RCC</text>
+                  <text x="44" y="218" font-size="9.5" fill="var(--ink-muted)">Note: Beams &amp; columns are measured separately</text>
                 </g>
-                <g data-step="4" data-hotspot="plaster" data-title="4. 12 mm Plaster Allowances" data-desc="100 m² × 12 mm = 1.20 m³ geometric wet volume. Separate unevenness (~20–30%) from 1.33 dry factor — never double-count blindly.">
-                  <rect x="466" y="120" width="208" height="94" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-4"/>
-                  <text x="570" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">12 mm Plaster (100 m²)</text>
-                  <text x="570" y="164" text-anchor="middle" font-size="9.5" fill="var(--ink)" class="est-num">Geometric = 1.20 m³ wet</text>
-                  <text x="570" y="184" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">+ Unevenness/joints (20–30%)</text>
-                  <text x="570" y="201" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">× 1.33 dry conversion</text>
+                <g data-step="4" data-hotspot="q10cd" data-title="4. EST-Q10c/d · 100 m³ Concrete &amp; 30 m³ Mortar + Plaster" data-desc="100 m³ 1:2:4 concrete → 154/7 = 22 m³ cement (634 bags). 30 m³ 1:4 mortar → 30×1.33/5 = 7.98 m³ cement (230 bags) &amp; 31.92 m³ sand.">
+                  <rect x="388" y="14" width="356" height="254" rx="8" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="1.5" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--amber)">4. EST-Q10c/d &amp; 12 mm PLASTER RULE</text>
+                  <rect x="404" y="56" width="324" height="58" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="416" y="76" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">100 m³ Concrete (1:2:4): Dry = 154 m³</text>
+                  <text x="416" y="96" font-size="9.5" fill="var(--ink)" class="est-num">Cement = 22 m³ (634 bags) | Sand = 44 | Agg = 88 m³</text>
+                  <rect x="404" y="124" width="324" height="58" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="416" y="144" font-size="10" font-weight="700" fill="var(--teal)" class="est-num">30 m³ Mortar (1:4): Dry = 30 × 1.33 = 39.9 m³</text>
+                  <text x="416" y="164" font-size="9.5" fill="var(--ink)" class="est-num">Cement = 7.98 m³ (230 bags) | Sand = 31.92 m³</text>
+                  <rect x="404" y="192" width="324" height="58" rx="6" fill="var(--bg-subtle)" stroke="var(--border)" class="est-reveal est-stagger-3"/>
+                  <text x="416" y="212" font-size="10" font-weight="700" fill="var(--ink)">12 mm Plaster (100 m²): 1.20 m³ geometric</text>
+                  <text x="416" y="232" font-size="9.5" fill="var(--ink-muted)">Separate unevenness (20–30%) from 1.33 dry factor</text>
+                </g>
+                <g data-step="5" data-hotspot="mcqs" data-title="5. EST-Q10 High-Yield MCQ Rules" data-desc="₹1 Cr × 5% contingencies = ₹5 Lakh; M20 nominal = 1:1.5:3 (M25+ requires Design Mix); 1 m³ cement = 28.8 bags (50 kg, 1440 kg/m³).">
+                  <rect x="16" y="14" width="356" height="254" rx="8" fill="var(--ok-soft)" stroke="var(--ok)" class="est-pop"/>
+                  <text x="32" y="38" font-size="11" font-weight="700" fill="var(--ok)">5. EST-Q10 RAPID MCQ CHECKLIST</text>
+                  <text x="32" y="68" font-size="10" fill="var(--ink)" class="est-num">• ₹1 Crore + 5% Contingencies = ₹5,00,000 extra</text>
+                  <text x="32" y="94" font-size="10" fill="var(--ink)">• M20 nominal mix = 1 : 1.5 : 3 (IS 456 Table 9)</text>
+                  <text x="32" y="120" font-size="10" fill="var(--accent)" font-weight="700">• M25+ = Design Mix (not fixed 1:1.5:3!)</text>
+                  <text x="32" y="146" font-size="10" fill="var(--ink)" class="est-num">• 1 m³ Cement = 1440 kg = 28.8 bags (50 kg each)</text>
+                  <text x="32" y="172" font-size="10" fill="var(--ink)">• Rate Analysis = unit rate per m³/m²/kg of work</text>
+                  <text x="32" y="198" font-size="10" fill="var(--ink)">• Cost Index adjusts rates across cities &amp; time</text>
                 </g>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Click any card to inspect brick, concrete, mortar, or plaster derivation constants.</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the 3D brick module, EST-Q09a/b &amp; EST-Q10c/d numericals, and MCQ rules.</div>
           </div>
           <p class="code-source">Citations: IS 456:2000; CPWD DAR Vol. I (2023); B.N. Dutta.</p>
           <div class="chapter-check">
@@ -658,9 +951,9 @@
           <h4>6.3 Sundries, Departmental Charges &amp; Contractor's Profit</h4>
           <p><strong>Sundries:</strong> Lump-sum allowance for minor consumables, water-curing accessories, scaffolding wear, and petty T&amp;P. <strong>Contractor's Profit &amp; Overheads (CP&amp;OH, 15%):</strong> Covers site office, financing, supervision, and contractor margin. <strong>Departmental Charges:</strong> Percentage (typically 10&ndash;15% in PWD deposit works) levied by a government engineering department for design, supervision, and accounting when executing work for another agency.</p>
 
-          <div class="vis-stage" id="est-svg-rate-waterfall" data-steps="5" data-step-ms="2200">
+          <div class="vis-stage" id="est-svg-rate-waterfall" data-steps="5" data-step-ms="2600">
             <div class="vis-toolbar">
-              <span class="vis-title">Interactive: CPWD DAR 2023 (OM Aug 2024) Rate Analysis Waterfall</span>
+              <span class="vis-title">Interactive: Rate Analysis, EST-Q08 Brickwork/PCC &amp; CPWD OM Aug 2024</span>
               <div class="vis-controls">
                 <button type="button" class="btn btn-sm vis-prev">Prev</button>
                 <span class="vis-step-badge est-num">Step 1 / 5</span>
@@ -670,32 +963,77 @@
               </div>
             </div>
             <div class="vis-canvas-wrap">
-              <svg viewBox="0 0 690 242" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-rate-title est-svg-rate-desc">
-                <title id="est-svg-rate-title">CPWD DAR 2023 OM 09 August 2024 Compounding Rate Analysis Waterfall</title>
-                <desc id="est-svg-rate-desc">5-step compounding cascade: Bare Rate W, +1% Water Charges WC, +15% CP&OH Q, +1% Labour Cess S, and +18% GST Gross Total.</desc>
-                <g data-step="1" data-hotspot="w" data-title="Step 1: Bare Cost (W)" data-desc="Sum of Material + Carriage + Labour + T&P / Sundries = Bare Rate W.">
-                  <rect x="20" y="18" width="380" height="32" rx="6" fill="var(--bg-subtle)" stroke="var(--ink)" class="est-reveal est-stagger-1"/>
-                  <text x="34" y="38" font-size="10.5" font-weight="700" fill="var(--ink)" class="est-num">1. Bare Cost W = Materials + Labour + Carriage + T&amp;P</text>
+              <svg viewBox="0 0 760 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-svg-rate-title est-svg-rate-desc">
+                <title id="est-svg-rate-title">Rate Analysis Factors, EST-Q08a/b Worked Calculations &amp; CPWD OM Aug 2024 Cascade</title>
+                <desc id="est-svg-rate-desc">5-step animated visualization of Rate Analysis factors (EST-Q07), Brickwork 10 m³ compounding audit (EST-Q08a), PCC 1:2:4 dry split (EST-Q08b), and CPWD DAR 2023 OM 09 Aug 2024 5-stage waterfall.</desc>
+                <g data-step="1" data-hotspot="factors" data-title="1. EST-Q07 · Major vs Minor Factors Affecting Rate Analysis" data-desc="Major factors: Material prices, Labour wages &amp; output, Site location/lead/lift, Specifications. Minor: T&amp;P, Overheads, Contingencies (3–5%), WCE (1.5–2%).">
+                  <rect x="16" y="14" width="356" height="252" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="32" y="38" font-size="11" font-weight="700" fill="var(--ink)">1. FACTORS AFFECTING RATE (EST-Q07)</text>
+                  <rect x="32" y="54" width="324" height="96" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal est-stagger-1"/>
+                  <text x="44" y="74" font-size="10.5" font-weight="700" fill="var(--blue)">Major Factors (Primary Drivers)</text>
+                  <text x="44" y="94" font-size="9.5" fill="var(--ink)">• Material quantity, market price &amp; wastage</text>
+                  <text x="44" y="110" font-size="9.5" fill="var(--ink)">• Labour category, daily wage &amp; outturn</text>
+                  <text x="44" y="126" font-size="9.5" fill="var(--ink)">• Site location, carriage lead/lift &amp; specs</text>
+                  <rect x="32" y="162" width="324" height="88" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-reveal est-stagger-2"/>
+                  <text x="44" y="182" font-size="10.5" font-weight="700" fill="var(--amber)">Minor Factors &amp; Add-ons</text>
+                  <text x="44" y="202" font-size="9.5" fill="var(--ink)">• Tools &amp; Plant (T&amp;P), Scaffolding &amp; Sundries</text>
+                  <text x="44" y="218" font-size="9.5" fill="var(--ink)">• Contingencies (3–5%) &amp; Work-Charged Est. (1.5–2%)</text>
+                  <text x="44" y="234" font-size="9.5" fill="var(--ink)">• Contractor Profit &amp; Overheads (15%)</text>
                 </g>
-                <g data-step="2" data-hotspot="wc" data-title="Step 2: Water Charges (+1% of W)" data-desc="CPWD OM 09 Aug 2024 specifies 1% Water Charges on W (replaces older 1.5% convention). WC = 1.01 × W.">
-                  <rect x="20" y="60" width="440" height="32" rx="6" fill="var(--teal-soft)" stroke="var(--teal)" class="est-reveal est-stagger-2"/>
-                  <text x="34" y="80" font-size="10.5" font-weight="700" fill="var(--teal)" class="est-num">2. WC = W + 1% of W  (OM Aug 2024 replaces old 1.5%)</text>
+                <g data-step="2" data-hotspot="bwbase" data-title="2. EST-Q08a · Brickwork 10 m³ Bare Cost Build-up" data-desc="Bricks + CM 1:4 + Labour (Masons, Beldars, Bhishti) + Sundries sum to Bare Cost W = ₹34,186.29 for 10 m³.">
+                  <rect x="388" y="14" width="356" height="252" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--ink)">2. EST-Q08a · 10 m³ BRICKWORK BARE COST</text>
+                  <rect x="404" y="56" width="290" height="36" rx="5" fill="var(--accent-soft)" stroke="var(--accent)" class="est-bar-grow est-stagger-1"/>
+                  <text x="416" y="78" font-size="10" font-weight="700" fill="var(--accent)" class="est-num">Bricks (FPS) + Cement Mortar 1:4</text>
+                  <rect x="404" y="102" width="220" height="36" rx="5" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="416" y="124" font-size="10" font-weight="700" fill="var(--teal)" class="est-num">+ Masons, Beldars, Bhishti + Sundries</text>
+                  <rect x="404" y="154" width="324" height="52" rx="6" fill="var(--bg-elevated)" stroke="var(--ink)" class="est-bar-grow est-stagger-3"/>
+                  <text x="418" y="176" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">Bare Base Cost (W) for 10 m³:</text>
+                  <text x="418" y="196" font-size="12" font-weight="700" fill="var(--blue)" class="est-num">= ₹34,186.29 (Materials+Labour+Sundries)</text>
                 </g>
-                <g data-step="3" data-hotspot="q" data-title="Step 3: Contractor Profit &amp; Overheads (+15% of WC)" data-desc="Applied on WC (AFTER water charges, not bare W): Q = WC + 15% of WC = 1.15 × WC.">
-                  <rect x="20" y="102" width="510" height="32" rx="6" fill="var(--blue-soft)" stroke="var(--blue)" class="est-reveal est-stagger-3"/>
-                  <text x="34" y="122" font-size="10.5" font-weight="700" fill="var(--blue)" class="est-num">3. Q = WC + 15% CP&amp;OH (on WC, not bare W!)</text>
+                <g data-step="3" data-hotspot="bwaudit" data-title="3. EST-Q08a · Legacy vs Compounded Water/CP&amp;OH Sequence" data-desc="Legacy table takes 15% on bare ₹34,186.29 (₹5,127.94 → ₹3,982.70/m³). Proper compounding applies 15% on ₹34,699.08 (₹5,204.86 → ₹3,990.39/m³).">
+                  <rect x="388" y="14" width="356" height="252" rx="8" fill="var(--bg-elevated)" stroke="var(--amber)" stroke-width="1.5" class="est-pop"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--amber)">3. EST-Q08a COMPOUNDING AUDIT</text>
+                  <rect x="404" y="56" width="324" height="86" rx="6" fill="var(--bg-subtle)" stroke="var(--border)" class="est-bar-grow est-stagger-1"/>
+                  <text x="416" y="76" font-size="10" font-weight="700" fill="var(--ink-muted)">Legacy Exam Sequence (15% on bare W):</text>
+                  <text x="416" y="95" font-size="9.5" fill="var(--ink)" class="est-num">+1.5% Water = ₹512.79 | 15% on W = ₹5,127.94</text>
+                  <text x="416" y="116" font-size="11" font-weight="700" fill="var(--ink)" class="est-num">Total = ₹39,827.02 → ₹3,982.70 / m³</text>
+                  <rect x="404" y="156" width="324" height="94" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-2"/>
+                  <text x="416" y="176" font-size="10" font-weight="700" fill="var(--ok)">Compounded Sequence (15% on WC):</text>
+                  <text x="416" y="195" font-size="9.5" fill="var(--ink)" class="est-num">WC = ₹34,699.08 | 15% on WC = ₹5,204.86</text>
+                  <text x="416" y="216" font-size="11" font-weight="700" fill="var(--ok)" class="est-num">Total = ₹39,903.94 → ₹3,990.39 / m³</text>
+                  <text x="416" y="236" font-size="9" fill="var(--ink-muted)">Exam Tip: Show exam table + note compounding!</text>
                 </g>
-                <g data-step="4" data-hotspot="s" data-title="Step 4: Labour Cess (+1% of Q)" data-desc="Statutory 1% Labour Welfare Cess applied on Q: S = Q + 1% of Q = 1.01 × Q.">
-                  <rect x="20" y="144" width="575" height="32" rx="6" fill="var(--amber-soft)" stroke="var(--amber)" class="est-reveal est-stagger-4"/>
-                  <text x="34" y="164" font-size="10.5" font-weight="700" fill="var(--amber)" class="est-num">4. S = Q + 1% Labour Cess (on Q)</text>
+                <g data-step="4" data-hotspot="pcc" data-title="4. EST-Q08b · PCC 1:2:4 Rate Analysis (1 m³)" data-desc="1 m³ wet × 1.54 = 1.54 m³ dry → Cement 0.22 m³ (6.34 bags) + Sand 0.45 m³ + 20 mm Agg 0.67 m³ + labour + 1% water + 15% CP&amp;OH + GST.">
+                  <rect x="16" y="14" width="356" height="252" rx="8" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="1.5" class="est-pop"/>
+                  <text x="32" y="38" font-size="11" font-weight="700" fill="var(--blue)">4. EST-Q08b · PCC 1:2:4 (1 m³ BREAKDOWN)</text>
+                  <rect x="32" y="56" width="324" height="44" rx="5" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="44" y="75" font-size="10" font-weight="700" fill="var(--blue)" class="est-num">Dry Vol = 1.00 × 1.54 = 1.54 m³ (Sum = 7)</text>
+                  <text x="44" y="92" font-size="9.5" fill="var(--ink)" class="est-num">Cement: 0.22 m³ (6.34 bags) | Sand: 0.45 | Agg: 0.67 m³</text>
+                  <rect x="32" y="110" width="324" height="44" rx="5" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="44" y="129" font-size="10" font-weight="700" fill="var(--teal)">+ Labour (Mason, Beldar, Bhishti, Mixer)</text>
+                  <text x="44" y="146" font-size="9.5" fill="var(--ink)">Label assumed 2025 wages clearly as assumptions</text>
+                  <rect x="32" y="164" width="324" height="60" rx="5" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-3"/>
+                  <text x="44" y="184" font-size="10" font-weight="700" fill="var(--amber)">+ 1% Water + 15% CP&amp;OH + Tax Check</text>
+                  <text x="44" y="202" font-size="9.5" fill="var(--ink)">Check contract GST (12% legacy vs 18% OM 2024)</text>
                 </g>
-                <g data-step="5" data-hotspot="gst" data-title="Step 5: GST (+18% of S) → Gross Total" data-desc="Applicable works-contract GST (e.g. 18% under OM Aug 2024) applied on S: Gross = 1.18 × S (net multiplier ≈ 1.384 × W).">
-                  <rect x="20" y="186" width="650" height="38" rx="6" fill="var(--ok-soft)" stroke="var(--ok)" class="est-reveal est-stagger-5"/>
-                  <text x="34" y="209" font-size="11" font-weight="700" fill="var(--ok)" class="est-num">5. Gross Total = S + 18% GST (Verify contract tax; legacy exam Qs may omit GST)</text>
+                <g data-step="5" data-hotspot="om2024" data-title="5. CPWD DAR 2023 (OM 09 Aug 2024) 5-Step Waterfall" data-desc="Official sequence: W → +1% Water (WC) → +15% CP&amp;OH (Q) → +1% Labour Cess (S) → +18% GST (Gross Total ≈ 1.384 × W).">
+                  <rect x="388" y="14" width="356" height="252" rx="8" fill="var(--bg-subtle)" stroke="var(--ok)" stroke-width="1.5" class="est-pop"/>
+                  <text x="404" y="36" font-size="11" font-weight="700" fill="var(--ok)">5. CPWD OM 09 AUG 2024 WATERFALL</text>
+                  <rect x="404" y="50" width="190" height="32" rx="5" fill="var(--bg-elevated)" stroke="var(--ink)" class="est-bar-grow est-stagger-1"/>
+                  <text x="414" y="70" font-size="9.5" font-weight="700" fill="var(--ink)" class="est-num">1. Bare Cost W (Mat + Lab + T&amp;P)</text>
+                  <rect x="404" y="90" width="224" height="32" rx="5" fill="var(--teal-soft)" stroke="var(--teal)" class="est-bar-grow est-stagger-2"/>
+                  <text x="414" y="110" font-size="9.5" font-weight="700" fill="var(--teal)" class="est-num">2. WC = W + 1% Water (not 1.5%!)</text>
+                  <rect x="404" y="130" width="262" height="32" rx="5" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-3"/>
+                  <text x="414" y="150" font-size="9.5" font-weight="700" fill="var(--blue)" class="est-num">3. Q = WC + 15% CP&amp;OH (on WC)</text>
+                  <rect x="404" y="170" width="292" height="32" rx="5" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-4"/>
+                  <text x="414" y="190" font-size="9.5" font-weight="700" fill="var(--amber)" class="est-num">4. S = Q + 1% Labour Cess (on Q)</text>
+                  <rect x="404" y="210" width="324" height="38" rx="5" fill="var(--ok-soft)" stroke="var(--ok)" class="est-bar-grow est-stagger-5"/>
+                  <text x="414" y="233" font-size="10" font-weight="700" fill="var(--ok)" class="est-num">5. Gross = S + 18% GST (≈ 1.384 × W)</text>
                 </g>
               </svg>
             </div>
-            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the compounding cascade or click any bar to inspect the exact OM Aug 2024 base.</div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through EST-Q07 factors, EST-Q08a/b step-by-step calculations, and the CPWD OM 2024 cascade.</div>
           </div>
           <p class="code-source">Citations: CPWD DAR Vol. I (2023); CPWD OM 158/SE(TAS)/GST/2024/02-E (08/09 Aug 2024); CPWD DSR.</p>
           <div class="chapter-check">
@@ -1900,7 +2238,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 2. PLAN (bottom-left): Shows 6 RCC COLUMN locations (250x250 at corners and middle partition ends), Brickwork 250mm thick, 15mm Thick Wall Plaster. Top room: 'STORE ROOM 2.5m x 2.5m' (internal dimensions 2500 x 2500), with a 1500 wide opening and a 1000 wide inward-swinging door on the left wall, and section cut line X-X'. Bottom room: 'PANEL ROOM 2.5m x 3.3m' (internal dimensions 2500 x 3300), with 300 wall nibs at top-left and bottom-left flanking a wide opening on the left wall.
 3. TYP. SEC. OF RCC COLUMN (right): Column width 250; clear column height 3100 divided into ZONE-A H/4 (NO LAPPING ZONE) at top and bottom and ZONE-B H/2 in middle; notes '84-3 NOS. TIES AT BEAM COL. JUNCTION', 'SLOPE MAX.1:6 (TYP)', 'NOT MORE THAN 50 % BARS TYP. LOCATION FOR LAPS IN CASE OF CHANGE OF BAR DIA.', 'Floor finish lvl.', PLINTH BEAM (450), RCC COL. REINF., RCC COLUMN, ±00 NGL. Foundation depth below ±00 NGL is 1500; tapered footing 600 deep (150 vertical edge), 800 sloped edge projection, 300/300 at column base, '3 Nos outer stirrups only', resting on '100mm Thk. PCC (1:3:6)' with bottom widths 100 | 1800 | 100.</div>
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
+        <div class="vis-stage" id="est-svg-q11-takeoff" data-steps="4" data-step-ms="2400">
     <div class="vis-toolbar">
       <div class="vis-title"><span>◈</span> Dec 2023 Q1: Store &amp; Panel Room BOQ Overview</div>
       <div class="vis-controls">
@@ -2136,7 +2474,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="q-data-box"><strong>12-a (Dec 2024 · 20 Marks):</strong> (a) Estimate the Brick Work in Sub-Structure as well as in Superstructure; and Flooring Work in Super-structures by using centerline method. W1=2000X1200, W2=1000X600, D1=2100X1000, D2=2100X800 The Rate of Brick Work is 6000 Rupees per cubic meter, and Flooring is 1000 Rupees per square meter. (Refer Plan and Section) Use standard tables for the bill of quantity and Abstract of cost<br>(b) Discuss the advantages and limitations of centerline and short wall-long wall methods.<br><em>Given:</em> <strong>Drawing / Data Reference:</strong> Architectural floor plan labeled &quot;PLAN&quot; (page 1/2) with 300 mm thick walls. Overall outer dimensions: 8600 horizontal (300 + 5000 + 300 + 2700 + 300) by 9900 vertical (300 + 5100 + 300 + 3900 + 300 on right; 300 + 4000 + 300 + 5000 + 300 on left). Rooms: BEDROOM (5000X4000, top-left) with window W1 on left exterior wall and door D1 at bottom-left to DWG ROOM; DWG ROOM (5000X5000, bottom-left) with section cut line A-A' across left exterior wall, and main door D1 and window W1 on bottom exterior wall; KITCHEN (5100X2700, top-right) with window W1 on right exterior wall and door D2 at bottom-left from DWG ROOM; TOILET (3900X2700, bottom-right) with door D2 at bottom-left from DWG ROOM and window W2 on bottom exterior wall.</div>
           <div class="q-data-box"><strong>12-b (Dec 2024 · Ref / Sub-part):</strong> SECTION-AA' (reference section drawing continued from page 1/2 for Question 1)<br><em>Given:</em> <strong>Drawing / Data Reference:</strong> Wall section labeled &quot;SECTION-AA`&quot; (page 2/2): 150 MM RCC SLAB at top; 300 MM BRICK WALL (height 3000 mm from plinth/floor finish to underside of RCC slab); DPC 40MM at PLINTH LEVEL +450; FLOOR FINISH 40MM inside; NGL ±00 (450 mm below plinth level; right side shows 40 mm floor finish + 410 mm below that to NGL); below NGL, 300 mm brick wall continues down 750 mm to stepped brick footing; two stepped brick footing courses of 150 mm height each with 150 mm side offsets (widths 600 mm and 900 mm); resting on PCC 100MM bed of 1100 mm total width (100 mm projection on each side).</div>
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
+        <div class="vis-stage" id="est-svg-q12-takeoff" data-steps="4" data-step-ms="2400">
     <div class="vis-toolbar">
       <div class="vis-title"><span>◈</span> Dec 2024 Q1: Centre-line Brickwork &amp; Flooring Estimate</div>
       <div class="vis-controls">
@@ -2333,7 +2671,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 26 | Vibrator | day | 325
 27 | Sundries | L.S | 1.7</div>
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
+        <div class="vis-stage" id="est-svg-q13-takeoff" data-steps="4" data-step-ms="2400">
     <div class="vis-toolbar">
       <div class="vis-title"><span>◈</span> Dec 2022 Q1: 2-Room Framed Structure BOQ &amp; Abstract</div>
       <div class="vis-controls">
@@ -2384,7 +2722,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     <!-- Centre-line overlay & 2 T-junctions -->
     <rect x="49.5" y="53.5" width="275" height="207" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="5 3" class="est-line-draw"/>
     <line x1="170.5" y1="53.5" x2="170.5" y2="260.5" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="5 3" class="est-line-draw"/>
-    <circle cx="170.5" cy="53.5" r="4.5" fill="var(--accent)" data-hotspot="tj" data-title="2 T-Junctions at Partition Ends" data-desc="Net C/L = Gross C/L − (2 × B/2) = Gross C/L − B."/>
+    <circle cx="170.5" cy="53.5" r="4.5" fill="var(--accent)" data-hotspot="tj" data-title="2 T-Junctions at Partition Ends" data-desc="Net C/L = Gross C/L − (2 × B/2) = Gross C/L − B."/ class="est-pulse-ring">
     <circle cx="170.5" cy="260.5" r="4.5" fill="var(--accent)"/>
     <line x1="44" y1="286" x2="330" y2="286" stroke="var(--accent)" stroke-width="1.2" marker-start="url(#cad-tick)" marker-end="url(#cad-tick)"/>
     <text x="187" y="302" text-anchor="middle" font-family="var(--font-mono)" font-size="10" font-weight="700" fill="var(--accent)">LONG WALL = C/C (7.46m) + B</text>
@@ -2411,67 +2749,53 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     </div>
     <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click Room-1, Room-2, Sec A-A, or Sec B-B to inspect dimensions.</div>
   </div>
-        <div class="vis-stage" data-steps="3" data-step-ms="2400">
-    <div class="vis-toolbar">
-      <div class="vis-title"><span>◈</span> Dec 2022 Data Sheet (3/4): Standard Rates Table</div>
-      <div class="vis-controls">
-        <button type="button" class="btn btn-sm" data-vis-play>Pause</button>
-        <button type="button" class="btn btn-sm" data-vis-prev>Prev</button>
-        <span class="vis-step-label" data-vis-step-label>Step 1 / 3</span>
-        <button type="button" class="btn btn-sm" data-vis-next>Next</button>
-        <button type="button" class="btn btn-sm" data-vis-reset>Reset</button>
-      </div>
-    </div>
-    <div class="vis-canvas-wrap">
-      <svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-q54-title est-q54-desc">
-              <title id="est-q54-title">Rates for estimation (Sheet 3/4 of AR 5.06 ESTIMATING &amp; C...</title>
-              <desc id="est-q54-desc">◈ Dec 2022 Data Sheet (3/4): Standard Rates Table for Rates for estimation (Sheet 3/4 of AR 5.06 ESTIMATING &amp; COSTING)</desc>
-<defs>
-    <marker id="arrRA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--teal)"/>
-    </marker>
-  </defs>
-  <g data-step="1">
-    <rect x="30" y="45" width="160" height="190" rx="10" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"
-      data-hotspot="mat" data-title="1. Material Cost (60–70%)" data-desc="Dry quantities (1.54× concrete, 1.33× mortar) + 5% wastage + carriage/cartage to site."/>
-    <text x="110" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="var(--teal)">MATERIALS</text>
-    <text x="110" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Cement, Sand,</text>
-    <text x="110" y="116" text-anchor="middle" font-size="11" fill="var(--ink)">Aggregate / Bricks</text>
-    <text x="110" y="142" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">+ Carriage / Freight</text>
-    <text x="110" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">~65% of Rate</text>
-  </g>
-  <g data-step="2">
-    <path d="M 192 140 L 228 140" stroke="var(--teal)" stroke-width="2.5" class="anim-flow" marker-end="url(#arrRA)"/>
-    <rect x="232" y="45" width="160" height="190" rx="10" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"
-      data-hotspot="lab" data-title="2. Labour &amp; T&amp;P (25–30%)" data-desc="Mason, Beldar, Coolie, Bhisti based on CPWD task-work outturn per day + Tools, Plants &amp; Sundries."/>
-    <text x="312" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="var(--blue)">LABOUR + T&amp;P</text>
-    <text x="312" y="100" text-anchor="middle" font-size="11" fill="var(--ink)">Mason, Beldar,</text>
-    <text x="312" y="116" text-anchor="middle" font-size="11" fill="var(--ink)">Bhisti, Mixer/Vib.</text>
-    <text x="312" y="142" text-anchor="middle" font-size="10.5" fill="var(--ink-muted)">+ Sundries (L.S.)</text>
-    <text x="312" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="var(--blue)">~25% of Rate</text>
-  </g>
-  <g data-step="3">
-    <path d="M 394 140 L 430 140" stroke="var(--teal)" stroke-width="2.5" class="anim-flow" marker-end="url(#arrRA)"/>
-    <rect x="434" y="45" width="145" height="90" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.5"
-      data-hotspot="water" data-title="3. Water Charges (1.5%)" data-desc="Added on (Material + Labour) for curing, mixing, and site water supply."/>
-    <text x="506" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="var(--amber)">+ 1.5% Water</text>
-    <text x="506" y="102" text-anchor="middle" font-size="10" fill="var(--ink-muted)">On (Mat + Lab)</text>
-    <rect x="434" y="145" width="145" height="90" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"
-      data-hotspot="cp" data-title="4. Contractor Profit &amp; OH (15%)" data-desc="CPWD standard: 10% Contractor's Profit + 5% Overheads (or 10% profit + 1.5% water)."/>
-    <text x="506" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="var(--accent)">+ 10–15% CP &amp; OH</text>
-    <text x="506" y="202" text-anchor="middle" font-size="10" fill="var(--ink-muted)">Profit + Overheads</text>
-  </g>
-  <g data-step="4">
-    <path d="M 582 140 L 615 140" stroke="var(--teal)" stroke-width="2.5" class="anim-flow" marker-end="url(#arrRA)"/>
-    <rect x="618" y="75" width="115" height="130" rx="10" fill="var(--ok-soft)" stroke="var(--ok)" stroke-width="2" class="anim-pulse"/>
-    <text x="675" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ok)">UNIT RATE</text>
-    <text x="675" y="150" text-anchor="middle" font-size="11" fill="var(--ink)">₹ / Cum</text>
-    <text x="675" y="168" text-anchor="middle" font-size="11" fill="var(--ink)">or ₹ / Sqm</text>
-  </g>
-</svg>
-    </div>
-    <div class="vis-hotspot-info"><strong>Interactive Guide:</strong> Click any cost block to see how Sheet 3/4 rates feed into BOQ &amp; Rate Analysis.</div>
-  </div>
+        <div class="vis-stage" id="est-svg-q14-takeoff" data-steps="4" data-step-ms="2500">
+            <div class="vis-toolbar">
+              <span class="vis-title">Interactive: Dec 2019 Q1 · Bedroom (4.2×3.2 m) + Toilet BOQ &amp; Abstract</span>
+              <div class="vis-controls">
+                <button type="button" class="btn btn-sm vis-prev">Prev</button>
+                <span class="vis-step-badge est-num">Step 1 / 4</span>
+                <button type="button" class="btn btn-sm vis-next">Next</button>
+                <button type="button" class="btn btn-sm vis-play">Play</button>
+                <button type="button" class="btn btn-sm vis-all">Show All</button>
+              </div>
+            </div>
+            <div class="vis-canvas-wrap">
+              <svg viewBox="0 0 760 272" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="est-q54-title est-q54-desc">
+                <title id="est-q54-title">Dec 2019 Q1 Bedroom 4.2x3.2m and Toilet BOQ &amp; Cost Index Abstract</title>
+                <desc id="est-q54-desc">4-step animated BOQ walkthrough for Dec 2019 Q1: Bedroom and Toilet plan, door/window deductions, BCI rate scaling (104 to 110), and ₹2,37,006.04 Abstract.</desc>
+                <g data-step="1" data-hotspot="plan14" data-title="1. Bedroom (4.20×3.20 m) + Toilet Plan" data-desc="300 mm brick walls, 500 mm RCC chhajjas over Windows W, Doors D &amp; D1.">
+                  <rect x="16" y="14" width="356" height="244" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" class="est-pop"/>
+                  <text x="194" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">DEC 2019 PLAN (300 mm WALLS)</text>
+                  <rect x="54" y="56" width="180" height="132" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="5"/>
+                  <rect x="234" y="56" width="96" height="96" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="5"/>
+                  <text x="144" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)" class="est-num">Bedroom 4.2 × 3.2 m</text>
+                  <text x="282" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Toilet</text>
+                  <rect x="92" y="42" width="68" height="12" fill="var(--teal-soft)" stroke="var(--teal)" class="est-reveal"/>
+                  <text x="194" y="216" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--teal)">500 mm RCC Chhajja over W + Doors D, D1</text>
+                </g>
+                <g data-step="2" data-hotspot="ded14" data-title="2. Brickwork &amp; Opening Deductions (&gt; 0.10 m²)" data-desc="Calculate gross wall volume from C/L, then deduct Doors D/D1 and Windows W (&gt; 0.10 m² per IS 1200 Part 2).">
+                  <rect x="388" y="14" width="356" height="114" rx="8" fill="var(--blue-soft)" stroke="var(--blue)" class="est-bar-grow est-stagger-1"/>
+                  <text x="404" y="38" font-size="11" font-weight="700" fill="var(--blue)">2. SUPERSTRUCTURE &amp; DEDUCTIONS</text>
+                  <text x="404" y="60" font-size="10" fill="var(--ink)">• Gross Brickwork = Net C/L × 0.30 m × Clear Height</text>
+                  <text x="404" y="78" font-size="10" fill="var(--ink)">• Deduct all D, D1 &amp; W openings (&gt; 0.10 m²)</text>
+                  <text x="404" y="96" font-size="9.5" fill="var(--ink-muted)">• Exclude 500 mm RCC chhajjas (separate RCC item)</text>
+                </g>
+                <g data-step="3" data-hotspot="bci14" data-title="3. Cost Index Adjustment (104 → 110)" data-desc="DSR rate ₹4,000/m³ at BCI 104 is updated to current BCI 110: ₹4,000 × (110 / 104) = ₹4,230.77 / m³.">
+                  <rect x="388" y="140" width="356" height="118" rx="8" fill="var(--amber-soft)" stroke="var(--amber)" class="est-bar-grow est-stagger-2"/>
+                  <text x="404" y="164" font-size="11" font-weight="700" fill="var(--amber)">3. DSR → CURRENT RATE (BCI 104 → 110)</text>
+                  <text x="404" y="186" font-size="10" font-weight="700" fill="var(--ink)" class="est-num">Rate = ₹4,000 × (110 ÷ 104) = ₹4,230.77 / m³</text>
+                  <text x="404" y="208" font-size="10" fill="var(--ok)" font-weight="700" class="est-num">+ 5% Contingencies → Abstract = ₹2,37,006.04</text>
+                  <text x="404" y="228" font-size="9.5" fill="var(--ink-muted)">Always state BOQ table + Abstract of Cost separately</text>
+                </g>
+                <g data-step="4" data-hotspot="abs14" data-title="4. Verified Dec 2019 Abstract Total" data-desc="Net Brickwork × ₹4,230.77/m³ + 5% Contingencies gives the audited Dec 2019 Abstract of Cost.">
+                  <circle cx="54" cy="56" r="6" fill="var(--accent)" class="est-pulse-ring"/>
+                  <circle cx="234" cy="56" r="6" fill="var(--accent)" class="est-pulse-ring"/>
+                </g>
+              </svg>
+            </div>
+            <div class="vis-hotspot-info"><strong>Tip:</strong> Step through the Dec 2019 Bedroom/Toilet BOQ, BCI rate scaling (104 → 110), and Abstract total.</div>
+          </div>
         
         <div class="plate-grid qna-plates"><figure class="plate"><img src="./assets/img/est/papers/crops/dec2022-q1-boq.jpg" alt="Dec 2022 Q1 Prompt Scan (p.1/4)" loading="lazy"><figcaption>Dec 2022 Q1 Prompt Scan (p.1/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p3-rates-table.jpg" alt="Dec 2022 Rates for Estimation (p.3/4)" loading="lazy"><figcaption>Dec 2022 Rates for Estimation (p.3/4) <em>(click to zoom)</em></figcaption></figure><figure class="plate"><img src="./assets/img/est/papers/dec2022-p4-plan-sections.jpg" alt="Dec 2022 Plan & Sections A-A / B-B (p.4/4)" loading="lazy"><figcaption>Dec 2022 Plan & Sections A-A / B-B (p.4/4) <em>(click to zoom)</em></figcaption></figure></div>
         <div class="answer-panel">
@@ -2518,7 +2842,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="q-data-box"><strong>14-a (Dec 2019 · 20 Marks):</strong> Prepare an cost estimate using Bill of Quantity and Abstract of cost format for the structure shown in the attached Sketch for any one of the following:<br>a) Brick work in sub structure<br>b) Brick work in superstructure<br>• DSR rate for brickwork is RS 4000 per cum<br>• BCI for DSR rate is 104<br>• Current BCI is 110<br>• Contingencies @ 5 %<br><em>Given:</em> <strong>Drawing / Data Reference:</strong> References the attached architectural sketch (Plan, Terrace Plan, and Section A B) on page 33.</div>
           <div class="q-data-box"><strong>14-b (Dec 2019 · Ref / Sub-part):</strong> Plan:<br>- Bed Room 4.2 X 3.2 (with windows W, chhaja .500, doors D1 and D)<br>- Toilet 1.8 X 1.7 (with ventilator V and door D1)<br>- Kitchen 2.1 X 3.2 (with two ventilators V and door D)<br>- Drawing Room 4.2 X 3.5 (with windows W, chhaja .500, doors D, section line A-B)<br>- Dinning Room 4.2 X 3.5 (with staircase UP, windows W, chhaja .500, doors D)<br><br>Reference:<br>D1 - 0.9 m X 2.0 m<br>D - 1.2 m X 2.1 m<br>W - 1.5 m X 1.4 m<br>V - 0.6 m X 0.45 m<br>All wall are 30mm thick<br><br>Terrace Plan:<br>- Parapet Wall 0.70 m heights<br>- Mumty with height 2.5 m above terrace, having area 12 Sqm. (with door D and window W with chhaja .500)<br><br>Section A B:<br>- Parapet Wall: 0.70<br>- R.C.C. slab: 0.15<br>- Wall above lintel: 0.80<br>- Lintel / Chhaja band: 0.20 (Chhaja projection 500, edge thickness 0.10)<br>- Window opening height: 1.40<br>- Sill height above floor: 0.70 (wall thickness 0.30)<br>- Flooring 2.5 cm thick<br>- Plinth Level to Ground Level: 0.60 (external steps: tread 0.30, riser 0.15)<br>- Foundation below Ground Level: step 1 width 0.40, depth 0.30; step 2 width 0.50, depth 0.30; step 3 width 0.60, depth 0.30; base concrete width 0.80, depth 0.20<br><em>Given:</em> <strong>Drawing / Data Reference:</strong> Architectural drawing sheet with three drawings: (1) Ground Floor Plan showing Bed Room (4.2 x 3.2), Toilet (1.8 x 1.7), Kitchen (2.1 x 3.2), Drawing Room (4.2 x 3.5), Dinning Room (4.2 x 3.5) with staircase UP, front entry steps, openings D, D1, W, V, and Section A-B cut line, plus Reference legend; (2) Terrace Plan showing 0.70 m parapet wall and Mumty (height 2.5 m above terrace, area 12 Sqm); (3) Section A B showing foundation footing steps (0.80, 0.60, 0.50, 0.40 widths; 0.20, 0.30, 0.30, 0.30 depths), plinth (0.60 above GL with 0.30 x 0.15 steps), 2.5 cm flooring, 0.30 wall, 0.70 sill, 1.40 window, 0.20 lintel with 500 chhaja (0.10 thick at tip), 0.80 wall above lintel, 0.15 RCC slab, and 0.70 parapet wall.</div>
         </div>
-        <div class="vis-stage" data-steps="4" data-step-ms="2400">
+        <div class="vis-stage" id="est-svg-q15-takeoff" data-steps="4" data-step-ms="2400">
     <div class="vis-toolbar">
       <div class="vis-title"><span>◈</span> Dec 2019 Q1: BCI-Adjusted Brickwork Estimate</div>
       <div class="vis-controls">

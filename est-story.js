@@ -16,12 +16,12 @@
 
   function loadDecks() {
     if (loadedPromise) return loadedPromise;
-    loadedPromise = fetch('./assets/audio/est/est-stories.json?v=20261209a')
+    loadedPromise = fetch('./assets/audio/est/est-stories.json?v=20261209b')
       .then(function (r) { return r.json(); })
       .then(function (data) {
         Object.keys(data).forEach(function (id) {
           var d = data[id];
-          d.audioUrl = './assets/audio/est/decks/' + id + '.mp3?v=20261209a';
+          d.audioUrl = './assets/audio/est/decks/' + id + '.mp3?v=20261209b';
           var totalChars = 0;
           d.segments.forEach(function (s) { totalChars += Math.max(20, s.text.length); });
           var acc = 0;
@@ -86,6 +86,7 @@
           '<button type="button" class="btn btn-sm" id="estPrevDeck">« Prev Deck</button>' +
           '<button type="button" class="btn btn-sm btn-primary" id="estPlayBtn">Play</button>' +
           '<button type="button" class="btn btn-sm" id="estStopBtn">Stop</button>' +
+          '<button type="button" class="btn btn-sm" id="estReplayBtn" title="Replay slide animation">↻ Replay</button>' +
           '<button type="button" class="btn btn-sm" id="estNextDeck">Next Deck »</button>' +
         '</div>' +
         '<div class="hsb-opt-group">' +
@@ -100,6 +101,10 @@
     bar.querySelector('#estFsBtn').addEventListener('click', toggleFullscreen);
     bar.querySelector('#estPlayBtn').addEventListener('click', togglePlay);
     bar.querySelector('#estStopBtn').addEventListener('click', stopAudio);
+    bar.querySelector('#estReplayBtn').addEventListener('click', function () {
+      var deck = DECKS[currentDeckId];
+      if (deck && currentSegIdx >= 0) renderSlide(deck, currentSegIdx, 'next');
+    });
     bar.querySelector('#estPrevDeck').addEventListener('click', function () { stepDeck(-1); });
     bar.querySelector('#estNextDeck').addEventListener('click', function () { stepDeck(1); });
     bar.querySelector('#estSlidePrev').addEventListener('click', function () { stepSlide(-1); });
@@ -159,15 +164,16 @@
           var targetStep = seg.svgStep || 1;
           clone.querySelectorAll('[data-step]').forEach(function (g) {
             var st = parseInt(g.getAttribute('data-step'), 10);
-            g.classList.remove('step-hidden', 'step-active', 'step-past');
+            g.classList.remove('step-hidden', 'step-active', 'step-past', 'step-entering');
             if (st < targetStep) g.classList.add('step-past');
-            else if (st === targetStep) g.classList.add('step-active');
+            else if (st === targetStep) g.classList.add('step-entering');
             else g.classList.add('step-hidden');
           });
           wrap.appendChild(clone);
         }
       }
       stage.appendChild(wrap);
+      void stage.offsetWidth;
     } else if (seg.img) {
       var img = document.createElement('img');
       img.src = seg.img;
@@ -178,6 +184,10 @@
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         stage.classList.remove('est-slide-enter-next', 'est-slide-enter-prev');
+        stage.querySelectorAll('[data-step].step-entering').forEach(function (g) {
+          g.classList.remove('step-entering');
+          g.classList.add('step-active');
+        });
       });
     });
 
