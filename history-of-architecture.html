@@ -550,10 +550,7 @@
             <input id="repeatOnly" type="checkbox" style="margin:0;">
             <span>Repeated Only</span>
           </label>
-        </div>
-
-        <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or resetting filters.
-          <div class="chip-row" style="margin-top:8px;">
+          <div class="chip-row" style="width:100%;margin-top:6px;">
             <span style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);margin-right:4px;">Architect Quick-Filter:</span>
             <button type="button" class="filter-chip" onclick="var s=document.getElementById('searchInput');s.value='Lutyens';s.dispatchEvent(new Event('input',{bubbles:true}));">Lutyens</button>
             <button type="button" class="filter-chip" onclick="var s=document.getElementById('searchInput');s.value='Stevens';s.dispatchEvent(new Event('input',{bubbles:true}));">Stevens</button>
@@ -567,6 +564,8 @@
             <button type="button" class="filter-chip" onclick="var s=document.getElementById('searchInput');s.value='';s.dispatchEvent(new Event('input',{bubbles:true}));">Clear</button>
           </div>
         </div>
+
+        <div id="emptyState" class="empty-state">No questions match your current filters. Try clearing search or resetting filters.</div>
 
       
       <!-- HOA-NOTES-START:hoa-exam-predictor -->
