@@ -684,3 +684,418 @@
     initHoaStories();
   }
 })();
+
+/* ==================== HOA 8 MASTER DECK PRESENTATION PLAYER ==================== */
+(function () {
+  var DECK_ORDER = [
+    'hoa-deck-01', 'hoa-deck-02', 'hoa-deck-03', 'hoa-deck-04',
+    'hoa-deck-05', 'hoa-deck-06', 'hoa-deck-07', 'hoa-deck-08'
+  ];
+  var CACHE_VER = '20261209g';
+  var decksPromise = null;
+  var modal = null;
+  var audio = null;
+  var currentDeck = null;
+  var currentDeckIdx = 0;
+  var activeSegIdx = 0;
+  var segTimes = [];
+  var manualSeekUntil = 0;
+  var playRate = 1.0;
+
+  function loadDecks() {
+    if (!decksPromise) {
+      decksPromise = fetch('./assets/audio/hoa/master-decks.json?v=' + CACHE_VER)
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        });
+    }
+    return decksPromise;
+  }
+
+  function fmtTime(sec) {
+    if (!sec || !isFinite(sec)) return '0:00';
+    var m = Math.floor(sec / 60);
+    var s = Math.floor(sec % 60);
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function computeSegTimes(segments, duration) {
+    var total = 0;
+    var weights = segments.map(function (s) {
+      var w = (s.text || '').trim().split(/\s+/).length || 1;
+      total += w;
+      return w;
+    });
+    var acc = 0;
+    return weights.map(function (w) {
+      var start = (acc / (total || 1)) * duration;
+      acc += w;
+      return { start: start, end: (acc / (total || 1)) * duration };
+    });
+  }
+
+  function ensureModal() {
+    if (modal) return modal;
+    modal = document.createElement('div');
+    modal.id = 'hoaDeckModal';
+    modal.className = 'hoa-story-bar is-fullscreen';
+    modal.hidden = true;
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-labelledby', 'hoaDeckTitle');
+    modal.innerHTML =
+      '<div class="hsb-head">' +
+        '<div>' +
+          '<span class="hsb-kicker" id="hoaDeckKicker">MASTER PRESENTATION</span>' +
+          '<h3 class="hsb-title" id="hoaDeckTitle"></h3>' +
+          '<div class="hsb-covers" id="hoaDeckCovers"></div>' +
+        '</div>' +
+        '<div class="hsb-head-actions">' +
+          '<button type="button" class="hsb-fs-btn" id="hoaDeckReplay" title="Replay diagram animation">↻ Replay</button>' +
+          '<button type="button" class="hsb-close" id="hoaDeckClose" aria-label="Close presentation">✕ Exit</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="hsb-stage">' +
+        '<div class="hsb-visual">' +
+          '<div class="hsb-img-frame">' +
+            '<span class="hsb-slide-counter" id="hoaDeckCounter">1 / 6</span>' +
+            '<button type="button" class="hsb-slide-nav hsb-slide-prev" id="hoaSlidePrev" aria-label="Previous slide">‹</button>' +
+            '<div class="est-slide-stage" id="hoaDeckStage"></div>' +
+            '<button type="button" class="hsb-slide-nav hsb-slide-next" id="hoaSlideNext" aria-label="Next slide">›</button>' +
+          '</div>' +
+          '<div class="hsb-img-cap" id="hoaDeckCap"></div>' +
+          '<div class="hsb-exam-fact" id="hoaDeckFact"></div>' +
+          '<div class="hsb-thumbs" id="hoaDeckDots"></div>' +
+        '</div>' +
+        '<div class="hsb-notes-col">' +
+          '<div class="hsb-script" id="hoaDeckScript"></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="hsb-progress">' +
+        '<input type="range" id="hoaDeckSeek" min="0" max="100" value="0" step="0.1" aria-label="Audio progress" />' +
+        '<span class="hsb-time" id="hoaDeckTime">0:00 / 0:00</span>' +
+      '</div>' +
+      '<div class="hsb-controls">' +
+        '<div class="hsb-btn-row">' +
+          '<button type="button" class="hsb-btn" id="hoaPrevDeck">« Prev Deck</button>' +
+          '<button type="button" class="hsb-btn hsb-play" id="hoaDeckPlay">▶ Play</button>' +
+          '<button type="button" class="hsb-btn" id="hoaDeckStop">■ Stop</button>' +
+          '<button type="button" class="hsb-btn" id="hoaNextDeck">Next Deck »</button>' +
+        '</div>' +
+        '<div class="hsb-meta-row">' +
+          '<label class="hsb-speed-wrap">Speed ' +
+            '<select id="hoaDeckSpeed">' +
+              '<option value="0.85">0.85×</option>' +
+              '<option value="1" selected>1.0×</option>' +
+              '<option value="1.15">1.15×</option>' +
+              '<option value="1.3">1.3×</option>' +
+            '</select>' +
+          '</label>' +
+          '<span class="hsb-covers">Keys: Space Play/Pause · ←/→ Slides · Esc Exit</span>' +
+        '</div>' +
+      '</div>';
+
+    document.body.appendChild(modal);
+
+    audio = new Audio();
+    audio.preload = 'metadata';
+
+    modal.querySelector('#hoaDeckClose').addEventListener('click', closeDeck);
+    modal.querySelector('#hoaSlidePrev').addEventListener('click', function () { stepSlide(-1); });
+    modal.querySelector('#hoaSlideNext').addEventListener('click', function () { stepSlide(1); });
+    modal.querySelector('#hoaDeckReplay').addEventListener('click', function () {
+      renderSlide(activeSegIdx, 'replay');
+    });
+    modal.querySelector('#hoaDeckPlay').addEventListener('click', togglePlay);
+    modal.querySelector('#hoaDeckStop').addEventListener('click', stopAudio);
+    modal.querySelector('#hoaPrevDeck').addEventListener('click', function () {
+      var prev = (currentDeckIdx - 1 + DECK_ORDER.length) % DECK_ORDER.length;
+      openDeck(DECK_ORDER[prev]);
+    });
+    modal.querySelector('#hoaNextDeck').addEventListener('click', function () {
+      var next = (currentDeckIdx + 1) % DECK_ORDER.length;
+      openDeck(DECK_ORDER[next]);
+    });
+    modal.querySelector('#hoaDeckSpeed').addEventListener('change', function (e) {
+      playRate = parseFloat(e.target.value) || 1.0;
+      audio.playbackRate = playRate;
+    });
+
+    var seekEl = modal.querySelector('#hoaDeckSeek');
+    seekEl.addEventListener('input', function () {
+      if (!audio.duration || !isFinite(audio.duration)) return;
+      manualSeekUntil = Date.now() + 400;
+      audio.currentTime = (parseFloat(seekEl.value) / 100) * audio.duration;
+      syncSlideToTime(audio.currentTime);
+    });
+
+    audio.addEventListener('loadedmetadata', function () {
+      if (currentDeck && isFinite(audio.duration)) {
+        segTimes = computeSegTimes(currentDeck.segments, audio.duration);
+        updateTimeUI();
+      }
+    });
+    audio.addEventListener('timeupdate', function () {
+      updateTimeUI();
+      if (audio.paused || Date.now() < manualSeekUntil) return;
+      syncSlideToTime(audio.currentTime);
+    });
+    audio.addEventListener('play', updatePlayBtn);
+    audio.addEventListener('pause', updatePlayBtn);
+    audio.addEventListener('ended', function () {
+      updatePlayBtn();
+      renderSlide(0, 'none');
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (!modal || modal.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeDeck(); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); stepSlide(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); stepSlide(-1); }
+      else if (e.key === ' ') { e.preventDefault(); togglePlay(); }
+      else if (e.key === 'r' || e.key === 'R') { e.preventDefault(); renderSlide(activeSegIdx, 'replay'); }
+    });
+
+    return modal;
+  }
+
+  function updatePlayBtn() {
+    if (!modal) return;
+    var btn = modal.querySelector('#hoaDeckPlay');
+    if (btn) btn.textContent = audio && !audio.paused ? '⏸ Pause' : '▶ Play';
+  }
+
+  function updateTimeUI() {
+    if (!modal || !audio) return;
+    var dur = isFinite(audio.duration) ? audio.duration : 0;
+    var cur = audio.currentTime || 0;
+    var seekEl = modal.querySelector('#hoaDeckSeek');
+    var timeEl = modal.querySelector('#hoaDeckTime');
+    if (seekEl && dur > 0) seekEl.value = ((cur / dur) * 100).toFixed(1);
+    if (timeEl) timeEl.textContent = fmtTime(cur) + ' / ' + fmtTime(dur);
+  }
+
+  function syncSlideToTime(t) {
+    if (!segTimes.length) return;
+    for (var i = segTimes.length - 1; i >= 0; i--) {
+      if (t >= segTimes[i].start - 0.15) {
+        if (i !== activeSegIdx) renderSlide(i, i > activeSegIdx ? 'next' : 'prev');
+        break;
+      }
+    }
+  }
+
+  function stepSlide(delta) {
+    if (!currentDeck) return;
+    var total = currentDeck.segments.length;
+    var next = Math.max(0, Math.min(total - 1, activeSegIdx + delta));
+    manualSeekUntil = Date.now() + 400;
+    renderSlide(next, delta > 0 ? 'next' : 'prev');
+    if (audio && isFinite(audio.duration) && segTimes[next]) {
+      audio.currentTime = segTimes[next].start + 0.05;
+      updateTimeUI();
+    }
+  }
+
+  function renderSlide(idx, dir) {
+    if (!currentDeck || !modal) return;
+    var segs = currentDeck.segments;
+    if (idx < 0 || idx >= segs.length) return;
+    activeSegIdx = idx;
+    var seg = segs[idx];
+
+    var stage = modal.querySelector('#hoaDeckStage');
+    var capEl = modal.querySelector('#hoaDeckCap');
+    var factEl = modal.querySelector('#hoaDeckFact');
+    var counterEl = modal.querySelector('#hoaDeckCounter');
+    var replayBtn = modal.querySelector('#hoaDeckReplay');
+    var prevBtn = modal.querySelector('#hoaSlidePrev');
+    var nextBtn = modal.querySelector('#hoaSlideNext');
+
+    stage.classList.remove('est-slide-enter-next', 'est-slide-enter-prev');
+    if (dir === 'next') stage.classList.add('est-slide-enter-next');
+    else if (dir === 'prev') stage.classList.add('est-slide-enter-prev');
+    stage.innerHTML = '';
+
+    if (seg.svgId) {
+      var srcSvg = document.getElementById(seg.svgId);
+      if (srcSvg) {
+        var wrap = document.createElement('div');
+        wrap.className = 'hsb-svg-stage vis-stage';
+        var clone = srcSvg.cloneNode(true);
+        clone.removeAttribute('id');
+        clone.style.width = '100%';
+        clone.style.height = '100%';
+        clone.style.maxHeight = '100%';
+        var targetStep = seg.svgStep || 1;
+        var enteringNodes = [];
+        clone.querySelectorAll('[data-step]').forEach(function (el) {
+          var st = parseInt(el.getAttribute('data-step'), 10);
+          el.classList.remove('step-active', 'step-past', 'step-hidden', 'step-entering');
+          if (st < targetStep) el.classList.add('step-past');
+          else if (st === targetStep) {
+            el.classList.add('step-entering');
+            enteringNodes.push(el);
+          } else {
+            el.classList.add('step-hidden');
+          }
+        });
+        wrap.appendChild(clone);
+        stage.appendChild(wrap);
+        if (enteringNodes.length) {
+          void stage.offsetWidth;
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              enteringNodes.forEach(function (el) {
+                el.classList.remove('step-entering');
+                el.classList.add('step-active');
+              });
+            });
+          });
+        }
+      }
+      if (replayBtn) replayBtn.hidden = false;
+    } else if (seg.img) {
+      var img = document.createElement('img');
+      img.src = seg.img;
+      img.alt = seg.caption || currentDeck.title;
+      stage.appendChild(img);
+      if (replayBtn) replayBtn.hidden = true;
+    }
+
+    if (dir === 'next' || dir === 'prev') {
+      void stage.offsetWidth;
+      requestAnimationFrame(function () {
+        stage.classList.remove('est-slide-enter-next', 'est-slide-enter-prev');
+      });
+    }
+
+    counterEl.textContent = (idx + 1) + ' / ' + segs.length;
+    capEl.textContent = seg.caption || '';
+    if (seg.examFact) {
+      factEl.textContent = 'EXAM KEY: ' + seg.examFact;
+      factEl.hidden = false;
+    } else {
+      factEl.textContent = '';
+      factEl.hidden = true;
+    }
+
+    if (prevBtn) prevBtn.disabled = idx === 0;
+    if (nextBtn) nextBtn.disabled = idx === segs.length - 1;
+
+    modal.querySelectorAll('#hoaDeckDots .hsb-thumb').forEach(function (btn, i) {
+      btn.classList.toggle('is-active', i === idx);
+    });
+    modal.querySelectorAll('#hoaDeckScript .hsb-line').forEach(function (line, i) {
+      var on = i === idx;
+      line.classList.toggle('is-active', on);
+      if (on) line.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+  }
+
+  function togglePlay() {
+    if (!audio) return;
+    if (audio.paused) {
+      audio.playbackRate = playRate;
+      audio.play().catch(function () {});
+    } else {
+      audio.pause();
+    }
+  }
+
+  function stopAudio() {
+    if (!audio) return;
+    audio.pause();
+    audio.currentTime = 0;
+    updateTimeUI();
+    updatePlayBtn();
+  }
+
+  function closeDeck() {
+    stopAudio();
+    if (modal) modal.hidden = true;
+    document.body.classList.remove('hoa-presenting');
+  }
+
+  function openDeck(deckId) {
+    // Pause any running sub-story audio first
+    var existingStop = document.querySelector('.hoa-story-bar:not(#hoaDeckModal) .hsb-stop');
+    if (existingStop) existingStop.click();
+
+    loadDecks().then(function (data) {
+      var deck = data && data[deckId];
+      if (!deck) return;
+      ensureModal();
+      currentDeck = deck;
+      currentDeckIdx = Math.max(0, DECK_ORDER.indexOf(deckId));
+      activeSegIdx = 0;
+      segTimes = [];
+
+      modal.querySelector('#hoaDeckKicker').textContent =
+        'MASTER PRESENTATION · DECK ' + (currentDeckIdx + 1) + ' OF ' + DECK_ORDER.length;
+      modal.querySelector('#hoaDeckTitle').textContent = deck.title;
+      modal.querySelector('#hoaDeckCovers').textContent = 'Covers: ' + (deck.covers || '');
+
+      var dotsEl = modal.querySelector('#hoaDeckDots');
+      var scriptEl = modal.querySelector('#hoaDeckScript');
+      dotsEl.innerHTML = '';
+      scriptEl.innerHTML = '';
+
+      deck.segments.forEach(function (seg, i) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'hsb-thumb';
+        dot.setAttribute('aria-label', 'Slide ' + (i + 1) + ': ' + (seg.caption || ''));
+        dot.textContent = String(i + 1);
+        dot.style.width = '34px';
+        dot.style.height = '28px';
+        dot.style.fontFamily = 'var(--font-mono)';
+        dot.style.fontSize = '12px';
+        dot.style.color = 'var(--ink)';
+        dot.style.background = 'var(--bg-subtle)';
+        dot.addEventListener('click', function () {
+          manualSeekUntil = Date.now() + 400;
+          renderSlide(i, i > activeSegIdx ? 'next' : 'prev');
+          if (audio && isFinite(audio.duration) && segTimes[i]) {
+            audio.currentTime = segTimes[i].start + 0.05;
+            updateTimeUI();
+          }
+        });
+        dotsEl.appendChild(dot);
+
+        var line = document.createElement('p');
+        line.className = 'hsb-line';
+        line.textContent = seg.text;
+        line.addEventListener('click', function () {
+          manualSeekUntil = Date.now() + 400;
+          renderSlide(i, i > activeSegIdx ? 'next' : 'prev');
+          if (audio && isFinite(audio.duration) && segTimes[i]) {
+            audio.currentTime = segTimes[i].start + 0.05;
+            if (audio.paused) audio.play().catch(function () {});
+          }
+        });
+        scriptEl.appendChild(line);
+      });
+
+      modal.hidden = false;
+      document.body.classList.add('hoa-presenting');
+      renderSlide(0, 'none');
+
+      audio.src = './assets/audio/hoa/decks/' + deckId + '.mp3?v=' + CACHE_VER;
+      audio.playbackRate = playRate;
+      audio.load();
+      audio.play().catch(function () {});
+    }).catch(function (err) {
+      console.error('Failed to load HOA master deck:', err);
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest('[data-hoa-deck]');
+    if (!trigger) return;
+    e.preventDefault();
+    var deckId = trigger.getAttribute('data-hoa-deck');
+    if (deckId) openDeck(deckId);
+  });
+})();
