@@ -37,6 +37,12 @@
       {
         "svgId": "est-svg-areas",
         "svgStep": 5,
+        "tableId": "est-tbl-q06a-area",
+        "tableLabel": "Area Table (49.68 m²)",
+        "tableId2": "est-tbl-q06a-cost",
+        "tableLabel2": "Preliminary Cost (₹8.47L)",
+        "highlightRows": [1, 4, 5],
+        "highlightRows2": [1, 4, 6],
         "caption": "EST-Q06 · Step-by-Step 2-Room Sketch Numerical (PA = 49.68 m², CA = 42.00 m²)",
         "text": "Finally, solve EST-Q06 step by step on the 2-room plan (3 by 6 meters plus 4 by 6 meters with 230 millimeter walls). Add wall thicknesses to get outer length: 0.23 + 3 + 0.23 + 4 + 0.23 = 7.69 meters, and outer breadth = 0.23 + 6 + 0.23 = 6.46 meters. Multiply to get Plinth Area = 49.68 square meters, Carpet Area = 18 + 24 = 42.00 square meters (84.5 percent efficiency), and Wall Area = 7.68 square meters."
       }
@@ -99,18 +105,30 @@
       {
         "svgId": "est-svg-bci",
         "svgStep": 3,
-        "caption": "EST-Q05d · Scaling PAR with Cost Index (143 vs 100) & Sketch Abstract",
-        "text": "Look at EST-Q05d and 5i: to update a Base PAR to today's date, multiply PAR_base by Current Cost Index divided by Base Index — so an index of 143 versus 100 scales PAR by 1.43, or plus 43 percent, before adding 12.5 percent electrical, 12 percent water-sanitary, and 3 percent contingencies (as in the ₹20,00,856 sketch estimate)."
+        "tableId": "est-tbl-q05d",
+        "tableLabel": "BCI 143 Solver (₹5.577 Cr)",
+        "tableId2": "est-tbl-q05bc-cost",
+        "tableLabel2": "Dec 2019 Cost (₹20.01L)",
+        "highlightRows": [1, 2, 3],
+        "highlightRows2": [1, 5, 7],
+        "caption": "EST-Q05d · Scaling DSR/PAR with Cost Index (143 vs 100) & Dec 2019 Abstract",
+        "text": "Look at EST-Q05d and 5b-c: to update a Base estimate to today's date, multiply Base Cost by Current Cost Index divided by Base Index. In Dec 2025 Q4, an index of 143 versus 100 scales ₹3.90 Crore by 1.43 — plus 43 percent — to ₹5.577 Crore. Separately, in Dec 2019 Q2c, 82.68 square meters at ₹20,000 per square meter plus 7 percent water-electrical, 1 percent architectural, 2 percent sanitary, 5 percent contingencies, and 5 percent supervision totals ₹20,00,856."
       },
       {
         "svgId": "est-svg-bci",
         "svgStep": 4,
+        "tableId": "est-tbl-q05a",
+        "tableLabel": "15-Storey SPA Cost Table",
+        "highlightRows": [1],
         "caption": "EST-Q05a · Dec 2024 15-Storey SPA Tower Elevation (37,500 m², h = 3.9 m)",
         "text": "Now step through the Dec 2024 15-storey SPA building numerical. Watch the 15 floors rise: 15 floors times 2,500 square meters per floor equals 37,500 square meters total plinth area, with a 3.90 meter floor-to-floor height — 400 millimeters taller than a 3.50 meter standard floor."
       },
       {
         "svgId": "est-svg-bci",
         "svgStep": 5,
+        "tableId": "est-tbl-q05a",
+        "tableLabel": "15-Storey Dual-Case Resolution",
+        "highlightRows": [2, 3, 4],
         "caption": "Dual-Case Exam Resolution: ₹93.75 Crore vs ₹96.00 Crore",
         "text": "Because the exam wording states ₹25,000 per square meter 'for a floor height of 3.9 m' alongside an extra ₹450 per 300 mm above 3.5 m, always write BOTH cases so you lose zero marks: Case A (if ₹25,000 already covers 3.9 m) gives 37,500 × ₹25,000 = ₹93.75 Crore. Case B (if extra height over 3.5 m is payable: 400/300 × ₹450 = +₹600/m², making ₹25,600/m²) gives ₹96.00 Crore."
       }
@@ -130,24 +148,36 @@
       {
         "svgId": "est-svg-rate-waterfall",
         "svgStep": 2,
+        "tableId": "est-tbl-q08a",
+        "tableLabel": "10 m³ Brickwork Rate Table",
+        "highlightRows": [1, 2, 3, 4, 5, 6, 7, 8],
         "caption": "EST-Q08a · Step 1: 10 m³ Brickwork Bare Cost Build-Up (₹34,186.29)",
         "text": "Now watch EST-Q08a step by step for 10 cubic meters of FPS brickwork in 1:4 cement mortar. Summing bricks, mortar, masons, beldars, bhishti, and sundries from the supplied Dec 2022 rate table gives a Bare Base Cost W of ₹34,186.29."
       },
       {
         "svgId": "est-svg-rate-waterfall",
         "svgStep": 3,
+        "tableId": "est-tbl-q08a",
+        "tableLabel": "10 m³ Brickwork Overheads",
+        "highlightRows": [9, 10, 11, 12],
         "caption": "EST-Q08a · Legacy 15% on Bare W (₹3,982.70/m³) vs Compounded on WC (₹3,990.39/m³)",
         "text": "Notice this critical numerical audit: adding 1.5 percent water charges (₹512.79) gives ₹34,699.08. Legacy exam keys took 15 percent CP&OH on bare ₹34,186.29 (₹5,127.94), yielding ₹3,982.70 per cubic meter. Properly compounding 15 percent on ₹34,699.08 gives ₹5,204.86, or ₹3,990.39 per cubic meter. Show the supplied table convention while noting the compounding step."
       },
       {
         "svgId": "est-svg-rate-waterfall",
         "svgStep": 4,
+        "tableId": "est-tbl-q08b",
+        "tableLabel": "1 m³ PCC 1:2:4 Rate Table",
+        "highlightRows": [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14],
         "caption": "EST-Q08b · PCC 1:2:4 Dry Volume Split (6.34 Bags Cement + 0.45 Sand + 0.67 Agg)",
         "text": "For EST-Q08b, 1 cubic meter of PCC 1:2:4 uses the 1.54 dry factor: dividing by ratio sum 7 yields 0.22 m³ cement (6.34 bags), 0.45 m³ sand, and 0.67 m³ 20 mm aggregate, plus mason/beldar labour — always labelling assumed 2025 daily wages explicitly as assumptions."
       },
       {
         "svgId": "est-svg-rate-waterfall",
         "svgStep": 5,
+        "tableId": "est-tbl-q08b",
+        "tableLabel": "PCC 1:2:4 Waterfall & OM 2024",
+        "highlightRows": [15, 16, 17, 18, 19],
         "caption": "CPWD DAR 2023 (OM 09 Aug 2024) 5-Step Waterfall Cascade",
         "text": "Finally, lock in the updated CPWD Office Memorandum dated 09 August 2024 waterfall: start with Bare Cost W; add 1 percent Water Charges (replacing old 1.5 percent) to get WC; add 15 percent CP&OH on WC to get Q; add 1 percent Labour Cess on Q to get S; and add applicable GST (18 percent under the OM) on S for the Gross Total — roughly 1.384 times Bare Cost W."
       }
@@ -167,20 +197,32 @@
       {
         "svgId": "est-svg-materials",
         "svgStep": 2,
+        "tableId": "est-tbl-q09b",
+        "tableLabel": "15 m³ RCC (1:1:2) Material Table",
+        "highlightRows": [1, 2, 3],
         "caption": "EST-Q09b · 15 m³ RCC (1:1:2) Step-by-Step Solver (167 Bags, 5.775 m³ Sand, 11.55 m³ Agg)",
         "text": "Step through EST-Q09b: find materials for 15 cubic meters of 1:1:2 RCC. Multiply by the 1.54 dry factor to get 23.10 cubic meters dry volume. Sum of ratio parts is 1 + 1 + 2 = 4. So Cement = 23.10 ÷ 4 = 5.775 m³ (times 28.8 bags/m³ = 166.3, or 167 bags), Fine Sand = 5.775 m³, and Coarse Aggregate = 2 × 5.775 = 11.55 m³."
       },
       {
         "svgId": "est-svg-materials",
         "svgStep": 3,
+        "tableId": "est-tbl-q09a",
+        "tableLabel": "150 mm Slab Volume Table",
+        "highlightRows": [1, 2, 3],
         "caption": "EST-Q09a · 150 mm RCC Slab Volume per Floor (PA × 0.15 m)",
         "text": "For EST-Q09a, slab concrete volume on one floor equals Plinth Area times 0.15 meters. On a 2,500 square meter floor plate, that equals 375 cubic meters per floor — or 5,625 cubic meters across 15 storeys, with beams and columns measured separately."
       },
       {
         "svgId": "est-svg-materials",
         "svgStep": 4,
-        "caption": "EST-Q10c/d · 100 m³ Concrete (1:2:4), 30 m³ Mortar (1:4) & 12 mm Plaster",
-        "text": "Now check EST-Q10c and 10d: 100 m³ of 1:2:4 concrete expands to 154 m³ dry, giving 22 m³ cement (634 bags), 44 m³ sand, and 88 m³ aggregate. And 30 m³ of 1:4 mortar uses the 1.33 dry factor to give 39.9 m³ dry, yielding 7.98 m³ cement (230 bags) and 31.92 m³ sand. For 12 mm plaster, separate the 1.20 m³ geometric volume and 20–30 percent unevenness from the 1.33 dry factor."
+        "tableId": "est-tbl-q10c",
+        "tableLabel": "100 m³ Concrete (1:2:4)",
+        "tableId2": "est-tbl-q10d",
+        "tableLabel2": "30 m³ Mortar (1:3)",
+        "highlightRows": [1, 2, 3, 4],
+        "highlightRows2": [1, 2, 3],
+        "caption": "EST-Q10c/d · 100 m³ Concrete (1:2:4) & 30 m³ Mortar (1:3) Material Tables",
+        "text": "Now check EST-Q10c and 10d: 100 cubic meters of 1:2:4 concrete expands at 1.52 to 152 cubic meters dry, giving 21.71 m³ cement, 43.43 m³ sand, and 86.86 m³ aggregate for ₹6,51,429 — closest to Option 1, ₹6,50,000. And 30 cubic meters of 1:3 mortar uses the 1.33 dry factor to give 39.9, rounded to 40 cubic meters dry, yielding 10 m³ cement and 30 m³ sand totaling ₹3,00,000."
       },
       {
         "svgId": "est-svg-materials",
@@ -210,12 +252,18 @@
       {
         "svgId": "est-svg-takeoff-methods",
         "svgStep": 3,
+        "tableId": "est-tbl-ch4-equiv",
+        "tableLabel": "C/L vs LW/SW Course Equivalence",
+        "highlightRows": [1, 2, 3],
         "caption": "Step 3 · T-Junction Deduction (−B/2) Changes at EVERY Footing Course!",
         "text": "Now watch the glowing red T-junctions! Each T-junction overlaps the main wall by half its breadth (−B/2). Because B changes at EVERY foundation step — 800 mm trench, 600 mm footing, 450 mm footing, and 230 mm superstructure — you MUST recalculate Net C/L for every single course!"
       },
       {
         "svgId": "est-svg-takeoff-methods",
         "svgStep": 4,
+        "tableId": "est-tbl-ch4-equiv",
+        "tableLabel": "C/L vs LW/SW Equivalence Proof",
+        "highlightRows": [1, 2, 3],
         "caption": "Step 4 · Long-Wall (c/c + B) vs Short-Wall (c/c − B) Equivalence",
         "text": "In the Long-Wall / Short-Wall method, Long Wall equals centre-to-centre plus item breadth B (out-to-out), while Short Wall equals centre-to-centre minus item breadth B (in-to-in). Applied course by course, both methods yield the exact same cubic volume."
       },
@@ -235,30 +283,60 @@
       {
         "svgId": "est-svg-q11-takeoff",
         "svgStep": 1,
+        "tableId": "est-tbl-q11-boq",
+        "tableLabel": "BOQ Measurement Sheet",
+        "tableId2": "est-tbl-q11-abs",
+        "tableLabel2": "Abstract of Cost",
+        "highlightRows": [1, 2, 3],
+        "highlightRows2": [1],
         "caption": "EST-Q11 (Dec 2023 Q1) · Store (2.5×2.5 m) & Panel Room (2.5×3.3 m) Plan",
         "text": "Deck Seven walks step-by-step through the 20-mark BOQ problems from Dec 2023 and Dec 2024. In Dec 2023 Q1 (EST-Q11), you have a Store Room (2.50 by 2.50 m) and Panel Room (2.50 by 3.30 m) with 250 mm walls and six 250×250 mm RCC columns. Always lay out all 10 BOQ columns clearly."
       },
       {
         "svgId": "est-svg-q11-takeoff",
         "svgStep": 3,
+        "tableId": "est-tbl-q11-boq",
+        "tableLabel": "BOQ Measurement Sheet",
+        "tableId2": "est-tbl-q11-abs",
+        "tableLabel2": "Abstract of Cost",
+        "highlightRows": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+        "highlightRows2": [2, 3, 4, 5, 6],
         "caption": "EST-Q11 · Flooring, 250 mm Brickwork, 12 mm Plaster & RCC Slab/Footing",
-        "text": "Step through the requested items: Marble flooring sums Store (6.25 m²) plus Panel Room (8.25 m²) at ₹1,993/m²; brickwork deducts openings above 0.10 m² (including the wide 2.70 m Panel opening) at ₹6,882/m³; 12 mm internal plaster applies IS 1200 Part 12 (one face deducted for 0.50–3.00 m², both faces + jambs for &gt;3.00 m²) at ₹295/m²; and RCC separates substructure plinth/footings (₹8,000/m³) from superstructure columns/slab (₹10,000/m³)."
+        "text": "Step through the requested items: Marble flooring sums Store (6.25 m²) plus Panel Room (8.25 m²) at ₹1,993/m²; brickwork deducts openings above 0.10 m² (including the wide 2.70 m Panel opening) at ₹6,882/m³; 12 mm internal plaster applies IS 1200 Part 12 (one face deducted for 0.50–3.00 m², both faces + jambs for > 3.00 m²) at ₹295/m²; and RCC separates substructure plinth/footings (₹8,000/m³) from superstructure columns/slab (₹10,000/m³)."
       },
       {
         "svgId": "est-svg-q12-takeoff",
         "svgStep": 1,
-        "caption": "EST-Q12 (Dec 2024 Q1) · 4-Room Residence Plan (8.60 × 9.90 m) & 4 T-Junctions",
-        "text": "Now look at Dec 2024 Q1 (EST-Q12): an 8.60 by 9.90 meter 4-room residence (Bedroom 5×4 m, Drawing 5×5 m, Verandah, and Kitchen 2.7×3.9 m) with 300 mm walls and 4 T-junctions."
+        "tableId": "est-tbl-q12-boq",
+        "tableLabel": "Dec 2024 BOQ Sheet",
+        "tableId2": "est-tbl-q12-abs",
+        "tableLabel2": "Abstract (₹5,10,156)",
+        "highlightRows": [1, 2, 3, 4],
+        "highlightRows2": [1],
+        "caption": "EST-Q12 (Dec 2024 Q1) · 4-Room Residence Plan (8.60 × 9.90 m) & 6 T-Junctions",
+        "text": "Now look at Dec 2024 Q1 (EST-Q12): an 8.60 by 9.90 meter 4-room residence (Bedroom 5×4 m, Drawing 5×5 m, Kitchen 2.7×5.1 m, and Toilet 2.7×3.9 m) with 300 mm walls, 53.70 meters raw centre-line, and 6 T-junctions."
       },
       {
         "svgId": "est-svg-q12-takeoff",
         "svgStep": 3,
+        "tableId": "est-tbl-q12-boq",
+        "tableLabel": "Dec 2024 BOQ Sheet",
+        "tableId2": "est-tbl-q12-abs",
+        "tableLabel2": "Abstract (₹5,10,156)",
+        "highlightRows": [5, 6, 7, 8, 9, 10],
+        "highlightRows2": [2],
         "caption": "EST-Q12 · Substructure (30.564 m³) & Superstructure Brickwork (42.912 m³)",
-        "text": "Computing each stepped footing course with its own Net Centre-Line yields 30.564 cubic meters of Substructure brickwork. Taking the 300 mm Superstructure wall (3.50 m height) and deducting W1, W2, D1, and D2 openings gives 42.912 cubic meters — total brickwork 73.476 m³ at ₹6,000/m³."
+        "text": "Computing each stepped footing course with its own Net Centre-Line yields 30.564 cubic meters of Substructure brickwork. Taking the 300 mm Superstructure wall (3.00 m height, Net C/L 52.80 m) and deducting W1, W2, D1, and D2 openings gives 42.912 cubic meters — total brickwork 73.476 m³ at ₹6,000/m³."
       },
       {
         "svgId": "est-svg-q12-takeoff",
         "svgStep": 4,
+        "tableId": "est-tbl-q12-abs",
+        "tableLabel": "Abstract (₹5,10,156)",
+        "tableId2": "est-tbl-q12-boq",
+        "tableLabel2": "Dec 2024 BOQ Sheet",
+        "highlightRows": [3, 4, 5, 6],
+        "highlightRows2": [11, 12, 13, 14, 15],
         "caption": "EST-Q12 Flooring Audit: 69.30 m² (₹5,10,156) vs 70.38 m² With Sills (₹5,11,236)",
         "text": "Watch this high-value exam check! Summing the four room floors (20 + 25 + 13.77 + 10.53) equals 69.30 square meters (₹69,300 at ₹1,000/m², Abstract = ₹5,10,156). Adding 1.08 m² of window sills raises it to 70.38 m² (₹5,11,236). Keep sill finishing as a separate BOQ item unless the paper explicitly includes it under flooring!"
       }
@@ -272,30 +350,60 @@
       {
         "svgId": "est-svg-q15-takeoff",
         "svgStep": 1,
+        "tableId": "est-tbl-q15-boq",
+        "tableLabel": "Dec 2025 BOQ Sheet",
+        "tableId2": "est-tbl-q15-abs",
+        "tableLabel2": "Abstract of Cost",
+        "highlightRows": [1],
+        "highlightRows2": [1],
         "caption": "EST-Q15 (Dec 2025 Q1) · 5-Room Plan (24.00 m Gross C/L, 4 T-Junctions)",
         "text": "Deck Eight covers the remaining three 20-mark BOQ problems: EST-Q13, Q14, and Q15. Start with Dec 2025 Compulsory Q1 (EST-Q15): Drawing Room, Toilet, and Kitchen with 230 mm walls, 24.00 meters gross centre-line, and 4 glowing T-junctions."
       },
       {
         "svgId": "est-svg-q15-takeoff",
         "svgStep": 3,
+        "tableId": "est-tbl-q15-boq",
+        "tableLabel": "Dec 2025 BOQ Sheet",
+        "tableId2": "est-tbl-q15-abs",
+        "tableLabel2": "Abstract of Cost",
+        "highlightRows": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+        "highlightRows2": [2, 3, 4, 5, 6],
         "caption": "EST-Q15 · Course-by-Course Net C/L (800→600→450→300→230 mm) & Flooring",
         "text": "Apply Net C/L = 24.00 − 4×(B/2) at EVERY step: 800 mm trench = 22.40 m (Excavation = 16.13 m³); 600 mm footing = 22.80 m (4.104 m³); 450 mm footing = 23.10 m; 300 mm plinth = 23.40 m (Total Sub BW = 10.3815 m³); and 230 mm superstructure = 23.54 m × 3.30 m = 17.87 m³ minus 2.65 m³ openings = 15.22 m³, plus 17.11 m² flooring."
       },
       {
         "svgId": "est-svg-q13-takeoff",
         "svgStep": 2,
+        "tableId": "est-tbl-q13-boq",
+        "tableLabel": "Dec 2022 BOQ Sheet",
+        "tableId2": "est-tbl-q13-abs",
+        "tableLabel2": "Abstract of Cost",
+        "highlightRows": [3, 7, 10, 13, 17],
+        "highlightRows2": [1, 2, 3, 4, 5],
         "caption": "EST-Q13 (Dec 2022 Q1) · 2-Room Building Long-Wall vs Short-Wall & Centre-Line",
         "text": "In Dec 2022 Q1 (EST-Q13), a 2-room plan (3×6 m and 4×6 m) tests Earthwork, 1st-class brickwork in CM 1:6, M25 foundation RCC, and M25 slab/column RCC (@115 kg/m³ steel). With 2 T-junctions at the shared wall, Long-Wall/Short-Wall and Centre-Line give identical net quantities before multiplying by Sheet 3/4 rates."
       },
       {
         "svgId": "est-svg-q14-takeoff",
         "svgStep": 1,
+        "tableId": "est-tbl-q14-boq",
+        "tableLabel": "Dec 2019 BOQ Sheet",
+        "tableId2": "est-tbl-q14-abs",
+        "tableLabel2": "Abstract (₹2,37,006.04)",
+        "highlightRows": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        "highlightRows2": [1, 2, 3],
         "caption": "EST-Q14 (Dec 2019 Q1) · Bedroom (4.2×3.2 m) + Toilet + 500 mm Chhajjas",
         "text": "Finally, look at Dec 2019 Q1 (EST-Q14): a Bedroom (4.20 by 3.20 m) plus Toilet with 300 mm walls, 500 mm RCC chhajjas, and doors D and D1. Calculate brickwork using C/L and deduct all doors and windows above 0.10 square meters."
       },
       {
         "svgId": "est-svg-q14-takeoff",
         "svgStep": 3,
+        "tableId": "est-tbl-q14-abs",
+        "tableLabel": "Abstract (₹2,37,006.04)",
+        "tableId2": "est-tbl-q14-boq",
+        "tableLabel2": "Dec 2019 BOQ Sheet",
+        "highlightRows": [1, 2, 3],
+        "highlightRows2": [10],
         "caption": "EST-Q14 · DSR BCI Scaling (104 → 110) & Abstract (₹2,37,006.04)",
         "text": "Scale the supplied DSR brickwork rate of ₹4,000 per cubic meter from BCI 104 to current BCI 110: ₹4,000 × (110 ÷ 104) = ₹4,230.77 per cubic meter. Multiply by net brickwork and add 5 percent contingencies to reach the verified Abstract total of ₹2,37,006.04."
       }

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261209c">
+  <link rel="stylesheet" href="./styles.css?v=20261209h">
 </head>
 <body data-subject="estimating-costing">
   <header class="topbar">
@@ -305,6 +305,20 @@
 
           <h4>1.3 Worked Exam Example (2-Room Plan, 230 mm Walls)</h4>
           <p>For Room 1 (3.0 &times; 6.0 m) + Room 2 (4.0 &times; 6.0 m) with 230 mm walls: Outer dimensions = <code>(0.23+3+0.23+4+0.23) = 7.69 m</code> by <code>(0.23+6+0.23) = 6.46 m</code> &rarr; <strong>Plinth Area = 49.68 m&sup2;</strong>; <strong>Carpet Area = 18 + 24 = 42.00 m&sup2;</strong> (84.5% efficiency); Wall Area = <code>7.68 m&sup2;</code>.</p>
+          <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-ch1-ex">
+              <thead>
+                <tr><th>S.No.</th><th>Area Component</th><th>Dimensions (m)</th><th>Formula / Basis</th><th>Area (m&sup2;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Room 1 (Carpet)</td><td class="est-num">3.00 &times; 6.00</td><td>Clear internal floor</td><td class="est-num">18.00</td></tr>
+                <tr><td class="est-num">2</td><td>Room 2 (Carpet)</td><td class="est-num">4.00 &times; 6.00</td><td>Clear internal floor</td><td class="est-num">24.00</td></tr>
+                <tr class="est-total-row"><td class="est-num">&Sigma;</td><td><strong>Carpet / Floor Area</strong></td><td>&mdash;</td><td>18.00 + 24.00 (84.5% eff.)</td><td class="est-num"><strong>42.00</strong></td></tr>
+                <tr><td class="est-num">3</td><td>Outer Plinth Area</td><td class="est-num">7.69 &times; 6.46</td><td>Outer-to-outer (incl. 230 mm walls)</td><td class="est-num"><strong>49.68</strong></td></tr>
+                <tr><td class="est-num">4</td><td>Wall Footprint Area</td><td>&mdash;</td><td>Plinth Area &minus; Carpet Area</td><td class="est-num">7.68</td></tr>
+              </tbody>
+            </table>
+          </div>
           <p class="code-source">Citations: IS 3861:2002; RERA Act 2016 Section 2(k).</p>
           <div class="chapter-check">
             <div class="chapter-check-head">Self-Test Check</div>
@@ -703,6 +717,18 @@
               <tr><td><strong>Long-Wall / Short-Wall (Separate Wall)</strong></td><td>Clear, self-checking, and handles varying wall thicknesses or stepped foundation levels cleanly.</td><td>Requires recalculating every wall length at every step (trench, PCC, footing steps, plinth, superstructure).</td></tr>
             </tbody>
           </table>
+          <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-ch4-equiv">
+              <thead>
+                <tr><th>Course (Breadth B)</th><th>Centre-Line Method (&Sigma;C/L = 33.61 m, n<sub>T</sub> = 2)</th><th>Long-Wall (c/c + B) &amp; Short-Wall (c/c &minus; B)</th><th>Net Length (Identical)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>800 mm Trench</strong> (B = 0.80 m)</td><td class="est-num">33.61 &minus; 2 &times; (0.80/2) = 32.81 m</td><td class="est-num">2 LW (7.46+0.80 = 8.26) = 16.52 m + 3 SW (6.23&minus;0.80 = 5.43) = 16.29 m</td><td class="est-num"><strong>32.81 m</strong></td></tr>
+                <tr><td><strong>600 mm Footing</strong> (B = 0.60 m)</td><td class="est-num">33.61 &minus; 2 &times; (0.60/2) = 33.01 m</td><td class="est-num">2 LW (8.06) = 16.12 m + 3 SW (5.63) = 16.89 m</td><td class="est-num"><strong>33.01 m</strong></td></tr>
+                <tr><td><strong>230 mm Superstructure</strong> (B = 0.23 m)</td><td class="est-num">33.61 &minus; 2 &times; (0.23/2) = 33.38 m</td><td class="est-num">2 LW (7.69) = 15.38 m + 3 SW (6.00) = 18.00 m</td><td class="est-num"><strong>33.38 m</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
 
           <h4>4.2 Sub-Structure vs. Super-Structure &amp; Specific IS 1200 Deduction Rules</h4>
           <p><strong>Sub-structure</strong> spans from bottom of PCC/foundation up to Plinth Level (earthwork, PCC bed, stepped footings/columns, plinth beam, damp-proof course). <strong>Super-structure</strong> spans above Plinth Level (walls, columns, lintels, beams, roof slab, flooring, plastering, parapet, mumty).</p>
@@ -1728,11 +1754,19 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <h4>5-a &mdash; The School of Planning and Architecture is constructing a new 15-story building, h...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Total Plinth Area = <code>15 floors × 2,500 Sqm = 37,500 Sqm</code>. Check height adjustment beyond 3.5m (400mm extra).</div>
     <div class="exam-answer"><h3>Worked Calculation — 15-Storey Building</h3>
-            <table class="exam-table">
-              <tr><th>Interpretation (Governs by Original Wording)</th><th>Rate / Sqm</th><th>Total Cost (37,500 Sqm)</th></tr>
-              <tr><td><strong>Case A:</strong> ₹25,000/Sqm already applies to 3.9 m storey height</td><td>₹25,000 / Sqm</td><td><strong>₹93,75,00,000 (₹93.75 Cr)</strong></td></tr>
-              <tr><td><strong>Case B:</strong> ₹25,000/Sqm is base 3.5 m rate + extra ₹450 per 300 mm for 400 mm = +₹600/Sqm</td><td>₹25,600 / Sqm</td><td><strong>₹96,00,00,000 (₹96.00 Cr)</strong></td></tr>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q05a">
+              <thead>
+                <tr><th>S.No.</th><th>Particulars / Interpretation</th><th>Area / Height Calculation</th><th>Rate (&#8377;/Sqm)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Total Plinth Area (15 storeys)</td><td class="est-num">15 &times; 2,500 Sqm = <strong>37,500 Sqm</strong></td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td></tr>
+                <tr class="est-total-row"><td class="est-num">2</td><td><strong>Case A:</strong> &#8377;25,000/Sqm already applies to 3.9 m height</td><td class="est-num">37,500 Sqm &times; &#8377;25,000</td><td class="est-num">25,000.00</td><td class="est-num"><strong>93,75,00,000 (&#8377;93.75 Cr)</strong></td></tr>
+                <tr><td class="est-num">3</td><td>Extra Height Check (3.90 m &minus; 3.50 m = 0.40 m)</td><td class="est-num">(400 / 300) &times; &#8377;450 = +&#8377;600/Sqm</td><td class="est-num">+600.00</td><td class="est-num">+2,25,00,000</td></tr>
+                <tr class="est-total-row"><td class="est-num">4</td><td><strong>Case B:</strong> Base 3.5 m rate + extra height payable</td><td class="est-num">37,500 Sqm &times; &#8377;25,600</td><td class="est-num">25,600.00</td><td class="est-num"><strong>96,00,00,000 (&#8377;96.00 Cr)</strong></td></tr>
+              </tbody>
             </table>
+            </div>
             <p><span class="ep-tag ep-assumption">Ambiguous Wording</span> Because the Dec 2024 paper states both &ldquo;for a floor height of 3.9 m&rdquo; and &ldquo;extra beyond 3.5 m&rdquo;, show both Case A and Case B explicitly rather than silently choosing one.</p></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch a 15-floor stack (2,500 Sqm each) with 3.9m floor-to-floor height.
           
@@ -1745,29 +1779,41 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <h4>5-b &amp; 5-c &mdash; Preliminary Cost Estimate of Enclosed Sketch (Dec 2019 Q2c &middot; 10 Marks)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 room areas for <strong>Carpet Area (52.62 Sqm)</strong>, exact outer plan 9.30 &times; 7.60 = 70.68 Sqm + Mumty 12.00 Sqm for <strong>Plinth Area (82.68 Sqm incl. Mumty)</strong>.</div>
     <div class="exam-answer"><h3>1. Area Calculation</h3>
-            <table class="exam-table">
-              <tr><th>Room</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
-              <tr><td>Bed Room</td><td>4.20 × 3.20</td><td>13.44</td></tr>
-              <tr><td>Toilet</td><td>1.80 × 1.70</td><td>3.06</td></tr>
-              <tr><td>Kitchen</td><td>2.10 × 3.20</td><td>6.72</td></tr>
-              <tr><td>Drawing Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
-              <tr><td>Dining Room</td><td>4.20 × 3.50</td><td>14.70</td></tr>
-              <tr><th colspan="2">Total Carpet Area (Ground Floor)</th><th>52.62 Sqm</th></tr>
-              <tr><td colspan="2">Exact Wall + Stair Footprint from 9.30 m &times; 7.60 m Outer Plan (70.68 &minus; 52.62)</td><td>18.06 Sqm</td></tr>
-              <tr><td colspan="2">Ground Floor Plinth Area (9.30 &times; 7.60 m) + Terrace Mumty (12.00 Sqm per drawing)</td><td><strong>70.68 + 12.00 Sqm</strong></td></tr>
-              <tr><th colspan="2">Total Plinth Area (Verified from Plan)</th><th>82.68 Sqm</th></tr>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q05bc-area">
+              <thead>
+                <tr><th>S.No.</th><th>Room / Component</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Bed Room</td><td class="est-num">4.20 &times; 3.20</td><td class="est-num">13.44</td></tr>
+                <tr><td class="est-num">2</td><td>Toilet</td><td class="est-num">1.80 &times; 1.70</td><td class="est-num">3.06</td></tr>
+                <tr><td class="est-num">3</td><td>Kitchen</td><td class="est-num">2.10 &times; 3.20</td><td class="est-num">6.72</td></tr>
+                <tr><td class="est-num">4</td><td>Drawing Room</td><td class="est-num">4.20 &times; 3.50</td><td class="est-num">14.70</td></tr>
+                <tr><td class="est-num">5</td><td>Dining Room</td><td class="est-num">4.20 &times; 3.50</td><td class="est-num">14.70</td></tr>
+                <tr class="est-total-row"><th colspan="3">Total Carpet Area (Ground Floor)</th><th class="est-num">52.62 Sqm</th></tr>
+                <tr><td colspan="3">Exact Wall + Stair Footprint from 9.30 m &times; 7.60 m Outer Plan (70.68 &minus; 52.62)</td><td class="est-num">18.06 Sqm</td></tr>
+                <tr><td colspan="3">Ground Floor Plinth Area (9.30 &times; 7.60 m) + Terrace Mumty (12.00 Sqm per drawing)</td><td class="est-num"><strong>70.68 + 12.00 Sqm</strong></td></tr>
+                <tr class="est-total-row"><th colspan="3">Total Plinth Area (Verified from Plan)</th><th class="est-num">82.68 Sqm</th></tr>
+              </tbody>
             </table>
+            </div>
             <h3>2. Preliminary Cost Estimate</h3>
-            <table class="exam-table">
-              <tr><th>Item</th><th>% / Rate</th><th>Amount (₹)</th></tr>
-              <tr><td>i. Cost of Building (82.68 Sqm)</td><td>₹20,000 / Sqm</td><td>16,53,600.00</td></tr>
-              <tr><td>ii. Water Supply &amp; Electrical (7%)</td><td>7% of Bldg Cost</td><td>1,15,752.00</td></tr>
-              <tr><td>iii. Architectural Features (1%)</td><td>1% of Bldg Cost</td><td>16,536.00</td></tr>
-              <tr><td>iv. Sanitary Installations (2%)</td><td>2% of Bldg Cost</td><td>33,072.00</td></tr>
-              <tr><th colspan="2">Sub-total</th><th>18,18,960.00</th></tr>
-              <tr><td>v. Contingencies (5%) + vi. Supervision (5%)</td><td>10% of Sub-total</td><td>1,81,896.00</td></tr>
-              <tr><th colspan="2">Total Preliminary Cost</th><th>₹20,00,856.00</th></tr>
-            </table></div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q05bc-cost">
+              <thead>
+                <tr><th>S.No.</th><th>Item</th><th>% / Rate</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">i</td><td>Cost of Building (82.68 Sqm)</td><td class="est-num">&#8377;20,000 / Sqm</td><td class="est-num">16,53,600.00</td></tr>
+                <tr><td class="est-num">ii</td><td>Water Supply &amp; Electrical (7%)</td><td class="est-num">7% of Bldg Cost</td><td class="est-num">1,15,752.00</td></tr>
+                <tr><td class="est-num">iii</td><td>Architectural Features (1%)</td><td class="est-num">1% of Bldg Cost</td><td class="est-num">16,536.00</td></tr>
+                <tr><td class="est-num">iv</td><td>Sanitary Installations (2%)</td><td class="est-num">2% of Bldg Cost</td><td class="est-num">33,072.00</td></tr>
+                <tr class="est-total-row"><th colspan="3">Sub-total</th><th class="est-num">18,18,960.00</th></tr>
+                <tr><td class="est-num">v&ndash;vi</td><td>Contingencies (5%) + Supervision (5%)</td><td class="est-num">10% of Sub-total</td><td class="est-num">1,81,896.00</td></tr>
+                <tr class="est-total-row"><th colspan="3">Total Preliminary Cost</th><th class="est-num">&#8377;20,00,856.00</th></tr>
+              </tbody>
+            </table>
+            </div></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Tabulate the 5 room areas first, then add walls + Mumty before applying ₹20,000/Sqm and % loadings.
           
           </div>
@@ -1789,12 +1835,18 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
               <li><strong>Location, Terrain &amp; GST/Taxes:</strong> Metro vs. hilly/remote site premiums and statutory tax changes.</li>
             </ul>
             <h3>2. Worked Present-Day Cost Calculation (as on 30.10.2025)</h3>
-            <table class="exam-table">
-              <tr><th>Step</th><th>Formula &amp; Substitution</th><th>Value</th></tr>
-              <tr><td>Base Building Cost (Base Index = 100)</td><td>Given CPWD DSR 2023 estimate</td><td>₹3,90,00,000.00</td></tr>
-              <tr><td>Escalation Factor</td><td>Present Index / Base Index = 143 / 100</td><td>1.43 (+43%)</td></tr>
-              <tr><td><strong>Present-Day Cost (30.10.2025)</strong></td><td>3,90,00,000 &times; 1.43</td><td><strong>₹5,57,70,000.00 (₹5.577 Cr)</strong></td></tr>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q05d">
+              <thead>
+                <tr><th>Step</th><th>Formula &amp; Substitution</th><th>Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Base Building Cost (Base Index = 100)</td><td>Given CPWD DSR 2023 estimate</td><td class="est-num">&#8377;3,90,00,000.00</td></tr>
+                <tr><td>Escalation Factor</td><td class="est-num">Present Index / Base Index = 143 / 100</td><td class="est-num">1.43 (+43%)</td></tr>
+                <tr class="est-total-row"><td><strong>Present-Day Cost (30.10.2025)</strong></td><td class="est-num">3,90,00,000 &times; 1.43</td><td class="est-num"><strong>&#8377;5,57,70,000.00 (&#8377;5.577 Cr)</strong></td></tr>
+              </tbody>
             </table>
+            </div>
             <p><em>Note on Services Add-Ons (from Q3 header on same page):</em> If asked to add preliminary services over building cost: +12.50% Internal Electrical, +10.00% Water Supply &amp; Sanitary, +5.00% Contingencies (+27.5% total &rarr; ₹7,11,06,750).</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw a clean BCI escalation timeline bar from Base Date (Index 100 = ₹3.90 Cr) to 30.10.2025 (Index 143 = ₹5.577 Cr) showing material/labour/cartage weightings.
@@ -1837,22 +1889,37 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <h4>6-a &mdash; Plinth, Floor, Carpet Area &amp; Preliminary Estimate of Enclosed Sketch (Dec 2022 Q3b &middot; 5 Marks)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Outer dimensions = <code>(0.23+3+0.23+4+0.23) = 7.69 m</code> by <code>(0.23+6+0.23) = 6.46 m</code> &rarr; Plinth Area = <strong>49.68 Sqm</strong>.</div>
           <div class="exam-answer">
-            <h3>1. Area Calculations (from Sheet 4/4 Plan)</h3>
-            <ul>
-              <li><strong>Plinth Area:</strong> 7.69 m &times; 6.46 m = <strong>49.68 Sqm</strong></li>
-              <li><strong>Carpet Area:</strong> Room-1 (3&times;6 = 18.00) + Room-2 (4&times;6 = 24.00) = <strong>42.00 Sqm</strong></li>
-              <li><strong>Floor Area:</strong> Plinth Area &minus; Wall Area = 49.68 &minus; 7.68 = <strong>42.00 Sqm</strong> (no internal corridors).</li>
-            </ul>
-            <h3>2. Preliminary Cost Estimate</h3>
-            <table class="exam-table">
-              <tr><th>Item</th><th>Calculation</th><th>Amount (&#8377;)</th></tr>
-              <tr><td>Building Cost @ &#8377;13,300/Sqm</td><td>49.68 &times; 13,300</td><td>6,60,744.00</td></tr>
-              <tr><td>Internal Electric Installations (12.5%)</td><td>0.125 &times; 6,60,744</td><td>82,593.00</td></tr>
-              <tr><td>Internal Water Supply &amp; Sanitary (12%)</td><td>0.12 &times; 6,60,744</td><td>79,289.28</td></tr>
-              <tr><th colspan="2">Sub-total</th><th>8,22,626.28</th></tr>
-              <tr><td>Contingencies (3%)</td><td>0.03 &times; 8,22,626.28</td><td>24,678.79</td></tr>
-              <tr><th colspan="2">Grand Total Preliminary Estimate</th><th>&#8377;8,47,305.07</th></tr>
+            <h3>1. Area Calculation Table (from Sheet 4/4 Plan)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q06a-area">
+              <thead>
+                <tr><th>S.No.</th><th>Area Component</th><th>No.</th><th>Length (m)</th><th>Breadth (m)</th><th>Area (Sqm)</th></tr>
+              </thead>
+              <tbody>
+                <tr class="est-total-row"><td class="est-num">1</td><td><strong>Plinth Area</strong> (Outer-to-Outer, 230 mm walls)</td><td class="est-num">1</td><td class="est-num">7.69</td><td class="est-num">6.46</td><td class="est-num"><strong>49.68</strong></td></tr>
+                <tr><td class="est-num">2a</td><td>Room 1 (Carpet)</td><td class="est-num">1</td><td class="est-num">3.00</td><td class="est-num">6.00</td><td class="est-num">18.00</td></tr>
+                <tr><td class="est-num">2b</td><td>Room 2 (Carpet)</td><td class="est-num">1</td><td class="est-num">4.00</td><td class="est-num">6.00</td><td class="est-num">24.00</td></tr>
+                <tr class="est-total-row"><td class="est-num">3</td><td><strong>Carpet / Floor Area</strong> (84.5% efficiency; no corridors)</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num"><strong>42.00</strong></td></tr>
+                <tr><td class="est-num">4</td><td>Wall Footprint Area (Plinth &minus; Floor)</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">7.68</td></tr>
+              </tbody>
             </table>
+            </div>
+            <h3>2. Preliminary Cost Estimate</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q06a-cost">
+              <thead>
+                <tr><th>S.No.</th><th>Item</th><th>Calculation</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">i</td><td>Building Cost @ &#8377;13,300/Sqm</td><td class="est-num">49.68 &times; 13,300</td><td class="est-num">6,60,744.00</td></tr>
+                <tr><td class="est-num">ii</td><td>Internal Electric Installations (12.5%)</td><td class="est-num">0.125 &times; 6,60,744</td><td class="est-num">82,593.00</td></tr>
+                <tr><td class="est-num">iii</td><td>Internal Water Supply &amp; Sanitary (12%)</td><td class="est-num">0.12 &times; 6,60,744</td><td class="est-num">79,289.28</td></tr>
+                <tr class="est-total-row"><th colspan="3">Sub-total</th><th class="est-num">8,22,626.28</th></tr>
+                <tr><td class="est-num">iv</td><td>Contingencies (3%)</td><td class="est-num">0.03 &times; 8,22,626.28</td><td class="est-num">24,678.79</td></tr>
+                <tr class="est-total-row"><th colspan="3">Grand Total Preliminary Estimate</th><th class="est-num">&#8377;8,47,305.07</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Sketch the 2-room rectangle, label 7.69 m &times; 6.46 m outer and 3&times;6 / 4&times;6 inner.</div>
           <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting to add the three 230 mm walls horizontally (0.23 + 3 + 0.23 + 4 + 0.23 = 7.69 m) before computing Plinth Area.</div>
@@ -1863,18 +1930,24 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="mental-model"><strong>Mental Model:</strong> Sum the 5 rooms for <strong>Carpet Area (52.62 Sqm)</strong>; compute outer plan <code>9.30 m &times; 7.60 m = 70.68 Sqm</code> + Terrace Mumty <code>12.00 Sqm</code> = <strong>82.68 Sqm Plinth Area</strong>.</div>
           <div class="exam-answer">
             <h3>Area Calculation (from Dec 2019 Page 33 Sketch)</h3>
-            <table class="exam-table">
-              <tr><th>Room / Component</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
-              <tr><td>Bed Room</td><td>4.20 &times; 3.20</td><td>13.44</td></tr>
-              <tr><td>Toilet <em>(included in RERA / exam carpet sum; excluded in strict IS 3861)</em></td><td>1.80 &times; 1.70</td><td>3.06</td></tr>
-              <tr><td>Kitchen <em>(included in RERA / exam carpet sum; excluded in strict IS 3861)</em></td><td>2.10 &times; 3.20</td><td>6.72</td></tr>
-              <tr><td>Drawing Room</td><td>4.20 &times; 3.50</td><td>14.70</td></tr>
-              <tr><td>Dining Room</td><td>4.20 &times; 3.50</td><td>14.70</td></tr>
-              <tr><th colspan="2">Total Carpet Area (Ground Floor, all 5 rooms)</th><th>52.62 Sqm</th></tr>
-              <tr><td colspan="2">Ground Floor Outer Plinth: (0.30+4.20+0.30+4.20+0.30) = 9.30 m &times; (0.30+3.20+0.30+3.50+0.30) = 7.60 m</td><td><strong>70.68 Sqm</strong></td></tr>
-              <tr><td colspan="2">Terrace Mumty (measured separately per IS 3861 &amp; drawing label)</td><td>+ 12.00 Sqm</td></tr>
-              <tr><th colspan="2">Total Plinth Area (GF + Mumty)</th><th>82.68 Sqm</th></tr>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q06b-area">
+              <thead>
+                <tr><th>S.No.</th><th>Room / Component</th><th>Dimensions (m)</th><th>Area (Sqm)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Bed Room</td><td class="est-num">4.20 &times; 3.20</td><td class="est-num">13.44</td></tr>
+                <tr><td class="est-num">2</td><td>Toilet <em>(included in RERA / exam carpet sum; excluded in strict IS 3861)</em></td><td class="est-num">1.80 &times; 1.70</td><td class="est-num">3.06</td></tr>
+                <tr><td class="est-num">3</td><td>Kitchen <em>(included in RERA / exam carpet sum; excluded in strict IS 3861)</em></td><td class="est-num">2.10 &times; 3.20</td><td class="est-num">6.72</td></tr>
+                <tr><td class="est-num">4</td><td>Drawing Room</td><td class="est-num">4.20 &times; 3.50</td><td class="est-num">14.70</td></tr>
+                <tr><td class="est-num">5</td><td>Dining Room</td><td class="est-num">4.20 &times; 3.50</td><td class="est-num">14.70</td></tr>
+                <tr class="est-total-row"><th colspan="3">Total Carpet Area (Ground Floor, all 5 rooms)</th><th class="est-num">52.62 Sqm</th></tr>
+                <tr><td colspan="3">Ground Floor Outer Plinth: (0.30+4.20+0.30+4.20+0.30) = 9.30 m &times; (0.30+3.20+0.30+3.50+0.30) = 7.60 m</td><td class="est-num"><strong>70.68 Sqm</strong></td></tr>
+                <tr><td colspan="3">Terrace Mumty (measured separately per IS 3861 &amp; drawing label)</td><td class="est-num">+ 12.00 Sqm</td></tr>
+                <tr class="est-total-row"><th colspan="3">Total Plinth Area (GF + Mumty)</th><th class="est-num">82.68 Sqm</th></tr>
+              </tbody>
             </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Show the 9.30 &times; 7.60 m outer rectangle and note the 12.00 Sqm mumty separately.</div>
           <div class="exam-trap"><strong>Marks You Lose Here:</strong> Guessing wall area instead of summing exact wall + room dimensions to get 9.30 &times; 7.60 = 70.68 Sqm.</div>
@@ -2011,19 +2084,27 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <h4>8-a &mdash; Work out the Rate Analysis for the following item of works: Brick work with common...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> For <strong>1 Cum</strong> of FPS Brickwork in CM (1:4): <code>500 bricks + 0.25 Cum dry mortar (0.05 Cum cement + 0.20 Cum sand) + Labour + 1.5% Water + 15% CP&amp;OH</code>.</div>
     <div class="exam-answer"><h3>Rate Analysis for 10 Cum Brickwork (FPS 7.5) in CM (1:4)</h3>
-            <table class="exam-table">
-              <tr><th>Component</th><th>Quantity</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td>Bricks (Class 7.5) + Carriage</td><td>5,000 nos.</td><td>3,800 + 284.39 / 1000</td><td>20,421.95</td></tr>
-              <tr><td>Cement (0.50 Cum = 0.72 t) + Carriage</td><td>0.72 tonne</td><td>5,240 + 94.80 / t</td><td>3,841.06</td></tr>
-              <tr><td>Coarse Sand (2.00 Cum) + Carriage</td><td>2.00 Cum</td><td>1,120 + 106.64 / Cum</td><td>2,453.28</td></tr>
-              <tr><td>Mason (7) + Beldar/Coolie (14) + Bhisti (2)</td><td>23 days</td><td>377 / 297 / 328</td><td>7,453.00</td></tr>
-              <tr><td>Sundries (T&amp;P, Scaffolding)</td><td>L.S.</td><td>1.70 × 10</td><td>17.00</td></tr>
-              <tr><th colspan="3">Sub-total (Materials + Labour + Sundries for 10 Cum)</th><th>34,186.29</th></tr>
-              <tr><td>Add 1.5% Water Charges</td><td>1.5%</td><td>—</td><td>512.79</td></tr>
-              <tr><td>Add 15% CP&amp;OH (<em>Exam Convention:</em> 15% on Base ₹34,186.29)</td><td>15%</td><td>—</td><td>5,127.94</td></tr>
-              <tr><th colspan="3">Total for 10 Cum (Base-CP&amp;OH Convention) &rarr; Rate per 1 Cum</th><th>₹39,827.02 &rarr; ₹3,982.70/Cum</th></tr>
-              <tr><td colspan="3"><em>Sequential Reconciliation (15% on ₹34,699.08 incl. Water = ₹5,204.86):</em></td><td><strong>₹39,903.94 &rarr; ₹3,990.39/Cum</strong></td></tr>
-            </table></div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q08a">
+              <thead>
+                <tr><th>Component / Particulars</th><th>Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Bricks (Class 7.5) + Carriage</td><td class="est-num">5,000</td><td>nos.</td><td class="est-num">3,800 + 284.39 / 1000</td><td class="est-num">20,421.95</td></tr>
+                <tr><td>Cement (0.50 Cum = 0.72 t) + Carriage</td><td class="est-num">0.72</td><td>tonne</td><td class="est-num">5,240 + 94.80 / t</td><td class="est-num">3,841.06</td></tr>
+                <tr><td>Coarse Sand + Carriage</td><td class="est-num">2.00</td><td>Cum</td><td class="est-num">1,120 + 106.64 / Cum</td><td class="est-num">2,453.28</td></tr>
+                <tr><td>Mason (Average)</td><td class="est-num">7.00</td><td>day</td><td class="est-num">377.00</td><td class="est-num">2,639.00</td></tr>
+                <tr><td>Beldar / Coolie</td><td class="est-num">14.00</td><td>day</td><td class="est-num">297.00</td><td class="est-num">4,158.00</td></tr>
+                <tr><td>Bhisti</td><td class="est-num">2.00</td><td>day</td><td class="est-num">328.00</td><td class="est-num">656.00</td></tr>
+                <tr><td>Sundries (T&amp;P, Scaffolding)</td><td class="est-num">10.00</td><td>L.S.</td><td class="est-num">1.70</td><td class="est-num">17.00</td></tr>
+                <tr class="est-total-row"><th colspan="4">Sub-total W (Materials + Labour + Sundries for 10 Cum)</th><th class="est-num">34,186.29</th></tr>
+                <tr><td>Add 1.5% Water Charges (on W)</td><td class="est-num">1.5%</td><td>&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">512.79</td></tr>
+                <tr><td>Add 15% CP&amp;OH (<em>Exam Convention:</em> 15% on Base &#8377;34,186.29)</td><td class="est-num">15%</td><td>&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">5,127.94</td></tr>
+                <tr class="est-total-row"><th colspan="4">Total for 10 Cum (Base-CP&amp;OH Convention) &rarr; Rate per 1 Cum</th><th class="est-num">&#8377;39,827.02 &rarr; &#8377;3,982.70/Cum</th></tr>
+                <tr class="est-total-row"><td colspan="4"><em>Sequential Reconciliation (15% on WC &#8377;34,699.08 incl. Water = &#8377;5,204.86):</em></td><td class="est-num"><strong>&#8377;39,903.94 &rarr; &#8377;3,990.39/Cum</strong></td></tr>
+              </tbody>
+            </table>
+            </div></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 4-box cost stack: Materials (78%) → Labour (22%) → +1.5% Water → +15% CP&OH.
           
           </div>
@@ -2036,28 +2117,34 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="mental-model"><strong>Mental Model:</strong> Materials are given in full (`₹4,601/cum`); state realistic 2025 Delhi DAR daily wages for Mason (`₹950`), Beldar (`₹750`), Bhisti (`₹750`), Mixer (`₹1,200`), Vibrator (`₹550`), then apply <strong>+1% Water</strong>, <strong>+15% COP</strong>, and <strong>+12% GST</strong> sequentially.</div>
           <div class="exam-answer">
             <h3>Rate Analysis for 1.00 cum PCC (1:2:4)</h3>
-            <table class="exam-table">
-              <tr><th>Particulars</th><th>Qty / Coeff</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td colspan="4"><strong>A. Materials (Given)</strong></td></tr>
-              <tr><td>Cement</td><td>0.32 Tonne</td><td>6,500.00</td><td>2,080.00</td></tr>
-              <tr><td>Stone Aggregate 20 mm</td><td>0.67 cum</td><td>2,200.00</td><td>1,474.00</td></tr>
-              <tr><td>Stone Aggregate 10 mm</td><td>0.22 cum</td><td>2,100.00</td><td>462.00</td></tr>
-              <tr><td>Coarse Sand</td><td>0.45 cum</td><td>1,300.00</td><td>585.00</td></tr>
-              <tr><td colspan="3"><strong>Subtotal A (Materials)</strong></td><td><strong>₹4,601.00</strong></td></tr>
-              <tr><td colspan="4"><strong>B. Labour &amp; Machinery <span class="ep-tag ep-assumption">Assumed Daily Wages (Not Exam-Supplied)</span></strong></td></tr>
-              <tr><td>Mason</td><td>0.10 day</td><td>950.00</td><td>95.00</td></tr>
-              <tr><td>Beldar</td><td>1.65 day</td><td>750.00</td><td>1,237.50</td></tr>
-              <tr><td>Bhisti</td><td>0.70 day</td><td>750.00</td><td>525.00</td></tr>
-              <tr><td>Concrete Mixer</td><td>0.07 day</td><td>1,200.00</td><td>84.00</td></tr>
-              <tr><td>Needle Vibrator</td><td>0.07 day</td><td>550.00</td><td>38.50</td></tr>
-              <tr><td colspan="3"><strong>Subtotal B (Labour &amp; Machinery)</strong></td><td><strong>₹1,980.00</strong></td></tr>
-              <tr><td colspan="3"><strong>Prime Cost (A + B)</strong></td><td><strong>₹6,581.00</strong></td></tr>
-              <tr><td colspan="3">Add <strong>1% Water Charges</strong> (on Prime Cost)</td><td>65.81</td></tr>
-              <tr><td colspan="3">Cost incl. Water (₹6,646.81) + <strong>15% Contractor's Profit &amp; Overheads (COP)</strong></td><td>997.02</td></tr>
-              <tr><td colspan="3">Subtotal before GST = ₹7,643.83 + <strong>12% GST</strong></td><td>917.26</td></tr>
-              <tr><td colspan="3"><strong>Final Rate per cum (Exam-Specified 1% Water + 15% COP + 12% GST)</strong></td><td><strong>₹8,561.09 / cum</strong></td></tr>
-              <tr><td colspan="3"><em>CPWD OM Aug 2024 Comparison (+1% Labour Cess ₹76.44 &rarr; ₹7,720.27 + 18% GST ₹1,389.65):</em></td><td><strong>₹9,109.92 / cum</strong></td></tr>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q08b">
+              <thead>
+                <tr><th>Particulars</th><th>Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td colspan="5"><strong>A. Materials (Given)</strong></td></tr>
+                <tr><td>Cement</td><td class="est-num">0.32</td><td>Tonne</td><td class="est-num">6,500.00</td><td class="est-num">2,080.00</td></tr>
+                <tr><td>Stone Aggregate 20 mm</td><td class="est-num">0.67</td><td>cum</td><td class="est-num">2,200.00</td><td class="est-num">1,474.00</td></tr>
+                <tr><td>Stone Aggregate 10 mm</td><td class="est-num">0.22</td><td>cum</td><td class="est-num">2,100.00</td><td class="est-num">462.00</td></tr>
+                <tr><td>Coarse Sand</td><td class="est-num">0.45</td><td>cum</td><td class="est-num">1,300.00</td><td class="est-num">585.00</td></tr>
+                <tr class="est-total-row"><td colspan="4"><strong>Subtotal A (Materials)</strong></td><td class="est-num"><strong>&#8377;4,601.00</strong></td></tr>
+                <tr><td colspan="5"><strong>B. Labour &amp; Machinery <span class="ep-tag ep-assumption">Assumed Daily Wages (Not Exam-Supplied)</span></strong></td></tr>
+                <tr><td>Mason</td><td class="est-num">0.10</td><td>day</td><td class="est-num">950.00</td><td class="est-num">95.00</td></tr>
+                <tr><td>Beldar</td><td class="est-num">1.65</td><td>day</td><td class="est-num">750.00</td><td class="est-num">1,237.50</td></tr>
+                <tr><td>Bhisti</td><td class="est-num">0.70</td><td>day</td><td class="est-num">750.00</td><td class="est-num">525.00</td></tr>
+                <tr><td>Concrete Mixer</td><td class="est-num">0.07</td><td>day</td><td class="est-num">1,200.00</td><td class="est-num">84.00</td></tr>
+                <tr><td>Needle Vibrator</td><td class="est-num">0.07</td><td>day</td><td class="est-num">550.00</td><td class="est-num">38.50</td></tr>
+                <tr class="est-total-row"><td colspan="4"><strong>Subtotal B (Labour &amp; Machinery)</strong></td><td class="est-num"><strong>&#8377;1,980.00</strong></td></tr>
+                <tr class="est-total-row"><td colspan="4"><strong>Prime Cost W (A + B)</strong></td><td class="est-num"><strong>&#8377;6,581.00</strong></td></tr>
+                <tr><td colspan="4">Add <strong>1% Water Charges</strong> (on Prime Cost W) &rarr; WC = &#8377;6,646.81</td><td class="est-num">65.81</td></tr>
+                <tr><td colspan="4">Add <strong>15% Contractor's Profit &amp; Overheads (COP)</strong> on WC &rarr; Q = &#8377;7,643.83</td><td class="est-num">997.02</td></tr>
+                <tr><td colspan="4">Add <strong>12% GST</strong> (on Q = &#8377;7,643.83)</td><td class="est-num">917.26</td></tr>
+                <tr class="est-total-row"><td colspan="4"><strong>Final Rate per cum (Exam-Specified 1% Water + 15% COP + 12% GST)</strong></td><td class="est-num"><strong>&#8377;8,561.09 / cum</strong></td></tr>
+                <tr class="est-total-row"><td colspan="4"><em>CPWD OM Aug 2024 Comparison (+1% Labour Cess &#8377;76.44 &rarr; S = &#8377;7,720.27 + 18% GST &#8377;1,389.65):</em></td><td class="est-num"><strong>&#8377;9,109.92 / cum</strong></td></tr>
+              </tbody>
             </table>
+            </div>
             <div class="formula-box" style="margin-top:10px;">
               <strong>Interactive Wage &amp; Tax Check (Materials fixed at ₹4,601/cum):</strong>
               Mason ₹<input id="raMason" type="number" value="950" style="width:68px;padding:2px 4px;">
@@ -2110,11 +2197,19 @@ Preliminary Cost = (Plinth Area &times; Updated PAR Rate) + Extra Services (%) +
           <div class="mental-model"><strong>Mental Model:</strong> Slab Concrete Volume = <code>Slab Area × Slab Thickness = 2,500 Sqm × 0.15 m = 375 Cum per floor</code>.</div>
     <div class="exam-answer">
             <h3>RCC Slab Concrete Volume Calculation (15-Storey SPA Building)</h3>
-<div class="formula-box">Slab Area per Floor = Plinth Area = 2,500 m²
-Slab Thickness = 150 mm = 0.15 m
-Concrete Volume per Floor = 2,500 m² &times; 0.15 m = <strong>375 m³ / floor</strong>
-Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></div>
-<p><em>Dry Material Note:</em> Using 1.54 dry factor, 5,625 m³ wet concrete requires ~8,662.5 m³ dry ingredients (approx. 45,338 bags cement for nominal 1:1.5:3 (M20); M25 requires design mix proportions).</p>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q09a">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>Area (m&sup2;)</th><th>Thickness (m)</th><th>Volume (m&sup3;)</th></tr>
+              </thead>
+              <tbody>
+                <tr class="est-total-row"><td class="est-num">1</td><td>RCC Slab Concrete per Floor (Plinth Area &times; 150 mm)</td><td class="est-num">1</td><td class="est-num">2,500.00</td><td class="est-num">0.15</td><td class="est-num"><strong>375.00</strong></td></tr>
+                <tr class="est-total-row"><td class="est-num">2</td><td>Total Slab Concrete across 15 Floors (15 &times; 375.00)</td><td class="est-num">15</td><td class="est-num">2,500.00</td><td class="est-num">0.15</td><td class="est-num"><strong>5,625.00</strong></td></tr>
+                <tr><td class="est-num">3</td><td>Dry Material Equivalent (&times; 1.54 dry factor convention)</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&times; 1.54</td><td class="est-num">8,662.50</td></tr>
+              </tbody>
+            </table>
+            </div>
+<p><em>Dry Material Note:</em> Using 1.54 dry factor, 5,625 m&sup3; wet concrete requires 8,662.50 m&sup3; dry ingredients (approx. 45,338 bags cement for nominal 1:1.5:3 (M20); M25 requires design mix proportions).</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw one 2,500 Sqm slab plate of 0.15m thickness = 375 Cum.
           
@@ -2127,13 +2222,19 @@ Total Concrete for 15 Floors = 15 &times; 375 m³ = <strong>5,625 m³</strong></
           <h4>9-b &mdash; Find the amount of cement, sand and aggregate required for 15 cum of RCC (1:1:2)?</h4>
           <div class="mental-model"><strong>Mental Model:</strong> <code>Dry Volume = 15 × 1.54 = 23.10 Cum</code>. Divide by <code>1 + 1 + 2 = 4</code> parts.</div>
     <div class="exam-answer"><h3>Worked Calculation — 15 Cum RCC (1:1:2)</h3>
-            <div class="formula-box">Wet Volume = 15.00 Cum → Dry Volume = 15 × 1.54 = 23.10 Cum | Sum of parts = 1+1+2 = 4</div>
-            <table class="exam-table">
-              <tr><th>Material</th><th>Proportion</th><th>Volume (Cum)</th><th>Market Unit</th></tr>
-              <tr><td>Cement</td><td>1 / 4 × 23.10</td><td>5.775 Cum</td><td>5.775 × 28.8 = <strong>167 Bags</strong> (8.32 Tonnes)</td></tr>
-              <tr><td>Sand (Fine Agg.)</td><td>1 / 4 × 23.10</td><td><strong>5.775 Cum</strong></td><td>5.78 Cum</td></tr>
-              <tr><td>Coarse Aggregate</td><td>2 / 4 × 23.10</td><td><strong>11.550 Cum</strong></td><td>11.55 Cum</td></tr>
-            </table></div>
+            <div class="formula-box">Wet Volume = 15.00 Cum &rarr; Dry Volume = 15 &times; 1.54 = 23.10 Cum | Sum of parts = 1+1+2 = 4</div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q09b">
+              <thead>
+                <tr><th>S.No.</th><th>Material</th><th>Ratio Share</th><th>Dry Volume (Cum)</th><th>Market Unit / Order Qty</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Cement</td><td class="est-num">1 / 4 &times; 23.10</td><td class="est-num">5.775</td><td class="est-num">5.775 &times; 28.8 = <strong>167 Bags</strong> (8.32 Tonnes)</td></tr>
+                <tr><td class="est-num">2</td><td>Sand (Fine Agg.)</td><td class="est-num">1 / 4 &times; 23.10</td><td class="est-num"><strong>5.775</strong></td><td class="est-num">5.78 Cum</td></tr>
+                <tr><td class="est-num">3</td><td>Coarse Aggregate</td><td class="est-num">2 / 4 &times; 23.10</td><td class="est-num"><strong>11.550</strong></td><td class="est-num">11.55 Cum</td></tr>
+              </tbody>
+            </table>
+            </div></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw Wet Cube (15) → ×1.54 → Dry Cube (23.10) → Split 1:1:2.
           
           </div>
@@ -2210,12 +2311,20 @@ Percentage Increase = (0.20 / 1.00) &times; 100 = <strong>20%</strong></div>
           <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> Dry 152 Cum ÷ 7 × ₹30,000</div>
     <div class="exam-answer">
             <h3>Correct Answer: (i) ₹6,50,000</h3>
-<div class="formula-box">Wet Concrete = 100 m³ | Dry Volume (1.52–1.54 factor) = 100 &times; 1.52 = 152 m³
-Mix 1:2:4 (Sum = 7):
-  Cement = 152/7 = 21.71 m³ &times; ₹10,000 = ₹2,17,143
-  Sand   = 2 &times; 21.71 = 43.43 m³ &times; ₹5,000 = ₹2,17,143
-  Agg.   = 4 &times; 21.71 = 86.86 m³ &times; ₹2,500 = ₹2,17,143
-Total Material Cost = ₹6,51,429 &approx; <strong>₹6,50,000</strong></div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q10c">
+              <thead>
+                <tr><th>Material</th><th>Ratio (1:2:4)</th><th>Dry Volume (f = 1.52 &rarr; 152 m&sup3;)</th><th>Rate (&#8377;/m&sup3;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Cement</td><td class="est-num">1 / 7</td><td class="est-num">21.714 m&sup3;</td><td class="est-num">10,000.00</td><td class="est-num">2,17,142.86</td></tr>
+                <tr><td>Sand (Fine Agg.)</td><td class="est-num">2 / 7</td><td class="est-num">43.429 m&sup3;</td><td class="est-num">5,000.00</td><td class="est-num">2,17,142.86</td></tr>
+                <tr><td>Coarse Aggregate</td><td class="est-num">4 / 7</td><td class="est-num">86.857 m&sup3;</td><td class="est-num">2,500.00</td><td class="est-num">2,17,142.86</td></tr>
+                <tr class="est-total-row"><th colspan="4">Total Material Cost (&#8776; Option (i) &#8377;6,50,000)</th><th class="est-num">&#8377;6,51,428.57</th></tr>
+              </tbody>
+            </table>
+            </div>
+            <p><em>Note:</em> Using the 1.54 dry factor gives 154 m&sup3; dry (22 + 44 + 88 m&sup3;) = &#8377;6,60,000, still closest to Option (i) &#8377;6,50,000.</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
           
@@ -2229,11 +2338,19 @@ Total Material Cost = ₹6,51,429 &approx; <strong>₹6,50,000</strong></div>
           <div class="mental-model"><strong>Mental Model:</strong> <strong>Rule:</strong> Dry 30×1.33 ≈ 40 Cum ÷ 4</div>
     <div class="exam-answer">
             <h3>Correct Answer: (iv) ₹3,00,000</h3>
-<div class="formula-box">Wet Mortar = 30 m³ | Dry Volume (1.33 factor) = 30 &times; 1.33 = 39.9 &approx; 40 m³
-Mix 1:3 (Sum = 4):
-  Cement = (1/4) &times; 40 = 10 m³ &times; ₹12,000/m³ = ₹1,20,000
-  Sand   = (3/4) &times; 40 = 30 m³ &times; ₹6,000/m³  = ₹1,80,000
-Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q10d">
+              <thead>
+                <tr><th>Material</th><th>Ratio (1:3)</th><th>Dry Volume (39.9 &approx; 40 m&sup3;)</th><th>Rate (&#8377;/m&sup3;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Cement</td><td class="est-num">1 / 4</td><td class="est-num">10.000 m&sup3;</td><td class="est-num">12,000.00</td><td class="est-num">1,20,000.00</td></tr>
+                <tr><td>Coarse Sand</td><td class="est-num">3 / 4</td><td class="est-num">30.000 m&sup3;</td><td class="est-num">6,000.00</td><td class="est-num">1,80,000.00</td></tr>
+                <tr class="est-total-row"><th colspan="4">Total Mortar Cost (Option (iv))</th><th class="est-num">&#8377;3,00,000.00</th></tr>
+              </tbody>
+            </table>
+            </div>
+            <p><em>Note:</em> Without rounding 30 &times; 1.33 = 39.90 m&sup3; to 40.00 m&sup3;, exact cost = 9.975 &times; 12,000 + 29.925 &times; 6,000 = &#8377;2,99,250 &approx; &#8377;3,00,000.</p>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Write the chosen option letter clearly with 1-line justification.
           
@@ -2475,12 +2592,47 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>11-a &mdash; Estimate the Cost as per Drawing and Table provided: (Any Two) Table: Item Rate 1 ...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Every detailed estimate flows in two steps: <strong>Measurement Sheet</strong> (<code>No. × L × B × D = Qty</code>) followed by <strong>Abstract of Cost</strong> (<code>Qty × Item Rate = Amount</code>).</div>
     <div class="exam-answer">
-            <h3>1. Item-Rate Cost Estimation Framework (Dec 2023 Drawing &amp; Table)</h3>
-<p>Given rates: (1) Raj Nagar Plain Marble Flooring = <strong>₹1,993/m²</strong>, (2) Brickwork = <strong>₹6,882/m³</strong>, (3) Plaster Work (Fine Sand) = <strong>₹295/m²</strong>, (4) RCC up to Plinth = <strong>₹8,000/m³</strong>, (5) RCC above Plinth = <strong>₹10,000/m³</strong>.</p>
-<ul>
-  <li><strong>Take-Off Sequence:</strong> Compute room-wise net floor areas for marble flooring (m²); deduct door/window openings &gt; 0.1 m² from brickwork volume (m³); deduct openings per IS 1200 Part 12 for 12 mm plaster (m²); compute RCC footings/plinth beams (₹8,000/m³) separately from columns/lintels/roof slab above plinth (₹10,000/m³).</li>
-  <li><strong>Abstract of Cost:</strong> Multiply each net quantity by its given item rate, sum the total, and add 3–5% contingencies + 1.5–2% work-charged establishment.</li>
-</ul>
+            <h3>1. Consolidated Bill of Quantities / Measurement Sheet (Dec 2023 Drawing)</h3>
+            <p>Clear wall bays between 6 RCC columns (250 &times; 250 mm): 3 horizontal (3 &times; 2.50 m) + 2 Store vertical (2 &times; 2.50 m) + 2 Panel vertical (2 &times; 3.30 m) = <strong>19.10 m</strong>; wall height = <strong>3.10 m</strong> (to beam soffit).</p>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11-boq">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>H / D (m)</th><th>Qty</th><th>Unit</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1.1</td><td>Marble Flooring &mdash; Store Room</td><td class="est-num">1</td><td class="est-num">2.50</td><td class="est-num">2.50</td><td class="est-num">&mdash;</td><td class="est-num">6.250</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">1.2</td><td>Marble Flooring &mdash; Panel Room</td><td class="est-num">1</td><td class="est-num">2.50</td><td class="est-num">3.30</td><td class="est-num">&mdash;</td><td class="est-num">8.250</td><td>m&sup2;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 1: Raj Nagar Marble Flooring (Rooms Net)</th><th class="est-num">14.500</th><th>m&sup2;</th></tr>
+                <tr><td class="est-num">2.1</td><td>250 mm Superstructure Brickwork (Gross 19.10 m bays)</td><td class="est-num">1</td><td class="est-num">19.10</td><td class="est-num">0.25</td><td class="est-num">3.10</td><td class="est-num">14.803</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.2</td><td>(&minus;) Deduct Store Door (1.00 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.00</td><td class="est-num">0.25</td><td class="est-num">2.10</td><td class="est-num">&minus;0.525</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.3</td><td>(&minus;) Deduct Panel Wide Opening (2.70 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">2.70</td><td class="est-num">0.25</td><td class="est-num">2.10</td><td class="est-num">&minus;1.418</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.4</td><td>(&minus;) Deduct RCC Lintels over openings (incl. 150 mm bearings)</td><td class="est-num">&minus;1</td><td class="est-num">4.30</td><td class="est-num">0.25</td><td class="est-num">0.15</td><td class="est-num">&minus;0.161</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 2: Net Brickwork in Superstructure</th><th class="est-num">12.699</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">3.1</td><td>12 mm Internal Plaster &mdash; Store &amp; Panel Perimeters</td><td class="est-num">1</td><td class="est-num">21.60</td><td class="est-num">&mdash;</td><td class="est-num">3.10</td><td class="est-num">66.960</td><td>m&sup2;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">3.2</td><td>(&minus;) Deduct Store Door (2.10 m&sup2;) &amp; Panel Opening (5.67 m&sup2;)</td><td class="est-num">&minus;1</td><td class="est-num">3.70</td><td class="est-num">&mdash;</td><td class="est-num">2.10</td><td class="est-num">&minus;7.770</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">3.3</td><td>(+) Add Half Jambs &amp; Soffit for Panel Opening (&gt; 3.0 m&sup2;)</td><td class="est-num">1</td><td class="est-num">6.90</td><td class="est-num">0.125</td><td class="est-num">&mdash;</td><td class="est-num">+0.863</td><td>m&sup2;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 3: Net 12 mm Internal Plaster</th><th class="est-num">60.053</th><th>m&sup2;</th></tr>
+                <tr><td class="est-num">4.1</td><td>RCC up to Plinth: 6 Bases + 6 Frustums + 6 Col Stems + Plinth Beams</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">9.054</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">4.2</td><td>RCC above Plinth: 6 Cols (1.163) + Roof Beams (3.090) + Slab (1.965)</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">6.218</td><td>m&sup3;</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <h3>2. Abstract of Estimated Cost (All 4 Items; Attempt Any Two)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11-abs">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>Net Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Raj Nagar Plain Marble Stone Flooring</td><td class="est-num">14.500</td><td>Sqm</td><td class="est-num">1,993.00</td><td class="est-num">28,898.50</td></tr>
+                <tr><td class="est-num">2</td><td>Brick Work in Super Structure (250 mm wall)</td><td class="est-num">12.699</td><td>Cum</td><td class="est-num">6,882.00</td><td class="est-num">87,394.52</td></tr>
+                <tr><td class="est-num">3</td><td>Plaster Work 12 mm Inside Wall (Fine Sand)</td><td class="est-num">60.053</td><td>Sqm</td><td class="est-num">295.00</td><td class="est-num">17,715.64</td></tr>
+                <tr><td class="est-num">4a</td><td>RCC Work up to Plinth (Footings, Stems &amp; Plinth Beams)</td><td class="est-num">9.054</td><td>Cum</td><td class="est-num">8,000.00</td><td class="est-num">72,432.00</td></tr>
+                <tr><td class="est-num">4b</td><td>RCC Work above Plinth (Columns, Roof Beams &amp; Slab)</td><td class="est-num">6.218</td><td>Cum</td><td class="est-num">10,000.00</td><td class="est-num">62,180.00</td></tr>
+                <tr class="est-total-row"><th colspan="5">Total Estimated Cost (All 4 Items Combined; pick any 2 in exam)</th><th class="est-num">&#8377;2,68,620.66</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (3.00m × 6.55m) with 6 corner/junction columns and Section XX' showing 450mm plinth beam, 3.10m wall, 600mm beam, and 100mm slab.
           
@@ -2493,13 +2645,21 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>11-b &mdash; Flooring Work</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Flooring is measured in <strong>Sqm</strong> using internal room dimensions plus door/opening sill areas.</div>
     <div class="exam-answer">
-            <h3>Flooring Work Quantity Take-Off (Raj Nagar Marble @ ₹1,993/m²)</h3>
-<p>Per <strong>IS 1200 Part 11</strong>, stone/marble flooring is measured in <strong>square meters (m²)</strong> between internal finished wall faces (clear room length &times; clear breadth), excluding wall thicknesses.</p>
-<ul>
-  <li><strong>Door Sill Additions:</strong> Add marble threshold sills inside door openings (<code>Door Width &times; Wall Thickness</code>) for flush continuity across rooms.</li>
-  <li><strong>Skirting:</strong> Measured separately in <strong>running meters (Rmt)</strong> (usually 100–150 mm high) around room perimeters deducting door widths.</li>
-  <li><strong>Cost Formula:</strong> <code>Flooring Cost = Net Clear Area (m²) &times; ₹1,993/m²</code> (includes 20 mm CM 1:4 bedding mortar and mirror polishing).</li>
-</ul>
+            <h3>Flooring Work Measurement Sheet (Raj Nagar Marble @ &#8377;1,993/m&sup2;, IS 1200 Pt 11)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11b">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>Area (m&sup2;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Store Room Internal Clear Floor</td><td class="est-num">1</td><td class="est-num">2.50</td><td class="est-num">2.50</td><td class="est-num">6.250</td></tr>
+                <tr><td class="est-num">2</td><td>Panel Room Internal Clear Floor</td><td class="est-num">1</td><td class="est-num">2.50</td><td class="est-num">3.30</td><td class="est-num">8.250</td></tr>
+                <tr class="est-total-row"><th colspan="5">Net Room Flooring Area (@ &#8377;1,993/m&sup2; = &#8377;28,898.50)</th><th class="est-num">14.500 m&sup2;</th></tr>
+                <tr><td class="est-num">3</td><td><em>Optional Threshold Sills:</em> Store Door (1.00&times;0.25) + Panel Opening (2.70&times;0.25)</td><td class="est-num">1</td><td class="est-num">3.70</td><td class="est-num">0.25</td><td class="est-num">+0.925</td></tr>
+                <tr><th colspan="5">Total incl. Door/Opening Sills (@ &#8377;1,993/m&sup2; = &#8377;30,742.03)</th><th class="est-num">15.425 m&sup2;</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Shade the internal floor rectangles of Store Room (6.25 Sqm) and Panel Room (8.25 Sqm) and mark sill strips.
           
@@ -2512,12 +2672,24 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>11-c &mdash; Brick Work in Super Structure</h4>
           <div class="mental-model"><strong>Mental Model:</strong> In framed structures, measure <strong>clear brick wall length between RCC columns</strong>, then deduct doors, windows, and lintels.</div>
     <div class="exam-answer">
-            <h3>Brickwork in Superstructure Take-Off (@ ₹6,882/m³)</h3>
-<p>Superstructure masonry above plinth level is measured in <strong>cubic meters (m³)</strong> using either Centre-Line (<code>L_net = L_c &minus; 0.5·n·B</code>) or Long-Wall/Short-Wall (<code>L_out = L_c + B</code>, <code>L_in = L_c &minus; B</code>).</p>
-<ul>
-  <li><strong>Deductions (IS 1200 Part 3):</strong> Deduct full rectangular volume (<code>L &times; H &times; wall thickness</code>) of all doors, windows, ventilators &gt; 0.1 m², plus RCC lintels/chajja bearings and RCC column overlaps.</li>
-  <li><strong>Material Check (per 1 m³):</strong> Requires 500 modular bricks (190&times;90&times;90 mm) and ~0.30 m³ dry CM (1:6) mortar.</li>
-</ul>
+            <h3>250 mm Superstructure Brickwork Measurement Sheet (@ &#8377;6,882/m&sup3;, IS 1200 Pt 3)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11c">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>H (m)</th><th>Qty (m&sup3;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Horizontal Wall Bays (Top, Middle, Bottom between columns)</td><td class="est-num">3</td><td class="est-num">2.50</td><td class="est-num">0.25</td><td class="est-num">3.10</td><td class="est-num">5.813</td></tr>
+                <tr><td class="est-num">2</td><td>Vertical Bays &mdash; Store Room (Left &amp; Right)</td><td class="est-num">2</td><td class="est-num">2.50</td><td class="est-num">0.25</td><td class="est-num">3.10</td><td class="est-num">3.875</td></tr>
+                <tr><td class="est-num">3</td><td>Vertical Bays &mdash; Panel Room (Left &amp; Right)</td><td class="est-num">2</td><td class="est-num">3.30</td><td class="est-num">0.25</td><td class="est-num">3.10</td><td class="est-num">5.115</td></tr>
+                <tr class="est-total-row"><th colspan="6">Gross Brickwork Volume (Clear 19.10 m length between 6 RCC columns)</th><th class="est-num">14.803 m&sup3;</th></tr>
+                <tr class="est-deduct-row"><td class="est-num">4</td><td>(&minus;) Deduct Store Door (1.00 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.00</td><td class="est-num">0.25</td><td class="est-num">2.10</td><td class="est-num">&minus;0.525</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">5</td><td>(&minus;) Deduct Panel Wide Opening (2.70 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">2.70</td><td class="est-num">0.25</td><td class="est-num">2.10</td><td class="est-num">&minus;1.418</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">6</td><td>(&minus;) Deduct RCC Lintels (1.30 m + 3.00 m = 4.30 m, 150 mm deep)</td><td class="est-num">&minus;1</td><td class="est-num">4.30</td><td class="est-num">0.25</td><td class="est-num">0.15</td><td class="est-num">&minus;0.161</td></tr>
+                <tr class="est-total-row"><th colspan="6">Net Superstructure Brickwork (@ &#8377;6,882/m&sup3; = &#8377;87,394.52)</th><th class="est-num">12.699 m&sup3;</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Show clear wall bays between 250×250 columns and hatch the 2.10m high door/opening deductions.
           
@@ -2530,12 +2702,23 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>11-d &mdash; Plaster Work 12MM Inside the Wall</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Inside plaster = <code>Internal Perimeter × Clear Height</code>, deducting 100% of one face for large openings (> 3 Sqm) and 50% for 0.5–3 Sqm.</div>
     <div class="exam-answer">
-            <h3>12 mm Internal Cement Plaster Take-Off (@ ₹295/m²)</h3>
-<p>Per <strong>IS 1200 Part 12</strong>, internal plastering is measured in <strong>m²</strong> as <code>Perimeter of Room &times; Clear Floor-to-Ceiling Height</code>.</p>
-<ul>
-  <li><strong>Opening Deductions:</strong> Openings &le; 0.5 m²: no deduction. Openings 0.5–3.0 m²: deduct <strong>one face only</strong> (leave opposite face un-deducted to cover jambs, soffit, and sill plastering). Openings &gt; 3.0 m²: deduct both faces and add reveals separately.</li>
-  <li><strong>Dry Mortar:</strong> 100 m² of 12 mm plaster needs ~2.0 m³ dry mortar (accounting for 30% frog/joint filling + 1.33 dry factor).</li>
-</ul>
+            <h3>12 mm Internal Plaster Measurement Sheet (@ &#8377;295/m&sup2;, IS 1200 Pt 12)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11d">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L / Perim (m)</th><th>H / Width (m)</th><th>Area (m&sup2;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Store Room Internal Walls (Perimeter 2&times;(2.50+2.50))</td><td class="est-num">1</td><td class="est-num">10.00</td><td class="est-num">3.10</td><td class="est-num">31.000</td></tr>
+                <tr><td class="est-num">2</td><td>Panel Room Internal Walls (Perimeter 2&times;(2.50+3.30))</td><td class="est-num">1</td><td class="est-num">11.60</td><td class="est-num">3.10</td><td class="est-num">35.960</td></tr>
+                <tr class="est-total-row"><th colspan="5">Gross Internal Wall Plaster Area</th><th class="est-num">66.960 m&sup2;</th></tr>
+                <tr class="est-deduct-row"><td class="est-num">3</td><td>(&minus;) Deduct Store Door (1.00 &times; 2.10 = 2.10 m&sup2;, inside face)</td><td class="est-num">&minus;1</td><td class="est-num">1.00</td><td class="est-num">2.10</td><td class="est-num">&minus;2.100</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">4</td><td>(&minus;) Deduct Panel Opening (2.70 &times; 2.10 = 5.67 m&sup2; &gt; 3.0 m&sup2;, full face)</td><td class="est-num">&minus;1</td><td class="est-num">2.70</td><td class="est-num">2.10</td><td class="est-num">&minus;5.670</td></tr>
+                <tr><td class="est-num">5</td><td>(+) Add Half Jambs &amp; Soffit for Panel Opening (2&times;2.10 + 2.70) &times; 0.125</td><td class="est-num">1</td><td class="est-num">6.90</td><td class="est-num">0.125</td><td class="est-num">+0.863</td></tr>
+                <tr class="est-total-row"><th colspan="5">Net 12 mm Internal Plaster (@ &#8377;295/m&sup2; = &#8377;17,715.64)</th><th class="est-num">60.053 m&sup2;</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Trace the inner perimeter of both rooms (10.0m + 11.6m = 21.6m) and mark opening deductions.
           
@@ -2548,13 +2731,25 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>11-e &mdash; RCC Work in the Column and Slab (Sub Structure and Super Structure)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Split RCC into <strong>Sub-structure (₹8,000/Cum)</strong> up to plinth top and <strong>Super-structure (₹10,000/Cum)</strong> above plinth.</div>
     <div class="exam-answer">
-            <h3>RCC Work in Columns &amp; Slabs (Sub- &amp; Super-Structure)</h3>
-<p>RCC is priced separately below plinth (<strong>₹8,000/m³</strong>) and above plinth (<strong>₹10,000/m³</strong> due to scaffolding/staging height):</p>
-<ul>
-  <li><strong>Sub-Structure:</strong> Footing pad/trapezoidal frustum volume + column pedestals up to plinth top + plinth beams.</li>
-  <li><strong>Super-Structure:</strong> Columns from plinth top to slab top + roof beams (measured below slab soffit) + roof slab (<code>Outer Length &times; Outer Breadth &times; Thickness</code>).</li>
-  <li><strong>Formwork &amp; Steel:</strong> Measured separately under IS 1200 (shuttering in m²; reinforcement steel in kg/MT via BBS @ ~115–130 kg/m³ for columns/beams).</li>
-</ul>
+            <h3>RCC Measurement Sheet (Sub-Structure &#8377;8,000/m&sup3; &amp; Super-Structure &#8377;10,000/m&sup3;)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q11e">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>H / D (m)</th><th>Qty (m&sup3;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">A1</td><td>Footing Rectangular Base (1.80 &times; 1.80 &times; 0.15 m)</td><td class="est-num">6</td><td class="est-num">1.80</td><td class="est-num">1.80</td><td class="est-num">0.15</td><td class="est-num">2.916</td></tr>
+                <tr><td class="est-num">A2</td><td>Footing Tapered Frustum: (0.45/3)(3.24 + 0.09 + &radic;(3.24&times;0.09)) = 0.5805 m&sup3; each</td><td class="est-num">6</td><td class="est-num" colspan="3">Frustum (A<sub>1</sub>=3.24, A<sub>2</sub>=0.09, h=0.45)</td><td class="est-num">3.483</td></tr>
+                <tr><td class="est-num">A3</td><td>Column Stems below Plinth Beam (250 &times; 250 &times; 900 mm)</td><td class="est-num">6</td><td class="est-num">0.25</td><td class="est-num">0.25</td><td class="est-num">0.90</td><td class="est-num">0.338</td></tr>
+                <tr><td class="est-num">A4</td><td>Plinth Beams (2 &times; 6.55 + 3 &times; 2.50 = 20.60 m &times; 0.25 &times; 0.45)</td><td class="est-num">1</td><td class="est-num">20.60</td><td class="est-num">0.25</td><td class="est-num">0.45</td><td class="est-num">2.318</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal 4A: RCC up to Plinth (@ &#8377;8,000/m&sup3; = &#8377;72,432.00)</th><th class="est-num">9.054 m&sup3;</th></tr>
+                <tr><td class="est-num">B1</td><td>Superstructure Columns (Plinth to Beam Soffit)</td><td class="est-num">6</td><td class="est-num">0.25</td><td class="est-num">0.25</td><td class="est-num">3.10</td><td class="est-num">1.163</td></tr>
+                <tr><td class="est-num">B2</td><td>Roof Beams (20.60 m &times; 0.25 &times; 0.60 m)</td><td class="est-num">1</td><td class="est-num">20.60</td><td class="est-num">0.25</td><td class="est-num">0.60</td><td class="est-num">3.090</td></tr>
+                <tr><td class="est-num">B3</td><td>Roof Slab (Outer 6.55 &times; 3.00 &times; 0.10 m)</td><td class="est-num">1</td><td class="est-num">6.55</td><td class="est-num">3.00</td><td class="est-num">0.10</td><td class="est-num">1.965</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal 4B: RCC above Plinth (@ &#8377;10,000/m&sup3; = &#8377;62,180.00)</th><th class="est-num">6.218 m&sup3;</th></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the tapered footing frustum (1.8×1.8 base, 0.25×0.25 col) and label Sub vs Super levels at Plinth.
           
@@ -2635,26 +2830,27 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
       data-hotspot="dwg" data-title="Drawing Room (5.00m × 5.00m)" data-desc="Floor area = 25.00 m². Connected to Verandah and Bedroom."/>
     <text x="121" y="214" text-anchor="middle" font-family="var(--font-mono)" font-size="10" font-weight="700" fill="var(--ink)">DWG ROOM</text>
     <text x="121" y="228" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--ink-muted)">5.00m × 5.00m</text>
-    <!-- Verandah 2.7 x 5.5 -->
+    <!-- Kitchen 2.7 x 5.1 -->
     <rect x="203" y="55" width="82" height="130" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.2"
-      data-hotspot="ver" data-title="Verandah (2.70m × 5.50m)" data-desc="Floor area = 14.85 m² (or net enclosed 13.77 m² per drawing)."/>
-    <text x="244" y="118" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink)">VERANDAH</text>
+      data-hotspot="ver" data-title="Kitchen (2.70m × 5.10m)" data-desc="Floor area = 13.77 m². 300mm enclosing walls."/>
+    <text x="244" y="118" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink)">KITCHEN</text>
     <text x="244" y="132" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--ink-muted)">2.70m × 5.10m</text>
-    <!-- Kitchen 2.7 x 3.9 -->
+    <!-- Toilet 2.7 x 3.9 -->
     <rect x="203" y="195" width="82" height="78" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.2"
-      data-hotspot="kit" data-title="Kitchen (2.70m × 3.90m)" data-desc="Floor area = 10.53 m². 300mm enclosing walls."/>
-    <text x="244" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink)">KITCHEN</text>
+      data-hotspot="kit" data-title="Toilet (2.70m × 3.90m)" data-desc="Floor area = 10.53 m². 300mm enclosing walls."/>
+    <text x="244" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink)">TOILET</text>
     <text x="244" y="246" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--ink-muted)">2.70m × 3.90m</text>
   </g>
   <g data-step="2">
-    <!-- Centre-line dashed overlay + T-junction markers -->
+    <!-- Centre-line dashed overlay + 6 T-junction markers -->
     <rect x="43.5" y="49.5" width="247" height="229" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="5 3" class="est-line-draw"/>
     <line x1="198" y1="49.5" x2="198" y2="278.5" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="5 3" class="est-line-draw"/>
     <line x1="43.5" y1="156" x2="198" y2="156" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="5 3" class="est-line-draw"/>
     <line x1="198" y1="190" x2="290.5" y2="190" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="5 3" class="est-line-draw"/>
-    <g fill="var(--accent)" data-hotspot="tjunc" data-title="4 T-Junctions (Half-Breadth Deductions)" data-desc="Net C/L = Total C/L − (4 × B/2) for each footing width and 300mm superstructure.">
+    <g fill="var(--accent)" data-hotspot="tjunc" data-title="6 T-Junctions (53.70 m Raw C/L)" data-desc="Net C/L = 53.70 − (6 × B/2) for each footing width and 300mm superstructure.">
       <circle cx="198" cy="49.5" r="4"/><circle cx="198" cy="278.5" r="4"/>
-      <circle cx="43.5" cy="156" r="4"/><circle cx="290.5" cy="190" r="4"/>
+      <circle cx="43.5" cy="156" r="4"/><circle cx="198" cy="156" r="4"/>
+      <circle cx="198" cy="190" r="4"/><circle cx="290.5" cy="190" r="4"/>
     </g>
     <line x1="38" y1="302" x2="296" y2="302" stroke="var(--accent)" stroke-width="1.2" marker-start="url(#cad-tick)" marker-end="url(#cad-tick)"/>
     <text x="167" y="317" text-anchor="middle" font-family="var(--font-mono)" font-size="10" font-weight="700" fill="var(--accent)">8.60 m OUTER WIDTH</text>
@@ -2669,15 +2865,15 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
     <text x="728" y="198" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ok)">GL ±0.00</text>
     <!-- Roof Slab -->
     <rect x="446" y="48" width="120" height="12" fill="url(#cad-conc)" stroke="var(--accent)" stroke-width="1.5"/>
-    <text x="576" y="58" font-family="var(--font-mono)" font-size="9.5" fill="var(--accent)" font-weight="700">120mm RCC Slab</text>
+    <text x="576" y="58" font-family="var(--font-mono)" font-size="9.5" fill="var(--accent)" font-weight="700">150mm RCC Slab</text>
     <!-- Superstructure 300mm -->
     <rect x="476" y="60" width="30" height="122" fill="url(#cad-brick)" stroke="var(--ink)" stroke-width="1.5"
-      data-hotspot="sup" data-title="300mm Superstructure Wall (3.50m H)" data-desc="Brickwork in CM 1:6 after deducting D, W &amp; Lintels."/>
-    <text x="518" y="122" font-family="var(--font-mono)" font-size="9.5" fill="var(--ink)">300mm Wall (3.50m H)</text>
+      data-hotspot="sup" data-title="300mm Superstructure Wall (3.00m H)" data-desc="Brickwork in CM 1:6 after deducting D1, D2, W1 &amp; W2."/>
+    <text x="518" y="122" font-family="var(--font-mono)" font-size="9.5" fill="var(--ink)">300mm Wall (3.00m H)</text>
     <!-- Plinth & DPC -->
     <rect x="470" y="182" width="42" height="22" fill="url(#cad-brick)" stroke="var(--ink)" stroke-width="1.3"/>
     <line x1="470" y1="182" x2="512" y2="182" stroke="var(--teal)" stroke-width="3"/>
-    <text x="520" y="186" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--teal)">40mm DPC @ Plinth (+0.60m)</text>
+    <text x="520" y="186" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--teal)">40mm DPC @ Plinth (+0.45m)</text>
     <!-- Stepped Brick Footings -->
     <rect x="462" y="212" width="58" height="22" fill="url(#cad-brick)" stroke="var(--ink)" stroke-width="1.2"/>
     <rect x="454" y="234" width="74" height="22" fill="url(#cad-brick)" stroke="var(--ink)" stroke-width="1.2"/>
@@ -2704,20 +2900,48 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>12-a &mdash; (a) Estimate the Brick Work in Sub-Structure as well as in Superstructure; and Flo...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> For any 4-room plan, compute <strong>Raw Centre-line (53.70m)</strong> once, then subtract <code>6 × (B / 2)</code> for each wall/footing width <code>B</code>.</div>
-    <div class="exam-answer"><h3>Part (a): Measurement Sheet &amp; Abstract (Centre-line Method)</h3>
-            <div class="formula-box">Raw C/L = 2(8.30) + 2(9.60) + 9.60 + 5.30 + 3.00 = 53.70 m | T-Junctions (n) = 6</div>
-            <table class="exam-table">
-              <tr><th>S.No.</th><th>Item</th><th>Net C/L (m)</th><th>B (m)</th><th>H/D (m)</th><th>Qty</th></tr>
-              <tr><td>1</td><td>Brickwork Sub-structure: Step 2 (0.90m)</td><td>53.70 - 6(0.45) = 51.00</td><td>0.90</td><td>0.15</td><td>6.885 Cum</td></tr>
-              <tr><td>2</td><td>Brickwork Sub-structure: Step 1 (0.60m)</td><td>53.70 - 6(0.30) = 51.90</td><td>0.60</td><td>0.15</td><td>4.671 Cum</td></tr>
-              <tr><td>3</td><td>Brickwork Sub-structure: Stem + Plinth (0.30m)</td><td>53.70 - 6(0.15) = 52.80</td><td>0.30</td><td>1.20</td><td>19.008 Cum</td></tr>
-              <tr><th colspan="5">Total Brickwork in Sub-structure (@ ₹6,000/Cum = ₹1,83,384)</th><th>30.564 Cum</th></tr>
-              <tr><td>4</td><td>Brickwork Super-structure (Gross)</td><td>52.80</td><td>0.30</td><td>3.00</td><td>47.520 Cum</td></tr>
-              <tr><td>(-)</td><td>Deductions: 3×W1(2×1.2) + W2(1×0.6) + 2×D1(1×2.1) + 2×D2(0.8×2.1)</td><td>—</td><td>0.30</td><td>—</td><td>-4.608 Cum</td></tr>
-              <tr><th colspan="5">Net Brickwork in Super-structure (@ ₹6,000/Cum = ₹2,57,472)</th><th>42.912 Cum</th></tr>
-              <tr><td>5</td><td>Flooring (Rooms Only): Bed(20.00) + Dwg(25.00) + Kit(13.77) + Toi(10.53)</td><td>—</td><td>—</td><td>—</td><td><strong>69.30 Sqm</strong></td></tr>
+    <div class="exam-answer"><h3>Part (a): Bill of Quantities (Measurement Sheet) &amp; Abstract of Cost</h3>
+            <div class="formula-box">Raw C/L = 2(8.30) + 2(9.60) + 9.60 + 5.30 + 3.00 = 53.70 m | T-Junctions (n<sub>T</sub>) = 6</div>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q12-boq">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>Net C/L / L (m)</th><th>B (m)</th><th>H / D (m)</th><th>Qty</th><th>Unit</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1.1</td><td>Sub-structure BW: Step 2 (0.90 m) &mdash; 53.70 &minus; 6(0.45)</td><td class="est-num">1</td><td class="est-num">51.00</td><td class="est-num">0.90</td><td class="est-num">0.15</td><td class="est-num">6.885</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">1.2</td><td>Sub-structure BW: Step 1 (0.60 m) &mdash; 53.70 &minus; 6(0.30)</td><td class="est-num">1</td><td class="est-num">51.90</td><td class="est-num">0.60</td><td class="est-num">0.15</td><td class="est-num">4.671</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">1.3</td><td>Sub-structure BW: Stem + Plinth (0.30 m) &mdash; 53.70 &minus; 6(0.15)</td><td class="est-num">1</td><td class="est-num">52.80</td><td class="est-num">0.30</td><td class="est-num">1.20</td><td class="est-num">19.008</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 1: Brickwork in Sub-Structure</th><th class="est-num">30.564</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">2.1</td><td>Superstructure Brickwork Gross (300 mm wall)</td><td class="est-num">1</td><td class="est-num">52.80</td><td class="est-num">0.30</td><td class="est-num">3.00</td><td class="est-num">47.520</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.2</td><td>(&minus;) Deduct Window W1 (2.00 &times; 1.20 m)</td><td class="est-num">&minus;3</td><td class="est-num">2.00</td><td class="est-num">0.30</td><td class="est-num">1.20</td><td class="est-num">&minus;2.160</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.3</td><td>(&minus;) Deduct Window W2 (1.00 &times; 0.60 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.00</td><td class="est-num">0.30</td><td class="est-num">0.60</td><td class="est-num">&minus;0.180</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.4</td><td>(&minus;) Deduct Door D1 (1.00 &times; 2.10 m)</td><td class="est-num">&minus;2</td><td class="est-num">1.00</td><td class="est-num">0.30</td><td class="est-num">2.10</td><td class="est-num">&minus;1.260</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2.5</td><td>(&minus;) Deduct Door D2 (0.80 &times; 2.10 m)</td><td class="est-num">&minus;2</td><td class="est-num">0.80</td><td class="est-num">0.30</td><td class="est-num">2.10</td><td class="est-num">&minus;1.008</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 2: Net Brickwork in Superstructure</th><th class="est-num">42.912</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">3.1</td><td>Flooring &mdash; Bedroom</td><td class="est-num">1</td><td class="est-num">5.00</td><td class="est-num">4.00</td><td class="est-num">&mdash;</td><td class="est-num">20.00</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">3.2</td><td>Flooring &mdash; Drawing Room</td><td class="est-num">1</td><td class="est-num">5.00</td><td class="est-num">5.00</td><td class="est-num">&mdash;</td><td class="est-num">25.00</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">3.3</td><td>Flooring &mdash; Kitchen</td><td class="est-num">1</td><td class="est-num">5.10</td><td class="est-num">2.70</td><td class="est-num">&mdash;</td><td class="est-num">13.77</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">3.4</td><td>Flooring &mdash; Toilet</td><td class="est-num">1</td><td class="est-num">3.90</td><td class="est-num">2.70</td><td class="est-num">&mdash;</td><td class="est-num">10.53</td><td>m&sup2;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal Item 3: Net Room Flooring</th><th class="est-num">69.30</th><th>m&sup2;</th></tr>
+              </tbody>
             </table>
-            <p><strong>Abstract Total:</strong> Sub (₹1,83,384) + Super (₹2,57,472) + Flooring (69.30 &times; ₹1,000 = ₹69,300) = <strong>₹5,10,156.00</strong>.<br><em>Conditional Separate Item:</em> Door sills (2&times;D1 + 2&times;D2 = 3.60 &times; 0.30 = 1.08 Sqm @ ₹1,000 = ₹1,080) are shown separately because Q1(a) does not specify sill finishing under Flooring (if included: 70.38 Sqm &rarr; ₹5,11,236.00).</p>
+            </div>
+            <h3>Abstract of Estimated Cost</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q12-abs">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>Net Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Brick Work in Sub-Structure</td><td class="est-num">30.564</td><td>Cum</td><td class="est-num">6,000.00</td><td class="est-num">1,83,384.00</td></tr>
+                <tr><td class="est-num">2</td><td>Brick Work in Superstructure</td><td class="est-num">42.912</td><td>Cum</td><td class="est-num">6,000.00</td><td class="est-num">2,57,472.00</td></tr>
+                <tr><td class="est-num">3</td><td>Flooring Work (Rooms Only)</td><td class="est-num">69.30</td><td>Sqm</td><td class="est-num">1,000.00</td><td class="est-num">69,300.00</td></tr>
+                <tr class="est-total-row"><th colspan="5">Grand Total Abstract (Rooms Only)</th><th class="est-num">&#8377;5,10,156.00</th></tr>
+                <tr><td class="est-num"><em>3b</em></td><td><em>Conditional Separate Item: Door Sills (2&times;D1 + 2&times;D2 = 3.60 &times; 0.30 m)</em></td><td class="est-num">1.08</td><td>Sqm</td><td class="est-num">1,000.00</td><td class="est-num">1,080.00</td></tr>
+                <tr><td colspan="5"><em>Total if sills are included under Flooring (70.38 Sqm):</em></td><td class="est-num"><strong>&#8377;5,11,236.00</strong></td></tr>
+              </tbody>
+            </table>
+            </div>
             <h3>Part (b): Centre-line vs Long-Wall Short-Wall</h3>
             <ul>
               <li><strong>Centre-line:</strong> Very fast for uniform walls; requires careful <code>B/2</code> deduction at T-junctions; tricky when footing widths vary.</li>
@@ -2947,22 +3171,55 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <div class="recall-banner">Active Recall Mode — Work out the formula/table mentally, then click "Reveal Answer".</div>
           <h4>13-a &mdash; Based on the sketch enclosed prepare a detailed bill of quantity and Abstract of c...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Using rates from Sheet 3/4, work out <strong>any two</strong> items cleanly in Measurement + Abstract format.</div>
-    <div class="exam-answer"><h3>BOQ &amp; Abstract (Using Sheet 3/4 Rates)</h3><p><span class="ep-tag ep-assumption">Rate-Table &amp; Drawing Notes</span> (1) Sheet 3/4 supplies <code>RCC 1:1.5:3 = ₹7,000/m&sup3;</code> (nominal M20), not an M25 design mix; it is used above as the closest supplied exam rate. (2) Steel (<code>₹64.05/kg</code>) and Shuttering (<code>₹400/m&sup2;</code>, if billed separately) are excluded from ₹7,000/m&sup3;. (3) *120 mm slab thickness and door/window sizes (D = 1.0&times;2.1 m, W = 1.5&times;1.2 m) are assumed as they are unprinted on Sheet 4/4.</p>
-            <table class="exam-table">
-              <tr><th>Item</th><th>Work Description</th><th>Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td><strong>(a)</strong></td><td>Earthwork in Excavation (6 col pits 1.3&times;1.3&times;1.0 = 10.14 + wall trenches 19.16&times;0.8&times;1.0 = 15.328)</td><td><strong>25.468 Cum</strong></td><td>146.50</td><td><strong>3,731.06</strong></td></tr>
-              <tr><td><strong>(b)</strong></td><td>1st Class Brickwork in Superstructure CM(1:6) (31.16 m clear &times; 0.23 &times; 2.88 m* &minus; 2D &minus; 2W assumed*)</td><td><strong>18.846 Cum</strong></td><td>6,107.15</td><td><strong>1,15,095.35</strong></td></tr>
-              <tr><td><strong>(c)</strong></td><td>RCC in Foundation M25* (6 sloped footings 6&times;0.3695 = 2.217 + 6 necks 0.405 = 2.622 Cum; Sheet 3/4 uses 1:1.5:3 rate)</td><td><strong>2.622 Cum</strong></td><td>7,000.00</td><td><strong>18,354.00</strong></td></tr>
-              <tr><td><strong>(d)</strong></td><td>RCC M25* in Slab (7.69&times;6.46&times;0.12 = 5.961) &amp; 6 Cols (0.3&times;0.3&times;2.88 = 1.555) + Steel @115 kg/Cum (864.34 kg &times; ₹64.05)</td><td><strong>7.516 Cum + 864.34 kg</strong></td><td>7,000 + 64.05/kg</td><td><strong>1,07,972.98</strong></td></tr>
-              <tr><td><strong>(e)</strong></td><td>1st Class Brickwork up to Plinth CM(1:6) (31.16 m &times; [0.6&times;0.3 + 0.5&times;0.3 + 0.4&times;0.6 = 0.57 m&sup2;])</td><td><strong>17.761 Cum</strong></td><td>4,646.50</td><td><strong>82,527.42</strong></td></tr>
+    <div class="exam-answer"><h3>1. Detailed Bill of Quantities (Measurement Sheet)</h3><p><span class="ep-tag ep-assumption">Rate-Table &amp; Drawing Notes</span> (1) Sheet 3/4 supplies <code>RCC 1:1.5:3 = &#8377;7,000/m&sup3;</code> (nominal M20), not an M25 design mix; it is used below as the closest supplied exam rate. (2) Steel (<code>&#8377;64.05/kg</code>) and Shuttering (<code>&#8377;400/m&sup2;</code>, if billed separately) are excluded from &#8377;7,000/m&sup3;. (3) *120 mm slab thickness and door/window sizes (D = 1.0&times;2.1 m, W = 1.5&times;1.2 m) are assumed as they are unprinted on Sheet 4/4.</p>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q13-boq">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>H / D (m)</th><th>Qty</th><th>Unit</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">a1</td><td>Earthwork &mdash; 6 Column Pits (1.30 &times; 1.30 &times; 1.00 m)</td><td class="est-num">6</td><td class="est-num">1.30</td><td class="est-num">1.30</td><td class="est-num">1.00</td><td class="est-num">10.140</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">a2</td><td>Earthwork &mdash; Wall Trenches between Column Pits</td><td class="est-num">1</td><td class="est-num">19.16</td><td class="est-num">0.80</td><td class="est-num">1.00</td><td class="est-num">15.328</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (a): Earthwork in Excavation</th><th class="est-num">25.468</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">b1</td><td>1st Class Brickwork Superstructure Gross (230 mm walls)</td><td class="est-num">1</td><td class="est-num">31.16</td><td class="est-num">0.23</td><td class="est-num">2.88</td><td class="est-num">20.640</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">b2</td><td>(&minus;) Deduct Assumed Doors D (1.00 &times; 2.10 m)*</td><td class="est-num">&minus;2</td><td class="est-num">1.00</td><td class="est-num">0.23</td><td class="est-num">2.10</td><td class="est-num">&minus;0.966</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">b3</td><td>(&minus;) Deduct Assumed Windows W (1.50 &times; 1.20 m)*</td><td class="est-num">&minus;2</td><td class="est-num">1.50</td><td class="est-num">0.23</td><td class="est-num">1.20</td><td class="est-num">&minus;0.828</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (b): Net Brickwork in Superstructure (CM 1:6)</th><th class="est-num">18.846</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">c1</td><td>RCC Foundation &mdash; 6 Sloped Footings (0.3695 m&sup3; each)</td><td class="est-num">6</td><td class="est-num" colspan="3">Pad + Frustum (Sec B-B)</td><td class="est-num">2.217</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">c2</td><td>RCC Foundation &mdash; 6 Column Necks (300 &times; 300 &times; 750 mm)</td><td class="est-num">6</td><td class="est-num">0.30</td><td class="est-num">0.30</td><td class="est-num">0.75</td><td class="est-num">0.405</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (c): RCC in Foundation</th><th class="est-num">2.622</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">d1</td><td>RCC Roof Slab (Outer 7.69 &times; 6.46 &times; 0.12 m*)</td><td class="est-num">1</td><td class="est-num">7.69</td><td class="est-num">6.46</td><td class="est-num">0.12</td><td class="est-num">5.961</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">d2</td><td>RCC Superstructure Columns (300 &times; 300 &times; 2880 mm)</td><td class="est-num">6</td><td class="est-num">0.30</td><td class="est-num">0.30</td><td class="est-num">2.88</td><td class="est-num">1.555</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (d): RCC Slab &amp; Columns (+ Steel @ 115 kg/m&sup3; = 864.34 kg)</th><th class="est-num">7.516</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">e1</td><td>Brickwork up to Plinth &mdash; Step 1 (600 &times; 300 mm)</td><td class="est-num">1</td><td class="est-num">31.16</td><td class="est-num">0.60</td><td class="est-num">0.30</td><td class="est-num">5.609</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">e2</td><td>Brickwork up to Plinth &mdash; Step 2 (500 &times; 300 mm)</td><td class="est-num">1</td><td class="est-num">31.16</td><td class="est-num">0.50</td><td class="est-num">0.30</td><td class="est-num">4.674</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">e3</td><td>Brickwork up to Plinth &mdash; Plinth Wall (400 &times; 600 mm)</td><td class="est-num">1</td><td class="est-num">31.16</td><td class="est-num">0.40</td><td class="est-num">0.60</td><td class="est-num">7.478</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (e): 1st Class Brickwork up to Plinth (CM 1:6)</th><th class="est-num">17.761</th><th>m&sup3;</th></tr>
+              </tbody>
             </table>
-            <p><em>Exam Tip:</em> Attempt any two (e.g., (a) Excavation + (b) Superstructure Brickwork) with full No.×L×B×D rows.</p></div>
-    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (7.69m × 6.46m) and show Sec A-A (stepped wall) & Sec B-B (sloped col footing).
+            </div>
+            <h3>2. Abstract of Estimated Cost (Sheet 3/4 Rates; Attempt Any Two)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q13-abs">
+              <thead>
+                <tr><th>Item</th><th>Work Description</th><th>Net Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>(a)</strong></td><td>Earthwork in Excavation (col pits + wall trenches)</td><td class="est-num"><strong>25.468</strong></td><td>Cum</td><td class="est-num">146.50</td><td class="est-num"><strong>3,731.06</strong></td></tr>
+                <tr><td><strong>(b)</strong></td><td>1st Class Brickwork in Superstructure CM (1:6)</td><td class="est-num"><strong>18.846</strong></td><td>Cum</td><td class="est-num">6,107.15</td><td class="est-num"><strong>1,15,095.35</strong></td></tr>
+                <tr><td><strong>(c)</strong></td><td>RCC in Foundation (Sheet 3/4 1:1.5:3 rate)</td><td class="est-num"><strong>2.622</strong></td><td>Cum</td><td class="est-num">7,000.00</td><td class="est-num"><strong>18,354.00</strong></td></tr>
+                <tr><td><strong>(d)</strong></td><td>RCC in Slab &amp; 6 Cols (7.516 m&sup3; &times; &#8377;7,000) + Steel (864.34 kg &times; &#8377;64.05)</td><td class="est-num"><strong>7.516 + 864.34</strong></td><td>Cum + kg</td><td class="est-num">7,000 + 64.05</td><td class="est-num"><strong>1,07,972.98</strong></td></tr>
+                <tr><td><strong>(e)</strong></td><td>1st Class Brickwork up to Plinth CM (1:6)</td><td class="est-num"><strong>17.761</strong></td><td>Cum</td><td class="est-num">4,646.50</td><td class="est-num"><strong>82,527.42</strong></td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p><em>Exam Tip:</em> Attempt any two items (e.g., (a) Excavation + (b) Superstructure Brickwork) with full Measurement + Abstract tables.</p></div>
+    <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 2-room plan (7.69m &times; 6.46m) and show Sec A-A (stepped wall) &amp; Sec B-B (sloped col footing).
           
           </div>
     
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting crank extra length (+0.42D), hook allowance (9d each), or bend deductions (90&deg; = 2d), or using d&sup2;/162 in cm instead of mm.</div>
-          <div class="code-source">Source: IS 2502:1963 (Code of Practice for Bending and Fixing of Bars for Concrete Reinforcement)</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Forgetting to deduct column pit widths from wall trench lengths, mixing up superstructure (&#8377;6,107.15) and plinth (&#8377;4,646.50) brickwork rates on Sheet 3/4, or omitting opening deductions &gt; 0.10 m&sup2;.</div>
+          <div class="code-source">Source: IS 1200 Parts 1, 2 &amp; 3 &middot; Dec 2022 Sheet 3/4 &amp; 4/4</div>
           <div class="key-chips"><span class="key-chip">2 Rooms 3×6 &amp; 4×6</span><span class="key-chip">6 Cols 300×300</span><span class="key-chip">Steel 115 kg/Cum</span></div>
           <hr class="ans-divider">
           </div>
@@ -3084,17 +3341,41 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
           <h4>14-a &mdash; Prepare an cost estimate using Bill of Quantity and Abstract of cost format for th...</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Always update the DSR rate first: <code>New Rate = DSR × (Current BCI / DSR BCI) = 4000 × (110 / 104) = ₹4,230.77/Cum</code>, then add 5% contingencies.</div>
     <div class="exam-answer"><h3>1. BCI Rate Update</h3>
-            <div class="formula-box">Updated Rate = ₹4,000 × (110 / 104) = ₹4,230.77 / Cum</div>
-            <h3>2. Abstract of Cost (Option b: Superstructure Brickwork)</h3>
-            <table class="exam-table">
-              <tr><th>Item</th><th>Approx. Net Qty</th><th>Updated Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td>1. GF Walls (Net C/L = 53.00 &minus; 10&times;0.15 = 51.50 m &times; 0.30 &times; 3.10 m = 47.895 m&sup3;)</td><td>47.895 Cum</td><td>—</td><td>—</td></tr>
-              <tr><td>2. Less Openings: 5D (1.2&times;2.1) + 1D1 (0.9&times;2.0) + 6W (1.5&times;1.4) + 3V (0.6&times;0.45) = 27.81 m&sup2; &times; 0.30</td><td>&minus;8.343 Cum</td><td>—</td><td>—</td></tr>
-              <tr><td>3. Net GF Walls + Parapet (~26.60&times;0.30&times;0.70 = 5.586) + Mumty (~12.80&times;0.30&times;2.50 less D,W = 8.214)</td><td><strong>53.352 Cum</strong></td><td>4,230.77</td><td><strong>2,25,720.04</strong></td></tr>
-              <tr><td>Add Contingencies @ 5%</td><td>5%</td><td>—</td><td>11,286.00</td></tr>
-              <tr><th colspan="3">Grand Total Estimate (Note: 300 mm inferred from Section AB vs &ldquo;30 mm&rdquo; Plan typo)</th><th>₹2,37,006.04</th></tr>
+            <div class="formula-box">Updated Rate = &#8377;4,000 &times; (110 / 104) = &#8377;4,230.77 / Cum</div>
+            <h3>2. Bill of Quantities / Measurement Sheet (Option b: Superstructure Brickwork)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q14-boq">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>L (m)</th><th>B (m)</th><th>H (m)</th><th>Qty</th><th>Unit</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>GF Walls Gross (Net C/L = 53.00 &minus; 10 &times; 0.15 = 51.50 m)</td><td class="est-num">1</td><td class="est-num">51.50</td><td class="est-num">0.30</td><td class="est-num">3.10</td><td class="est-num">47.895</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2a</td><td>(&minus;) Deduct Doors D (1.20 &times; 2.10 m)</td><td class="est-num">&minus;5</td><td class="est-num">1.20</td><td class="est-num">0.30</td><td class="est-num">2.10</td><td class="est-num">&minus;3.780</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2b</td><td>(&minus;) Deduct Door D1 (0.90 &times; 2.00 m)</td><td class="est-num">&minus;1</td><td class="est-num">0.90</td><td class="est-num">0.30</td><td class="est-num">2.00</td><td class="est-num">&minus;0.540</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2c</td><td>(&minus;) Deduct Windows W (1.50 &times; 1.40 m)</td><td class="est-num">&minus;6</td><td class="est-num">1.50</td><td class="est-num">0.30</td><td class="est-num">1.40</td><td class="est-num">&minus;3.780</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">2d</td><td>(&minus;) Deduct Ventilators V (0.60 &times; 0.45 m)</td><td class="est-num">&minus;3</td><td class="est-num">0.60</td><td class="est-num">0.30</td><td class="est-num">0.45</td><td class="est-num">&minus;0.243</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">3</td><td>Terrace Parapet Wall (0.70 m height)</td><td class="est-num">1</td><td class="est-num">26.60</td><td class="est-num">0.30</td><td class="est-num">0.70</td><td class="est-num">5.586</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">4a</td><td>Terrace Mumty Walls Gross (2.50 m height)</td><td class="est-num">1</td><td class="est-num">12.80</td><td class="est-num">0.30</td><td class="est-num">2.50</td><td class="est-num">9.600</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">4b</td><td>(&minus;) Deduct Mumty Door D (1.20 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.20</td><td class="est-num">0.30</td><td class="est-num">2.10</td><td class="est-num">&minus;0.756</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">4c</td><td>(&minus;) Deduct Mumty Window W (1.50 &times; 1.40 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.50</td><td class="est-num">0.30</td><td class="est-num">1.40</td><td class="est-num">&minus;0.630</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Total Net Brickwork in Superstructure (GF + Parapet + Mumty)</th><th class="est-num">53.352</th><th>m&sup3;</th></tr>
+              </tbody>
             </table>
-            <p><em>Note:</em> For Option (a) Sub-structure, measure plinth (0.60m) + 3 foundation steps (0.40, 0.50, 0.60 × 0.30m) at ₹4,230.77/Cum + 5% contingencies.</p></div>
+            </div>
+            <h3>3. Abstract of Estimated Cost (Option b: Superstructure Brickwork)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q14-abs">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>Net Qty</th><th>Unit</th><th>Updated Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="est-num">1</td><td>Brickwork in Superstructure (GF + Parapet + Mumty, CM)</td><td class="est-num"><strong>53.352</strong></td><td>Cum</td><td class="est-num">4,230.77</td><td class="est-num"><strong>2,25,720.04</strong></td></tr>
+                <tr><td class="est-num">2</td><td>Add Contingencies @ 5%</td><td class="est-num">5%</td><td>&mdash;</td><td class="est-num">&mdash;</td><td class="est-num">11,286.00</td></tr>
+                <tr class="est-total-row"><th colspan="5">Grand Total Estimate (300 mm inferred from Sec A-B vs &ldquo;30 mm&rdquo; Plan typo)</th><th class="est-num">&#8377;2,37,006.04</th></tr>
+              </tbody>
+            </table>
+            </div>
+            <p><em>Note:</em> For Option (a) Sub-structure, measure plinth (0.60m) + 3 foundation steps (0.40, 0.50, 0.60 &times; 0.30m) at &#8377;4,230.77/Cum + 5% contingencies.</p></div>
     <div class="sketch-guide"><strong>Exam Sketch Tip:</strong> Draw the 5-room plan + Section A-B showing 0.70m parapet, 3.10m wall, 0.60m plinth, and 3 foundation steps.
           
           </div>
@@ -3145,23 +3426,56 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
               <li><strong>Net Centerline Length (Superstructure, w = 0.23 m):</strong> <code>24.00 &minus; 4 &times; (0.23 / 2) = 24.00 &minus; 0.46 = <strong>23.54 m</strong></code>.</li>
               <li><strong>Net C/L for Foundation Trench (assume W = 0.80 m, D = 0.90 m):</strong> <code>24.00 &minus; 4 &times; (0.80 / 2) = <strong>22.40 m</strong></code>.</li>
             </ul>
-            <h3>2. Detailed Bill of Quantities &amp; Abstract of Cost (All 6 Items Solved)</h3>
-            <table class="exam-table">
-              <tr><th>Item</th><th>Dimensions / Deductions</th><th>Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
-              <tr><td><strong>(a) Earthwork in Excavation</strong></td><td>22.40 m &times; 0.80 m &times; 0.90 m (assumed trench)</td><td><strong>16.13 cum</strong></td><td>220</td><td><strong>3,549</strong></td></tr>
-              <tr><td><strong>(b) 1st Class Brickwork in Foundation</strong></td><td>Per-course C/L (4 T-junctions): 600 mm (22.80&times;0.60&times;0.30 = 4.104) + 450 mm (23.10&times;0.45&times;0.30 = 3.1185) + 300 mm plinth (23.40&times;0.30&times;0.45 = 3.159)</td><td><strong>10.3815 cum</strong></td><td>7,550</td><td><strong>78,380.33</strong></td></tr>
-              <tr><td><strong>(c) 1st Class Brickwork in Superstructure</strong></td><td>Gross: 23.54 &times; 0.23 &times; 3.30 = 17.87 cum; Less openings (2 D1 + 1 D2 + 2 W1 + 1 W2 = 11.535 m&sup2; &times; 0.23 = 2.65 cum)</td><td><strong>15.22 cum</strong></td><td>7,550</td><td><strong>1,14,911</strong></td></tr>
-              <tr><td><strong>(d) Flooring (Carpet Area)</strong></td><td>Drawing (2.77&times;3.77 = 10.44) + Toilet (1.77&times;1.77 = 3.13) + Kitchen (1.77&times;2.00 = 3.54)</td><td><strong>17.11 sqm</strong></td><td>2,275</td><td><strong>38,925</strong></td></tr>
-              <tr><td><strong>(e) RCC in Slab (M-25)</strong></td><td>Outer Plan: 5.23 m &times; 4.23 m &times; 0.12 m (assumed 120 mm slab)</td><td><strong>2.65 cum</strong></td><td>8,775</td><td><strong>23,254</strong></td></tr>
-              <tr><td><strong>(f) 50 mm DPC (1:2:4)</strong></td><td>(23.54 m &minus; sill openings 2&times;1.00 &minus; 0.75 = 20.79 m) &times; 0.23 m</td><td><strong>4.78 sqm</strong></td><td>250</td><td><strong>1,195</strong></td></tr>
+            <h3>2. Detailed Bill of Quantities (Measurement Sheet &mdash; Centre-Line Method)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q15-boq">
+              <thead>
+                <tr><th>S.No.</th><th>Description of Item</th><th>No.</th><th>Net C/L / L (m)</th><th>B (m)</th><th>H / D (m)</th><th>Qty</th><th>Unit</th></tr>
+              </thead>
+              <tbody>
+                <tr class="est-total-row"><td class="est-num">(a)</td><td><strong>Earthwork in Excavation</strong> (Net C/L 24.00 &minus; 4&times;0.40, assumed trench)</td><td class="est-num">1</td><td class="est-num">22.40</td><td class="est-num">0.80</td><td class="est-num">0.90</td><td class="est-num"><strong>16.13</strong></td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">(b1)</td><td>Foundation BW &mdash; 600 mm Step (24.00 &minus; 4&times;0.30)</td><td class="est-num">1</td><td class="est-num">22.80</td><td class="est-num">0.60</td><td class="est-num">0.30</td><td class="est-num">4.104</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">(b2)</td><td>Foundation BW &mdash; 450 mm Step (24.00 &minus; 4&times;0.225)</td><td class="est-num">1</td><td class="est-num">23.10</td><td class="est-num">0.45</td><td class="est-num">0.30</td><td class="est-num">3.119</td><td>m&sup3;</td></tr>
+                <tr><td class="est-num">(b3)</td><td>Plinth BW &mdash; 300 mm Step (24.00 &minus; 4&times;0.15)</td><td class="est-num">1</td><td class="est-num">23.40</td><td class="est-num">0.30</td><td class="est-num">0.45</td><td class="est-num">3.159</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (b): 1st Class Brickwork in Foundation (Exact = 10.3815 m&sup3;)</th><th class="est-num">10.382</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">(c1)</td><td>Superstructure Brickwork Gross (24.00 &minus; 4&times;0.115 = 23.54 m)</td><td class="est-num">1</td><td class="est-num">23.54</td><td class="est-num">0.23</td><td class="est-num">3.30</td><td class="est-num">17.867</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">(c2)</td><td>(&minus;) Deduct Door D1 (1.00 &times; 2.10 m)</td><td class="est-num">&minus;2</td><td class="est-num">1.00</td><td class="est-num">0.23</td><td class="est-num">2.10</td><td class="est-num">&minus;0.966</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">(c3)</td><td>(&minus;) Deduct Door D2 (0.75 &times; 2.10 m)</td><td class="est-num">&minus;1</td><td class="est-num">0.75</td><td class="est-num">0.23</td><td class="est-num">2.10</td><td class="est-num">&minus;0.362</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">(c4)</td><td>(&minus;) Deduct Window W1 (1.80 &times; 1.20 m)</td><td class="est-num">&minus;2</td><td class="est-num">1.80</td><td class="est-num">0.23</td><td class="est-num">1.20</td><td class="est-num">&minus;0.994</td><td>m&sup3;</td></tr>
+                <tr class="est-deduct-row"><td class="est-num">(c5)</td><td>(&minus;) Deduct Window W2 (1.20 &times; 1.20 m)</td><td class="est-num">&minus;1</td><td class="est-num">1.20</td><td class="est-num">0.23</td><td class="est-num">1.20</td><td class="est-num">&minus;0.331</td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (c): Net Brickwork in Superstructure (Exact 15.214 &rarr; 15.22 m&sup3;)</th><th class="est-num">15.22</th><th>m&sup3;</th></tr>
+                <tr><td class="est-num">(d1)</td><td>Flooring &mdash; Drawing Room</td><td class="est-num">1</td><td class="est-num">2.77</td><td class="est-num">3.77</td><td class="est-num">&mdash;</td><td class="est-num">10.443</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">(d2)</td><td>Flooring &mdash; Toilet</td><td class="est-num">1</td><td class="est-num">1.77</td><td class="est-num">1.77</td><td class="est-num">&mdash;</td><td class="est-num">3.133</td><td>m&sup2;</td></tr>
+                <tr><td class="est-num">(d3)</td><td>Flooring &mdash; Kitchen</td><td class="est-num">1</td><td class="est-num">1.77</td><td class="est-num">2.00</td><td class="est-num">&mdash;</td><td class="est-num">3.540</td><td>m&sup2;</td></tr>
+                <tr class="est-total-row"><th colspan="6">Subtotal (d): Flooring (Carpet Area, 17.116 &rarr; 17.11 m&sup2;)</th><th class="est-num">17.11</th><th>m&sup2;</th></tr>
+                <tr class="est-total-row"><td class="est-num">(e)</td><td><strong>RCC in Slab (M-25)</strong> &mdash; Outer Plan (assumed 120 mm slab)</td><td class="est-num">1</td><td class="est-num">5.23</td><td class="est-num">4.23</td><td class="est-num">0.12</td><td class="est-num"><strong>2.65</strong></td><td>m&sup3;</td></tr>
+                <tr class="est-total-row"><td class="est-num">(f)</td><td><strong>50 mm DPC (1:2:4)</strong> &mdash; Less sills (23.54 &minus; 2.00 &minus; 0.75)</td><td class="est-num">1</td><td class="est-num">20.79</td><td class="est-num">0.23</td><td class="est-num">&mdash;</td><td class="est-num"><strong>4.78</strong></td><td>m&sup2;</td></tr>
+              </tbody>
             </table>
+            </div>
+            <h3>3. Abstract of Estimated Cost (All 6 Items Priced; Attempt Any Four)</h3>
+            <div class="table-scroll">
+            <table class="exam-table est-num-table" id="est-tbl-q15-abs">
+              <thead>
+                <tr><th>Item</th><th>Description of Item</th><th>Net Qty</th><th>Unit</th><th>Rate (&#8377;)</th><th>Amount (&#8377;)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>(a)</strong></td><td>Earthwork in Excavation</td><td class="est-num"><strong>16.13</strong></td><td>cum</td><td class="est-num">220.00</td><td class="est-num"><strong>3,549.00</strong></td></tr>
+                <tr><td><strong>(b)</strong></td><td>1st Class Brickwork in Foundation (Centre-Line)</td><td class="est-num"><strong>10.3815</strong></td><td>cum</td><td class="est-num">7,550.00</td><td class="est-num"><strong>78,380.33</strong></td></tr>
+                <tr><td><strong>(c)</strong></td><td>1st Class Brickwork in Superstructure (Centre-Line)</td><td class="est-num"><strong>15.22</strong></td><td>cum</td><td class="est-num">7,550.00</td><td class="est-num"><strong>1,14,911.00</strong></td></tr>
+                <tr><td><strong>(d)</strong></td><td>Flooring (Drawing Room, Toilet &amp; Kitchen)</td><td class="est-num"><strong>17.11</strong></td><td>sqm</td><td class="est-num">2,275.00</td><td class="est-num"><strong>38,925.00</strong></td></tr>
+                <tr><td><strong>(e)</strong></td><td>RCC in Slab (M-25)</td><td class="est-num"><strong>2.65</strong></td><td>cum</td><td class="est-num">8,775.00</td><td class="est-num"><strong>23,254.00</strong></td></tr>
+                <tr><td><strong>(f)</strong></td><td>50 mm thick DPC (1:2:4)</td><td class="est-num"><strong>4.78</strong></td><td>sqm</td><td class="est-num">250.00</td><td class="est-num"><strong>1,195.00</strong></td></tr>
+              </tbody>
+            </table>
+            </div>
           </div>
           <div class="sketch-guide"><strong>Exam Sketch Guide:</strong> Draw the Centerline plan marking all 4 T-junctions (red dots), openings (D1, D2, W1, W2), and the stepped foundation wall section (800 mm trench &rarr; 600 &rarr; 450 &rarr; 300 &rarr; 230 mm superstructure).
             
           </div>
           
-          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Mixing up Earnest Money Deposit (~2% bid security) with Security Deposit (5&ndash;10% performance retention), or omitting Defect Liability Period (DLP) terms.</div>
-          <div class="code-source">Source: CPWD Works Manual &amp; General Financial Rules (GFR)</div>
+          <div class="exam-trap"><strong>Marks You Lose Here:</strong> Using a single Net C/L across all footing courses instead of recalculating <code>24.00 &minus; 4&times;(B/2)</code> for each width (800, 600, 450, 300, 230 mm), or forgetting to deduct door sills from DPC.</div>
+          <div class="code-source">Source: IS 1200 Parts 1, 2, 3 &amp; 11 &middot; Dec 2025 Q1 (AR 5.06)</div>
           <div class="key-chips">
             <span class="key-chip">Gross C/L = 24.00 m</span>
             <span class="key-chip">4 T-Junctions</span>
@@ -3306,7 +3620,7 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 
   <script src="./annotate.js?v=20261208i"></script>
   <script src="./core.js?v=20261209a"></script>
-  <script src="./est-story.js?v=20261209b" defer></script>
+  <script src="./est-story.js?v=20261209h" defer></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'estimating-costing' });
   </script>

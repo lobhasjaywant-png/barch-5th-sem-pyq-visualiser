@@ -12,17 +12,19 @@
   var isPlaying = false;
   var playbackRate = 1.0;
   var manualSeekUntil = 0;
+  var viewMode = 'split';
+  var activeTableSlot = 1;
   var audio = new Audio();
   audio.preload = 'auto';
 
   function loadDecks() {
     if (loadedPromise) return loadedPromise;
-    loadedPromise = fetch('./assets/audio/est/est-stories.json?v=20261209b')
+    loadedPromise = fetch('./assets/audio/est/est-stories.json?v=20261209h')
       .then(function (r) { return r.json(); })
       .then(function (data) {
         Object.keys(data).forEach(function (id) {
           var d = data[id];
-          d.audioUrl = './assets/audio/est/decks/' + id + '.mp3?v=20261209b';
+          d.audioUrl = './assets/audio/est/decks/' + id + '.mp3?v=20261209h';
           var totalChars = 0;
           d.segments.forEach(function (s) { totalChars += Math.max(20, s.text.length); });
           var acc = 0;
@@ -65,7 +67,14 @@
       '</div>' +
       '<div class="hsb-stage">' +
         '<div class="hsb-visual">' +
-          '<div class="hsb-slide-count est-num" id="estSlideCount">Slide 1 / 4</div>' +
+          '<div class="est-visual-top">' +
+            '<div class="hsb-slide-count est-num" id="estSlideCount">Slide 1 / 4</div>' +
+            '<div class="est-view-bar" id="estViewBar" style="display:none;">' +
+              '<button type="button" class="btn btn-sm est-view-btn is-active" data-est-view="split">Split</button>' +
+              '<button type="button" class="btn btn-sm est-view-btn" data-est-view="diagram">Diagram</button>' +
+              '<button type="button" class="btn btn-sm est-view-btn" data-est-view="table">Exam Table</button>' +
+            '</div>' +
+          '</div>' +
           '<div class="hsb-img-frame">' +
             '<button type="button" class="hsb-slide-nav hsb-slide-prev" id="estSlidePrev" aria-label="Previous slide">‹</button>' +
             '<div class="est-slide-stage" id="estSlideStage"></div>' +
@@ -110,6 +119,11 @@
     bar.querySelector('#estNextDeck').addEventListener('click', function () { stepDeck(1); });
     bar.querySelector('#estSlidePrev').addEventListener('click', function () { stepSlide(-1); });
     bar.querySelector('#estSlideNext').addEventListener('click', function () { stepSlide(1); });
+    bar.querySelector('#estViewBar').addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-est-view]');
+      if (!btn) return;
+      setViewMode(btn.getAttribute('data-est-view'));
+    });
     bar.querySelector('#estSpeed').addEventListener('change', function (e) {
       playbackRate = parseFloat(e.target.value) || 1.0;
       audio.playbackRate = playbackRate;
@@ -132,6 +146,45 @@
     else if (e.key === 'ArrowLeft') { e.preventDefault(); stepSlide(-1); }
     else if (e.key === ' ') { e.preventDefault(); togglePlay(); }
     else if (e.key === 'f' || e.key === 'F') { toggleFullscreen(); }
+    else if (e.key === 't' || e.key === 'T') {
+      var deck = DECKS[currentDeckId];
+      var seg = deck && deck.segments[currentSegIdx];
+      if (seg && seg.tableId) {
+        var order = ['split', 'table', 'diagram'];
+        setViewMode(order[(order.indexOf(viewMode) + 1) % order.length]);
+      }
+    }
+  }
+
+  function setViewMode(mode) {
+    viewMode = (mode === 'diagram' || mode === 'table') ? mode : 'split';
+    if (!bar) return;
+    bar.querySelectorAll('#estViewBar .est-view-btn').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-est-view') === viewMode);
+    });
+    var stage = bar.querySelector('#estSlideStage');
+    if (stage && stage.classList.contains('has-table')) {
+      stage.classList.remove('mode-split', 'mode-diagram', 'mode-table');
+      stage.classList.add('mode-' + viewMode);
+    }
+  }
+
+  function buildClonedTable(tableId, rowsHighlight) {
+    var srcTable = document.getElementById(tableId);
+    if (!srcTable) return null;
+    var tbl = srcTable.cloneNode(true);
+    tbl.removeAttribute('id');
+    tbl.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
+    if (Array.isArray(rowsHighlight) && rowsHighlight.length) {
+      var dataRows = tbl.querySelector('tbody')
+        ? Array.prototype.slice.call(tbl.querySelectorAll('tbody tr'))
+        : Array.prototype.slice.call(tbl.querySelectorAll('tr')).slice(1);
+      rowsHighlight.forEach(function (oneBased) {
+        var r = dataRows[oneBased - 1];
+        if (r) r.classList.add('est-row-focus');
+      });
+    }
+    return tbl;
   }
 
   function toggleFullscreen() {
@@ -141,16 +194,87 @@
     bar.querySelector('#estFsBtn').textContent = isFullscreen ? 'Compact' : 'Fullscreen';
   }
 
-  function renderSlide(deck, idx, dir) {
+  function renderSlide(deck, idx, dir, keepSlot) {
     if (idx < 0 || idx >= deck.segments.length) return;
     currentSegIdx = idx;
+    if (!keepSlot) activeTableSlot = 1;
     var seg = deck.segments[idx];
     var stage = bar.querySelector('#estSlideStage');
+    var viewBar = bar.querySelector('#estViewBar');
     var enterCls = dir === 'prev' ? 'est-slide-enter-prev' : 'est-slide-enter-next';
 
-    stage.classList.remove('est-slide-enter-next', 'est-slide-enter-prev');
+    stage.classList.remove('est-slide-enter-next', 'est-slide-enter-prev', 'has-table', 'mode-split', 'mode-diagram', 'mode-table');
     stage.classList.add(enterCls);
     stage.innerHTML = '';
+
+    var diagramHolder = stage;
+    if (seg.tableId) {
+      viewBar.style.display = 'flex';
+      setViewMode(viewMode);
+      stage.classList.add('has-table', 'mode-' + viewMode);
+
+      var diagPane = document.createElement('div');
+      diagPane.className = 'est-stage-diagram';
+      stage.appendChild(diagPane);
+      diagramHolder = diagPane;
+
+      var tblPane = document.createElement('div');
+      tblPane.className = 'est-stage-table';
+
+      var tblHead = document.createElement('div');
+      tblHead.className = 'est-stage-table-head';
+
+      var useSlot2 = (activeTableSlot === 2 && seg.tableId2);
+      var activeTid = useSlot2 ? seg.tableId2 : seg.tableId;
+      var activeRows = useSlot2 ? (seg.highlightRows2 || []) : (seg.highlightRows || []);
+
+      if (seg.tableId2) {
+        var tab1 = document.createElement('button');
+        tab1.type = 'button';
+        tab1.className = 'btn btn-sm est-tbl-tab' + (!useSlot2 ? ' is-active' : '');
+        tab1.textContent = seg.tableLabel || 'BOQ / Calculation';
+        tab1.addEventListener('click', function () {
+          if (activeTableSlot !== 1) {
+            activeTableSlot = 1;
+            renderSlide(deck, currentSegIdx, 'next', true);
+          }
+        });
+        var tab2 = document.createElement('button');
+        tab2.type = 'button';
+        tab2.className = 'btn btn-sm est-tbl-tab' + (useSlot2 ? ' is-active' : '');
+        tab2.textContent = seg.tableLabel2 || 'Abstract of Cost';
+        tab2.addEventListener('click', function () {
+          if (activeTableSlot !== 2) {
+            activeTableSlot = 2;
+            renderSlide(deck, currentSegIdx, 'next', true);
+          }
+        });
+        tblHead.appendChild(tab1);
+        tblHead.appendChild(tab2);
+      } else {
+        var lbl = document.createElement('span');
+        lbl.className = 'est-tbl-title';
+        lbl.textContent = seg.tableLabel || 'Exam Calculation Table';
+        tblHead.appendChild(lbl);
+      }
+      tblPane.appendChild(tblHead);
+
+      var scroller = document.createElement('div');
+      scroller.className = 'est-deck-table-scroll';
+      var clonedTbl = buildClonedTable(activeTid, activeRows);
+      if (clonedTbl) scroller.appendChild(clonedTbl);
+      tblPane.appendChild(scroller);
+      stage.appendChild(tblPane);
+
+      var firstFocus = scroller.querySelector('.est-row-focus');
+      if (firstFocus) {
+        requestAnimationFrame(function () {
+          scroller.scrollTop = Math.max(0, firstFocus.offsetTop - 36);
+        });
+      }
+    } else {
+      viewBar.style.display = 'none';
+    }
 
     if (seg.svgId) {
       var wrap = document.createElement('div');
@@ -173,13 +297,13 @@
           wrap.appendChild(clone);
         }
       }
-      stage.appendChild(wrap);
+      diagramHolder.appendChild(wrap);
       void stage.offsetWidth;
     } else if (seg.img) {
       var img = document.createElement('img');
       img.src = seg.img;
       img.alt = seg.caption || deck.title;
-      stage.appendChild(img);
+      diagramHolder.appendChild(img);
     }
 
     requestAnimationFrame(function () {
