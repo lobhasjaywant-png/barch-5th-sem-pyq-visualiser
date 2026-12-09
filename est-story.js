@@ -11,6 +11,7 @@
   var isFullscreen = false;
   var isPlaying = false;
   var playbackRate = 1.0;
+  var manualSeekUntil = 0;
   var audio = new Audio();
   audio.preload = 'auto';
 
@@ -209,6 +210,7 @@
     lastDir = delta >= 0 ? 'next' : 'prev';
     var nextIdx = Math.max(0, Math.min(deck.segments.length - 1, currentSegIdx + delta));
     var seg = deck.segments[nextIdx];
+    manualSeekUntil = Date.now() + 400;
     if (isFinite(audio.duration) && audio.duration > 0) {
       audio.currentTime = seg._startFrac * audio.duration + 0.05;
     }
@@ -241,6 +243,7 @@
         p.textContent = seg.text;
         p.addEventListener('click', function () {
           lastDir = i >= currentSegIdx ? 'next' : 'prev';
+          manualSeekUntil = Date.now() + 400;
           if (isFinite(audio.duration) && audio.duration > 0) {
             audio.currentTime = seg._startFrac * audio.duration + 0.05;
           }
@@ -255,6 +258,7 @@
         dot.title = seg.caption || ('Slide ' + (i + 1));
         dot.addEventListener('click', function () {
           lastDir = i >= currentSegIdx ? 'next' : 'prev';
+          manualSeekUntil = Date.now() + 400;
           if (isFinite(audio.duration) && audio.duration > 0) {
             audio.currentTime = seg._startFrac * audio.duration + 0.05;
           }
@@ -319,6 +323,7 @@
     var frac = audio.currentTime / audio.duration;
     bar.querySelector('#estSeek').value = Math.round(frac * 1000);
     bar.querySelector('#estTime').textContent = fmtTime(audio.currentTime) + ' / ' + fmtTime(audio.duration);
+    if (audio.paused || Date.now() < manualSeekUntil) return;
     var deck = DECKS[currentDeckId];
     if (!deck) return;
     for (var i = 0; i < deck.segments.length; i++) {

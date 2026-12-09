@@ -2948,6 +2948,15 @@ body.hoa-presenting { overflow: hidden; }
 }
 
 /* ==================== E&C MOTION, CAD SVGs & 8-DECK ROADMAP ==================== */
+.hsb-svg-stage [data-step].step-hidden,
+.hsb-svg-stage [data-step].step-entering,
+.vis-stage[data-steps] [data-step].step-hidden.est-exclusive,
+.vis-stage[data-steps] [data-step].step-past.est-exclusive,
+.hsb-svg-stage [data-step].step-past.est-exclusive {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .est-num {
   font-variant-numeric: tabular-nums;
 }
