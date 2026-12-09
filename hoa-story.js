@@ -39,7 +39,7 @@
       id: 'CH-09',
       cardId: 'ch-9',
       title: 'Lecture 9: Futurism (Sant’Elia), De Stijl & Chicago Skyscrapers',
-      audioUrl: './assets/img/hoa/CH-09.mp3?v=20261209c',
+      audioUrl: './assets/audio/hoa/CH-09.mp3?v=20261209f',
       segments: [
         {
           text: 'Lecture Nine is where early twentieth-century architects stopped looking backward at Greece and Rome and fell in love with speed, electricity, and vertical cities.',
@@ -67,7 +67,7 @@
       id: 'CH-10',
       cardId: 'ch-10',
       title: 'Lecture 10: Deutscher Werkbund, Fagus Factory & The Bauhaus',
-      audioUrl: './assets/img/hoa/CH-10.mp3?v=20261209c',
+      audioUrl: './assets/audio/hoa/CH-10.mp3?v=20261209f',
       segments: [
         {
           text: 'Lecture Ten traces Germany’s journey from Victorian craft nostalgia straight to the world’s most influential design school: the Bauhaus.',
@@ -177,12 +177,12 @@
 
   function loadAllStories() {
     if (loadedPromise) return loadedPromise;
-    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209e')
+    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209f')
       .then(function (r) { return r.json(); })
       .then(function (data) {
         Object.keys(data).forEach(function (sid) {
           var item = data[sid];
-          item.audioUrl = './assets/audio/hoa/sub/' + sid + '.mp3?v=20261209c';
+          item.audioUrl = './assets/audio/hoa/sub/' + sid + '.mp3?v=20261209f';
           STORIES[sid] = item;
           computeFracs(sid, item);
         });
