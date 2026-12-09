@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261208m">
+  <link rel="stylesheet" href="./styles.css?v=20261209c">
 </head>
 <body data-subject="estimating-costing">
   <header class="topbar">
@@ -3001,11 +3001,78 @@ Total Mortar Cost = ₹1,20,000 + ₹1,80,000 = <strong>₹3,00,000</strong></di
 
       <!-- ==================== PART III: PRE-EXAM QUICK REVISION & FORMULA SHEET ==================== -->
       <section id="quickRevisionPart" class="part-section">
-        <div class="part-header">
+        <div class="part-header" style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;">
           <div>
             <span class="part-label">Part III &middot; Pre-Exam Cheat Sheet</span>
             <h2>Last-Minute Formula &amp; Code Reference (SPA AR 5.06)</h2>
           </div>
+          <button type="button" class="btn btn-sm cheat-print-btn" onclick="(function(){document.body.classList.add('print-cheat-only');var clean=function(){document.body.classList.remove('print-cheat-only');};window.addEventListener('afterprint',clean,{once:true});setTimeout(clean,2000);window.print();})()">&#128424; Print Cheat Sheet (PDF)</button>
+        </div>
+
+
+        <div class="rev-block" id="rev-flashcards" style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);">
+          <span class="chapter-num">Drill F1 &middot; Active Formula Recall</span>
+          <h3>Rapid Estimating &amp; Rate Analysis Flashcards (18 High-Yield Cards)</h3>
+          <p>Read the prompt and mentally recall the IS code clause, deduction rule, or CPWD formula before clicking <strong>Reveal Answer</strong>.</p>
+          <div class="calc-box" id="estFlashBox" style="padding:16px;max-width:780px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+              <span id="estFcCounter" style="font-family:var(--font-mono);font-size:12px;font-weight:700;">Card 1 / 18</span>
+              <span id="estFcBadge" class="badge">Areas</span>
+            </div>
+            <div id="estFcQ" style="font-size:16px;font-weight:700;margin-bottom:12px;line-height:1.45;"></div>
+            <div id="estFcA" style="display:none;padding:12px;border-radius:var(--radius);border:1px dashed var(--border);background:var(--bg);margin-bottom:12px;font-size:14px;line-height:1.55;"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm" id="estFcPrev">&larr; Prev</button>
+              <button type="button" class="btn btn-sm btn-primary" id="estFcReveal">Reveal Answer</button>
+              <button type="button" class="btn btn-sm" id="estFcNext">Next &rarr;</button>
+              <button type="button" class="btn btn-sm" id="estFcShuffle">Shuffle</button>
+            </div>
+          </div>
+          <script>
+          (function(){
+            var cards=[
+              {t:"IS 3861 vs RERA",q:"How does RERA &sect;2(k) Carpet Area treat Internal Partition Walls vs. IS 3861:2002?",a:"<strong>RERA &sect;2(k):</strong> <em>Includes</em> internal partition walls (and kitchen/bathroom); excludes external walls, service shafts, exclusive balcony/verandah &amp; open terrace.<br><strong>IS 3861:2002:</strong> <em>Excludes</em> all wall areas (internal + external), corridors, kitchens, bathrooms &amp; stores."},
+              {t:"Areas",q:"Balcony Inclusion Rule in Plinth Area (IS 3861:2002)",a:"<strong>Protected / covered balcony or verandah:</strong> 100% included if protected from above.<br><strong>Unprotected / open balcony:</strong> 50% (or 0% if open terrace). Open chhajjas/sunshades are excluded."},
+              {t:"Areas",q:"Area Hierarchy from Carpet Area to Super Built-up Area",a:"<strong>Carpet Area</strong> &rarr; <strong>Floor Area</strong> &rarr; <strong>Plinth / Built-up Area</strong> (adds walls) &rarr; <strong>Super Built-up Area</strong> (commercial convention adding proportionate common circulation, lobbies &amp; lift shafts)."},
+              {t:"Preliminary Estimate",q:"Plinth Area Rate (PAR) + Building Cost Index (BCI) Escalation Formula",a:"<strong>Updated Cost</strong> = Plinth Area &times; Base PAR &times; (Current BCI / Base BCI). Add extra provisions for special foundations, lifts, HVAC, external services &amp; contingencies (~3&ndash;5%)."},
+              {t:"Sanctions",q:"Administrative Approval (AA) vs. Expenditure Sanction (ES) vs. Technical Sanction (TS)",a:"<strong>AA:</strong> Client department accepts need &amp; preliminary estimate.<br><strong>ES:</strong> Finance department allots funds.<br><strong>TS:</strong> Competent engineering authority approves detailed drawings, specifications &amp; BOQ before tendering."},
+              {t:"Estimates",q:"Revised Estimate vs. Supplementary Estimate (CPWD Rules)",a:"<strong>Revised Estimate:</strong> Prepared when original sanctioned estimate is likely to be exceeded by &gt;5% (or &gt;10% due to rates/quantities) without changing scope.<br><strong>Supplementary Estimate:</strong> Prepared for fresh/additional work not in original scope."},
+              {t:"Take-off",q:"Centre-Line Method: General Deduction Rule at Junctions",a:"<strong>Net C/L</strong> = Gross C/L &minus; &Sigma;(n<sub>T</sub> &times; B/2) &minus; &Sigma;(n<sub>+</sub> &times; B). Equal-width L-junctions cancel out (0 deduction); unequal-width junctions deduct half the intersecting wall/footing breadth."},
+              {t:"Take-off",q:"Long-Wall / Short-Wall (Out-to-Out &amp; In-to-In) Formulas",a:"<strong>Long Wall</strong> = Centre-to-Centre Length + Item Breadth (B).<br><strong>Short Wall</strong> = Centre-to-Centre Length &minus; Item Breadth (B).<br>Both recalculate B for every footing course and match Centre-Line results identically."},
+              {t:"IS 1200 Part 3",q:"Brickwork Opening Deduction Thresholds (IS 1200 Part 3)",a:"<strong>No deduction</strong> for openings &le; <strong>0.10 m&sup2;</strong> (and ends of joists/beams/lintels &le;0.05 m&sup2;). For larger openings, deduct full opening volume; do not add jambs/sills separately."},
+              {t:"IS 1200 Part 12",q:"Plastering Opening Deduction Rules (IS 1200 Part 12)",a:"<strong>&le; 0.50 m&sup2;:</strong> No deduction.<br><strong>0.50 to 3.00 m&sup2;:</strong> Deduct <em>one face only</em> (other face compensates jambs/soffits).<br><strong>&gt; 3.00 m&sup2;:</strong> Deduct <em>both faces</em> and measure jambs/soffits/sills separately."},
+              {t:"IS 1200 Part 13/15",q:"Painting Multiplication Factors (Doors, Windows &amp; Grilles)",a:"<strong>Fully glazed/gauzed:</strong> 0.5&ndash;0.8&times; one side (or 1.0&times; both sides depending on frame).<br><strong>Flush door:</strong> 1.0&times; each side.<br><strong>Panelled / Venetian shutter:</strong> 1.125&ndash;1.3&times; each side (per IS 1200 Table 1)."},
+              {t:"Material Constants",q:"Dry-Volume Factors for Concrete &amp; Cement Mortar",a:"<strong>Concrete (PCC/RCC):</strong> 1 m&sup3; wet &approx; <strong>1.54 m&sup3;</strong> dry volume (54% allowance for voids/bulking).<br><strong>Cement Mortar:</strong> 1 m&sup3; wet &approx; <strong>1.33 m&sup3;</strong> dry volume (33% allowance)."},
+              {t:"Material Constants",q:"Standard Modular Brick Dimensions &amp; Bricks per m&sup3; of Masonry",a:"<strong>Actual brick:</strong> 190 &times; 90 &times; 90 mm.<br><strong>Nominal (with 10 mm mortar joint):</strong> 200 &times; 100 &times; 100 mm &rarr; <strong>500 bricks/m&sup3;</strong>.<br>Dry mortar per m&sup3; brickwork &approx; 0.23&ndash;0.25 m&sup3; wet (&times;1.33 &approx; 0.30&ndash;0.33 m&sup3; dry)."},
+              {t:"Material Constants",q:"1 Bag of Cement: Weight &amp; Loose Volume",a:"<strong>Weight:</strong> 50 kg.<br><strong>Volume:</strong> <strong>0.0347 m&sup3;</strong> (~0.035 m&sup3;, or ~28.8 bags per m&sup3; of cement)."},
+              {t:"Concrete Mixes",q:"Nominal Mix vs. Design Mix (IS 456:2000 Cl. 9)",a:"<strong>Nominal Mix:</strong> Volumetric (e.g., M15 = 1:2:4, M20 = 1:1.5:3) permitted up to M20 for ordinary works.<br><strong>Design Mix:</strong> Proportioning by weight based on lab trials; mandatory for <strong>M25 and above</strong>."},
+              {t:"CPWD DAR 2023",q:"Modified CPWD Rate Analysis Sequence (OM dated 09 Aug 2024)",a:"1. Base (Mat + Lab + T&amp;P + Sundries) = <strong>W</strong>.<br>2. + Water Charges (<strong>1% of W</strong>) = <strong>WC</strong>.<br>3. + CP&amp;OH (<strong>15% of WC</strong>) = <strong>Q</strong>.<br>4. + Labour Cess (<strong>1% of Q</strong>) = <strong>S</strong>.<br>5. + GST (<strong>18% of S</strong>) = Gross Rate."},
+              {t:"Rate Analysis",q:"Mode 1 (Traditional Exam Convention) vs. Mode 2 (CPWD DAR 2023)",a:"Older exam keys sometimes apply <strong>1.5% water</strong> and <strong>15% CP&amp;OH</strong> on W directly (not WC). Always state which mode/OM is used and follow supplied rate-sheet instructions."},
+              {t:"BOQ vs BOM",q:"Bill of Quantities (BOQ) vs. Bill of Materials (BOM)",a:"<strong>BOQ:</strong> Priced schedule of finished work items (excavation in m&sup3;, plaster in m&sup2;) for tendering &amp; billing.<br><strong>BOM:</strong> Raw material procurement list (bags of cement, nos. of bricks, m&sup3; sand) for site store."}
+            ];
+            var idx=0,rev=false;
+            var box=document.getElementById("estFlashBox");
+            if(!box) return;
+            var cEl=box.querySelector("#estFcCounter"),bEl=box.querySelector("#estFcBadge"),qEl=box.querySelector("#estFcQ"),aEl=box.querySelector("#estFcA"),rBtn=box.querySelector("#estFcReveal");
+            function render(){
+              var c=cards[idx];
+              cEl.textContent="Card "+(idx+1)+" / "+cards.length;
+              bEl.textContent=c.t;
+              qEl.innerHTML=c.q;
+              aEl.innerHTML=c.a;
+              aEl.style.display=rev?"block":"none";
+              rBtn.textContent=rev?"Hide Answer":"Reveal Answer";
+            }
+            rBtn.addEventListener("click",function(){rev=!rev;render();});
+            box.querySelector("#estFcPrev").addEventListener("click",function(){idx=(idx-1+cards.length)%cards.length;rev=false;render();});
+            box.querySelector("#estFcNext").addEventListener("click",function(){idx=(idx+1)%cards.length;rev=false;render();});
+            box.querySelector("#estFcShuffle").addEventListener("click",function(){
+              for(var i=cards.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var tmp=cards[i];cards[i]=cards[j];cards[j]=tmp;}
+              idx=0;rev=false;render();
+            });
+            render();
+          })();
+          </script>
         </div>
 
         <div class="rev-block" id="rev-areas" style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);">

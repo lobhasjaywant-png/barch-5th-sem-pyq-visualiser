@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261208k">
+  <link rel="stylesheet" href="./styles.css?v=20261209c">
 </head>
 <body data-subject="history-of-architecture">
   <header class="topbar">
@@ -2179,11 +2179,13 @@
 
       <!-- ==================== PART IV: PRE-EXAM REVISION (13 LECTURES) ==================== -->
       <section id="quickRevisionPart" class="part-section">
-        <div class="part-header">
+        <div class="part-header" style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;">
           <div>
             <span class="part-label">Part IV · Pre-Exam Cheat Sheet</span>
             <h2>Pre-Exam Revision (All 13 Lecture Modules)</h2>
-          </div>
+          
+          <button type="button" class="btn btn-sm cheat-print-btn" onclick="(function(){document.body.classList.add('print-cheat-only');var clean=function(){document.body.classList.remove('print-cheat-only');};window.addEventListener('afterprint',clean,{once:true});setTimeout(clean,2000);window.print();})()">&#128424; Print Cheat Sheet (PDF)</button>
+        </div>
         </div>
         <div class="mental-model" style="margin-bottom:18px;border-left:4px solid var(--accent);">
           <strong>5-Part Essay Structure for 10&ndash;15 Mark HOA Answers:</strong>

@@ -1748,6 +1748,19 @@ body.is-focus-mode .q-card.is-focus-active {
   body.print-weak-only #studyGuide,
   body.print-weak-only .intel-panel,
   body.print-weak-only .q-card:not(.is-weak) { display: none !important; }
+  body.print-cheat-only #studyGuide,
+  body.print-cheat-only #pyqBank,
+  body.print-cheat-only #questionBankPart,
+  body.print-cheat-only .subject-banner,
+  body.print-cheat-only .intel-panel,
+  body.print-cheat-only .subject-footer,
+  body.print-cheat-only .cheat-print-btn,
+  body.print-cheat-only #rev-flashcards,
+  body.print-cheat-only #hoaPaperScans,
+  body.print-cheat-only #tosPaperScans,
+  body.print-cheat-only #hvacPaperScans { display: none !important; }
+  body.print-cheat-only #quickRevisionPart { display: block !important; margin: 0 !important; padding: 0 !important; border: none !important; }
+  body.print-cheat-only .rev-block { break-inside: avoid; page-break-inside: avoid; }
   body.print-cheat-sheet .plate-grid,
   body.print-cheat-sheet .vis-stage,
   body.print-cheat-sheet .exam-answer,
@@ -2557,5 +2570,35 @@ html[data-theme="dark"] .exam-over-pill {
   background: rgba(34, 197, 94, 0.16);
   color: #86efac;
   border-color: rgba(74, 222, 128, 0.35);
+}
+
+/* Collapsible Original SPA Paper Scan Accordion inside PYQ Cards */
+.paper-scan-details {
+  margin: 10px 0 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  padding: 6px 12px;
+}
+.paper-scan-details summary {
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  user-select: none;
+  padding: 4px 0;
+}
+.paper-scan-details[open] summary {
+  margin-bottom: 8px;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 6px;
+}
+.paper-scan-details .plate-grid {
+  margin: 6px 0 4px;
+}
+.cheat-print-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
