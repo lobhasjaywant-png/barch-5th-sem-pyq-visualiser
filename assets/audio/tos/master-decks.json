@@ -1,0 +1,1658 @@
+{
+  "tos-deck-01": {
+    "id": "tos-deck-01",
+    "title": "Deck 01 · Static & Kinematic Indeterminacy, Forces & FBD",
+    "covers": "Ch.1 · TOS-Q01 · Q02b/c | Ds = Dse + Dsi · Trusses & Frames · Internal Hinges · Dk · Loads & FBD",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-supports",
+        "tableLabel": "2D Supports & Restraints",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "Why Indeterminacy Matters — Equilibrium Equations vs. Support Reactions (Ds = Dse + Dsi)",
+        "examFact": "Ds = unknowns minus equilibrium equations (3 in 2D, 6 in 3D); Ds = 0 (stable) = Determinate.",
+        "text": "Welcome to Deck One of Theory of Structures Five—the subject many architecture students fear most, made completely intuitive from first principles. Let us start with Static Indeterminacy, Ds. In two dimensions, a rigid body has only three equations of static equilibrium: sum of horizontal forces equals zero, sum of vertical forces equals zero, and sum of moments equals zero. Whenever a structure has more unknown support reactions or internal forces than those three equations can solve, it is statically indeterminate! Think of a two-legged stool versus a four-legged table: if one floor tile is uneven, static equilibrium alone tells you the two-legged stool's forces, whereas the four-legged table shares load through stiffness—that extra unknown is Ds equal to one. Always count total reactions at supports before picking your formula."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-supports",
+        "tableLabel": "2D Supports & Releases",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "Support Reactions (r) & Internal Hinges (rr = m' − 1) — Counting Unknowns Without Guessing",
+        "examFact": "Fixed = 3 reactions (3 DOF restrained); Pinned = 2; Roller = 1; Internal Hinge releases rr = m' − 1.",
+        "text": "Before touching any formula, master support reactions and internal hinges from the table below. A 2D fixed support prevents horizontal translation, vertical translation, and rotation, so it provides three unknown reactions and zero free displacements. A pinned or hinged support prevents two translations while allowing rotation, giving two reactions. A roller prevents only perpendicular movement, giving one reaction. Now what about an internal hinge inside a beam or frame? An internal hinge breaks bending moment continuity—releasing one equation per member boundary, so if m-prime members meet at a hinge, the number of releases rr equals m-prime minus one. For a straight two-member beam, m-prime is two, so rr equals one. An internal hinge in a frame adds one joint rotation to Dk while reducing Ds by one."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-indet",
+        "tableLabel": "Ds & Dk Formula Matrix",
+        "highlightRows": [
+          1
+        ],
+        "caption": "2D & 3D Pin-Jointed Trusses — Ds = (m + r) − 2j (2D) & (m + r) − 3j (3D)",
+        "examFact": "2D Truss: Ds = (m + r) − 2j (Dse = r − 3, Dsi = m − (2j − 3)); 3D Truss: Ds = (m + r) − 3j.",
+        "text": "Now apply this to pin-jointed trusses. Why is 2D truss indeterminacy Ds equal to m plus r minus 2j? Because each pin joint has zero moment—so every joint gives two force equilibrium equations, horizontal and vertical, yielding 2j total equations! Meanwhile, the unknowns are m axial bar forces plus r external support reactions. Split Ds cleanly in the exam: external indeterminacy Dse equals r minus three, and internal indeterminacy Dsi equals m minus the quantity 2j minus three. In 3D space trusses, each joint gives three force equations, so Ds equals m plus r minus 3j. Check both Dse and Dsi separately whenever an exam question asks for external vs internal indeterminacy."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-indet",
+        "tableLabel": "Ds & Dk Formula Matrix",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "2D Rigid Frames & Beams — Ds = 3m + r − 3j − rr (or Loop Shortcut 3C + r − 3 − rr)",
+        "examFact": "2D Frame: Ds = 3m + r − 3j − rr = 3C + r − 3 − rr (each closed loop adds 3 internal unknowns).",
+        "text": "Move to rigid-jointed frames and continuous beams—every rigid member carries three internal unknowns at a cut: axial force, shear force, and bending moment. With m members and r reactions, total unknowns equal 3m plus r, while j rigid joints give 3j equilibrium equations, minus rr internal hinge releases—so Ds equals 3m plus r minus 3j minus rr. Even faster on portal grids: use the closed-loop shortcut 3C plus r minus three minus rr, where C counts closed structural cells! And remember for beams carrying only vertical loads, horizontal equilibrium disappears, leaving only two equations per span. Remember that cutting one closed frame loop removes three internal stress resultants."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2023-p1.jpg",
+        "tableId": "tos-tbl-q01a",
+        "tableLabel": "TOS-Q01a Solved Ds Cases",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "TOS-Q01a Worked Exam Cases — 2-Bay Truss, Portal Frame, Continuous Beam & Space Truss",
+        "examFact": "Q01a Results: 2-Bay Truss Ds=1; 2-Storey 2-Bay Frame Ds=12; 3-Span Beam Ds=4; Space Truss Ds=1.",
+        "text": "Walk through all five TOS-Q01a exam figures directly in the solved table below. Figure A, a two-bay truss with nine members, six joints, one pin, and two rollers giving r equal to four, yields Ds equal to nine plus four minus twelve, equal to one. Figure B, a two-storey two-bay fixed portal frame with ten members, nine joints, and three fixed bases giving r equal to nine, gives Ds equal to thirty plus nine minus twenty-seven, equal to twelve—or four closed loops times three plus nine minus three, also twelve! Figure C, a three-span continuous beam with one fixed end and three rollers under vertical load, has five vertical reactions minus two equations, giving Ds equal to three, or four with horizontal force. Practice verifying Ds on all five Q01a figures cleanly."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-indet",
+        "tableLabel": "Dk Inextensible Rule",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Kinematic Indeterminacy (Dk) — Counting Independent Joint Displacements & Inextensible Members",
+        "examFact": "Dk (2D rigid frame) = 3j − restraints − m_inext; pinned truss Dk = 2j − restraints.",
+        "text": "Never confuse Static Indeterminacy Ds with Kinematic Indeterminacy Dk! While Ds counts redundant forces for the Force Method, Dk counts independent unknown joint displacements—translations and rotations—needed in stiffness methods like Slope Deflection and Moment Distribution. Every unrestrained 2D rigid joint has three degrees of freedom: horizontal sway u, vertical deflection v, and joint rotation theta. Subtract restrained movements at fixed, pinned, or roller supports. Then—and this is the classic exam trap—if members are assumed axially inextensible, subtract one axial translation per member! For a fixed-base single-bay portal frame, two top joints have two rotations plus one shared horizontal sway, giving Dk equal to three. Always state explicitly whether axial deformations are neglected when reporting Dk."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-q01a",
+        "tableLabel": "TOS-Q01c Hinge & Propped Cases",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "TOS-Q01c Special Cases — Propped Cantilever with Internal Hinge, Portal with Hinge & Determinate Checks",
+        "examFact": "Propped cantilever (r=4) + 1 internal hinge (rr=1) under vertical loads: Ds = 4 − 2 − 1 = 1 (or 0 if 3 eqns).",
+        "text": "Check TOS-Q01c's tricky hinge cases cleanly. Take a propped cantilever beam fixed at the left, roller-supported at the right, and split by one internal hinge in the middle: vertical reactions equal three, or four total reactions if horizontal is counted, minus equilibrium equations minus one hinge release. Because each hinge cuts moment to zero, it reduces Ds by one while increasing Dk by one relative joint rotation! When Ds equals zero and supports are non-concurrent and non-parallel, the structure is both statically determinate and geometrically stable. Verify that supports are non-concurrent and non-parallel so the structure is stable."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2024-p1.jpg",
+        "tableId": "tos-tbl-ch1-supports",
+        "tableLabel": "Forces & FBD Reactions",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "TOS-Q01b/d — Forces Acting on Structures & Free-Body Diagram (FBD) Discipline",
+        "examFact": "Loads: Dead (DL), Live/Imposed (LL), Wind (WL, IS 875 Pt 3), Seismic (EL, IS 1893), Snow, Thermal & Settlement.",
+        "text": "For TOS-Q01b and Q01d theory questions, classify structural forces cleanly under IS 875 and IS 1893: Dead Loads from permanent self-weight, Live Loads from movable occupancy, Wind Loads governed by pressure coefficients and terrain height, Seismic Inertia Loads proportional to building mass and zone factor, plus Earth Pressure, Hydrostatic Pressure, Thermal expansion, and Support Settlement—which induces huge internal moments only in indeterminate structures! Always define a Free Body Diagram as an isolated structural slice showing all applied loads, support reactions, and cut internal resultants—axial force, shear, and bending moment. Distinguish gravity loads from dynamic lateral wind and seismic inertia carefully."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-ch1-indet",
+        "tableLabel": "Determinate vs Indeterminate",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q02b — Advantages & Disadvantages of Statically Indeterminate Structures",
+        "examFact": "Pros: Lower peak BM, higher stiffness, redundancy/collapse safety. Cons: Thermal/settlement stresses, complex analysis.",
+        "text": "Answer TOS-Q02b on advantages and disadvantages of indeterminate structures in crisp bullet points. Advantages: first, continuous negative support moments cut mid-span sagging bending moment dramatically, enabling shallower, sleeker beams; second, greater overall flexural stiffness reduces deflections; third, structural redundancy provides alternate load paths if one member yields—crucial for seismic survival. Disadvantages: first, support settlement, temperature swings, and shrinkage induce locked-in stresses; second, they require stiffness assumptions before analysis. Redundant continuous frames redistribute moments safely if one plastic hinge forms."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-indeterminacy.png",
+        "tableId": "tos-tbl-q01a",
+        "tableLabel": "Quick Ds/Dk Exam Checklist",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "Exam Traps & 1-Minute Checklist — Never Confuse Ds with Dk",
+        "examFact": "Exam Trap: Count internal hinge releases rr = m' − 1 (NOT number of hinges × 2); deduct m_inext for frame Dk.",
+        "text": "Lock in the top exam traps from Deck One before moving to Moment Distribution: first, always check whether the question gives a 2D truss, 3D truss, 2D rigid frame, or vertical-load beam before picking your formula; second, when multiple members meet at an internal hinge, use rr equal to m-prime minus one; third, never forget to deduct axially inextensible members when computing kinematic indeterminacy Dk for frames; and fourth, verify geometric stability alongside Ds equals zero. Double-check hinge counts before locking in your final Ds number."
+      }
+    ]
+  },
+  "tos-deck-02": {
+    "id": "tos-deck-02",
+    "title": "Deck 02 · Stiffness, FEM, Slope Deflection & Portal Frame BMD",
+    "covers": "Ch.2 · TOS-Q02 · Q05 | Absolute vs Relative Stiffness · Distribution Factor · COF = 0.5 · Slope Deflection · Portal Frame BMD",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Stiffness & FEM Reference",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "What Is Stiffness? — Moment Required for Unit Rotation (4EI/L vs. 3EI/L)",
+        "examFact": "Absolute Stiffness k = 4EI/L (far end fixed) or 3EI/L (far end pinned/roller); Relative Stiffness K = I/L or 3I/(4L).",
+        "text": "Welcome to Deck Two, bridging indeterminacy into the two great hand-analysis methods of structural engineering: Slope Deflection and Hardy Cross Moment Distribution. Begin with TOS-Q02a's core definitions from physical intuition. What is flexural stiffness? Imagine grabbing one end of a beam and twisting it through exactly one radian. If the far end is clamped fixed so it fights back, the moment required is four E I over L—that is Absolute Stiffness for a fixed far end. If the far end sits on a frictionless pin or roller so it rotates freely instead of resisting, the near end feels twenty-five percent softer—requiring only three E I over L! That three-quarters factor is why modified stiffness is three-fourths of four E I over L."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Stiffness & FEM Reference",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "Relative Stiffness, Distribution Factor (DF = k / Σk) & Carry-Over Factor (0.5)",
+        "examFact": "At any joint: ΣDF = 1.0 exactly. Carry-Over Factor COF = +0.5 to fixed far end, 0 to released pinned far end.",
+        "text": "Next, when multiple members share the same concrete or steel grade, E is constant, so we use Relative Stiffness I over L—or three-quarters I over L when a far end is pinned—to save arithmetic. When a joint twists under an unbalanced moment, which member absorbs more moment? The stiffer member! Distribution Factor DF equals a member's stiffness k divided by the sum of stiffnesses of all members meeting at that joint—and at every interior joint, Distribution Factors must sum strictly to one point zero. Finally, Carry-Over Moment is the reactive moment induced at the far fixed end when you rotate the near end: in a prismatic beam, exactly half—Carry-Over Factor plus zero point five—travels across to the far fixed support, with the same sign!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Fixed-End Moments (FEM)",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "Fixed-End Moments (FEM) — Sign Convention (+CW / −CCW) & Standard Load Cases",
+        "examFact": "Clockwise moment on member end = +ve; CCW = −ve. UDL: ∓wL²/12; Central point: ∓PL/8; Eccentric: −Pab²/L², +Pa²b/L².",
+        "text": "Memorize Fixed-End Moments and sign convention once so you never flip a diagram in the exam. Lock every joint against rotation first. Using the standard Slope Deflection and MDM convention—clockwise moment acting on a member end is positive, counterclockwise is negative—downward gravity loads pull the left end counterclockwise negative and the right end clockwise positive! For full-span UDL w, left FEM is minus w L squared over twelve and right FEM is plus w L squared over twelve. For a central point load P, they are minus and plus P L over eight. For an eccentric point load P at distance a from the left and b from the right, left is minus P a b squared over L squared, and right is plus P a squared b over L squared."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-mdm",
+        "tableLabel": "MDM 2-Span Worked Template",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Slope Deflection Equation — M_AB = MF_AB + (2EI/L)(2θ_A + θ_B − 3Δ/L)",
+        "examFact": "Slope Deflection relates end moment to FEM + near-end rotation (2θ_A) + far-end rotation (θ_B) − chord sway (3Δ/L).",
+        "text": "Look at how the Slope Deflection Equation captures beam physics in one line: M_AB equals Fixed-End Moment MF_AB, plus two E I over L times the quantity two theta_A plus theta_B minus three delta over L. Notice why there is a two in front of theta_A and a one in front of theta_B: rotating the near end generates twice as much moment—four E I over L—as carrying over half—two E I over L—from far-end rotation theta_B! And if support B settles downward relative to A by delta, the chord rotates clockwise, adding a negative minus three delta over L term. Solve joint equilibrium equations for unknown rotations theta and sway delta, then plug them back in."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-mdm",
+        "tableLabel": "MDM 2-Span Worked Template",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Hardy Cross Moment Distribution Method (MDM) — Iterative Balancing Without Simultaneous Equations",
+        "examFact": "MDM turns Slope Deflection algebra into 4 clean table steps: FEM → DF → Unlock/Balance + 0.5 CO → Sum Final Moments.",
+        "text": "Hardy Cross invented the Moment Distribution Method in 1930 to solve those exact same Slope Deflection equations without matrices! Imagine locking all joints with imaginary clamps. Step one: write Fixed-End Moments. Step two: compute Distribution Factors at every interior joint. Step three: unlock one joint at a time—since an unlocked joint cannot resist an unbalanced moment, apply an equal and opposite balancing moment split by DF, and carry over half to fixed far ends. Step four: repeat two or three cycles until carry-overs vanish, then sum each column to read exact final end moments."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-ch2-mdm",
+        "tableLabel": "MDM 2-Span Worked Check",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Sway vs. Non-Sway Frames — When Does a Portal Frame Sidesway?",
+        "examFact": "No Sway: Symmetric frame + symmetric vertical loading. Sway Occurs: Lateral wind/seismic load OR asymmetric geometry/loads.",
+        "text": "Examine the worked two-span MDM check in the table below: for two equal four-meter spans under twelve kN per meter UDL, using modified stiffness at the pinned outer supports lets you solve support moment MB equals minus w L squared over eight in one single cycle! Now ask: when does a portal frame experience sidesway? Only two conditions prevent sway—perfect symmetry of both frame geometry and vertical loading, or an explicit lateral prop preventing roof translation. Any horizontal wind or seismic force, unequal column heights, different column stiffnesses, or off-center vertical load triggers lateral sidesway delta."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2023-p1.jpg",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Portal Frame Tension Faces",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "TOS-Q05 — Qualitative BMD for Symmetric Fixed-Base Portal Frame (No Sway, Gravity UDL)",
+        "examFact": "Gravity UDL on symmetric fixed portal (l × l): M_B = M_C = −wL²/18; Fixed bases M_A = M_D = +wL²/36; ZERO sway!",
+        "text": "Let us solve TOS-Q05 visually so you can sketch any qualitative portal frame BMD in sixty seconds. Consider a symmetric single-bay portal frame with fixed bases A and D, column height l, beam span l, carrying vertical UDL w on beam BC. Because geometry and loading are completely symmetric, there is zero sidesway! Under UDL, beam BC sags downward in the middle, rotating joint B clockwise and joint C counterclockwise, bowing both columns outward. Using Slope Deflection with zero sway, corner hogging moments equal minus w L squared over eighteen, fixed bases carry half that—plus w L squared over thirty-six—and columns bend in double curvature with inflection points near one-third height from the base."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Swaying Portal Frame Check",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "Qualitative BMD for Swaying Portal Frame Under Lateral Wind / Seismic Load P",
+        "examFact": "Lateral load P at roof: Both columns + roof beam bend in double S-curvature with contraflexure points near mid-span/mid-height.",
+        "text": "Now compare that with a lateral wind or seismic force P pushing right at roof level B. Under pure lateral sway, the rigid beam BC holds both column tops almost vertical while translating sideways—forcing both columns AB and CD and the roof beam BC into double S-shaped reverse curvature! Inflection points of zero moment appear right near mid-height of each column and mid-span of beam BC. Always plot BMD on the tension side: windward outer face near base A, inner face near joint B, outer face near joint C, and inner face near base D."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-ch2-mdm",
+        "tableLabel": "MDM Conversion to SFD & BMD",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Converting MDM Clockwise/Counterclockwise End Moments to Hogging/Sagging SFD & BMD",
+        "examFact": "Conversion Rule: Free-span sagging parabola (+wL²/8) minus linear hogging base line = Net Bending Moment Diagram!",
+        "text": "Here is the secret that eliminates ninety percent of student sign errors when drawing Bending Moment Diagrams from Moment Distribution: MDM gives member-end rotational signs—clockwise positive, counterclockwise negative—whereas structural BMDs plot beam tension—sagging positive, hogging negative. Look at an interior support B: if M_BA is clockwise positive and M_BC is counterclockwise negative, BOTH end moments pull the top fibers of the beam in tension—meaning hogging negative moment at support B! Simply plot the free simply-supported sagging parabola upward, superimpose the hogging end-moment trapezoid, and shade the net difference."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-fem",
+        "tableLabel": "Deck 02 Exam Checklist",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "TOS-Q02 & Q05 Exam Checklist — Stiffness, Modified 3/4 Factor & Tension-Side Sketches",
+        "examFact": "Checklist: Use 3EI/L for pinned far end; verify ΣDF = 1.0; COF = 0.5 only to fixed ends; draw BMD on tension side.",
+        "text": "Before solving full numericals in Deck Three, lock in this checklist: first, apply the three-quarters stiffness reduction only when a far end is genuinely pinned or a roller; second, verify Distribution Factors sum to one at every joint; third, never carry over to a released pinned end after it is unlocked; and fourth, always sketch deflected shapes first when drawing qualitative portal frame BMDs—tension side is where the curve opens!"
+      }
+    ]
+  },
+  "tos-deck-03": {
+    "id": "tos-deck-03",
+    "title": "Deck 03 · Moment Distribution Method (MDM) — Full Worked Numericals",
+    "covers": "Ch.2 · TOS-Q03 · Q04b/c | Dec 2023 Beam ABC · Dec 2019 Overhang ABCD · Dec 2025 8m+8m Beam · SFD & BMD",
+    "segments": [
+      {
+        "img": "./assets/img/tos/papers/dec2023-p1.jpg",
+        "tableId": "tos-tbl-q03-mdm",
+        "tableLabel": "Dec 2023 Beam ABC MDM Table",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "TOS-Q03 (Dec 2023, 12.5 Marks) — Step 1: Beam Geometry, FEM & Modified Stiffness",
+        "examFact": "Dec 2023 Q3: Fixed A, Roller B, Roller C; AB = 8 m (24 kN/m UDL), BC = 9 m (36 kN at 6 m from B).",
+        "text": "Welcome to Deck Three, where we walk step by step through EVERY Moment Distribution numerical asked across Dec 2019, Dec 2023, and Dec 2025—with the live Hardy Cross tables right below the drawings! Start with Dec 2023 Q3, TOS-Q03: a continuous beam ABC, constant EI, fixed at A, roller at B, roller at C. Span AB is eight meters carrying twenty-four kN per meter UDL. Span BC is nine meters carrying a single thirty-six kN point load six meters from B and three meters from C. Step one: compute Fixed-End Moments: MF_AB equals minus twenty-four times sixty-four over twelve equals minus 128 kN-meter; MF_BA equals plus 128; MF_BC equals minus thirty-six times six times three squared over eighty-one equals minus 24; and MF_CB equals plus 48 kN-meter."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-q03-mdm",
+        "tableLabel": "Dec 2023 Beam ABC MDM Table",
+        "highlightRows": [
+          1,
+          3,
+          4
+        ],
+        "caption": "TOS-Q03 Step 2 & 3 — Modified Stiffness at B (DF 0.60 / 0.40), Release C & Balance B",
+        "examFact": "K_BA = 4EI/8 = 0.50 EI; K_BC = 3EI/9 = 0.333 EI → DF_BA = 0.60, DF_BC = 0.40; Release C (−48 → −24 CO to B).",
+        "text": "Watch rows one, three, and four in the table below. At joint B, far end A is fixed, so K_BA equals four EI over eight, or 0.50 EI. Far end C is a roller—use modified stiffness K_BC equals three EI over nine, or 0.333 EI. Summing 0.8333 EI gives Distribution Factors DF_BA equal to 0.60 and DF_BC equal to 0.40! Now balance roller C first: add minus 48 at CB to bring C to zero, carrying over half—minus 24—to BC, making net MF_BC equal to minus 48 kN-meter. Next, balance joint B: unbalance is plus 128 minus 48 equals plus 80 kN-meter. Multiply minus 80 by 0.60 and 0.40 to get minus 48 on BA and minus 32 on BC, carrying over half of minus 48—minus 24—to fixed end A!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q03-mdm",
+        "tableLabel": "Dec 2023 Beam ABC MDM Table",
+        "highlightRows": [
+          5,
+          6
+        ],
+        "caption": "TOS-Q03 Step 4 & 5 — Final Moments, Reactions, SFD & Peak Sagging BMD",
+        "examFact": "Final: MA = −152, MB = −80 (hogging), MC = 0; VA = 105, RB = 107.89, VC = 15.11 kN; Peak +BM = +77.69 & +45.33 kN·m.",
+        "text": "Sum the table columns in row five: MA equals minus 152 kN-meter, MB equals plus 80 on BA and minus 80 on BC—meaning 80 kN-meter hogging moment at B—and MC equals zero! Now find reactions by taking moments span by span: on AB, VA equals 24 times 8 over 2 plus (152 minus 80) over 8, giving 96 plus 9 equal to 105 kN, and V_BL equals 96 minus 9 equals 87 kN. On BC, V_BR equals 36 times 3 over 9 plus 80 over 9 equals 20.89 kN, and VC equals 24 minus 8.89 equals 15.11 kN, making total RB equal to 107.89 kN! Finally, check peak sagging BMD: in AB at zero shear (105/24 = 4.375 m), max sagging is +77.69 kN-meter; under the 36 kN load in BC, it is 15.11 times 3 equals +45.33 kN-meter."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2019-p1.jpg",
+        "tableId": "tos-tbl-q04b-mdm",
+        "tableLabel": "Dec 2019 Overhang ABCD MDM",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "TOS-Q04b (Dec 2019) — Overhanging Continuous Beam ABCD: Known Overhang Moment MC = −40 kN·m",
+        "examFact": "Overhang CD = 2 m with 20 kN tip load gives known hogging M_C = −20 × 2 = −40 kN·m → balance CB to +40 kN·m!",
+        "text": "Move next to Dec 2019's overhanging beam ABCD in TOS-Q04b—another classic exam twist! Span AB is five meters with 25 kN per meter UDL; span BC is six meters with a 50 kN point load four meters from B; and overhang CD extends two meters past roller C with a 20 kN load at free tip D. What makes an overhang special? You do NOT treat overhang CD as a real span in MDM! Instead, cut CD directly: tip load 20 kN times 2 meters gives a known cantilever hogging moment of minus 40 kN-meter at C, so member end CB must hold plus 40 kN-meter to keep joint C in equilibrium."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-q04b-mdm",
+        "tableLabel": "Dec 2019 Overhang ABCD MDM",
+        "highlightRows": [
+          1,
+          3,
+          4
+        ],
+        "caption": "TOS-Q04b Distribution — DF_BA = 0.6154, DF_BC = 0.3846 & One-Step Balance at B",
+        "examFact": "K_BA = 4EI/5 = 0.80 EI; modified K_BC = 3EI/6 = 0.50 EI → Balance CB from +44.44 to +40 (−4.44, CO −2.22 to B).",
+        "text": "Inspect the Dec 2019 MDM table below. Fixed-End Moments are minus and plus 52.08 on AB, and minus 22.22 and plus 44.44 on BC. At joint B, K_BA equals four EI over five, or 0.80 EI, and modified K_BC equals three EI over six, or 0.50 EI, giving DF_BA equal to 0.6154 and DF_BC equal to 0.3846. At C, we adjust CB from +44.44 down to our known +40.00 by applying minus 4.44, carrying over half—minus 2.22—to BC, making net MF_BC equal to minus 24.44. Balancing joint B's +27.64 unbalance gives minus 17.01 to BA, minus 10.63 to BC, and minus 8.50 carry-over to fixed A!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q04b-mdm",
+        "tableLabel": "Dec 2019 Overhang ABCD MDM",
+        "highlightRows": [
+          5,
+          6
+        ],
+        "caption": "TOS-Q04b Reactions, SFD & BMD — MA = −60.58, MB = −35.07, MC = −40.00 kN·m",
+        "examFact": "Reactions: RA = 67.60 kN, RB = 73.25 kN, RC = 54.15 kN (ΣV = 195 kN ✓); Peak sagging AB +30.92, BC +28.30 kN·m.",
+        "text": "Sum row five of the table: MA equals minus 60.58, MB equals 35.07 hogging, MC equals 40.00 hogging, and MD equals zero. Checking vertical equilibrium across all loads—125 plus 50 plus 20 equals 195 kN—the calculated reactions RA equal to 67.60 kN, RB equal to 73.25 kN, and RC equal to 54.15 kN sum identically to 195 kN! Peak sagging moments are +30.92 kN-meter in span AB and +28.30 kN-meter directly under the 50 kN point load in span BC."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2024-p1.jpg",
+        "tableId": "tos-tbl-q04c-mdm",
+        "tableLabel": "Dec 2025 8m+8m Beam MDM",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "TOS-Q04c (Dec 2025) — Symmetric 8 m + 8 m Pinned-End Beam (w = 40 kN/m) in One Step",
+        "examFact": "8 m + 8 m (w = 40 kN/m): FEM = ±213.33 → Release A & C (+106.67 CO to B) → MB = −320.0 kN·m = −wL²/8!",
+        "text": "Now turn to Dec 2025's continuous beam numerical in TOS-Q04c: two symmetric eight-meter spans AB and BC pinned at outer ends A and C, carrying 25 plus 15 equal to 40 kN per meter unfactored UDL. Notice how symmetry makes this effortless: Fixed-End Moments are minus and plus 40 times 64 over 12 equals 213.33 kN-meter. Releasing pinned ends A and C adds +213.33 at A and −213.33 at C, carrying over half—+106.67—into BA and −106.67 into BC. Joint B automatically hits +320.0 and −320.0 balanced! Check that classically: two equal UDL spans give support moment w L squared over eight, which is 40 times 64 over 8 equals minus 320.0 kN-meter."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q04c-mdm",
+        "tableLabel": "Dec 2025 8m+8m Beam MDM",
+        "highlightRows": [
+          4,
+          5
+        ],
+        "caption": "TOS-Q04c Reactions, Contraflexure & Sketch — RA = 120 kN, RB = 400 kN, Max +BM = +180 kN·m",
+        "examFact": "Zero shear at x = 120/40 = 3.0 m → Max +BM = +180.0 kN·m; Point of contraflexure (BM = 0) at x = 6.0 m from A.",
+        "text": "Finish TOS-Q04c by computing reactions and critical BMD coordinates for full marks: on span AB, RA equals 40 times 8 over 2 minus 320 over 8 equals 160 minus 40 equals 120 kN, RC equals 120 kN, and central support RB carries 400 kN, jumping from minus 200 to plus 200 kN on the SFD. Zero shear occurs at x equal to 120 divided by 40 equals 3.0 meters from A, giving maximum sagging moment 120 times 3 minus 40 times 9 over 2 equals +180.0 kN-meter, and bending moment crosses zero at the point of contraflexure 6.0 meters from A."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png",
+        "tableId": "tos-tbl-ch2-mdm",
+        "tableLabel": "MDM 4-Step Exam Template",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Propping & Support Settlement in MDM — Quick Conceptual Extension",
+        "examFact": "Support Settlement Δ at B induces FEM_AB = −6EIΔ/L² and FEM_BC = +6EIΔ/L² (rotate clockwise/CCW by chord shift).",
+        "text": "What if a paper adds a vertical support settlement delta at interior support B? Do not panic—add settlement Fixed-End Moments! If support B drops by delta downward, chord AB rotates clockwise so both FEM_AB and FEM_BA get minus six EI delta over L squared, while chord BC rotates counterclockwise so FEM_BC and FEM_CB get plus six EI delta over L squared. Distribute those exactly like load FEMs!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q03-mdm",
+        "tableLabel": "Vertically Aligned SFD/BMD Check",
+        "highlightRows": [
+          5,
+          6
+        ],
+        "caption": "5 Sanity Checks Before Leaving an MDM Problem in the Exam",
+        "examFact": "5 Checks: (1) ΣDF = 1; (2) Final M_BA + M_BC = 0; (3) ΣV = Total Load; (4) End pin M = 0; (5) Vertical alignment.",
+        "text": "Run five quick sanity checks before moving to the next question: one, every interior joint's Distribution Factors sum to one; two, final moments on opposite sides of any interior support have equal magnitude and opposite MDM signs; three, total upward support reactions equal total downward applied load; four, free pinned ends equal zero; and five, align your beam loading, SFD, and BMD strictly vertically so zero shear lines up directly with peak sagging moment!"
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2023-p2.jpg",
+        "tableId": "tos-tbl-q04b-mdm",
+        "tableLabel": "Overhang Sign Trap Check",
+        "highlightRows": [
+          3,
+          5
+        ],
+        "caption": "Avoiding the Overhang Sign Trap — Why Overhangs Never Get Distributed",
+        "examFact": "Exam Trap: An overhang tip is statically determinate—fix its support moment first and NEVER compute a DF for it!",
+        "text": "Remember this classic overhang trap: never compute a Distribution Factor for a cantilever overhang! A free cantilever is statically determinate—its root moment is fixed by statics alone, so it offers zero rotational resistance to the adjacent interior span."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q04c-mdm",
+        "tableLabel": "Final MDM Summary",
+        "highlightRows": [
+          4,
+          5
+        ],
+        "caption": "1-Minute Exam Drawing Routine — Loading → MDM Table → SFD → BMD",
+        "examFact": "Presentation: Neat boxed Hardy Cross table + vertically aligned SFD & BMD guarantees full 12.5–15 marks.",
+        "text": "Present every MDM problem cleanly with a ruled horizontal table showing Distribution Factors at top, Fixed-End Moments, balancing and carry-over rows, and a bold boxed Final Moments row—followed by vertically aligned SFD and BMD sketches."
+      }
+    ]
+  },
+  "tos-deck-04": {
+    "id": "tos-deck-04",
+    "title": "Deck 04 · IS 456:2000 Limit State RCC & Stress Block Physics",
+    "covers": "Ch.3 · TOS-Q07 | Limit State Philosophy · Parabolic-Rectangular Stress Block · Under vs Balanced vs Over-Reinforced · Shear & Slabs",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-grades",
+        "tableLabel": "IS 456 Steel Grade Limits",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Limit State Design Philosophy (IS 456:2000) — Partial Safety Factors & Two Limit States",
+        "examFact": "Partial safety factors: γc = 1.50 (Concrete), γs = 1.15 (Steel); Load factor = 1.5(DL+LL). Collapse vs Serviceability.",
+        "text": "Welcome to Deck Four, covering Chapter Three and TOS-Q07 on Limit State Design of Reinforced Concrete under IS 456:2000. First understand why Limit State Design replaced Working Stress Method: instead of assuming concrete behaves elastically at low service loads, Limit State checks two boundaries separately—Limit State of Collapse in flexure, shear, torsion, and compression using factored loads—typically 1.5 times dead plus live load—and Limit State of Serviceability for deflection and crack width at unfactored service loads. Partial safety factors are 1.50 for concrete and 1.15 for steel because factory-rolled steel is far more uniform than site-mixed concrete. Always separate collapse safety factors from serviceability deflection checks under IS 456."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-grades",
+        "tableLabel": "IS 456 Stress Block & xu,max/d",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "IS 456 Compressive Stress Block — Why 0.36 fck b xu & Lever Arm (d − 0.42 xu)?",
+        "examFact": "Stress block peak = 0.447 fck; Total compression C = 0.36 fck b xu acting at 0.42 xu from extreme compression fibre.",
+        "text": "Master the IS 456 compressive stress block from geometry—never memorize blindly. Concrete cylinder/cube strength fck is divided by 1.50 and multiplied by a size factor 0.67, giving maximum design stress 0.447 fck. The stress block is rectangular up to strain 0.002 and parabolic down to zero at the neutral axis xu. Integrating that area yields total compressive force C equal to 0.36 fck times breadth b times neutral axis depth xu! Its centroid acts at 0.42 xu below the top fiber, giving lever arm z equal to d minus 0.42 xu, while tension T equals 0.87 fy times Ast. Memorize 0.36 fck b xu and 0.42 xu as the exact centroid of the parabolic-rectangular stress block."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-ch3-grades",
+        "tableLabel": "Limiting Neutral Axis xu,max/d",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q07 — Under-Reinforced vs. Balanced vs. Over-Reinforced Sections",
+        "examFact": "xu < xu,max (Under-reinforced, ductile steel yields first ✓); xu = xu,max (Balanced); xu > xu,max (Over-reinforced, brittle!).",
+        "text": "Now answer TOS-Q07—a guaranteed conceptual exam favorite—comparing Under-Reinforced, Balanced, and Over-Reinforced sections! Because concrete crushes suddenly at strain 0.0035 while steel yields smoothly at 0.002 plus 0.87 fy over Es, setting C equal to T tells us where the neutral axis xu sits. In a Balanced Section, steel reaches yield strain at the exact instant top concrete reaches 0.0035—giving xu,max over d equal to 0.53 for Fe 250, 0.48 for Fe 415, and 0.46 for Fe 500. Notice that Fe 500 has a lower xu,max/d (0.46) than Fe 415 (0.48) because higher steel strength requires more strain warning."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-grades",
+        "tableLabel": "Mu,lim Coefficients",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Why Engineers ALWAYS Design Under-Reinforced (Ductile Warning vs. Explosive Brittle Failure)",
+        "examFact": "Mu,lim = 0.148 fck bd² (Fe250), 0.138 fck bd² (Fe415), 0.133 fck bd² (Fe500). Over-reinforced sections are NOT permitted!",
+        "text": "Compare the other two regimes sharply. In an Under-Reinforced Section, steel area is less than balanced, so xu is less than xu,max: tension steel yields first, stretching visibly and opening warning cracks and large deflections long before top concrete crushes—giving occupants life-saving ductile warning! In an Over-Reinforced Section, excess tension steel pushes xu deeper than xu,max, so brittle concrete crushes explosively at the top while steel is still elastic—giving zero warning! That is why IS 456 prohibits over-reinforced singly reinforced beams: whenever factored moment Mu exceeds Mu,lim, you must deepen the beam or design a Doubly Reinforced section with compression steel. Never allow an over-reinforced singly reinforced beam because concrete crushing gives zero warning."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "IS 456 Beam & Slab Checks",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "Singly vs. Doubly Reinforced Beams — Checking Mu vs. Mu,lim & Ast Formula",
+        "examFact": "If Mu ≤ Mu,lim → Singly Reinforced: Mu = 0.87 fy Ast d (1 − Ast fy / (fck b d)). If Mu > Mu,lim → Doubly Reinforced.",
+        "text": "Follow the exact design workflow from Table Three-Two: first compute limiting moment Mu,lim equal to 0.138 fck b d squared for Fe 415, or 0.133 fck b d squared for Fe 500. If factored Mu is less than or equal to Mu,lim, design as Singly Reinforced using IS 456 Annex G's quadratic formula. If Mu exceeds Mu,lim and architectural headroom blocks increasing beam depth, split Mu into Mu,lim plus excess moment Mu2, and carry Mu2 with additional tension steel Ast2 balanced by top compression steel Asc. When Mu exceeds Mu,lim and depth is architecturally capped, design a Doubly Reinforced beam with top Asc."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "Shear Check (τv vs τc vs τc,max)",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "Shear Design in RCC Beams (IS 456 Cl. 40) — τv, τc, τc,max & Stirrup Spacing",
+        "examFact": "τv = Vu/(bd). Must satisfy τv ≤ τc,max (Table 20). If τv > τc (Table 19), stirrups carry Vus = Vu − τc b d.",
+        "text": "Even if bending passes, shear failure is sudden and diagonal—so always check shear next! Nominal shear stress tau_v equals factored shear Vu divided by b d. First verify tau_v never exceeds maximum diagonal-compression limit tau_c,max from Table 20—if it does, you MUST enlarge the concrete section, because stirrups cannot save crushed diagonal struts! Next, find concrete shear strength tau_c from Table 19 based on tension steel percentage pt equal to 100 Ast over b d. If tau_v exceeds tau_c, design two-legged vertical stirrups to carry net shear Vus equal to Vu minus tau_c b d, spaced no farther than 0.75 d or 300 millimeters. Remember to check τv against τc,max first before sizing vertical stirrups."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "Development Length Ld & Deflection",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "caption": "Development Length (Ld), Anchorage & Deflection Control (Basic L/d × kt)",
+        "examFact": "Ld = φ σs / (4 τbd) [increase τbd by 1.6× for deformed Fe415/500]; Deflection basic L/d: SS 20, Cont 26, Cant 7.",
+        "text": "Check the two serviceability and bond rules in rows three and four: Development Length Ld ensures steel bars grip concrete by bond rather than slipping out before yielding—Ld equals bar diameter phi times 0.87 fy divided by four tau_bd, where bond stress tau_bd increases sixty percent for deformed HYSD bars and another twenty-five percent in compression. For deflection control without complex curvature integration, IS 456 Cl. 23.2 sets basic span-to-effective-depth ratios: seven for cantilevers, twenty for simply supported, and twenty-six for continuous beams, modified by tension steel factor kt. Always anchor bars past the support face by development length Ld or Ld/3 as required."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-ch7-tauc",
+        "tableLabel": "IS 456 Table 19 & 20 Shear",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "One-Way vs. Two-Way Slabs (IS 456 Annex D) — ly/lx Ratio & Corner Torsion Steel",
+        "examFact": "ly/lx > 2 → One-Way Slab (spans short direction lx); ly/lx ≤ 2 → Two-Way Slab (Table 26 αx, αy + corner torsion mesh).",
+        "text": "Connect beam mechanics to slabs: check aspect ratio ly divided by lx. When ly over lx exceeds two, almost all load travels along the shorter span lx, so design a One-Way Slab like a one-meter-wide rectangular beam with temperature distribution steel at 0.12 percent along ly. When ly over lx is two or less, load bends in both directions as a Two-Way Slab: compute Mx and My using Table 26 bending coefficients, and remember IS 456 Annex D's corner torsion reinforcement—three-quarters of maximum Ast over one-fifth of lx at unrestrained corners. Never forget torsional corner reinforcement (3/4 Ast,max over lx/5) at unrestrained two-way slab corners."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-grades",
+        "tableLabel": "Min & Max Steel Limits",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Minimum & Maximum Reinforcement Limits (IS 456 Cl. 26.5) — Preventing Sudden Cracking",
+        "examFact": "Min tension steel Ast,min = 0.85 bd / fy; Max tension/compression steel = 0.04 bD; Slab min = 0.12% bD (HYSD).",
+        "text": "Always check minimum and maximum reinforcement bounds so a beam never snaps on first cracking or becomes impossible to vibrate: minimum tension steel in beams equals 0.85 b d divided by fy, maximum tension or compression steel is four percent of gross cross-sectional area b D, and minimum steel in slabs is 0.12 percent of gross area for Fe 415 or Fe 500 HYSD bars. Verify minimum steel 0.85 bd/fy to guard against sudden brittle cracking at first flexural crack."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "Deck 04 Stress Block Recap",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Strain Diagram, Stress Block & Balanced vs. Under-Reinforced",
+        "examFact": "Sketch Tip: Draw linear strain profile (0.0035 top → εst bottom) + parabolic-rectangular stress block (C = 0.36 fck b xu).",
+        "text": "For TOS-Q07, draw three clean side-by-side diagrams: the rectangular beam cross-section, the linear strain profile comparing xu less than xu,max (under-reinforced) against xu,max (balanced), and the IS 456 parabolic-rectangular stress block showing total compression 0.36 fck b xu at 0.42 xu from the top. Label 0.0035 concrete strain and 0.87 fy/Es + 0.002 steel yield strain on your diagram."
+      }
+    ]
+  },
+  "tos-deck-05": {
+    "id": "tos-deck-05",
+    "title": "Deck 05 · RCC Continuous Beams (Tables 12 & 13) & Bar Curtailment",
+    "covers": "Ch.3 · TOS-Q04a · Q06 · Q08 | IS 456 Tables 12 & 13 · 3-Span Worked Design · SS, Propped & 3-Span Curtailment",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-ch7-bmcoeff",
+        "tableLabel": "IS 456 Table 12 BM Coeffs",
+        "tableId2": "tos-tbl-ch7-sfcoeff",
+        "tableLabel2": "IS 456 Table 13 SF Coeffs",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "highlightRows2": [
+          1,
+          2
+        ],
+        "caption": "When Can You Skip MDM and Use IS 456 Tables 12 & 13 Coefficients?",
+        "examFact": "Eligibility: ≥ 3 spans, roughly equal spans (diff ≤ 15% of longest), uniform UDL & fixed/imposed ratio.",
+        "text": "Welcome to Deck Five, covering full RCC Continuous Beam Design—TOS-Q04a and TOS-Q08—plus Bar Curtailment Detailing for TOS-Q06! When a continuous beam has three or more spans differing by no more than fifteen percent of the longest span and carrying uniform dead and imposed UDL, IS 456 lets you skip Hardy Cross tables and read factored Moments and Shears directly from Tables 12 and 13—shown right below! Notice why Dead Load and Live Load use different coefficients: dead load sits permanently everywhere, whereas live load can skip spans in a checkerboard pattern to maximize mid-span or support moments. Check all three eligibility conditions before applying IS 456 Tables 12 and 13 coefficients."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-ch7-bmcoeff",
+        "tableLabel": "IS 456 Table 12 BM Coeffs",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "Reading IS 456 Table 12 (BM) & Table 13 (SF) Without Mixing Up Spans & Supports",
+        "examFact": "BM Coeffs: End span +1/12 DL, +1/10 LL; Int span +1/16 DL, +1/12 LL; Support next to end −1/10 DL, −1/9 LL.",
+        "text": "Memorize the exact Table 12 fractions carefully: near the middle of the end span, take plus Wd L over 12 plus Wl L over 10; at the middle of interior spans, plus Wd L over 16 plus Wl L over 12; and at the support next to the end support—which always governs continuous beam design—take minus Wd L over 10 minus Wl L over 9! For shear in Table 13, peak shear occurs at the outer side of the support next to the end support: 0.6 Wd plus 0.6 Wl, while the inner side and interior supports carry 0.55 Wd plus 0.6 Wl. Remember Dead Load uses ±1/12, ±1/16, −1/10 while Live Load uses ±1/10, ±1/12, −1/9."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2024-p1.jpg",
+        "tableId": "tos-tbl-q04a-rcc",
+        "tableLabel": "TOS-Q04a 450×600 M30 Design",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "TOS-Q04a Worked Design — 3 × 6 m Beam (M30, Fe 500, 450 × 600 mm Section)",
+        "examFact": "Q04a: Wd=324, Wl=108 kN → Max Mu = −266.4 kN·m < Mu,lim (543.1) → 4-20φ (1257 mm²) & 2L-8φ @ 160 c/c.",
+        "text": "Walk through TOS-Q04a step by step in the worked table below. Three equal six-meter spans carry 36 kN per meter dead load and 12 kN per meter live load. Multiply by 1.5 partial safety factor: Wd equals 54 times 6 equals 324 kN, and Wl equals 18 times 6 equals 108 kN per span. Applying Table 12 gives end-span sagging +226.8 kN-meter, interior-span +175.5 kN-meter, and governing support hogging moment minus 266.4 kN-meter, with max shear 259.2 kN. Trying a 450 by 600 millimeter M30 Fe 500 beam with effective depth 550 mm yields Mu,lim equal to 543.1 kN-meter—comfortably singly reinforced—requiring 4 bars of 20 mm diameter and two-legged 8 mm stirrups at 160 mm spacing. Always verify whether live load and dead load are given separately or combined into one total UDL."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2019-p2.jpg",
+        "tableId": "tos-tbl-q08a-rcc",
+        "tableLabel": "TOS-Q08a 300×600 M25 Design",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "TOS-Q08a (Dec 2019) Worked Design — 3 × 6 m Beam, UDL 45 kN/m (M25, Fe 415)",
+        "examFact": "Q08a: Wu = 1.5×45×6 = 405 kN → Mu = −WuL/10 = −243.0 kN·m < Mu,lim (313.1) → 4-20φ + 1-16φ & 2L-8φ @ 130 c/c.",
+        "text": "Now inspect Dec 2019's TOS-Q08a in the table below: three equal six-meter spans carry combined UDL 45 kN per meter using M25 concrete and Fe 415 steel. Factored span load Wu equals 1.5 times 45 times 6 equals 405 kN. Since dead and live load are combined here, use Table 12's governing support coefficient minus Wu L over 10 equals minus 243.0 kN-meter, and Table 13's peak shear 0.6 Wu equals 243 kN. Choosing a 300 by 600 mm beam gives Mu,lim equal to 313.1 kN-meter—singly reinforced! Provide four 20 mm plus one 16 mm bars at top over supports, and two-legged 8 mm stirrups at 130 mm center-to-center. Note that 4-20φ + 1-16φ fits comfortably inside a 300 mm wide beam in a single layer with 25 mm cover."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-q08a-rcc",
+        "tableLabel": "Flanged T-Beam Concept",
+        "highlightRows": [
+          3
+        ],
+        "caption": "Mid-Span T-Beam Advantage vs. Rectangular Support Section in Continuous Beams",
+        "examFact": "Continuous slab+beam acts as a T-beam at mid-span (compression in wide slab flange), but RECTANGULAR at support!",
+        "text": "Keep this practical insight in mind for TOS-Q08: when a continuous beam is cast monolithically with a floor slab, at mid-span the compression zone sits at the top inside the wide slab flange, so it behaves as a stiff T-beam! Over interior supports, however, negative hogging moment puts compression at the bottom stem while the top slab is in tension—so support sections MUST be designed as narrow rectangular beams, which is why support hogging almost always governs beam depth. Explain why slab tension over interior supports requires top mesh bars perpendicular to the beam."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "IS 456 Cl. 26.2.3 Curtailment",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "caption": "TOS-Q06a — Why & How Bar Curtailment Works (IS 456 Cl. 26.2.3)",
+        "examFact": "Curtailment Rule: Extend curtailed bar past theoretical cutoff by max(d, 12φ); anchor remaining bars by Ld or Ld/3.",
+        "text": "Now move to TOS-Q06—twenty marks of pure detailing! Why do we curtail reinforcement bars instead of running 100 percent of main bars end to end? Because bending moment varies sharply along the span, keeping full steel everywhere wastes money. Under IS 456 Cl. 26.2.3, whenever you terminate excess bars where moment drops, every curtailed bar must extend past its theoretical cutoff point by at least the greater of effective depth d or twelve bar diameters twelve phi—preventing diagonal tension cracks from snapping the beam right at the cutoff. Extending curtailed bars by max(d, 12φ) prevents diagonal shear cracking right at bar termination."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "SS Beam Detailing Rules",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "caption": "TOS-Q06b — Simply Supported RCC Beam Curtailment & Stirrup Spacing",
+        "examFact": "SS Beam: Curtail up to 50% bottom bars at 0.1L from support; continue ≥1/3 (practically 50%) bottom bars Ld/3 into support.",
+        "text": "Sketch TOS-Q06b cleanly: in a simply supported beam, sagging bending moment peaks at mid-span and drops to zero at both supports, while shear peaks at the supports. Therefore, curtail up to fifty percent of bottom tension bars at roughly 0.08 to 0.10 L from the support face, and extend the remaining fifty percent straight through into the support by at least one-third of development length Ld past the support centerline. Add two nominal 10 or 12 mm top hanger bars to hold two-legged stirrups spaced tightly near supports. Mark the 0.1L cutoff and Ld/3 support anchorage cleanly on your simply supported elevation."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-ch3-checks",
+        "tableLabel": "Propped Cantilever Detailing",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "caption": "TOS-Q06c — Propped Cantilever Beam Curtailment (Contraflexure at 0.25L)",
+        "examFact": "Propped Cantilever: Fixed-end hogging (−wL²/8) → contraflexure at 0.25L → sagging (+9wL²/128); anchor top steel Ld into support.",
+        "text": "For TOS-Q06c, remember the Bending Moment Diagram of a propped cantilever: fixed support on the left experiences peak hogging minus w L squared over eight, moment passes zero at 0.25 L from the fixed face, and positive sagging peaks at +9 w L squared over 128 toward the prop! Therefore, place heavy top tension steel over the fixed end extending past contraflexure to 0.30 L—anchored full development length Ld down into the fixed column—while bottom tension steel resists the sagging zone. Remember the 0.25L point of contraflexure so top steel extends safely to 0.30L."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q04a-rcc",
+        "tableLabel": "3-Span Continuous Detailing",
+        "highlightRows": [
+          2,
+          4
+        ],
+        "caption": "TOS-Q06d (Dec 2024, 8 Marks) — 3-Span Continuous Beam Detailing (Clear Span = 8 m)",
+        "examFact": "3-Span (8 m clear): Top hogging steel over supports extends 0.25L–0.30L into spans; ≥25% bottom steel runs continuous.",
+        "text": "Solve Dec 2024's TOS-Q06d cleanly: detail a three-span continuous beam with eight-meter clear spans. Show the sagging-and-hogging BMD silhouette first, then draw the longitudinal elevation: top hogging bars over interior supports B and C extend 0.25 to 0.30 times effective span into adjacent spans, with fifty percent curtailed earlier around 0.15 L; bottom sagging steel peaks in mid-spans, with at least twenty-five to thirty-three percent continuing uninterrupted through every support to handle unexpected reversal or shrinkage. Provide 25–33% continuous bottom bars through supports to handle settlement or temperature reversal."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png",
+        "tableId": "tos-tbl-ch7-tauc",
+        "tableLabel": "Table 19 Shear Check",
+        "highlightRows": [
+          4,
+          5,
+          6
+        ],
+        "caption": "Checking Shear & Side-Face Reinforcement for Deep Beams (D > 750 mm)",
+        "examFact": "Deep Web Rule (IS 456 Cl. 26.5.1.3): If beam depth D > 750 mm, provide 0.1% web area as side-face steel @ ≤ 300 mm c/c.",
+        "text": "Add one extra detail on eight-meter continuous beams that impresses examiners: when total depth D exceeds 750 millimeters, IS 456 mandates side-face reinforcement equal to 0.1 percent of web area split equally across both vertical side faces at spacing not exceeding 300 mm to prevent thermal web cracking. Web side-face bars (0.1% web area) prevent shrinkage cracks in deep beams exceeding 750 mm."
+      },
+      {
+        "img": "./assets/img/tos/rcc-beam-rebar.jpg",
+        "tableId": "tos-tbl-q08a-rcc",
+        "tableLabel": "Continuous Beam Design Recap",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "Common Mistakes in TOS-Q06 & Q08 — Reversed Steel Faces & Missing Ld Anchorage",
+        "examFact": "Exam Trap: Never put main steel at bottom over continuous supports, and always draw Ld bends into exterior columns!",
+        "text": "Avoid the two deadliest errors in RCC continuous beam questions: never draw main tension steel only at the bottom over interior supports where tension is clearly on TOP, and always show exterior top bars bending down inside end columns for full development length Ld. Double-check top vs bottom steel placement at every support and mid-span before sketching."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-continuous-beam-bmd.png",
+        "tableId": "tos-tbl-q04a-rcc",
+        "tableLabel": "3-Span Beam Sketch Routine",
+        "highlightRows": [
+          2,
+          4
+        ],
+        "caption": "1-Minute Exam Sketch Guide — 3-Span Longitudinal Elevation + Mid-Span & Support Sections",
+        "examFact": "Sketch Tip: Draw 1 longitudinal elevation showing 0.30L top bars + 0.10L bottom cutoffs + 2 cross-sections (span & support).",
+        "text": "Complete your answer with one crisp longitudinal elevation labelling top 0.30 L support bars, continuous bottom bars, and tighter stirrups near columns, alongside two cross-sections—one at mid-span and one at support B. Label bar diameters, spacing, cover, and cutoff distances cleanly on every cross-section."
+      }
+    ]
+  },
+  "tos-deck-06": {
+    "id": "tos-deck-06",
+    "title": "Deck 06 · Structural Steel Continuous Beams (IS 800:2007) & Connections",
+    "covers": "Ch.6 · TOS-Q09 | Steel Continuous Beam Design · Deflection δ ≤ 20 mm · ISMB 550 · Buckling & Bolted/Welded Joints",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-ch6-is800",
+        "tableLabel": "IS 800:2007 Key Parameters",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "IS 800:2007 Limit State vs. Working Stress Steel Design — Core Material Properties",
+        "examFact": "Fe 410 Steel: fy = 250 MPa, fu = 410 MPa, E = 2 × 10⁵ MPa; γm0 = 1.10 (yielding), γm1 = 1.25 (ultimate/bolts).",
+        "text": "Welcome to Deck Six, covering Chapter Six and TOS-Q09 on Structural Steel Continuous Beams and Connections under IS 800:2007. Steel behaves symmetrically in tension and compression with a crisp yield plateau—Fe 410 grade has yield stress fy equal to 250 megapascals, ultimate strength fu equal to 410 megapascals, and Young's modulus E equal to two hundred thousand megapascals, roughly eight times stiffer than concrete! Under IS 800 Limit State, partial safety factor gamma_m0 is 1.10 for yielding and 1.25 for fracture or bolts; under traditional Working Stress used in quick beam sizing, permissible bending stress sigma_bc equals 0.66 fy, or 165 megapascals. Contrast steel's ductile plastic plateau against concrete's brittle crushing in compression. Note that structural steel design uses IS 800:2007 Limit State and SP 6 steel tables."
+      },
+      {
+        "img": "./assets/img/tos/steel-truss-gusset.jpg",
+        "tableId": "tos-tbl-ch7-ismb",
+        "tableLabel": "ISMB Rolled Steel Sections",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "caption": "How Steel I-Beams Carry Load — Elastic Z_ez, Plastic Z_pz & Second Moment of Area I_zz",
+        "examFact": "Flanges carry ~85% of Bending Moment (Z_ez needed for strength); Web carries Shear; I_zz controls Deflection δ!",
+        "text": "Understand an I-beam physically so you always pick the right section from SP 6 or Table Seven-Five below: the wide top and bottom flanges sit as far from the neutral axis as possible to maximize Elastic Section Modulus Z_ez and Second Moment of Area I_zz—carrying roughly eighty-five percent of bending moment—while the thin vertical web carries vertical shear force. Notice two golden checks in every steel beam problem: Section Modulus Z_req checks bending strength, whereas Moment of Inertia I_req checks stiffness and deflection! Notice how ISMB sections concentrate steel area in top and bottom flanges to maximize I_zz efficiency. Remember web crippling and web buckling checks under concentrated point loads at supports."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2023-p2.jpg",
+        "tableId": "tos-tbl-q09a-steel",
+        "tableLabel": "TOS-Q09a Steel Beam Design",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "TOS-Q09a (Dec 2023, 16 Marks) — Step 1 & 2: MDM Moments (−274.29 kN·m) & Z_req",
+        "examFact": "2×8 m (40 kN/m), Fixed A, Roller B, Roller C: DF_BA=4/7, DF_BC=3/7 → MA=−182.86, MB=−274.29 kN·m → Z_req=1,662.4 cm³.",
+        "text": "Walk through Dec 2023's sixteen-mark numerical TOS-Q09a in the worked table below: design a structural steel continuous beam ABC with fixed end A, roller B, roller C, two equal eight-meter spans, carrying 40 kN per meter inclusive of self-weight, if maximum permitted deflection is 20 millimeters. Step one, run MDM with modified stiffness at BC: FEM is plus-minus 213.33; releasing C pushes MF_BC to minus 320; DF_BA is four-sevenths and DF_BC is three-sevenths, giving final moments MA equal to minus 182.86 kN-meter and governing hogging MB equal to minus 274.29 kN-meter! Dividing by permissible stress 165 MPa yields required Section Modulus Z_req equal to 1,662.4 cubic centimeters. Remember that permissible stress 0.66 fy applies only when the compression flange is laterally restrained. Verify support reactions: RA = 137.14 kN, RB = 377.14 kN, RC = 125.71 kN."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-q09a-steel",
+        "tableLabel": "TOS-Q09a Deflection & ISMB 550",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "caption": "TOS-Q09a Step 3 & 4 — Stiffness Check (δ ≤ 20 mm) & Selecting ISMB 550",
+        "examFact": "δ = wL⁴/(185 EI) ≤ 20 mm → I_req = 22,140 cm⁴. ISMB 550 (Z = 2,360 cm³, I = 64,894 cm⁴) gives δ = 6.8 mm < 20 mm ✓.",
+        "text": "Now look at Step Three—where stiffness checks save or sink your marks! Using the propped-end continuous span deflection formula delta equals w L to the fourth divided by 185 E I, setting delta less than or equal to 20 millimeters requires Moment of Inertia I_req equal to 22,140 cm to the fourth. Checking the Indian Standard Medium Beam table, ISMB 500 has Z equal to 1,808 cm cubed, yet ISMB 550 provides Z equal to 2,360 cm cubed and I equal to 64,894 cm to the fourth—giving actual deflection just 6.8 millimeters, well below the 20 millimeter limit! Compare with RCC alternative 350 by 750 mm which gives 11.4 millimeters. Observe how deflection Δ = wL⁴/(185 EI) controls deep long-span steel beams even when bending passes. Check shear capacity Vd = Av × fyw / (√3 γm0) to confirm web shear is safe."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-ch7-ismb",
+        "tableLabel": "ISMB Rolled Section Table",
+        "highlightRows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "caption": "TOS-Q09b (Dec 2024) — 2 × 5 m Continuous Steel Beam + Lateral Restraint Check",
+        "examFact": "Dec 2024 Q9b (2×5 m): Same MDM pattern (M_B = −wL²/8 for pinned outer ends); check web shear & lateral-torsional buckling.",
+        "text": "For Dec 2024's TOS-Q09b—two five-meter spans—follow the exact same four-step pipeline: find MB by MDM, compute Z_req and I_req from ISMB properties, verify web shear stress stays below 0.6 fy over root three gamma_m0, and note whether the compression flange is laterally restrained by a concrete slab—because an unrestrained compression flange must be checked against lateral-torsional buckling! Check both Z_req and I_req cleanly for any span before picking the ISMB section from the steel table. Always state steel grade Fe 410 (fy = 250 MPa) explicitly at the start of design."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-ch6-is800",
+        "tableLabel": "Tension & Compression Rules",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Tension Members (Yielding, Net Fracture, Block Shear) & Compression Struts",
+        "examFact": "Tension T_d = min(T_dg yielding, T_dn net rupture, T_db block shear); Compression: Perry-Robertson buckling curves a–d.",
+        "text": "Cover Chapter Six's tension and compression theory cleanly. A bolted steel tension member fails by whichever of three modes happens first: gross-section yielding, net-section rupture through bolt holes where An equals gross area minus hole areas, or block shear tearing out a bolt group corner. For compression columns and struts, IS 800 uses Perry-Robertson buckling curves a, b, c, and d depending on slenderness ratio KL over r_min—remember maximum slenderness is 180 for compression carrying dead/live loads and 400 for pure tension. Remember net section rupture deducts bolt hole diameter d0 = d + 2 mm (for 16–24 mm bolts). Tension members with staggered holes use Cochran's s² / (4g) net-area addition."
+      },
+      {
+        "img": "./assets/img/tos/steel-truss-gusset.jpg",
+        "tableId": "tos-tbl-ch6-conn",
+        "tableLabel": "Bolted & Welded Connections",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "Bolted Connections (IS 800 Cl. 10.3) — Bearing Bolt Shear Vdsb vs. Bearing Vdpb",
+        "examFact": "Bolt Value = min(Shear Vdsb, Bearing Vdpb); use Net Tensile Area Anb ≈ 0.78 A (NOT nominal shank area!).",
+        "text": "Examine bolted connections in Table Six-Two: a bearing bolt transfers force by clamping plates through shear across the bolt shank and bearing pressure against the plate wall. Always compute Bolt Value as the smaller of single-shear capacity Vdsb and plate bearing capacity Vdpb—using net tensile threaded area Anb roughly 0.78 times nominal area when threads lie in the shear plane, and standard pitch at least 2.5 times bolt diameter with edge distance at least 1.5 times hole diameter d_zero. Always compute both shear Vdsb and bearing Vdpb and take the smaller value as Bolt Value. High-strength friction grip bolts (HSFG) transfer load by clamping friction rather than shear bearing."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-ch6-conn",
+        "tableLabel": "Fillet Weld Strength",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "caption": "Fillet Welded Connections (IS 800 Cl. 10.5) — Effective Throat Thickness tt = 0.7 s",
+        "examFact": "Fillet Weld: Throat tt = K × size s (0.7s for 90°); Design strength fw = fu / (√3 × γmw) [γmw = 1.25 shop, 1.50 site].",
+        "text": "Contrast bolts with fillet welds: a triangular fillet weld of leg size s resists shear across its thinnest internal diagonal throat thickness tt equal to 0.70 times s for a ninety-degree corner! Weld capacity per millimeter equals tt times fu divided by root three times partial factor gamma_mw—using 1.25 for controlled factory shop welds and 1.50 for site welds—subtracting two times leg size s if end returns are omitted. For fillet welds, multiply leg size s by 0.70 (for 90°) to obtain effective throat thickness tt. Minimum fillet weld size depends on the thicker plate joined—never thinner than 3 mm."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-q09a-steel",
+        "tableLabel": "Steel vs RCC Choice Note",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "Comparing Structural Steel vs. RCC When the Exam Gives You a Choice (TOS-Q09a)",
+        "examFact": "Exam Choice Tip: Steel ISMB solves cleanly in 6 lines with exact Z & I tables; RCC requires flexure, steel & shear checks.",
+        "text": "Notice TOS-Q09a's smart exam wording: 'Design a R.C.C. or structural steel continuous beam.' Picking Structural Steel saves huge exam time—once MDM gives max moment, you need only two formulas—Z_req and I_req—before selecting ISMB 550 directly from standard section properties and checking deflection. Compare steel's speed of erection and light self-weight against RCC's natural fire resistance. Notice that ISMB 550 weighs 103.7 kg/m, making erection crisp and modular."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-steel-beam-connections.png",
+        "tableId": "tos-tbl-q09a-steel",
+        "tableLabel": "Deck 06 Sketch Checklist",
+        "highlightRows": [
+          1,
+          4
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Continuous Steel BMD, ISMB 550 Section & Gusset Joint",
+        "examFact": "Sketch Tip: Draw continuous beam ABC with BMD (−182.86, −274.29) + labelled ISMB 550 profile (D=550, bf=190 mm).",
+        "text": "Wrap up every steel design question with the continuous beam BMD showing minus 182.86 and minus 274.29 kN-meter alongside a crisp labelled ISMB 550 cross-section showing depth 550 mm, flange width 190 mm, web thickness, and laterally restrained top flange. Show the laterally restrained top flange and web stiffener notes on your ISMB 550 sketch. Keep bolt pitch, gauge, and edge distances labelled cleanly on your gusset sketch."
+      }
+    ]
+  },
+  "tos-deck-07": {
+    "id": "tos-deck-07",
+    "title": "Deck 07 · Soil Formation, Three-Phase System & Index Properties",
+    "covers": "Ch.7 · TOS-Q10 | Weathering · Residual vs Transported Soils · 3-Phase Diagram · e, n, S, w, G & γ_bulk",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Soil Phase & Index Matrix",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q10a — Soil Formation from Rocks: Physical Disintegration vs. Chemical Decomposition",
+        "examFact": "Soil Genesis: Physical weathering (frost, wind, thermal) → Gravel/Sand (cohesionless); Chemical (hydration, oxidation) → Clay.",
+        "text": "Welcome to Deck Seven, launching the Geotechnical Engineering half of Theory of Structures Five with Chapter Seven and TOS-Q10! Start with soil formation from parent rocks—called pedogenesis. Soil forms through two distinct weathering pathways. Physical or mechanical disintegration breaks rock apart via freeze-thaw frost wedging, temperature expansion, abrasion by running water, wind, or glacial ice without changing its mineral chemistry—producing coarse, bulky, cohesionless gravels and sands. Chemical decomposition alters rock minerals through hydration, carbonation, oxidation, and hydrolysis—creating microscopic, flaky, electrically charged clay minerals with high plasticity. Contrast coarse bulky sand grains governed by gravity against flaky clay minerals governed by surface electrical forces. Residual soils often retain angular mineral textures from underlying rock."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Residual vs Transported Soils",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Residual Soils vs. Transported Soils — Alluvial, Aeolian, Glacial, Lacustrine & Marine",
+        "examFact": "Residual = stays over parent rock (Laterite, Black Cotton); Transported: Alluvial (river), Aeolian (wind/loess), Marine (sea).",
+        "text": "Classify soils by transport agent for full marks in Q10a. Residual soils remain directly over their parent bedrock—such as India's expansive Black Cotton soil from Deccan basalt or reddish Laterite. Transported soils travel away from parent rock: Alluvial soils deposited by rivers—forming the entire Indo-Gangetic plain; Aeolian soils carried by wind like Rajasthan dune sand and collapsible loess; Lacustrine silts settled in still lakes; Glacial till dragged by ice; Colluvial talus pulled by gravity down mountain slopes; and soft Marine clays. Mention Indian regional examples clearly: Indo-Gangetic alluvial silt, Rajasthan aeolian dune sand, and Deccan Black Cotton clay. Transported alluvial soils typically show rounded grains sorted by river velocity."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Three-Phase Soil Relationships",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q10b — The Three-Phase Soil Diagram (Solids, Water & Air)",
+        "examFact": "3-Phase System: Partially saturated = Solids + Water + Air; Fully saturated (S=1) = Solids + Water; Dry (S=0) = Solids + Air.",
+        "text": "Now master the Three-Phase System of soil in TOS-Q10b—the single diagram from which every geotechnical formula derives! Natural soil is never a solid block; it is a porous skeleton of mineral Solids enclosing Voids filled partly with Water and partly with Air. Draw a neat block divided horizontally into three layers: Solid grains at the bottom, Water in the middle, and Air at the top. Label Volumes on the left—Vs, Vw, and Va, where Vv equals Vw plus Va—and Weights on the right—Ws, Ww, and zero air weight, so total weight W equals Ws plus Ww! Fully saturated soil has zero air; oven-dry soil has zero water. Label Volumes (Vs, Vw, Va) on the left side and Weights (Ws, Ww, Wa=0) on the right side of the three-phase box. Remember Void Ratio e can exceed 1.0 in soft clays whereas Porosity n is strictly below 100%."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Void Ratio e & Porosity n",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q10c (1) — Void Ratio (e = Vv/Vs) vs. Porosity (n = Vv/V) & Why Engineers Prefer e",
+        "examFact": "e = Vv/Vs (0 to >1 possible!); n = Vv/V (always < 100%). Inter-conversion: e = n/(1−n) and n = e/(1+e).",
+        "text": "Define Void Ratio e and Porosity n from your three-phase block cleanly. Void Ratio e is the ratio of Volume of Voids Vv to Volume of Solids Vs—not total volume! Porosity n is Volume of Voids Vv divided by Total Volume V, usually expressed as a percentage under 100 percent. Why do geotechnical engineers prefer Void Ratio e over Porosity n? Because when clay consolidates under a building, solid grain volume Vs stays completely constant while total volume V shrinks! Two golden identities link them: n equals e over one plus e, and e equals n over one minus n. Verify the algebraic proof of n = e/(1+e) and e = n/(1−n) in two quick lines on your exam sheet. Memorize γ_sat = (G + e) γw / (1 + e) by setting S = 1 directly in the master formula."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Water Content & Saturation S",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q10c (2) — Degree of Saturation (S = Vw/Vv) & Water Content (w = Ww/Ws)",
+        "examFact": "Degree of Saturation S = Vw/Vv (0% dry to 100% saturated); Water Content w = Ww/Ws (ratio to DRY solid weight, can exceed 100%!).",
+        "text": "Define the next two ratios with precision—never divide by total weight or total volume by mistake! Degree of Saturation S equals Volume of Water Vw divided by Volume of Voids Vv, ranging strictly from zero percent for dry soil to 100 percent for completely saturated soil below the water table. Water Content w equals Weight of Water Ww divided by Weight of DRY Solids Ws—not total wet weight! Because soft marine clays hold huge water relative to solid minerals, water content w can actually exceed 100 percent. Remember S ranges strictly from 0 to 1, while water content w can exceed 100% in soft marine clays. Check quick mental ranges: dry sand e ≈ 0.5–0.8; soft marine clay e ≈ 1.2–2.5."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Specific Gravity & Unit Weights",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q10c (3) — Specific Gravity (G ≈ 2.65–2.75) & Bulk Unit Weight (γ_bulk = W/V)",
+        "examFact": "G = γs / γw (typically 2.65 sand, 2.70–2.80 clay); γ_bulk = W/V (kN/m³); Submerged γ' = γ_sat − γw.",
+        "text": "Define Specific Gravity of Solids G and Bulk Unit Weight gamma. Specific Gravity G compares the unit weight of solid mineral grains alone against water—falling tightly between 2.65 for quartz sand and 2.75 for clay minerals. Bulk Unit Weight gamma_bulk equals total soil weight W divided by total volume V, typically 17 to 20 kilonewtons per cubic meter. Also remember Dry Unit Weight gamma_d equals Ws over V, Saturated Unit Weight gamma_sat applies when S equals one, and Submerged Unit Weight gamma-prime equals gamma_sat minus unit weight of water 9.81 kN per cubic meter. Keep standard values handy: quartz sand G ≈ 2.65, clay G ≈ 2.70–2.75, γw = 9.81 kN/m³ (or 10 kN/m³). Bulk unit weight increases noticeably whenever rain saturates soil voids."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Master Phase Equation S·e = w·G",
+        "highlightRows": [
+          1
+        ],
+        "caption": "The Master Identity: S·e = w·G & Deriving γ_bulk = (G + S·e)γw / (1 + e)",
+        "examFact": "Golden Identity: Se = wG! Master formula: γ_bulk = [(G + Se) / (1 + e)] × γw; γ_dry = G γw / (1 + e) = γ_bulk / (1 + w).",
+        "text": "Lock in the single most powerful equation in soil mechanics: S times e equals w times G! Check how easy it is to prove: S equals Vw over Vv, e equals Vv over Vs, so S times e equals Vw over Vs; meanwhile w times G equals Ww over Ws times Ws over (Vs gamma_w), which also reduces to Vw over Vs! Plugging Se equals wG into total weight over total volume yields the master unit weight formula: gamma_bulk equals G plus Se, divided by one plus e, times gamma_w! Show step-by-step how dividing numerator and denominator by Vs turns weights into Se = wG. Dry unit weight γ_d = γ_bulk / (1 + w) lets you verify field roller compaction instantly."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Lab Index Tests Summary",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Laboratory Measurement — Oven Drying (w), Pycnometer (G) & Core Cutter (γ_bulk)",
+        "examFact": "Lab Checks: Water content by 105–110°C oven (24 hr); Specific Gravity G by Pycnometer; Field density by Core Cutter / Sand Replacement.",
+        "text": "Add quick field and laboratory awareness for extra marks: water content w is measured by drying a sample in an oven at 105 to 110 degrees Celsius for twenty-four hours—never hotter, or bound crystal water evaporates; Specific Gravity G is measured using a glass Pycnometer bottle; and field bulk density is tested with a Core Cutter in cohesive clays or Sand Replacement in loose gravels. Explain why oven drying temperature is capped at 105–110°C: higher heat drives off structural crystal water. Always record weight of empty pycnometer, pycnometer plus dry soil, and water-filled bottle."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Relative Density & Sensitivity",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Relative Density (Id) for Sands vs. Sensitivity for Clays — Architectural Relevance",
+        "examFact": "Sand compactness uses Relative Density Id = (emax − e)/(emax − emin); Expansive Black Cotton Clay swells/shrinks seasonally!",
+        "text": "Connect these index properties directly to architectural foundations: loose sands with low Relative Density liquefy during earthquakes, whereas expansive clays like Indian Black Cotton soil rich in montmorillonite swell dramatically in monsoons and crack dry in summer—demanding under-reamed piles rather than shallow strip footings. Connect high void ratio and high plasticity index directly to foundation settlement and swelling hazards. Black Cotton soil contains montmorillonite clay minerals that expand up to 20% when wet."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Deck 07 Formula Recap",
+        "highlightRows": [
+          1
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Three-Phase Block Diagram & 6 Core Formulas",
+        "examFact": "Sketch Tip: Draw 3-layer box (Air top, Water mid, Solids bottom) with V on left & W on right + box S·e = w·G.",
+        "text": "In TOS-Q10, always start by drawing the three-layer phase block neatly with Volume labels on the left and Weight labels on the right—examiners award immediate visual clarity marks before checking your boxed definitions of e, n, S, w, G, and Se equals wG. Box all six formulas cleanly under your three-phase diagram for full 10-mark clarity. Verify all units consistently in kN and cubic meters before boxing your final answers."
+      }
+    ]
+  },
+  "tos-deck-08": {
+    "id": "tos-deck-08",
+    "title": "Deck 08 · Compaction vs. Consolidation & Soil Classification (IS 1498)",
+    "covers": "Ch.7 · TOS-Q11 | Proctor OMC/MDD Compaction · Terzaghi Consolidation · Sieve & Atterberg Limits · Casagrande A-Line",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Compaction vs Consolidation",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q11a (1) — Principle of Soil Compaction (Expelling Air at Optimum Moisture Content)",
+        "examFact": "Compaction: Rapid mechanical densification (rollers/rammers) expelling AIR voids from partially saturated soil → max γd at OMC.",
+        "text": "Welcome to Deck Eight, covering TOS-Q11 on Soil Compaction, Consolidation, and Classification Systems. Begin with TOS-Q11a: What is the physical principle of Compaction? Soil compaction is the rapid, artificial mechanical densification of partially saturated fill—using sheepsfoot rollers, vibratory rollers, or pneumatic rammers—to expel trapped AIR from void spaces without changing water content during each pass! Packing grains closer boosts shear strength, reduces permeability, and prevents future uneven settlement under slabs and road embankments. Emphasize that compaction improves bearing strength, reduces compressibility, and lowers seepage permeability immediately. Higher compaction lowers void ratio and prevents future water ingress under basement slabs."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Compaction vs Consolidation",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Proctor Compaction Curve — Why Dry Density Peaks at Optimum Moisture Content (OMC)",
+        "examFact": "Proctor Curve (IS 2720): Adding water lubricates grains up to OMC (MDD peak); beyond OMC, extra water pushes grains apart!",
+        "text": "Visualize the inverted-U Proctor Compaction Curve clearly! Why does dry unit weight rise with water up to Optimum Moisture Content OMC, then drop afterward? When soil is bone dry, inter-particle friction locks grains apart. Adding small water coats particles with a thin lubricating film, helping roller blows slide grains tightly together up to Maximum Dry Density MDD at OMC. Add MORE water past OMC, however, and incompressible water takes up space that solids ought to occupy—pushing particles apart and dropping dry density! Sketch both Proctor curves (Standard vs Modified) to show higher compactive effort raises MDD and lowers OMC. Note the Standard Proctor hammer weighs 2.6 kg dropping 310 mm vs Modified 4.9 kg dropping 450 mm."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Compaction vs Consolidation Table",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q11a (2) — Compaction vs. Consolidation (5 Exam-Winning Differences)",
+        "examFact": "Compaction = instant, expels AIR, unsaturated, dynamic rollers. Consolidation = slow (years!), squeezes WATER, saturated clay, static load.",
+        "text": "Read the comparison table below carefully for TOS-Q11a—examiners love clean side-by-side contrasts. Compaction is instantaneous, mechanical, and dynamic; applies to partially saturated fills; and expels AIR voids while water stays constant. Consolidation, governed by Terzaghi's theory, is a slow, gradual time-dependent compression spanning months or decades; applies to fully SATURATED low-permeability clays under static building weight; and squeezes PORE WATER slowly out of voids as excess pore-water pressure dissipates! Highlight the five exam contrasts: mechanism, saturation, void fluid expelled, time duration, and equipment used. Remember consolidation settlement depends on Compression Index Cc and logarithm of stress increase."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Particle Size Classification",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q11b (1) — Soil Classification Systems Overview & Particle-Size Classification (IS 1498)",
+        "examFact": "IS 1498 Size Bounds: Boulder >300, Cobble 80–300, Gravel 4.75–80, Sand 0.075–4.75, Silt 0.002–0.075, Clay <0.002 mm.",
+        "text": "Turn to TOS-Q11b: state the major soil classification systems—Particle-Size Classification, Textural USDA System, Highway HRB/AASHTO System, and the Indian Standard Soil Classification System IS 1498 based on Casagrande's Unified system—and explain two thoroughly! In Particle-Size Classification under IS 1498, soil passes stacked sieves: Gravel spans 80 to 4.75 millimeters; Sand spans 4.75 mm down to 75 microns (0.075 mm); Silt spans 75 down to 2 microns; and Clay lies below 2 microns. Use Coefficient of Uniformity Cu greater than 4 for gravel or 6 for sand, and Cc between 1 and 3, to distinguish Well-Graded from Poorly-Graded coarse soils. List all four classification systems clearly before diving deep into Particle Size and IS 1498 Plasticity systems. Well-graded gravel GW requires Cu > 4 and 1 ≤ Cc ≤ 3 with less than 5% fines."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Atterberg Consistency Limits",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q11b (2) — Atterberg Consistency Limits (Liquid Limit, Plastic Limit, Shrinkage Limit)",
+        "examFact": "Atterberg Limits: SL (solid→semi-solid) < PL (semi-solid→plastic) < LL (plastic→liquid). Plasticity Index PI = LL − PL.",
+        "text": "Why isn't grain size enough for clays? Because microscopic clay behaviour depends on water affinity, not grain diameter! That is why IS 1498 pairs sieving with Atterberg Consistency Limits for fine-grained soils passing 75 microns. As water decreases, clay passes through four states: Liquid, Plastic, Semi-Solid, and Solid. Liquid Limit LL is the water content where clay flows like a thick fluid across Casagrande's standard brass cup in 25 blows; Plastic Limit PL is where a rolled 3 mm thread just crumbles; and Shrinkage Limit SL is where further drying stops reducing total volume. Subtracting gives Plasticity Index PI equal to LL minus PL! Explain Liquid Limit, Plastic Limit, and Shrinkage Limit as exact water-content boundaries separating physical soil states. Shrinkage Limit SL marks the minimum moisture content below which clay stops shrinking."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Casagrande Plasticity Chart",
+        "highlightRows": [
+          1
+        ],
+        "caption": "IS 1498 / USCS Plasticity Chart & Casagrande A-Line (PI = 0.73(LL − 20))",
+        "examFact": "A-Line: PI = 0.73(LL − 20). Above A-Line = Inorganic Clays (CL, CI, CH); Below A-Line = Silts/Organic (ML, MI, MH, OL).",
+        "text": "Look at Casagrande's Plasticity Chart in the drawing: horizontal axis plots Liquid Limit LL, vertical axis plots Plasticity Index PI. The diagonal A-Line equation is PI equals 0.73 times the quantity LL minus twenty! Soils plotting ABOVE the A-Line are inorganic Clays—denoted C—while soils BELOW it are Silts—M—or Organic soils—O. IS 1498 further splits compressibility by LL boundaries at thirty-five and fifty percent: Low L below 35, Intermediate I between 35 and 50, and High H above 50—giving crystal-clear symbols like GW, SW, CL, CI, and CH! Show how PI = LL − PL measures the width of the plastic working range of a fine-grained clay. Use Consistency Index Ic = (LL − w)/PI and Liquidity Index IL = (w − PL)/PI for natural clay stiffness."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Field Compaction Equipment",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Matching Field Compaction Equipment to Soil Type (Sheepsfoot vs. Vibratory Rollers)",
+        "examFact": "Equipment Choice: Cohesive Clays → Sheepsfoot / kneading rollers; Cohesionless Sands/Gravels → Vibratory rollers.",
+        "text": "Add practical construction intelligence for architecture students: never roll dry clay with a vibratory roller or knead clean sand with a sheepsfoot roller! Cohesive clays need high kneading shear from protruding sheepsfoot drums slightly wet or dry of OMC, whereas cohesionless sands and gravels rearrange best under high-frequency vibratory rollers combined with flooding water. Match clays (CL, CI, CH) above the A-Line against silts (ML, MI, MH) below the A-Line in one glance. Organic soils OL and OH plot below the A-Line with dark colour and distinctive odour."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Consolidation Settlement Risk",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Why Consolidation Settlement Matters for Buildings — Total vs. Differential Settlement",
+        "examFact": "Consolidation in saturated CH clays causes slow differential settlement over decades—managed via rafts, piles or preloading.",
+        "text": "Explain why consolidation terrifies structural engineers: if a three-storey office sits over soft saturated high-plasticity clay CH, water squeezes out unevenly over five to fifteen years, tilting columns and cracking masonry walls! Preloading with sand drains, raft foundations, or end-bearing piles bypasses compressible clay strata. Connect soil type directly to field rollers: sheepsfoot for cohesive clay, vibratory smooth drum for sand/gravel. Never over-compact wet clay above OMC because excess pore water creates spongy rubbery bounce."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Zero Air Voids Line",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Zero Air Voids (100% Saturation) Line — The Theoretical Upper Limit of Compaction",
+        "examFact": "100% Saturation Line lies strictly above the Proctor curve—mechanical rolling can never expel 100% of trapped air.",
+        "text": "Remember one neat curve detail on the Proctor graph: draw the dashed Zero Air Voids line—representing theoretical 100 percent saturation—just above the peak of the compaction curve. No roller on earth can expel every microscopic air bubble, so real field compaction always stays slightly below Zero Air Voids. Warn that consolidating saturated CH clay causes slow differential settlement unless bypassed by piles or rafts. Vertical sand drains accelerate clay consolidation by shortening horizontal drainage paths."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-classification-atterberg.png",
+        "tableId": "tos-tbl-q11-comp",
+        "tableLabel": "Deck 08 Exam Sketch Guide",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Proctor OMC Curve & Casagrande A-Line Chart",
+        "examFact": "Sketch Tip: Draw (1) Proctor inverted-U curve marking OMC & MDD + Zero Air Voids; (2) LL vs PI chart with A-Line at LL=35, 50.",
+        "text": "Pair two crisp drawings in TOS-Q11: the Proctor moisture-density curve marking OMC, MDD, and Zero Air Voids, alongside Casagrande's Plasticity Chart showing the diagonal A-Line and vertical LL dividers at 35 and 50 percent separating CL, CI, CH, ML, MI, and MH. Label the Zero Air Voids 100% saturation dashed curve above the Proctor peak on your sketch. Highlight the CL, CI, CH and ML, MI, MH zones cleanly on your Casagrande chart."
+      }
+    ]
+  },
+  "tos-deck-09": {
+    "id": "tos-deck-09",
+    "title": "Deck 09 · Site Soil Exploration, SPT & Plate Load Test",
+    "covers": "Ch.7 · TOS-Q12 | Need for Exploration · Boring Depth & Spacing · SPT N-Value & Corrections · Plate Load Test",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Soil Exploration Matrix",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "TOS-Q12a/b — Why Sub-Surface Soil Exploration Is Mandatory Before Structural Design",
+        "examFact": "5 Goals: Identify soil strata, locate Water Table, test SBC/settlement, detect swelling/aggressive sulphates, choose foundation.",
+        "text": "Welcome to Deck Nine, covering TOS-Q12 on Site Soil Exploration, Standard Penetration Test, and Plate Load Test! Why is geotechnical investigation mandatory before sizing a single footing? Five architectural and structural reasons: one, establish exact thickness and strength of buried soil strata and bedrock; two, locate the seasonal Groundwater Table; three, obtain Safe Bearing Capacity and predict consolidation settlement; four, detect expansive clays, liquefiable sands, or sulphate-aggressive groundwater that attacks concrete; and five, select economical shallow versus deep foundations and safe basement shoring. Connect poor site exploration directly to real building cracks, tilting slabs, and costly foundation redesigns. Budget roughly 0.5% to 1.5% of project cost for thorough geotechnical site investigation."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Exploration Stages & Boreholes",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "Stages of Site Investigation & Planning Boreholes (IS 1892 Depth & Spacing Rules)",
+        "examFact": "IS 1892 Rule: Borehole depth ≥ 1.5B to 2.0B below footing base (where stress Δσ drops ≤ 10–20% of q); spacing 15–30 m.",
+        "text": "Outline the four systematic stages of sub-surface exploration under IS 1892: first, Desk Study of geological maps and adjacent building histories; second, Site Reconnaissance walking the plot for cracks, wells, drainage, and fill; third, Sub-Surface Drilling via trial pits for shallow depth, auger boring, wash boring, or rotary core drilling in rock; and fourth, Lab and In-Situ Testing. How deep and far apart do we drill boreholes? Under IS 1892, extend boreholes at least 1.5 to 2.0 times the footing width B below foundation level—until Boussinesq stress bulb drops below 10 percent—spaced roughly 15 to 30 meters across multi-storey grids. State borehole depth 1.5B–2.0B (or down to refusal/bedrock) and typical spacing 15–30 m for buildings. Combine trial pits for shallow 3 m visual logging with deep boreholes for multi-storey loads."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Disturbed vs Undisturbed Samples",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Disturbed vs. Undisturbed Soil Samples (Shelby Thin-Walled Tube) & Trial Pits",
+        "examFact": "Disturbed samples (split spoon) = grain size/Atterberg only; Undisturbed samples (thin-wall Shelby tube, Area Ratio < 10%) = shear & consolidation.",
+        "text": "Distinguish disturbed from undisturbed samples cleanly: augers and SPT split spoons churn up soil structure—producing disturbed samples valid only for sieve analysis and Atterberg limits. To test true shear strength and consolidation compressibility in the lab, push a thin-walled Shelby tube sampler with an Area Ratio under ten percent gently into cohesive soil to recover an undisturbed core sealed immediately in wax. Remember Area Ratio Ar = (D_o² − D_i²) / D_i² × 100% must be under 10% for an undisturbed Shelby tube sample. Thin-walled Shelby tubes have sharp cutting edges so clay layers stay undisturbed inside."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "SPT Procedure (IS 2131)",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q12c (Dec 2023 Handwritten Q7b, 8 Marks) — Standard Penetration Test (SPT) Procedure",
+        "examFact": "SPT (IS 2131): 63.5 kg hammer falling 750 mm drives 50.8 mm OD split-spoon 450 mm; N = blows for LAST 300 mm (ignore first 150 seating).",
+        "text": "Master Dec 2023's handwritten addition TOS-Q12c—the Standard Penetration Test under IS 2131! At the bottom of a clean borehole, lower a 50.8 mm outer-diameter thick-walled split-spoon sampler. Drive it 450 millimeters total using a 63.5 kilogram hammer dropping freely through 750 millimeters. Record hammer blows for each 150 mm increment: DISCARD the first 150 mm as seating through disturbed borehole mud, and SUM the blows for the final 300 millimeters—that integer count is the raw SPT N-value! Refusal is recorded if blows exceed 50 for any 150 mm increment or 100 total. Repeat the exact SPT numbers: 63.5 kg hammer, 750 mm free fall, 50.8 mm split-spoon, N = blows for last 300 mm. Report SPT N-value alongside lithology logs showing water table depth and soil colour."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "SPT Corrections (Overburden & Dilatancy)",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Two Mandatory SPT N-Value Corrections — Overburden (CN) & Dilatancy / Submergence",
+        "examFact": "Step 1 Overburden: N1 = N × CN (or 350/(σ'0+70)); Step 2 Dilatancy (fine sand/silt below GWT if N1 > 15): Nc = 15 + 0.5(N1 − 15).",
+        "text": "Never use raw N directly without mentioning the two mandatory SPT corrections! First, Overburden Correction: shallow sand near the surface lacks confining pressure and reads artificially soft, whereas deep sand reads stiffer—multiply N by overburden correction factor CN to normalize to 100 kPa effective stress. Second, Dilatancy or Water-Table Correction: in submerged fine sands and silts below the Groundwater Table where N1 exceeds 15, rapid hammer blows build negative pore pressure that makes soil seem stiffer than it is! Correct it using Terzaghi's formula: N_corrected equals 15 plus 0.5 times the quantity N1 minus 15. Always apply Overburden correction CN FIRST, then Dilatancy correction Nc = 15 + 0.5(N1 − 15) if N1 > 15 below GWT. Remember raw N < 4 indicates very loose sand; N = 10–30 medium; N > 50 very dense."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Plate Load Test (IS 1888)",
+        "highlightRows": [
+          3
+        ],
+        "caption": "TOS-Q12d — Plate Load Test (IS 1888): Setup, Load-Settlement Curve & Limitations",
+        "examFact": "PLT (IS 1888): Rigid steel plate (300–750 mm) loaded at foundation depth Df inside pit ≥ 5 Bp; measures SBC & settlement directly.",
+        "text": "Explain the Plate Load Test under IS 1888 alongside SPT. Dig a test pit to actual proposed foundation depth Df with width at least five times plate width Bp. Center a rigid 25 mm thick steel bearing plate—300 to 750 mm square—under a hydraulic jack reacting against a kentledge sandbag truss. Apply load in increments of one-fifth expected safe pressure, plotting load-intensity versus settlement until failure or 25 mm settlement occurs. Read Ultimate Bearing Capacity from the break in curve, and scale settlement from small plate Bp to full footing width Bf! Explain how Plate Load Test extrapolates plate settlement Sp to footing settlement Sf using Terzaghi's ratio. Plot Plate Load Test settlement on log-log axes to pinpoint ultimate failure break cleanly."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-q12-footing",
+        "tableLabel": "PLT Stress Bulb Limitation",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Critical Limitation of Plate Load Test — Shallow Stress Bulb (2 Bp) vs. Full Footing (2 Bf)",
+        "examFact": "PLT Limitation: Stress bulb reaches only ~2× plate width (0.6–1.5 m), missing deep soft clay layers beneath full 3 m footings!",
+        "text": "Always state the Plate Load Test's famous exam limitation: stress beneath a 300 to 750 mm test plate only penetrates roughly twice the plate width—around one meter! Thus a Plate Load Test can completely miss a soft compressible clay layer sitting three meters beneath a wide building footing, and it runs too fast to measure long-term clay consolidation—which is why PLT must always be paired with deep boreholes and SPT. Highlight the shallow 2 Bp stress-bulb trap so examiners know you understand PLT's deep-strata blind spot. Check Terzaghi's settlement extrapolation: Sf = Sp × [Bf(Bp + 0.3) / Bp(Bf + 0.3)]²."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png",
+        "tableId": "tos-tbl-q12-footing",
+        "tableLabel": "Worked Footing Sizing Check",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Worked Bearing Capacity & Footing Sizing Check (1,200 kN Column, SBC = 150 kN/m²)",
+        "examFact": "Worked Check: P = 1200 kN + 10% SW = 1320 kN → A_req = 1320/150 = 8.80 m² → 3.0 × 3.0 m pad (q_actual = 133.3 < 150 ✓).",
+        "text": "Trace the worked sizing check in the table below: given a 1,200 kN service column load and Net Safe Bearing Capacity 150 kN per square meter, add ten percent footing self-weight to get 1,320 kN, divide by 150 to require 8.80 square meters, and select a 3.0 by 3.0 meter square pad providing nine square meters—verifying actual soil pressure stays safely below SBC. Check serviceability sizing cleanly: add 10% footing self-weight to service load before dividing by Net SBC. Verify both net pressure and gross bearing pressure against soil unit weight at depth Df."
+      },
+      {
+        "img": "./assets/img/tos/photos/spt-soil-boring.jpg",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "SPT vs PLT Quick Contrast",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "SPT vs. Plate Load Test — Depth, Speed & Geotechnical Use Comparison",
+        "examFact": "SPT = quick deep profile down to 30+ m (gives N-value & liquefaction check); PLT = shallow surface strength + sand settlement.",
+        "text": "Contrast SPT and Plate Load Test in one crisp sentence: SPT probes deep down thirty meters inside boreholes to log stratified N-values, soil samples, and liquefaction risk, whereas Plate Load Test directly measures in-situ bearing and short-term settlement at shallow footing depth. Summarize when to specify SPT (deep multi-storey soil profile) versus PLT (shallow verification on sand). Combine SPT N-values with laboratory triaxial shear tests for high-rise structural safety."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-soil-exploration-spt.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Deck 09 Exam Sketch Guide",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "1-Minute Exam Sketch Guide — SPT Split-Spoon Drive (150+300 mm) & PLT Kentledge Rig",
+        "examFact": "Sketch Tip: Draw (1) SPT 450 mm drive marking first 150 seating vs last 300 N; (2) PLT pit (5 Bp wide) + dial gauges + stress bulb.",
+        "text": "Draw two clear diagrams for TOS-Q12: the SPT split-spoon showing 63.5 kg hammer, 750 mm drop, and 150 plus 300 mm penetration zones; and the Plate Load Test setup showing the 5 Bp wide test pit, steel plate, hydraulic jack, kentledge reaction frame, and shallow stress bulb. Label the 150 mm seating zone versus 300 mm test drive cleanly on your SPT sketch. Label borehole casing, split-spoon tube, and 300 mm test zone clearly."
+      }
+    ]
+  },
+  "tos-deck-10": {
+    "id": "tos-deck-10",
+    "title": "Deck 10 · Bearing Capacity (UBC, SBC, Net SBC) & Foundation Types",
+    "covers": "Ch.7 · TOS-Q13 | UBC vs Net SBC vs SBC · Terzaghi Equation & GWT Correction · 3 Shear Modes · Shallow vs Deep Piles",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Bearing Capacity Definitions",
+        "highlightRows": [
+          3
+        ],
+        "caption": "TOS-Q13a/b — Ultimate Bearing Capacity (qu), Net Ultimate (qnu), Net SBC & Gross SBC",
+        "examFact": "Formula Chain: qnu = qu − γDf → qns (Net SBC) = qnu / FOS → qs (Gross SBC) = qnu/FOS + γDf (Note: γDf NOT divided by FOS!).",
+        "text": "Welcome to Deck Ten, covering TOS-Q13 on Bearing Capacity and Foundation Selection! Stop mixing up the four bearing capacity terms—follow the exact arithmetic chain cleanly. First, Ultimate Bearing Capacity qu is the maximum gross pressure at the footing base that causes shear failure in soil. Second, Net Ultimate Bearing Capacity qnu subtracts the existing overburden pressure gamma Df already resting at that depth before excavation, because undisturbed soil already carried gamma Df safely! Third, Net Safe Bearing Capacity qns divides ONLY qnu by Factor of Safety—usually 2.5 to 3.0. Fourth, Gross Safe Bearing Capacity SBC adds gamma Df back in! Never divide overburden surcharge γDf by Factor of Safety when converting Net SBC back to Gross SBC! Remember Factor of Safety is typically 2.5 to 3.0 against shear failure in shallow foundations."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Terzaghi Equation & Shear Modes",
+        "highlightRows": [
+          3
+        ],
+        "caption": "Terzaghi's Bearing Capacity Equation (IS 6403) & General vs. Local vs. Punching Shear Failure",
+        "examFact": "Terzaghi (Strip): qu = c·Nc + γDf·Nq + 0.5·γ·B·Nγ (3 terms: cohesion, overburden surcharge, footing width friction).",
+        "text": "Understand Terzaghi's famous bearing capacity equation physically: three mechanisms fight soil shear failure—cohesion c Nc from clay stickiness, overburden weight gamma Df Nq holding down soil beside the footing, and self-weight friction 0.5 gamma B N-gamma of the failure wedge! Notice the three shear failure modes shown in the drawing: General Shear Failure occurs in dense sand or stiff clay with clear slip lines bulging soil upward at sudden peak load; Local Shear Failure occurs in medium-loose sand with progressive compression; and Punching Shear occurs in very loose sand or soft clay where the footing punches straight down like a cookie cutter. Identify all three Terzaghi bearing terms physically: cohesion c·Nc, overburden γDf·Nq, and wedge friction 0.5·γ·B·Nγ. Notice that for pure clay (φ = 0), Nc = 5.7, Nq = 1.0, and Nγ = 0, simplifying Terzaghi to 5.7c + γDf!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png",
+        "tableId": "tos-tbl-q12-footing",
+        "tableLabel": "Water Table Reduction Factor",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Groundwater Table (GWT) Effect — Why Rising Water Cuts Bearing Capacity by Up to 50%",
+        "examFact": "Water Table Rule: Buoyancy replaces γ with submerged γ' ≈ 0.5γ! If GWT reaches footing base, third term drops ~50% (Rw' = 0.5).",
+        "text": "Never forget the Groundwater Table correction in TOS-Q13—examiners specifically flag it under Marks You Lose Here! When groundwater rises into the failure wedge below a footing, buoyant uplift reduces effective unit weight of sand from roughly 18 down to submerged 9 kN per cubic meter—cutting friction by nearly half! If the water table sits at or above the base of the footing, reduction factor Rw-prime equals 0.5 on the third term; if it sits at depth B or deeper below the base, Rw-prime equals 1.0. Explain why rising Groundwater Table cuts submerged unit weight γ' in half and lowers bearing capacity ~50%. Always inspect borehole logs for the highest monsoon water table elevation, not dry-season levels."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-bearing-capacity-modes.png",
+        "tableId": "tos-tbl-q12-footing",
+        "tableLabel": "Safe Bearing Pressure (Settlement)",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Shear Criteria vs. Settlement Criteria — Safe Bearing Pressure (Allowable Settlement 25–75 mm)",
+        "examFact": "Safe Bearing Capacity = safe against shear; Safe Bearing Pressure = safe against BOTH shear AND permissible settlement (IS 1904).",
+        "text": "Distinguish Safe Bearing Capacity from Safe Bearing Pressure accurately under IS 1904: Safe Bearing Capacity protects against soil shear failure, whereas Safe Bearing Pressure is the smaller of Safe Bearing Capacity and the pressure that keeps total settlement within permissible limits—typically 40 to 50 millimeters for isolated footings on sand or 65 to 75 mm on clay, and 75 to 100 mm for rafts. Distinguish shear failure (SBC) from settlement control (Safe Bearing Pressure) under IS 1904 limits. Limiting differential settlement to 1/500 of column span prevents masonry wall diagonal cracks."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png",
+        "tableId": "tos-tbl-q13-fnd",
+        "tableLabel": "Shallow vs Deep Foundations",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q13c — Terzaghi's Criterion: Shallow (Df ≤ B) vs. Deep Foundations (Df > B)",
+        "examFact": "Shallow (Df ≤ B): Isolated Pad, Strip, Combined, Strap, Raft/Mat. Deep (Df > B): Friction Piles, End-Bearing Piles, Caissons.",
+        "text": "Now move to TOS-Q13c from the comparison table below: Terzaghi classified foundations into Shallow when embedment depth Df is less than or equal to footing width B, and Deep when Df exceeds B! Choose Shallow Foundations when competent bearing soil lies within one to three meters of the surface; choose Deep Foundations when top strata are weak, compressible, waterlogged, or vulnerable to river scour. State Terzaghi's criterion clearly: Shallow (Df ≤ B) versus Deep (Df > B). Check both breadth B and depth Df before choosing shallow versus deep foundations."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-q13-fnd",
+        "tableLabel": "Shallow Foundation Types",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Shallow Foundation Typologies — Strip, Isolated Pad, Combined & Cantilever Strap Footings",
+        "examFact": "Use Combined footing when 2 columns overlap or one sits on property boundary; Strap beam balances eccentric boundary footing.",
+        "text": "Know when each shallow footing type applies in architectural projects: Wall Strip Footings support continuous load-bearing masonry; Isolated Square or Rectangular Pads support individual columns where SBC is good; Combined Footings—rectangular or trapezoidal—link two closely spaced columns or a property-line column whose pad would cross the site boundary; and Strap Footings tie an eccentric boundary column to an interior pad with a rigid non-bearing strap beam. Contrast when to use Combined Trapezoidal footing (unequal column loads near property line) versus Strap footing. Never place an isolated footing across a property boundary—use a Combined or Strap footing instead."
+      },
+      {
+        "img": "./assets/img/tos/photos/raft-foundation-rebar.jpg",
+        "tableId": "tos-tbl-q13-fnd",
+        "tableLabel": "Raft / Mat Foundations",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Raft / Mat Foundations — When Individual Footings Cover > 50% of Building Footprint",
+        "examFact": "Raft Rule: When ΣA_footings > 50% of building plan area (low SBC < 80–100 kPa or basement), pour one continuous Raft!",
+        "text": "Look at the Raft Foundation rebar photo: when Safe Bearing Capacity drops low—below 80 to 100 kN per square meter—individual pads expand until they cover MORE than fifty percent of the building footprint or start overlapping! At that point, join the entire footprint into a continuous reinforced-concrete Raft or Mat slab, spreading building weight uniformly, bridging soft pockets to limit differential settlement, and doubling naturally as a waterproof basement floor. Remember the 50% rule: whenever isolated pads cover more than half the plan area, switch to a continuous Raft! Basement rafts also resist hydrostatic uplift pressure when buildings sit below water tables."
+      },
+      {
+        "img": "./assets/img/tos/photos/pile-foundation-rig.jpg",
+        "tableId": "tos-tbl-q13-fnd",
+        "tableLabel": "Deep Foundations & Piles",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Deep Foundations (IS 2911) — End-Bearing Piles, Friction Piles & Under-Reamed Piles",
+        "examFact": "End-Bearing Pile transfers load to rock/dense stratum at tip; Friction Pile relies on shaft skin friction in deep clay; Under-reamed for Black Cotton.",
+        "text": "Examine the rotary piling rig photo for Deep Foundations under IS 2911. When weak clay extends ten to thirty meters deep, drive or bore Piles grouped beneath rigid RCC pile caps. End-Bearing Piles act like underground columns resting directly on deep bedrock or hard sand. Friction Piles carry load through upward skin friction along their cylindrical shaft in deep homogeneous clay. And in India's expansive Black Cotton soils, Under-Reamed Piles with one or two enlarged bottom bulbs anchor below the seasonal moisture-cracking zone! Compare End-Bearing Piles (point load on rock) versus Friction Piles (shaft skin friction) versus Under-Reamed Piles. Group efficiency of friction piles drops slightly when piles are spaced closer than 3 diameters."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png",
+        "tableId": "tos-tbl-ch7-soil",
+        "tableLabel": "Pier & Caisson Foundations",
+        "highlightRows": [
+          3
+        ],
+        "caption": "Piers & Well / Caisson Foundations — Bridges, Heavy Towers & Underwater Construction",
+        "examFact": "Drilled Piers / Caissons (Well Foundations): Open, Box & Pneumatic caissons resist massive vertical + lateral scour loads.",
+        "text": "Round out Deep Foundations by noting Drilled Piers and Well Caissons: large-diameter concrete caissons sunk through riverbeds or deep water tables to bedrock—providing immense vertical load capacity and lateral overturning resistance for major bridges and high-rise cores. Mention Drilled Piers and Caissons for heavy bridge abutments and deep waterlogged sites. Well foundations in Indian bridges resist deep river scour down to hard rock strata."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-shallow-vs-deep-foundations.png",
+        "tableId": "tos-tbl-q13-fnd",
+        "tableLabel": "Foundation Selection Recap",
+        "highlightRows": [
+          1
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Stress Bulb, Shear Modes & Shallow vs. Deep Flowchart",
+        "examFact": "Sketch Tip: Draw 3 shear failure modes + 5 foundation cross-sections (Isolated, Combined, Raft, End-Bearing & Friction Pile).",
+        "text": "For TOS-Q13, draw clean cross-sections comparing an Isolated Pad, Combined Footing, Continuous Raft, End-Bearing Pile sitting on bedrock, and Friction Pile floating in deep clay—marking Df versus B clearly. Draw all five foundation cross-sections cleanly beside the three shear failure modes. Label water table depth, Df, B, and failure slip surfaces cleanly on your bearing capacity sketch."
+      }
+    ]
+  },
+  "tos-deck-11": {
+    "id": "tos-deck-11",
+    "title": "Deck 11 · RCC Short Columns & Isolated Pad Footing Design",
+    "covers": "Ch.4 · TOS-Q14 | Short vs Slender Columns (e_min) · Isolated Pad Footing (3.6 × 3.6 m) · Flexure & Punching Shear",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-ch4-col",
+        "tableLabel": "Short Column & Footing Checks",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Chapter 4 — Short vs. Slender RCC Columns (le / D < 12) & Minimum Eccentricity",
+        "examFact": "Short Column: le/D < 12 (fails by crushing, not buckling); Check e_min = max(L/500 + D/30, 20 mm) ≤ 0.05 D for axial formula!",
+        "text": "Welcome to Deck Eleven, covering Chapter Four and TOS-Q14 on RCC Columns and Isolated Pad Footings! Start with columns under IS 456:2000. A column is classified as Short when effective length divided by least lateral dimension—lex over D and ley over b—are BOTH less than twelve; otherwise it is Slender and requires additional buckling moments. Even an 'axially loaded' column never receives perfectly centered load on site, so IS 456 Cl. 25.4 mandates checking minimum eccentricity e_min equal to unsupported length over 500 plus dimension D over 30, or 20 millimeters minimum. As long as e_min does not exceed 0.05 D, use the classic short-column axial equation: Pu equals 0.4 fck Ac plus 0.67 fy Asc! Check BOTH lex/D < 12 and ley/b < 12 before treating any reinforced concrete column as a Short Column."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-ch4-col",
+        "tableLabel": "Column Detailing Rules",
+        "highlightRows": [
+          1
+        ],
+        "caption": "Column Reinforcement Detailing — Longitudinal Steel (0.8%–6%) & Lateral Ties",
+        "examFact": "Column Steel: 0.8% min to 6% max of bD (4% practical at laps); min 4 bars (12φ); ties ≥ max(φ/4, 6 mm) @ ≤ min(b, 16φ, 300 mm).",
+        "text": "Verify column rebar detailing in every drawing: provide longitudinal bars between 0.8 percent minimum and 6 percent maximum of gross concrete area—four percent practically where bars lap—using at least four 12 mm bars in rectangular columns or six in circular ones. Bind vertical bars against outward buckling using lateral ties of diameter at least one-quarter the largest main bar or 6 mm, spaced no farther than least column width, sixteen main bar diameters, or 300 mm. Verify all longitudinal bar limits (0.8%–6%) and lateral tie spacing rules under IS 456 Cl. 26.5.3."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2019-p3.jpg",
+        "tableId": "tos-tbl-q14-footing",
+        "tableLabel": "TOS-Q14 Footing Plan Sizing",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q14 (Dec 2019) — Step 1: Footing Plan Area & Factored Upward Pressure qu",
+        "examFact": "Service P = 2,000 kN + 10% SW = 2,200 kN → A = 2,200/180 = 12.22 m² → 3.6 × 3.6 m (12.96 m²); Factored qu = 3000/12.96 = 231.48 kN/m².",
+        "text": "Now walk step by step through Dec 2019's complete Isolated Column Footing design numerical, TOS-Q14, shown in the table below! Given a 450 by 450 mm square column carrying 2,000 kN service axial load on soil with Safe Bearing Capacity 180 kN per square meter, M25 concrete, and Fe 415 steel. Step one: size the pad using SERVICE loads—never factored loads! Add ten percent self-weight to 2,000 kN to get 2,200 kN, divide by 180 to need 12.22 square meters, and pick a neat 3.6 by 3.6 meter square pad giving 12.96 square meters. Now switch to FACTORED loads for concrete design: net upward factored soil pressure qu equals 1.5 times 2,000 divided by 12.96, giving 231.48 kN per square meter! Stress that plan area sizing ALWAYS uses unfactored service load (+10% SW), while structural design uses 1.5 factored load!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-ch4-crit",
+        "tableLabel": "3 Critical Footing Sections",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "IS 456 Critical Sections in an Isolated Footing — Face (BM), d (1-Way Shear) & d/2 (Punching)",
+        "examFact": "Critical Sections: (1) Bending Moment at COLUMN FACE; (2) One-Way Shear at distance 'd' from face; (3) Two-Way Punching at 'd/2'!",
+        "text": "Memorize the three critical sections from Table Four-One below—every footing question hinges on them! First, Bending Moment is calculated right at the FACE of the concrete column, treating the projecting footing wing as an upside-down cantilever loaded upward by qu! Second, One-Way Beam Shear is checked across the full footing width at distance d from the column face. Third, Two-Way Punching Shear—which almost ALWAYS governs footing thickness—is checked on a square ring perimeter at distance d over two all around the column face! Draw all three critical sections clearly: Face (Moment), d (One-Way Shear), and d/2 ring (Punching Shear)."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-q14-footing",
+        "tableLabel": "TOS-Q14 Bending Moment Check",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q14 Step 2 — Flexural Bending Moment at Column Face (Mu = 1,033.6 kN·m → d_flex = 289 mm)",
+        "examFact": "Cantilever projection a = (3.60 − 0.45)/2 = 1.575 m → Mu = 231.48 × 3.6 × 1.575² / 2 = 1,033.6 kN·m → d_flex = 289 mm.",
+        "text": "Compute Bending Moment in row two of the TOS-Q14 table: cantilever projection a beyond the 450 mm column face equals 3.60 minus 0.45 divided by 2, or 1.575 meters. Upward pressure 231.48 kN per square meter across 3.6 meters width produces factored moment Mu equal to 231.48 times 3.6 times 1.575 squared over 2, equal to 1,033.6 kN-meter! Dividing by 0.138 fck b for M25 Fe 415 yields required flexural depth just 289 millimeters—but watch what happens when we check punching shear next! Verify cantilever projection a = (B − b_col)/2 cleanly before computing upward bending moment Mu."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-q14-footing",
+        "tableLabel": "TOS-Q14 Punching Shear Check",
+        "highlightRows": [
+          3
+        ],
+        "caption": "TOS-Q14 Step 3 — Why Two-Way Punching Shear Doubles Footing Depth to D = 630 mm",
+        "examFact": "Punching perimeter b0 = 4(450 + 575) = 4,100 mm; Vu = 2,757 kN → τv = 1.17 MPa < 0.25√fck (1.25 MPa) ✓ → d = 575, D = 630 mm!",
+        "text": "Look at row three of the table—this is why you NEVER stop at flexural depth 289 mm! Two-way punching shear resists the entire column punching through a d-over-two perimeter around the 450 mm column, at allowable concrete stress 0.25 root fck—just 1.25 megapascals for M25 without shear stirrups. Doubling effective depth to d equal to 575 millimeters gives total depth D equal to 630 mm with 50 mm cover; perimeter b_zero equals four times (450 + 575) equals 4,100 mm; net punching shear Vu outside the 1.025 m square equals 2,757 kN; giving actual tau_v equal to 1.17 MPa—safely under 1.25 MPa! Remember allowable two-way punching stress without shear reinforcement is ks × 0.25√fck (1.25 MPa for M25)."
+      },
+      {
+        "img": "./assets/img/tos/photos/raft-foundation-rebar.jpg",
+        "tableId": "tos-tbl-q14-footing",
+        "tableLabel": "TOS-Q14 Flexural Mesh & One-Way",
+        "highlightRows": [
+          4
+        ],
+        "caption": "TOS-Q14 Step 4 — One-Way Shear Check, Bottom Mesh Steel (16φ @ 130 c/c) & Dowels",
+        "examFact": "At deep d = 575 mm: check 1-way shear at d from face (passes easily), compute Ast = 16φ @ 130 c/c both ways + Ld column dowels.",
+        "text": "Finish TOS-Q14 cleanly in row four: with deep effective depth d equal to 575 millimeters, one-way shear at distance d from the column face passes easily below tau_c, flexural tension steel calculates cleanly from Mu equal to 1,033.6 kN-meter as 16 mm bars at 130 mm centers in BOTH directions at the bottom of the pad above 50 mm clear cover, and column starter dowels bend ninety degrees into the bottom mesh for full compression development length Ld. Provide minimum 50 mm clear cover at the bottom of footings over a 75 mm PCC levelling bed."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-ch4-crit",
+        "tableLabel": "Sloped vs Flat Pad Footing",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "Sloped / Trapezoidal Footings vs. Uniform-Depth Pad Footings — Material Economy",
+        "examFact": "Sloped Footing saves concrete by tapering from 630 mm at column pedestal down to 200 mm edge (always check punching at d/2!).",
+        "text": "Note why architectural sites frequently slope isolated footings from 630 mm at the column neck down to 200 mm at outer edges: bending moment and shear drop sharply toward the outer edges, so tapering saves twenty-five to thirty percent concrete—provided the full 630 mm pedestal extends at least 75 mm past the column face and effective depth at the d-over-two punching ring remains adequate. Show how sloping a pad footing from 630 mm pedestal to 200 mm edge saves concrete safely."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-ch4-col",
+        "tableLabel": "Footing Exam Traps",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "3 Classic Exam Traps in Footing Design — Service vs. Factored Loads & Depth Checks",
+        "examFact": "Traps: (1) Size plan with SERVICE load (incl. 10% SW); (2) Design concrete with FACTORED qu (no SW!); (3) Always check Punching Shear.",
+        "text": "Guard against the three classic footing exam traps: one, size plan area using unfactored service load plus ten percent self-weight divided by SBC; two, subtract self-weight and multiply only column load by 1.5 when finding factored upward pressure qu—because footing self-weight pushes straight down into soil without bending the slab; and three, always increase flexural depth for two-way punching shear! Never forget that footing self-weight goes straight into soil below without causing upward bending or punching!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-column-footing.png",
+        "tableId": "tos-tbl-q14-footing",
+        "tableLabel": "Deck 11 Sketch Checklist",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "1-Minute Exam Sketch Guide — Footing Plan (d & d/2 Perimeters) & Section (D = 630 mm)",
+        "examFact": "Sketch Tip: Draw Plan showing 3.6×3.6 m pad, 450×450 column, dashed d/2 punching box & d 1-way line + Section with 16φ@130 mesh.",
+        "text": "Draw two clear diagrams for TOS-Q14: the square plan showing the 3.6 by 3.6 meter pad, central 450 by 450 column, dashed punching ring at d over 2, and one-way shear line at d; plus the cross-section showing 50 mm cover, 75 mm PCC levelling bed, 16 mm mesh at 130 mm centers, and column starter dowels. Label column starter dowels (Ld bend), 16φ @ 130 mm mesh, and d/2 punching perimeter on your sketch."
+      }
+    ]
+  },
+  "tos-deck-12": {
+    "id": "tos-deck-12",
+    "title": "Deck 12 · Earth Pressure, Retaining Walls & 5.5 m Full Design",
+    "covers": "Ch.5 · TOS-Q15–Q18 | Rankine Ka/Kp · Wall Types · Tension Faces · 4 Stability Checks · Shear Key · 5.5 m Design",
+    "segments": [
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-types.png",
+        "tableId": "tos-tbl-q15-types",
+        "tableLabel": "Retaining Wall Types Matrix",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q15b/d — Four Types of Retaining Walls (Gravity, Cantilever, Counterfort & Buttress)",
+        "examFact": "Height Guide: Gravity (stone/PCC) ≤ 3 m; RCC Cantilever 3–7 m; Counterfort (ties inside backfill) > 6–7 m; Buttress (front).",
+        "text": "Welcome to Deck Twelve—our final TOS Master Deck, covering Chapter Five and TOS-Q15 through Q18 on Earth Pressure and Retaining Walls! Start with the four retaining wall typologies in TOS-Q15b and Q15d from the comparison table below. A Gravity Wall relies purely on massive stone or plain concrete self-weight up to three meters height. A Cantilever RCC Wall—economical from three to seven meters—uses an L- or inverted-T concrete section whose heel captures backfill weight to stabilize itself! Above six to seven meters, a Counterfort Wall adds triangular concrete webs inside the backfill tying stem to heel, while a Buttress Wall places those webs in compression on the exposed front face."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-ch5-stab",
+        "tableLabel": "Rankine Ka, K0 & Kp Theory",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q16b — Rankine Active (Ka), At-Rest (K0) & Passive (Kp) Earth Pressure + Water/Surcharge",
+        "examFact": "Ka = (1−sinφ)/(1+sinφ) [1/3 for φ=30°]; K0 = 1−sinφ (propped basement); Kp = (1+sinφ)/(1−sinφ) [3 for φ=30°].",
+        "text": "Understand Rankine earth pressure intuitively for TOS-Q16b: when a free retaining wall tilts slightly away from backfill, soil relaxes into Active state with lateral pressure coefficient Ka equal to one minus sine phi divided by one plus sine phi—for thirty-degree sand, Ka equals exactly one-third! If a basement slab props the wall top rigid so it cannot tilt, use higher At-Rest coefficient K_zero equal to one minus sine phi, or 0.50! Conversely, if soil in front of a shear key gets pushed backward, it mobilizes huge Passive resistance Kp equal to one over Ka—three for thirty-degree sand! Add rectangular surcharge thrust Ka q H and hydrostatic water thrust if weep holes clog."
+      },
+      {
+        "img": "./assets/img/tos/photos/retaining-wall-rcc.jpg",
+        "tableId": "tos-tbl-q15-types",
+        "tableLabel": "Cantilever Rebar Tension Faces",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q15a/c — Exact Tension Faces & Bar Curtailment in a Cantilever Retaining Wall",
+        "examFact": "Tension Faces: Stem = BACK (earth) face; Heel = TOP face (backfill bends it down); Toe = BOTTOM face (upward soil pressure bends it up)!",
+        "text": "Memorize the three tension faces for TOS-Q15c—examiners look for this immediately on detailing sketches! As earth pushes the stem forward, tension develops on the BACK earth face of the stem, so main vertical bars sit near the earth face and can be curtailed at H/2 and 2H/3 where bending moment drops. On the Heel slab, heavy backfill pushes down from above while upward soil reaction drops off—so tension develops on the TOP face of the heel! On the Toe slab, upward bearing pressure bends the toe upward—putting main tension steel on the BOTTOM face of the toe, with 0.12 percent temperature steel on exposed faces."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-ch5-stab",
+        "tableLabel": "4 Mandatory Stability Checks",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q16a/c — The Four Mandatory Retaining Wall Stability & Safety Checks",
+        "examFact": "4 Checks: (1) Overturning FOS ≥ 1.55 (or 1.4/0.9); (2) Sliding FOS ≥ 1.55; (3) Middle-Third e ≤ B/6 (no tension); (4) qmax ≤ SBC.",
+        "text": "List and verify all four mandatory stability checks in TOS-Q16a and Q16c! One, Overturning about the front toe: restoring moment Sigma MR divided by overturning moment Sigma Mo must be at least 1.55, or 1.4 on 0.9 under IS 456. Two, Horizontal Sliding: base friction mu times Sigma W divided by horizontal thrust Pa must reach at least 1.55. Three, No Tension / Middle-Third Rule: resultant eccentricity e equal to B/2 minus X_bar must not exceed B/6, ensuring q_min stays non-negative so the heel never lifts off! Four, Bearing Capacity: maximum toe pressure q_max equals (Sigma W over B) times (1 + 6e/B) must remain less than or equal to Safe Bearing Capacity."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-ch5-checks",
+        "tableLabel": "Shear Key Mechanics",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "TOS-Q16d — When & How a Shear Key Is Provided (Passive Soil Resistance Kp)",
+        "examFact": "Shear Key triggers whenever FOS_slide < 1.50–1.55: downward concrete lug below stem mobilizes passive resistance Kp·γ·hk²/2!",
+        "text": "Answer TOS-Q16d sharply: when horizontal base friction mu times Sigma W fails to give Sliding FOS at least 1.55—which happens frequently under surcharge or tall clay backfill—we cast a downward reinforced-concrete Shear Key directly beneath the stem! Why beneath the stem rather than at the tip? Because the stem's main vertical bars extend straight down into the shear key to carry huge bending moment, while soil ahead of the key mobilizes three-to-four times larger Passive resistance Kp, lifting Sliding FOS safely above 1.55!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-ch5-stab",
+        "tableLabel": "Basement Propped Wall (TOS-Q17)",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "caption": "TOS-Q17 — Basement Cantilever Retaining Wall Design Steps (Propped Top + Waterstops)",
+        "examFact": "Basement Wall: Propped at top by Ground Floor slab → use K0 = 1 − sinφ, check groundwater uplift, add PVC waterstops at raft joint.",
+        "text": "Note how TOS-Q17 adapts retaining wall steps for a Basement Wall: first, proportion base B at 0.5 to 0.65 H and stem thickness H/12 to H/10; second, because the ground-floor slab braces the top of a basement wall against tilting, use At-Rest pressure K_zero equals one minus sine phi plus hydrostatic water pressure; third, verify all four external stability checks plus uplift buoyancy; and fourth, detail stem, heel, and toe steel under IS 456 alongside PVC waterstops and granular weep drains at the raft construction joint."
+      },
+      {
+        "img": "./assets/img/tos/papers/dec2019-p3.jpg",
+        "tableId": "tos-tbl-q18-retwall",
+        "tableLabel": "TOS-Q18 5.5m Retaining Wall",
+        "highlightRows": [
+          1
+        ],
+        "caption": "TOS-Q18 (Dec 2019) — Step 1 & 2: Proportioning H = 5.5 m, Surcharge 20 kN/m² & Lateral Thrust",
+        "examFact": "H = 5.5 m, B = 3.40 m (Toe 0.85, Stem 0.45, Heel 2.10), Ka = 1/3: Pa1 = 36.67 kN @ 2.75 m; Pa2 = 90.75 kN @ 1.833 m → Pa = 127.42 kN.",
+        "text": "Now step through the full Dec 2019 numerical TOS-Q18 in the worked table below! Wall total height H is 5.5 meters, foundation depth Df is 1.5 meters, backfill unit weight 18 kN per cubic meter, phi 30 degrees giving Ka equals one-third, and surface surcharge q equals 20 kN per square meter. Proportion base width B equal to 3.40 meters—Toe 0.85 m, Stem 0.45 m base tapering to 0.25 m top, Heel 2.10 m, and Base slab 0.45 m thick. Lateral surcharge force Pa1 equals (1/3)(20)(5.5) equals 36.67 kN acting at H/2 = 2.75 m; triangular soil thrust Pa2 equals 0.5(1/3)(18)(5.5 squared) equals 90.75 kN at H/3 = 1.833 m—total lateral force Pa equals 127.42 kN and overturning moment Sigma Mo equals 267.19 kN-meter!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-q18-retwall",
+        "tableLabel": "TOS-Q18 Weights & Overturning",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "caption": "TOS-Q18 Step 3 — Vertical Weights (ΣW = 309.02 kN), ΣMR = 653.04 kN·m & Overturning Check",
+        "examFact": "Stem (37.88) + Base (38.25) + Backfill (190.89) + Surcharge (42.00) = ΣW 309.02 kN → FOS_OT = 653.04/267.19 = 2.44 > 1.55 ✓.",
+        "text": "Sum vertical stabilizing weights per meter length in row two: concrete stem 37.88 kN, base slab 38.25 kN, retained earth above the 2.10 m heel 190.89 kN, and surcharge over the heel 42.00 kN—giving total downward weight Sigma W equal to 309.02 kN and restoring moment about the toe Sigma MR equal to 653.04 kN-meter! Dividing restoring 653.04 by overturning 267.19 yields Overturning Factor of Safety 2.44—comfortably above 1.55!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-q18-retwall",
+        "tableLabel": "TOS-Q18 Sliding Fails → Shear Key!",
+        "highlightRows": [
+          4
+        ],
+        "caption": "TOS-Q18 Step 4 — Sliding Check Fails (FOS = 1.09 < 1.50) → Providing a Shear Key!",
+        "examFact": "FOS_slide = μ·ΣW / Pa = 0.45 × 309.02 / 127.42 = 1.09 (< 1.50 UNSAFE!) → Add Passive Shear Key beneath stem!",
+        "text": "Watch row four—the decisive punchline of TOS-Q18! Using base friction coefficient mu equal to 0.45, resisting friction equals 0.45 times 309.02 equals 139.06 kN. Dividing by horizontal thrust 127.42 kN gives Sliding Factor of Safety just 1.09—below the required 1.50! Therefore, this wall FAILS sliding unless you provide a downward Concrete Shear Key beneath the stem to mobilize front passive soil resistance!"
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-q18-retwall",
+        "tableLabel": "TOS-Q18 Base Bearing Trapezoid",
+        "highlightRows": [
+          5
+        ],
+        "caption": "TOS-Q18 Step 5 — Eccentricity (e = 0.451 < B/6) & Trapezoidal Base Pressure (163.2 to 18.5 kN/m²)",
+        "examFact": "X_bar = (653.04 − 267.19)/309.02 = 1.249 m → e = 1.70 − 1.249 = 0.451 m < B/6 (0.567 m ✓); q_max = 163.2, q_min = 18.5 kN/m².",
+        "text": "Complete row five cleanly: net moment 653.04 minus 267.19 divided by 309.02 places the resultant X_bar at 1.249 meters from the toe. Eccentricity e equals half base 1.70 minus 1.249 equals 0.451 meters—strictly less than B over 6 equal to 0.567 meters, so the entire base remains in compression! Plugging into (Sigma W over B)(1 plus-minus 6e/B) yields maximum toe pressure q_max equal to 163.2 kN per square meter—safely below 207 gross SBC—and heel pressure q_min equal to 18.5 kN per square meter."
+      },
+      {
+        "img": "./assets/img/tos/photos/retaining-wall-rcc.jpg",
+        "tableId": "tos-tbl-ch5-checks",
+        "tableLabel": "Drainage & Weep Holes",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "caption": "Drainage & Weep Holes Behind Retaining Walls — Preventing Hydrostatic Collapse",
+        "examFact": "Field Rule: Always provide granular filter backfill + 100 mm PVC weep holes @ 1.5–2 m staggered c/c to bleed water pressure.",
+        "text": "Add one practical field detail that scores top marks: most real retaining wall failures happen not from dry soil, but from trapped rainwater doubling lateral pressure! Always specify clean gravel drainage filter pockets behind the stem plus 100 mm weep holes staggered every 1.5 to 2.0 meters."
+      },
+      {
+        "img": "./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png",
+        "tableId": "tos-tbl-q18-retwall",
+        "tableLabel": "Final TOS Exam Blueprint",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "caption": "1-Minute Exam Sketch Guide — 5.5 m Wall Geometry, Pressure Diagrams & Rebar Curtain",
+        "examFact": "Sketch Tip: Draw cross-section (0.85|0.45|2.10), rectangular + triangular pressure diagrams, shear key & 163.2→18.5 trapezoid.",
+        "text": "Draw the 5.5-meter cross-section showing toe 0.85, stem 0.45, heel 2.10, rectangular surcharge plus triangular soil pressure diagrams, the shear key beneath the stem, and the trapezoidal bearing pressure from 163.2 down to 18.5 kN per square meter underneath. You now have all twelve Theory of Structures decks mastered—go ace the paper!"
+      }
+    ]
+  }
+}
