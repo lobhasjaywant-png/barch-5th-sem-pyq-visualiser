@@ -2648,6 +2648,23 @@ html[data-theme="dark"] .exam-over-pill {
   gap: 4px;
   flex-shrink: 0;
 }
+.hsb-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.hsb-seek {
+  flex: 1;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.hsb-time {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
 .hsb-script {
   max-height: 150px;
   overflow-y: auto;
