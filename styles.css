@@ -2525,3 +2525,37 @@ html[data-theme="dark"] .ep-unverified { color: #fca5a5; }
   }
 }
 
+/* Completed / Exam-Over Hub Cards (BC & ESR) */
+.flash-card.is-exam-over {
+  background: rgba(22, 163, 74, 0.06);
+  border-color: rgba(22, 163, 74, 0.30);
+  opacity: 0.78;
+  transition: opacity 0.18s ease, border-color 0.18s ease;
+}
+.flash-card.is-exam-over:hover {
+  opacity: 1;
+  border-color: rgba(22, 163, 74, 0.55);
+}
+.exam-over-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: rgba(22, 163, 74, 0.14);
+  color: #15803d;
+  border: 1px solid rgba(22, 163, 74, 0.35);
+  vertical-align: middle;
+}
+html[data-theme="dark"] .flash-card.is-exam-over {
+  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(74, 222, 128, 0.28);
+}
+html[data-theme="dark"] .exam-over-pill {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+  border-color: rgba(74, 222, 128, 0.35);
+}
+
