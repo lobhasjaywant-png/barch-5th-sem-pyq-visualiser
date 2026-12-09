@@ -147,7 +147,7 @@
   var state = {
     qid: null,
     segIdx: 0,
-    rate: 1.0,
+    rate: 1.03,
     playing: false,
     paused: false,
     autoNext: true,
@@ -158,22 +158,53 @@
 
   var bar = null;
 
+  function scoreVoice(v) {
+    var name = (v.name || '').toLowerCase();
+    var lang = (v.lang || '').toLowerCase();
+    var score = 0;
+    if (/^en/.test(lang)) score += 100;
+    if (/natural|online/.test(name)) score += 200;
+    if (/google/.test(name)) score += 160;
+    if (/aria|jenny|sonia|libby|neerja|prabhat|samantha|ava|allison|serena|daniel/.test(name)) score += 80;
+    if (/female|uk english female|us english/.test(name)) score += 20;
+    if (/en-in|en-gb|en-us/.test(lang)) score += 15;
+    // Strongly demote legacy robotic SAPI5 / eSpeak voices
+    if (/ravi|heera|david|zira|mark|hazel|george|susan|espeak|kalpana|hemant/.test(name)) score -= 180;
+    if (v.localService === false) score += 40;
+    return score;
+  }
+
   function pickBestVoice(voices) {
     if (!voices || !voices.length) return null;
     if (state.voiceURI) {
       var chosen = voices.find(function (v) { return v.voiceURI === state.voiceURI; });
       if (chosen) return chosen;
     }
-    var prefs = [
-      function (v) { return /en-IN/i.test(v.lang) && /natural|google|ravi|heera|neerja/i.test(v.name); },
-      function (v) { return /^en/i.test(v.lang) && /natural|google uk|google us|samantha|daniel|aria|jenny/i.test(v.name); },
-      function (v) { return /^en/i.test(v.lang); }
-    ];
-    for (var i = 0; i < prefs.length; i++) {
-      var found = voices.find(prefs[i]);
-      if (found) return found;
-    }
-    return voices[0];
+    var sorted = voices.slice().sort(function (a, b) { return scoreVoice(b) - scoreVoice(a); });
+    return sorted[0];
+  }
+
+  function toSpokenText(text) {
+    return String(text || '')
+      .replace(/\bDe Stijl\b/g, 'De Style')
+      .replace(/\bSchroder\b/g, 'Shroeder')
+      .replace(/\bChisholm\b/g, 'Chizum')
+      .replace(/\bLutyens\b/g, 'Lutchens')
+      .replace(/\bPoissy\b/g, 'Pwa-see')
+      .replace(/\bMies van der Rohe\b/g, 'Mees van der Ro-uh')
+      .replace(/\bVorkurs\b/g, 'For-koors')
+      .replace(/\bMaison Dom-Ino\b/g, 'Mezon Dom-ee-no')
+      .replace(/\bUrbs Prima in Indis\b/g, 'Urbs Pree-ma in In-dis')
+      .replace(/\bGalerie des Machines\b/g, 'Galeree day Masheen')
+      .replace(/\b25 bis Rue Franklin\b/g, '25 bis Roo Franklin')
+      .replace(/\bchhatris\b/gi, 'chhat-trees')
+      .replace(/\bjharokhas\b/gi, 'jha-ro-khas')
+      .replace(/\bchhajjas\b/gi, 'chhaj-jas')
+      .replace(/\bbangaldar\b/gi, 'ban-gal-dar')
+      .replace(/\bCSMT\b/g, 'C S M T')
+      .replace(/\bIIM Ahmedabad\b/g, 'I I M Ahmedabad')
+      .replace(/\bAT&T\b/g, 'A T and T')
+      .replace(/\s+—\s+/g, ', ');
   }
 
   function ensureBar() {
@@ -275,6 +306,7 @@
     var voices = synth.getVoices ? synth.getVoices() : [];
     var enVoices = voices.filter(function (v) { return /^en/i.test(v.lang); });
     if (!enVoices.length) enVoices = voices;
+    enVoices = enVoices.slice().sort(function (a, b) { return scoreVoice(b) - scoreVoice(a); });
     sel.innerHTML = '';
     if (!enVoices.length) {
       var opt = document.createElement('option');
@@ -283,11 +315,12 @@
       sel.appendChild(opt);
       return;
     }
-    var best = pickBestVoice(enVoices);
+    var best = enVoices[0];
     enVoices.forEach(function (v) {
       var o = document.createElement('option');
       o.value = v.voiceURI;
-      o.textContent = v.name.replace(/Microsoft |Google /g, '') + ' (' + v.lang + ')';
+      var isNatural = /natural|online|google/i.test(v.name);
+      o.textContent = (isNatural ? '★ ' : '') + v.name.replace(/Microsoft |Google |Online \(Natural\) /g, '') + ' (' + v.lang + ')';
       if (best && v.voiceURI === best.voiceURI) o.selected = true;
       sel.appendChild(o);
     });
@@ -381,9 +414,9 @@
     }
 
     try { synth.cancel(); } catch (_) {}
-    var utt = new SpeechSynthesisUtterance(s.text[idx]);
+    var utt = new SpeechSynthesisUtterance(toSpokenText(s.text[idx]));
     utt.rate = state.rate;
-    utt.pitch = 1.0;
+    utt.pitch = 1.08;
     var voices = synth.getVoices ? synth.getVoices() : [];
     var v = pickBestVoice(voices);
     if (v) utt.voice = v;
