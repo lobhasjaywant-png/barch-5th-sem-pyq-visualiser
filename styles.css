@@ -2611,6 +2611,12 @@ html[data-theme="dark"] .exam-over-pill {
 .ch-story-btn, .qb-story-btn {
   margin-top: 8px;
 }
+.sub-story-btn {
+  margin-left: 10px;
+  vertical-align: middle;
+  font-size: 11px;
+  padding: 2px 8px;
+}
 .hoa-story-bar {
   position: fixed;
   right: 18px;
