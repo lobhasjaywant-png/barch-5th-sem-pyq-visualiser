@@ -248,8 +248,8 @@
       },
       {
         "text": "First is the Cantonment — cities like Meerut, Pune, Secunderabad, and Bangalore. Notice its military logic in the diagram: straight orthogonal parade grounds, ventilated barracks aligned to breezes, officers' bungalows, and a tightly regulated Sadar Bazaar, keeping troops healthy, disciplined, and ready to deploy.",
-        "img": "./assets/img/hoa/t2/colonial-bungalow-india.jpg",
-        "caption": "Cantonment & Civil-Lines Bungalow Compound"
+        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "caption": "Cantonment, Civil Lines & Cordon Sanitaire Plate"
       },
       {
         "text": "Second is the Civil Lines or Civil Station — seen in Allahabad, Delhi, Lucknow, and Nagpur — built for British judges, collectors, and administrators. Wide tree-lined avenues, large walled residential compounds, clubs, churches, and courts projected calm imperial authority.",
@@ -280,13 +280,13 @@
       },
       {
         "text": "Now look at the section diagram and explain why the British loved it: it worked as a passive cooling machine! Deep verandahs shaded the main walls from fierce glare; high ceilings and clerestory ventilators exhausted hot air by stack effect; wet khas-khas grass mats cooled incoming breezes; and hand-pulled punkah fans kept air moving.",
-        "img": "./assets/img/hoa/plans/lutyens-bungalow-delhi.jpg",
-        "caption": "Bungalow Compound Zoning & Detached Servant Quarters"
+        "img": "./assets/img/hoa/plans/indian-bungalow-plan-section.jpg",
+        "caption": "Indian Bungalow — Plan, Clerestory Section & Passive Cooling"
       },
       {
         "text": "In the exam, draw both a plan showing the central hall ringed by bedrooms and verandahs with detached rear servant quarters inside a walled compound, and a cross-section showing clerestory stack ventilation — and note that verandah widths and plot sizes varied by region and rank rather than following one rigid universal number.",
         "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
-        "caption": "Exam Sketch: Bungalow Plan & Clerestory Stack Section"
+        "caption": "Exam Sketch: Bungalow Plan, Clerestory & Settlement Zoning"
       }
     ]
   },
@@ -388,8 +388,8 @@
       },
       {
         "text": "Look at the kit-of-parts drawing: beneath the surface, Indo-Saracenic buildings used modern British institutional plans, masonry, and iron roof trusses — while above, architects composed regional Indian silhouettes with bulbous onion domes, rooftop chhatris, pointed cusped arches, deep bracketed chhajjas for monsoon shade, pierced stone jaalis, and polychrome masonry.",
-        "img": "./assets/img/hoa/plans/albert-hall-jaipur.jpg",
-        "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
+        "img": "./assets/img/hoa/drawings/hoa-draw-indosaracenic-kit.png",
+        "caption": "Indo-Saracenic Kit of Parts & Structural Iron/Masonry Plate"
       },
       {
         "text": "Notice how it wasn't one uniform style — it varied by region! In Jaipur, Samuel Swinton Jacob's Albert Hall Museum, 1876 to 1887, celebrated local Rajput sandstone, projecting jharokhas, and curved bangaldar roofs.",
@@ -442,8 +442,8 @@
       },
       {
         "text": "Look at how Edwin Lutyens and Herbert Baker realized that mandate on the plan: first, they anchored the monumental acropolis around the elevated terrain of Raisina Hill, placing Viceroy's House — now Rashtrapati Bhavan — at the summit, flanked by Baker's twin North and South Secretariat blocks.",
-        "img": "./assets/img/hoa/t2/rashtrapati-bhavan-delhi.jpg",
-        "caption": "Viceroy's House (Rashtrapati Bhavan) atop Raisina Hill"
+        "img": "./assets/img/hoa/drawings/hoa-draw-newdelhi-plan.png",
+        "caption": "Imperial New Delhi — Lutyens's Master Plan & Raisina Hill Axis"
       },
       {
         "text": "Second, trace the grand three-kilometer ceremonial spine — Kingsway, today's Kartavya Path — marching straight from Raisina Hill down to India Gate, crossed at right angles by Queensway, Janpath.",
@@ -545,8 +545,8 @@
       },
       {
         "text": "And trace the sliding partitions on the plan: by day, Mrs. Schröder had one open loft; by night, tracks slid out to form private bedrooms. Pair it with your second example: J. J. P. Oud's 1925 Café de Unie in Rotterdam, turning an urban infill facade into an asymmetrical Neoplasticist composition of primary-colored rectangles and crisp lettering.",
-        "img": "./assets/img/hoa/buildings/cafe-de-unie-rotterdam.jpg",
-        "caption": "Café de Unie, Rotterdam (1925) — J. J. P. Oud"
+        "img": "./assets/img/hoa/plans/schroder-house-plan.jpg",
+        "caption": "Schröder House Upper Plan — Sliding Partitions & Free Space"
       }
     ]
   },
@@ -959,8 +959,8 @@
       },
       {
         "text": "First, the 1929 Barcelona Pavilion: thin chrome-clad cruciform columns carry a flat roof slab while freestanding onyx, travertine, and tinted-glass planes glide past reflecting pools. Second, look at the Farnsworth House in Plano, Illinois, 1945 to 1951: two pure white steel floor and roof slabs hover five feet above a river floodplain on wide-flange I-columns.",
-        "img": "./assets/img/hoa/plans/farnsworth-house.jpg",
-        "caption": "2. Farnsworth House, Illinois (1945–51) — Elevated Glass Box"
+        "img": "./assets/img/hoa/t2/barcelona-pavilion.jpg",
+        "caption": "1. Barcelona Pavilion (1929) — Floating Plane & Cruciform Columns"
       },
       {
         "text": "And third, look up at the 1958 Seagram Building on Park Avenue, New York, designed with Philip Johnson: Mies pushed the bronze-and-amber-glass tower back to gift the city a serene granite plaza, attaching non-structural bronze I-beam mullions externally to express the hidden steel frame with crisp precision!",
