@@ -805,9 +805,9 @@ body[data-view-mode="qa"] #studyGuide, [data-view-mode="qa"] #glossaryPart, [dat
 [data-hotspot] { cursor: pointer; transition: opacity var(--dur-ui) var(--ease-out); }
 .hotspot-selected { outline: 2px solid var(--accent); outline-offset: 2px; }
 [data-step] { transition: opacity var(--dur-panel) var(--ease-out), transform var(--dur-panel) var(--ease-out); }
-.vis-stage[data-steps] [data-step].step-hidden { opacity: 0.34; }
+.vis-stage[data-steps] [data-step].step-hidden { opacity: 0.48; }
 .vis-stage[data-steps] [data-step].step-active { opacity: 1; }
-.vis-stage[data-steps] [data-step].step-past { opacity: 0.85; }
+.vis-stage[data-steps] [data-step].step-past { opacity: 1; }
 .vis-stage.vis-show-all [data-step] { opacity: 1 !important; }
 
 @keyframes flowDash { to { stroke-dashoffset: -28; } }
@@ -3315,15 +3315,19 @@ body.hoa-presenting { overflow: hidden; }
   align-items: stretch;
   justify-content: flex-start;
   gap: 8px;
-  padding: 4px 36px;
+  padding: 4px 12px;
   overflow: hidden;
 }
 .est-stage-diagram {
-  flex: 1.05 1 0;
-  min-height: 0;
+  flex: 1.35 1 0;
+  min-height: 220px;
   display: flex;
   align-items: center;
   justify-content: center;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 8px;
   overflow: hidden;
 }
 .est-stage-diagram .hsb-svg-stage {
@@ -3331,7 +3335,7 @@ body.hoa-presenting { overflow: hidden; }
   padding: 2px;
 }
 .est-stage-table {
-  flex: 0.95 1 0;
+  flex: 0.85 1 0;
   min-height: 0;
   display: flex;
   flex-direction: column;

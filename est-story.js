@@ -285,7 +285,37 @@
         if (srcSvg) {
           var clone = srcSvg.cloneNode(true);
           clone.removeAttribute('aria-labelledby');
-          clone.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
+          var idPrefix = 'est-deck-' + Date.now().toString(36) + '-' + idx + '-';
+          var idMap = {};
+          clone.querySelectorAll('[id]').forEach(function (el) {
+            var oldId = el.getAttribute('id');
+            if (oldId) {
+              var newId = idPrefix + oldId;
+              idMap[oldId] = newId;
+              el.setAttribute('id', newId);
+            }
+          });
+          if (Object.keys(idMap).length) {
+            var attrsToFix = ['fill', 'stroke', 'marker-start', 'marker-mid', 'marker-end', 'clip-path', 'mask', 'filter'];
+            clone.querySelectorAll('*').forEach(function (el) {
+              attrsToFix.forEach(function (attr) {
+                var val = el.getAttribute(attr);
+                if (val && val.indexOf('url(#') !== -1) {
+                  el.setAttribute(attr, val.replace(/url\(#([^)]+)\)/g, function (_, ref) {
+                    return 'url(#' + (idMap[ref] || ref) + ')';
+                  }));
+                }
+              });
+              var href = el.getAttribute('href') || el.getAttribute('xlink:href');
+              if (href && href.charAt(0) === '#') {
+                var targetId = href.slice(1);
+                if (idMap[targetId]) {
+                  if (el.hasAttribute('href')) el.setAttribute('href', '#' + idMap[targetId]);
+                  if (el.hasAttribute('xlink:href')) el.setAttribute('xlink:href', '#' + idMap[targetId]);
+                }
+              }
+            });
+          }
           var targetStep = seg.svgStep || 1;
           clone.querySelectorAll('[data-step]').forEach(function (g) {
             var st = parseInt(g.getAttribute('data-step'), 10);
