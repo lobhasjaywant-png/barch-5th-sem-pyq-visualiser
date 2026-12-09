@@ -490,6 +490,8 @@
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
       ensureAudio();
+      ensureBar();
+      bar.hidden = false;
       if (state.sid === sid && !audio.paused) {
         audio.pause();
       } else if (state.sid === sid && audio.paused && audio.src) {
