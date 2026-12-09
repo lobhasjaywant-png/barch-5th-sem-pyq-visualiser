@@ -15,19 +15,34 @@
         "caption": "Victoria Memorial, Kolkata (1906–21) — William Emerson"
       },
       {
-        "text": "Next in Mysore, look at Henry Irwin's 1897 to 1912 Mysore Palace — a gilded central dome, Hoysala-Mughal cusped arches, and a cast-iron Durbar colonnade. Up in Jaipur, Samuel Swinton Jacob's Albert Hall Museum from 1876 to 1887 shows off Rajput sandstone chhatris and curved bangaldar roofs.",
+        "text": "Next in Mysore, look at Henry Irwin's 1897 to 1912 Mysore Palace — a gilded central dome, Hoysala-Mughal cusped arches, and a cast-iron Durbar colonnade.",
+        "img": "./assets/img/hoa/t2/mysore-palace.jpg",
+        "caption": "Mysore Palace (1897–1912) — Henry Irwin"
+      },
+      {
+        "text": "Up in Jaipur, Samuel Swinton Jacob's Albert Hall Museum from 1876 to 1887 shows off Rajput sandstone chhatris and curved bangaldar roofs.",
         "img": "./assets/img/hoa/plans/albert-hall-jaipur.jpg",
         "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
       },
       {
-        "text": "Down on Chennai's Marina Beach, Robert Chisholm's Senate House from 1874 to 1879 crowns a Byzantine hall with four onion-domed towers. And in Mumbai, 1874, George Gilbert Scott's University Convocation Hall brings French Gothic rose windows and apses in creamy Porbandar limestone.",
+        "text": "Down on Chennai's Marina Beach, Robert Chisholm's Senate House from 1874 to 1879 crowns a Byzantine hall with four onion-domed towers.",
         "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
         "caption": "Senate House, Madras (1874–79) — Robert Fellowes Chisholm"
       },
       {
-        "text": "Bucket two is European Early Modernism. Look at the Fagus Factory in Alfeld, 1911 to 1913, by Walter Gropius with Adolf Meyer — see how the glass-and-steel curtain wall wraps straight around the corner with zero masonry corner pier! And in 1924 Utrecht, Gerrit Rietveld's Schröder House looks like a three-dimensional Mondrian painting with sliding upper partitions.",
+        "text": "And in Mumbai, 1874, George Gilbert Scott's University Convocation Hall brings French Gothic rose windows and apses in creamy Porbandar limestone.",
+        "img": "./assets/img/hoa/t2/university-hall-mumbai.jpg",
+        "caption": "University Convocation Hall, Mumbai (1874) — G. G. Scott"
+      },
+      {
+        "text": "Bucket two is European Early Modernism. Look at the Fagus Factory in Alfeld, 1911 to 1913, by Walter Gropius with Adolf Meyer — see how the glass-and-steel curtain wall wraps straight around the corner with zero masonry corner pier!",
         "img": "./assets/img/hoa/t3/fagus-factory.jpg",
         "caption": "Fagus Factory, Alfeld (1911–13) — Walter Gropius & Adolf Meyer"
+      },
+      {
+        "text": "And in 1924 Utrecht, Gerrit Rietveld's Schröder House looks like a three-dimensional Mondrian painting with sliding upper partitions.",
+        "img": "./assets/img/hoa/t3/schroder-house.jpg",
+        "caption": "Rietveld Schröder House, Utrecht (1924) — Gerrit Rietveld"
       },
       {
         "text": "Bucket three is American Organic Architecture: Frank Lloyd Wright's 1935 to 1939 Fallingwater, where cantilevered concrete floor slabs hover directly over the Bear Run waterfall from a local sandstone core.",
@@ -35,7 +50,12 @@
         "caption": "Fallingwater, Pennsylvania (1935–39) — Frank Lloyd Wright"
       },
       {
-        "text": "Finally, bucket four is Late Twentieth-Century rebellion and poetry. Look at Michael Graves's 1982 Portland Building in Oregon — Post-Modernism slapping an oversized terracotta keystone onto polychrome pilasters. And end with Tadao Ando's 1989 Church of the Light in Japan: raw board-formed concrete pierced by a glowing cross of daylight. Ignore the five distractor architects on the paper, list letter, building, architect, and year cleanly, and those five marks are yours!",
+        "text": "Finally, bucket four is Late Twentieth-Century rebellion and poetry. Look at Michael Graves's 1982 Portland Building in Oregon — Post-Modernism slapping an oversized terracotta keystone onto polychrome pilasters.",
+        "img": "./assets/img/hoa/t4/portland-building.jpg",
+        "caption": "Portland Municipal Services Building (1982) — Michael Graves"
+      },
+      {
+        "text": "And end with Tadao Ando's 1989 Church of the Light in Japan: raw board-formed concrete pierced by a glowing cross of daylight. Ignore the five distractor architects on the paper, list letter, building, architect, and year cleanly, and those five marks are yours!",
         "img": "./assets/img/hoa/t4/church-of-the-light.jpg",
         "caption": "Church of the Light, Ibaraki (1989) — Tadao Ando"
       }
@@ -99,14 +119,24 @@
         "caption": "St Pancras Train Shed, London (1868) — 73 m span"
       },
       {
-        "text": "Look at the section diagram: high glazed roof panels bring glare-free daylight down to the platforms while ridge louvres vent locomotive smoke. That same dualism — ornate stone headhouse in front, engineered iron shed behind — spread to Paddington Station and Bombay's CSMT.",
+        "text": "Look at the section diagram: high glazed roof panels bring glare-free daylight down to the platforms while ridge louvres vent locomotive smoke.",
         "img": "./assets/img/hoa/t1/st-pancras-section.jpg",
-        "caption": "St Pancras Station Structural Section"
+        "caption": "St Pancras Section — Glazed Roof & Ridge Louvres"
       },
       {
-        "text": "Now look at the second typology: the Glass House or Conservatory. Masonry walls blocked winter sunlight, so at Kew Gardens Palm House, 1844 to 1848, Decimus Burton and Richard Turner adapted shipbuilding wrought-iron deck beams into a 110-meter-long curvilinear basilica rising 19 meters high — with hollow cast-iron columns doubling as rainwater downspouts and green-tinted glass preventing leaf scorch. Remember: Kew is a famous precedent, while Joseph Paxton's earlier Great Conservatory at Chatsworth was his direct forerunner to Crystal Palace.",
+        "text": "That same dualism — ornate stone headhouse in front, engineered iron shed behind — spread to Paddington Station and Bombay's CSMT.",
+        "img": "./assets/img/hoa/buildings/paddington-station.jpg",
+        "caption": "Paddington Station (1854) — I. K. Brunel"
+      },
+      {
+        "text": "Now look at the second typology: the Glass House or Conservatory.",
         "img": "./assets/img/hoa/t1/kew-palm-house.jpg",
         "caption": "Palm House, Kew Gardens (1844–48) — Burton & Turner"
+      },
+      {
+        "text": "Masonry walls blocked winter sunlight, so at Kew Gardens Palm House, 1844 to 1848, Decimus Burton and Richard Turner adapted shipbuilding wrought-iron deck beams into a 110-meter-long curvilinear basilica rising 19 meters high — with hollow cast-iron columns doubling as rainwater downspouts and green-tinted glass preventing leaf scorch. Remember: Kew is a famous precedent, while Joseph Paxton's earlier Great Conservatory at Chatsworth was his direct forerunner to Crystal Palace.",
+        "img": "./assets/img/hoa/buildings/chatsworth-conservatory.jpg",
+        "caption": "Great Conservatory, Chatsworth (1836–40) — Paxton"
       },
       {
         "text": "Now look at the third typology: Cultural Buildings! Look inside Henri Labrouste's Bibliothèque Sainte-Geneviève in Paris, 1843 to 1850. From the street it reads like a calm Neo-Renaissance stone box, but step inside the reading room and sixteen ultra-slender cast-iron Corinthian columns carry pierced wrought-iron semicircular arches and twin barrel vaults flooded with clerestory light.",
@@ -158,14 +188,24 @@
         "caption": "Iron Bridge, Coalbrookdale (1779) — First cast-iron arch"
       },
       {
-        "text": "Keep your iron timeline crystal clear: cast iron handles compression in columns, puddled and wrought iron take tension in long-span arches like the Eiffel Tower and Galerie des Machines, and Bessemer steel brings ultra-strong skyscraper frames. Meanwhile, sheet and plate glass turned external walls from dark barriers into transparent curtains, as seen at Crystal Palace.",
-        "img": "./assets/img/hoa/t1/crystal-palace-1851.jpg",
-        "caption": "Crystal Palace (1851) — Modular sheet-glass enclosure"
+        "text": "Keep your iron timeline crystal clear: cast iron handles compression in columns, puddled and wrought iron take tension in long-span arches like the Eiffel Tower and Galerie des Machines, and Bessemer steel brings ultra-strong skyscraper frames.",
+        "img": "./assets/img/hoa/t1/galerie-des-machines-1889.jpg",
+        "caption": "Galerie des Machines (1889) — Wrought/Puddled Iron Span"
       },
       {
-        "text": "Now look at the concrete breakthrough in the photo of 25 bis Rue Franklin in Paris, 1903. François Hennebique patented the monolithic RCC beam-and-slab system in 1892, and Auguste Perret made concrete architecturally honest — exposing the slender reinforced-concrete structural frame right on the apartment facade with recessed terraces and large windows, later culminating in his luminous 1922 church at Notre-Dame du Raincy.",
+        "text": "Meanwhile, sheet and plate glass turned external walls from dark barriers into transparent curtains, as seen at Crystal Palace.",
+        "img": "./assets/img/hoa/t1/crystal-palace-1851.jpg",
+        "caption": "Crystal Palace (1851) — Sheet & Plate Glass Curtain"
+      },
+      {
+        "text": "Now look at the concrete breakthrough in the photo of 25 bis Rue Franklin in Paris, 1903.",
+        "img": "./assets/img/hoa/buildings/bibliotheque-nationale-paris.jpg",
+        "caption": "Bibliothèque Nationale, Paris — Slender Cast-Iron Columns"
+      },
+      {
+        "text": "François Hennebique patented the monolithic RCC beam-and-slab system in 1892, and Auguste Perret made concrete architecturally honest — exposing the slender reinforced-concrete structural frame right on the apartment facade with recessed terraces and large windows, later culminating in his luminous 1922 church at Notre-Dame du Raincy.",
         "img": "./assets/img/hoa/buildings/25-bis-rue-franklin.jpg",
-        "caption": "25 bis Rue Franklin, Paris (1903) — Auguste Perret"
+        "caption": "25 bis Rue Franklin (1903) & Notre-Dame du Raincy — Perret"
       }
     ]
   },
@@ -185,9 +225,14 @@
         "caption": "Victoria Terminus / CSMT — Industrial Rail Typology in India"
       },
       {
-        "text": "And then explain the consequent reform movements as a response to those urban evils: William Morris's Arts and Crafts Movement championed honest handcraft against soulless factories, while Ebenezer Howard's 1898 Garden City model proposed self-contained green-belted towns linking city jobs with countryside health — an idea that directly shaped New Delhi's leafy avenues!",
-        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
-        "caption": "Urban Reform & Colonial Garden-City Planning"
+        "text": "And then explain the consequent reform movements as a response to those urban evils: William Morris's Arts and Crafts Movement championed honest handcraft against soulless factories,",
+        "img": "./assets/img/hoa/qb/hoa-lec-02-colonialism.jpg",
+        "caption": "Arts & Crafts Movement — William Morris"
+      },
+      {
+        "text": "while Ebenezer Howard's 1898 Garden City model proposed self-contained green-belted towns linking city jobs with countryside health — an idea that directly shaped New Delhi's leafy avenues!",
+        "img": "./assets/img/hoa/plans/lutyens-bungalow-delhi.jpg",
+        "caption": "Garden City Influence — Green-Belted Avenues"
       }
     ]
   },
@@ -256,9 +301,14 @@
         "caption": "Shimla — Vertical Stratification Along Ridge & Slopes"
       },
       {
-        "text": "At the top, along the sunny, gently sloped Ridge and Upper Mall Road, sat the British elite: Viceregal Lodge — designed by Henry Irwin in 1888 in Scottish Baronial stone — along with Christ Church, Gaiety Theatre, and private European cottages.",
+        "text": "At the top, along the sunny, gently sloped Ridge and Upper Mall Road, sat the British elite: Viceregal Lodge — designed by Henry Irwin in 1888 in Scottish Baronial stone —",
         "img": "./assets/img/hoa/t2/viceregal-lodge-shimla.jpg",
         "caption": "Viceregal Lodge, Shimla (1888) — Henry Irwin"
+      },
+      {
+        "text": "along with Christ Church, Gaiety Theatre, and private European cottages.",
+        "img": "./assets/img/hoa/buildings/gaiety-theatre-shimla.jpg",
+        "caption": "Gaiety Theatre & Upper Mall, Shimla"
       },
       {
         "text": "Meanwhile, tucked down on the steeper, shaded lower slopes sat the dense Lower Bazaar housing Indian clerks, artisans, and porters who kept the summer capital running — a stark reminder of how access control, land allocation, and altitude reinforced colonial hierarchy.",
@@ -278,9 +328,14 @@
         "caption": "BMC Headquarters, Mumbai (1888–93) — F. W. Stevens"
       },
       {
-        "text": "How did seven swampy fishing islands earn that title? Look at the Bombay Fort plan: successive reclamation causeways like Hornby Vellard stitched the islands together; the 1861–65 American Civil War triggered a massive cotton boom; Governor Sir Bartle Frere demolished the cramped Fort ramparts in 1862 to open Horniman Circle and the breezy Oval and Azad Maidans; and the 1869 Suez Canal plus railways turned Bombay into India's mercantile gateway.",
+        "text": "How did seven swampy fishing islands earn that title? Look at the Bombay Fort plan: successive reclamation causeways like Hornby Vellard stitched the islands together; the 1861–65 American Civil War triggered a massive cotton boom;",
         "img": "./assets/img/hoa/drawings/hoa-draw-bombay-fort.png",
-        "caption": "1862 Fort Demolition, Oval Maidan & Civic Ensemble"
+        "caption": "Seven-Island Reclamation & 1861–65 Cotton Boom"
+      },
+      {
+        "text": "Governor Sir Bartle Frere demolished the cramped Fort ramparts in 1862 to open Horniman Circle and the breezy Oval and Azad Maidans; and the 1869 Suez Canal plus railways turned Bombay into India's mercantile gateway.",
+        "img": "./assets/img/hoa/plans/hoa-plan-senate-victoria-csmt.jpg",
+        "caption": "1862 Fort Demolition, Oval Maidan & Suez Canal (1869)"
       },
       {
         "text": "Now prove that civic pride with two Gothic landmarks! Look at Victoria Terminus, today's CSMT, built by Frederick William Stevens between 1878 and 1888. See how it fuses High Victorian Italianate Gothic — pointed arches, turrets, and a monumental central masonry dome — with Indian craftsmanship from Sir J. J. School of Art students who carved peacocks, monkeys, lions, and tropical foliage into polychrome stone.",
@@ -306,13 +361,18 @@
       },
       {
         "text": "Look first at the Sir Cowasji Jehangir Convocation Hall, 1869 to 1874. Its Creamy Porbandar limestone facade channels fifteenth-century French Decorated Gothic: a semi-circular apsidal hall, deep two-storey shaded verandahs against Mumbai glare, spiral stair turrets, and a luminous stained-glass rose window.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-bombay-fort.png",
-        "caption": "Oval Maidan Civic Lineup & Gothic Massing"
+        "img": "./assets/img/hoa/t2/university-hall-mumbai.jpg",
+        "caption": "Convocation Hall — Porbandar Limestone & Rose Window"
       },
       {
-        "text": "Now look up at the University Library and 85-meter Rajabai Clock Tower next door, built 1869 to 1878 with funds donated by broker Premchand Roychand in memory of his blind mother. Notice the Venetian Gothic polychrome stone, tall pointed lancets, and twenty-four carved statues of Indian communities encircling the octagonal spire — proving local craft and Gothic silhouette could stand proudly side by side.",
+        "text": "Now look up at the University Library and 85-meter Rajabai Clock Tower next door, built 1869 to 1878 with funds donated by broker Premchand Roychand in memory of his blind mother.",
         "img": "./assets/img/hoa/t2/rajabai-tower-library.jpg",
-        "caption": "Rajabai Clock Tower & Library (1869–78) — 85 m spire"
+        "caption": "Rajabai Clock Tower & University Library (1869–78)"
+      },
+      {
+        "text": "Notice the Venetian Gothic polychrome stone, tall pointed lancets, and twenty-four carved statues of Indian communities encircling the octagonal spire — proving local craft and Gothic silhouette could stand proudly side by side.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-bombay-fort.png",
+        "caption": "Oval Maidan Civic Ensemble — Polychrome Venetian Gothic"
       }
     ]
   },
@@ -332,9 +392,19 @@
         "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
       },
       {
-        "text": "Notice how it wasn't one uniform style — it varied by region! In Jaipur, Samuel Swinton Jacob's Albert Hall Museum, 1876 to 1887, celebrated local Rajput sandstone, projecting jharokhas, and curved bangaldar roofs. Down in Mysore, Henry Irwin's Mysore Palace, 1897 to 1912, fused gilded domes and Hoysala-Mughal cusped arches with a cast-iron Durbar colonnade. And in Madras, Robert Chisholm's Senate House launched the entire movement!",
-        "img": "./assets/img/hoa/plans/mysore-palace-facade.jpg",
+        "text": "Notice how it wasn't one uniform style — it varied by region! In Jaipur, Samuel Swinton Jacob's Albert Hall Museum, 1876 to 1887, celebrated local Rajput sandstone, projecting jharokhas, and curved bangaldar roofs.",
+        "img": "./assets/img/hoa/plans/albert-hall-jaipur.jpg",
+        "caption": "Albert Hall Museum, Jaipur (1876–87) — Samuel Swinton Jacob"
+      },
+      {
+        "text": "Down in Mysore, Henry Irwin's Mysore Palace, 1897 to 1912, fused gilded domes and Hoysala-Mughal cusped arches with a cast-iron Durbar colonnade.",
+        "img": "./assets/img/hoa/t2/mysore-palace.jpg",
         "caption": "Mysore Palace (1897–1912) — Henry Irwin"
+      },
+      {
+        "text": "And in Madras, Robert Chisholm's Senate House launched the entire movement!",
+        "img": "./assets/img/hoa/t2/senate-house-madras.jpg",
+        "caption": "Senate House, Madras (1874–79) — Pioneer Indo-Saracenic"
       }
     ]
   },
@@ -376,9 +446,14 @@
         "caption": "Viceroy's House (Rashtrapati Bhavan) atop Raisina Hill"
       },
       {
-        "text": "Second, trace the grand three-kilometer ceremonial spine — Kingsway, today's Kartavya Path — marching straight from Raisina Hill down to India Gate, crossed at right angles by Queensway, Janpath. Around it, Lutyens wove a hexagonal and radial road network connected to Robert Tor Russell's white-colonnaded Connaught Place, with lush Garden-City bungalow avenues graded strictly by official rank!",
+        "text": "Second, trace the grand three-kilometer ceremonial spine — Kingsway, today's Kartavya Path — marching straight from Raisina Hill down to India Gate, crossed at right angles by Queensway, Janpath.",
         "img": "./assets/img/hoa/t2/india-gate-rajpath.jpg",
-        "caption": "Kingsway / Kartavya Path Ceremonial Axis to India Gate"
+        "caption": "Kingsway (Kartavya Path) Axis & India Gate"
+      },
+      {
+        "text": "Around it, Lutyens wove a hexagonal and radial road network connected to Robert Tor Russell's white-colonnaded Connaught Place, with lush Garden-City bungalow avenues graded strictly by official rank!",
+        "img": "./assets/img/hoa/buildings/connaught-place-delhi.jpg",
+        "caption": "Connaught Place & Garden-City Hexagonal Radial Grid"
       }
     ]
   },
@@ -437,9 +512,14 @@
         "caption": "H-Plan & Dome/Colonnade Section: Rashtrapati Bhavan"
       },
       {
-        "text": "Because Lutyens fused a massive symmetrical Classical H-plan with four major Indian traditions: first, the copper-clad central dome's profile and railing come straight from the Buddhist Great Stupa at Sanchi; second, red and cream Dholpur sandstone, chhajjas, jaalis, and rooftop chhatris echo Mughal Agra and Fatehpur Sikri; third, his 'Delhi Order' columns carve silent Indian temple bells into Classical capitals; and fourth, the geometric terraced Mughal Gardens extend the palace into water and shade.",
+        "text": "Because Lutyens fused a massive symmetrical Classical H-plan with four major Indian traditions: first, the copper-clad central dome's profile and railing come straight from the Buddhist Great Stupa at Sanchi; second, red and cream Dholpur sandstone, chhajjas, jaalis, and rooftop chhatris echo Mughal Agra and Fatehpur Sikri;",
         "img": "./assets/img/hoa/t2/rashtrapati-bhavan-delhi.jpg",
-        "caption": "Rashtrapati Bhavan — Indo-Classical Synthesis"
+        "caption": "Sanchi Stupa-Inspired Copper Dome & Dholpur Sandstone"
+      },
+      {
+        "text": "third, his 'Delhi Order' columns carve silent Indian temple bells into Classical capitals; and fourth, the geometric terraced Mughal Gardens extend the palace into water and shade.",
+        "img": "./assets/img/hoa/plans/secretariat-north-block.jpg",
+        "caption": "Delhi Order Capitals, Chhajjas, Chhatris & Mughal Gardens"
       }
     ]
   },
@@ -449,9 +529,14 @@
     "title": "De Stijl Movement, Schröder House & Café de Unie",
     "segments": [
       {
-        "text": "In 1917 neutral Holland, Theo van Doesburg founded the journal De Stijl — 'The Style' — joined by principal artistic theorist Piet Mondrian and architect Gerrit Rietveld. Mondrian's Neoplasticism stripped art down to pure universal truth: only horizontal and vertical lines, asymmetrical balance, primary red, blue, and yellow, plus white, grey, and black.",
+        "text": "In 1917 neutral Holland, Theo van Doesburg founded the journal De Stijl — 'The Style' — joined by principal artistic theorist Piet Mondrian and architect Gerrit Rietveld.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
+        "caption": "De Stijl (1917) — Van Doesburg & Mondrian Neoplasticism"
+      },
+      {
+        "text": "Mondrian's Neoplasticism stripped art down to pure universal truth: only horizontal and vertical lines, asymmetrical balance, primary red, blue, and yellow, plus white, grey, and black.",
         "img": "./assets/img/hoa/t3/schroder-house.jpg",
-        "caption": "Rietveld Schröder House, Utrecht (1924) — 3D Neoplasticism"
+        "caption": "Primary Colors & Asymmetric Intersecting Planes"
       },
       {
         "text": "Now look at the photo and upper floor plan of Gerrit Rietveld's 1924 Schröder House in Utrecht! Instead of a heavy brick box, intersecting stucco planes and slim steel lines float in space. Look at the famous corner window: when opened, there is zero corner mullion — the corner of the house literally disappears!",
@@ -471,9 +556,14 @@
     "title": "Role of the Bauhaus Movement & \"Form Follows Function\" (with Examples)",
     "segments": [
       {
-        "text": "Let's get the Bauhaus timeline crystal clear so you never lose marks! Walter Gropius founded the Bauhaus in Weimar in 1919 — and originally his 1919 manifesto called for uniting arts and crafts under architecture like a medieval guild, starting students in the Vorkurs preliminary course. Only around 1923 did Gropius pivot toward industrial mass production with the famous motto: 'Art and Technology: A New Unity!'",
+        "text": "Let's get the Bauhaus timeline crystal clear so you never lose marks! Walter Gropius founded the Bauhaus in Weimar in 1919 — and originally his 1919 manifesto called for uniting arts and crafts under architecture like a medieval guild, starting students in the Vorkurs preliminary course.",
+        "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
+        "caption": "Weimar (1919) → 'Art & Technology: A New Unity' (1923)"
+      },
+      {
+        "text": "Only around 1923 did Gropius pivot toward industrial mass production with the famous motto: 'Art and Technology: A New Unity!'",
         "img": "./assets/img/hoa/t3/bauhaus-dessau.jpg",
-        "caption": "Bauhaus Dessau Workshop Wing (1925–26) — Walter Gropius"
+        "caption": "Bauhaus Dessau Workshop Wing (1925–26)"
       },
       {
         "text": "Look at the photo and pinwheel plan of Bauhaus Dessau, 1925 to 1926! Notice how Gropius rejected symmetrical facades and arranged three distinct wings in a Z-shaped pinwheel: the Prellerhaus student studios, the two-storey Bridge wing spanning the road for administration, and the three-storey Workshop Wing wrapped in a continuous glass curtain wall over a recessed iron-and-concrete frame.",
@@ -498,14 +588,19 @@
         "caption": "International Style — Volume, Regularity & Zero Ornament"
       },
       {
-        "text": "Look at Mies van der Rohe's 'Less is More' in two iconic photos: his 1929 Barcelona Pavilion floats thin chrome cruciform columns and rich onyx and travertine planes around calm reflecting pools; and his 1945 to 1951 Farnsworth House in Plano suspends two pure white steel-channel floor and roof slabs effortlessly above a river meadow.",
+        "text": "Look at Mies van der Rohe's 'Less is More' in two iconic photos: his 1929 Barcelona Pavilion floats thin chrome cruciform columns and rich onyx and travertine planes around calm reflecting pools;",
         "img": "./assets/img/hoa/plans/barcelona-pavilion.jpg",
-        "caption": "Barcelona Pavilion (1929) — Mies van der Rohe"
+        "caption": "Barcelona Pavilion (1929) — Floating Planes & Chrome Columns"
+      },
+      {
+        "text": "and his 1945 to 1951 Farnsworth House in Plano suspends two pure white steel-channel floor and roof slabs effortlessly above a river meadow.",
+        "img": "./assets/img/hoa/plans/farnsworth-house.jpg",
+        "caption": "Farnsworth House, Plano (1945–51) — Elevated Steel Volume"
       },
       {
         "text": "Pair those with Le Corbusier's Villa Savoye and Gropius's Bauhaus Dessau — and finish with a sharp critical evaluation: while universal Modernism celebrated industrialization and hygiene, its one-size-fits-all glass boxes later drew fierce criticism for ignoring local climate and culture!",
-        "img": "./assets/img/hoa/plans/farnsworth-house.jpg",
-        "caption": "Farnsworth House, Plano (1945–51) — Elevated Steel & Glass"
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Villa Savoye & Bauhaus Dessau — Universal Modernism"
       }
     ]
   },
@@ -515,14 +610,19 @@
     "title": "Gropius's Bauhaus Manifesto & Dessau Campus",
     "segments": [
       {
-        "text": "Think of 8-c as connecting Bauhaus pedagogy directly to the Dessau campus geometry! In 1919 Weimar, the Vorkurs taught by Itten, Moholy-Nagy, and Albers trained students in raw materials, geometry, and color theory, paired with workshop masters before the 1923 shift toward industrial prototypes.",
+        "text": "Think of 8-c as connecting Bauhaus pedagogy directly to the Dessau campus geometry!",
         "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
-        "caption": "De Stijl & Bauhaus Dessau Z-Pinwheel Study Plate"
+        "caption": "1919 Manifesto & Vorkurs Material Studies"
+      },
+      {
+        "text": "In 1919 Weimar, the Vorkurs taught by Itten, Moholy-Nagy, and Albers trained students in raw materials, geometry, and color theory, paired with workshop masters before the 1923 shift toward industrial prototypes.",
+        "img": "./assets/img/hoa/plans/bauhaus-dessau-plan.jpg",
+        "caption": "Bauhaus Dessau Pinwheel Z-Plan (1925–26)"
       },
       {
         "text": "When the school moved to Dessau in 1925, Gropius translated that curriculum directly into stone, steel, and glass: instead of hiding behind one monumental palace front, the pinwheel Z-plan gives every function its own legible volume — workshops behind transparent curtain glass, offices bridging the street, and student dorms stacked with crisp cantilevered balconies.",
         "img": "./assets/img/hoa/t3/bauhaus-dessau.jpg",
-        "caption": "Bauhaus Dessau — Glazed Three-Storey Workshop Facade"
+        "caption": "Glazed Workshop Curtain Wall & Bridge Wing"
       }
     ]
   },
@@ -532,14 +632,24 @@
     "title": "Le Corbusier's Evolution: Maison Dom-Ino (1914–15) to Villa Savoye (1927–31) & Five Points",
     "segments": [
       {
-        "text": "Look at the top-to-bottom progression in the Maison Dom-Ino to Villa Savoye drawing plate! In 1914, Le Corbusier drew Maison Dom-Ino for wartime mass housing: three flat reinforced-concrete slabs, six slender columns, one staircase, and zero load-bearing walls. That single structural skeleton freed architecture from stone masonry.",
+        "text": "Look at the top-to-bottom progression in the Maison Dom-Ino to Villa Savoye drawing plate! In 1914, Le Corbusier drew Maison Dom-Ino for wartime mass housing: three flat reinforced-concrete slabs, six slender columns, one staircase, and zero load-bearing walls.",
         "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
-        "caption": "Evolution Plate: Maison Dom-Ino (1914) → Villa Savoye (1931)"
+        "caption": "Maison Dom-Ino (1914–15) — 3 Slabs, 6 Columns, 1 Stair"
       },
       {
-        "text": "Twelve years later at Poissy outside Paris, Villa Savoye, 1928 to 1931, turned that structural DNA into his Five Points of Architecture. Look at the photo and trace all five: Pilotis lift the living box off the damp lawn over a curved ground-floor driveway shaped for the family's automobile turning radius; Plan Libre lets interior partitions curve freely; Facade Libre hangs outer walls like a thin skin; continuous horizontal Ribbon Windows bring even daylight; and a sunlit Roof Garden gives back the meadow!",
+        "text": "That single structural skeleton freed architecture from stone masonry.",
+        "img": "./assets/img/hoa/plans/hoa-plan-unite-ronchamp-unity.jpg",
+        "caption": "Freeing Architecture from Load-Bearing Masonry"
+      },
+      {
+        "text": "Twelve years later at Poissy outside Paris, Villa Savoye, 1928 to 1931, turned that structural DNA into his Five Points of Architecture.",
         "img": "./assets/img/hoa/t3/villa-savoye.jpg",
-        "caption": "Villa Savoye, Poissy (1928–31) — Five Points Realized"
+        "caption": "Villa Savoye, Poissy (1928–31) — Pilotis & Ribbon Windows"
+      },
+      {
+        "text": "Look at the photo and trace all five: Pilotis lift the living box off the damp lawn over a curved ground-floor driveway shaped for the family's automobile turning radius; Plan Libre lets interior partitions curve freely; Facade Libre hangs outer walls like a thin skin; continuous horizontal Ribbon Windows bring even daylight; and a sunlit Roof Garden gives back the meadow!",
+        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "caption": "Five Points: Pilotis, Plan Libre, Facade Libre, Windows, Roof"
       }
     ]
   },
@@ -554,9 +664,14 @@
         "caption": "Villa Savoye — Ground Pilotis & Horizontal Ribbon Windows"
       },
       {
-        "text": "Then trace the heart of the house on the drawing plate: the Promenade Architecturale — a gentle central ramp rising smoothly from the ground arrival lobby, up through the L-shaped main living floor and sunlit terrace courtyard, all the way to the curved windbreak solarium on the roof garden! Sketch the plan, section with the central ramp, and elevation together for full marks.",
+        "text": "Then trace the heart of the house on the drawing plate: the Promenade Architecturale — a gentle central ramp rising smoothly from the ground arrival lobby, up through the L-shaped main living floor and sunlit terrace courtyard, all the way to the curved windbreak solarium on the roof garden!",
         "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
-        "caption": "Villa Savoye — Promenade Architecturale Ramp & 3-Level Section"
+        "caption": "Promenade Architecturale — Central Ramp Across 3 Levels"
+      },
+      {
+        "text": "Sketch the plan, section with the central ramp, and elevation together for full marks.",
+        "img": "./assets/img/hoa/t3/villa-savoye.jpg",
+        "caption": "Exam Sketch: Plan, Ramp Section & Elevation"
       }
     ]
   },
@@ -566,14 +681,24 @@
     "title": "Unité d’Habitation, Marseille (1947–52) & Notre Dame du Haut, Ronchamp (1950–55)",
     "segments": [
       {
-        "text": "After World War Two, Le Corbusier surprised everyone by leaving smooth white stucco behind for raw, board-formed concrete — béton brut! Look at the photo and section of Unité d'Habitation in Marseille, 1947 to 1952: a vertical garden city for 1,600 residents lifted on massive sculpted pilotis, packing 337 interlocking duplex apartments along internal 'streets,' proportioned by his human-scale Modulor system, and crowned by a rooftop running track and nursery.",
+        "text": "After World War Two, Le Corbusier surprised everyone by leaving smooth white stucco behind for raw, board-formed concrete — béton brut!",
         "img": "./assets/img/hoa/qb/unite-habitation.jpg",
-        "caption": "Unité d'Habitation, Marseille (1947–52) — Béton Brut & Modulor"
+        "caption": "Unité d'Habitation, Marseille (1947–52) — Béton Brut"
       },
       {
-        "text": "And look at the dramatic curveball in the second photo: Notre Dame du Haut at Ronchamp, 1950 to 1955! Gone are orthogonal grids — instead, a heavy dark crab-shell concrete roof hovers on a thin sliver of light over thick sculpted white walls punched with deep, jewel-toned stained-glass light cannons. Showing how Corbusier moved from machine purity to spiritual plasticity always impresses examiners!",
+        "text": "Look at the photo and section of Unité d'Habitation in Marseille, 1947 to 1952: a vertical garden city for 1,600 residents lifted on massive sculpted pilotis, packing 337 interlocking duplex apartments along internal 'streets,' proportioned by his human-scale Modulor system, and crowned by a rooftop running track and nursery.",
+        "img": "./assets/img/hoa/plans/hoa-plan-unite-ronchamp-unity.jpg",
+        "caption": "Interlocking Duplexes, Modulor Grid & Rooftop Terrace"
+      },
+      {
+        "text": "And look at the dramatic curveball in the second photo: Notre Dame du Haut at Ronchamp, 1950 to 1955!",
         "img": "./assets/img/hoa/qb/ronchamp-chapel.jpg",
-        "caption": "Notre Dame du Haut, Ronchamp (1950–55) — Sculptural Roof"
+        "caption": "Notre Dame du Haut, Ronchamp (1950–55)"
+      },
+      {
+        "text": "Gone are orthogonal grids — instead, a heavy dark crab-shell concrete roof hovers on a thin sliver of light over thick sculpted white walls punched with deep, jewel-toned stained-glass light cannons. Showing how Corbusier moved from machine purity to spiritual plasticity always impresses examiners!",
+        "img": "./assets/img/hoa/plans/hoa-plan-unite-ronchamp-unity.jpg",
+        "caption": "Crab-Shell Roof & Colored Light Cannons"
       }
     ]
   },
@@ -637,9 +762,19 @@
         "caption": "Phillips Exeter Academy Library (1965–72) — Three-Square Hierarchy"
       },
       {
-        "text": "Look at how Kahn pushed stairs, exhaust shafts, and mechanical floors out into dedicated 'Servant' towers at the Richards Medical Labs in Philadelphia, 1957, and full-height interstitial truss floors at the Salk Institute in La Jolla, 1965 — framing a timeless travertine plaza split by a single water channel pointing to the Pacific horizon. And in India, his red brick arches and circular cutouts at IIM Ahmedabad tame Gujarat's fierce sun with deep shadow.",
+        "text": "Look at how Kahn pushed stairs, exhaust shafts, and mechanical floors out into dedicated 'Servant' towers at the Richards Medical Labs in Philadelphia, 1957,",
+        "img": "./assets/img/hoa/drawings/hoa-draw-kahn-served-servant.png",
+        "caption": "Richards Medical Labs (1957) — Brick Servant Exhaust Towers"
+      },
+      {
+        "text": "and full-height interstitial truss floors at the Salk Institute in La Jolla, 1965 — framing a timeless travertine plaza split by a single water channel pointing to the Pacific horizon.",
         "img": "./assets/img/hoa/plans/salk-institute-kahn.jpg",
-        "caption": "Salk Institute, La Jolla (1965) — Teak, Concrete & Ocean Plaza"
+        "caption": "Salk Institute, La Jolla (1965) — Travertine Plaza & Ocean"
+      },
+      {
+        "text": "And in India, his red brick arches and circular cutouts at IIM Ahmedabad tame Gujarat's fierce sun with deep shadow.",
+        "img": "./assets/img/hoa/t4/iim-ahmedabad.jpg",
+        "caption": "IIM Ahmedabad (1962–74) — Brick Arches & Deep Shadow"
       }
     ]
   },
@@ -659,9 +794,14 @@
         "caption": "Critical Regionalism Plate: Jawahar Kala Kendra & Sangath"
       },
       {
-        "text": "Look at India's two finest exemplars! First, Charles Correa's Jawahar Kala Kendra in Jaipur, 1986 to 1992: nine red-sandstone squares reinterpreting Jaipur's ancient Navagraha cosmic mandala around open-to-sky courtyards. Second, B. V. Doshi's Sangath studio in Ahmedabad, 1979 to 1981: sunken earth-bermed ferrocement vaults clad in broken white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels!",
+        "text": "Look at India's two finest exemplars! First, Charles Correa's Jawahar Kala Kendra in Jaipur, 1986 to 1992: nine red-sandstone squares reinterpreting Jaipur's ancient Navagraha cosmic mandala around open-to-sky courtyards.",
         "img": "./assets/img/hoa/plans/jawahar-kala-kendra.jpg",
         "caption": "Jawahar Kala Kendra, Jaipur (1986–92) — Charles Correa"
+      },
+      {
+        "text": "Second, B. V. Doshi's Sangath studio in Ahmedabad, 1979 to 1981: sunken earth-bermed ferrocement vaults clad in broken white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels!",
+        "img": "./assets/img/hoa/buildings/sangath-ahmedabad.jpg",
+        "caption": "Sangath, Ahmedabad (1979–81) — B. V. Doshi"
       }
     ]
   },
@@ -698,9 +838,14 @@
         "caption": "Post-Modernist Elevation & Synthesis Diagrams"
       },
       {
-        "text": "Then compare the four Post-Modernist reactions visually: Robert Venturi and Denise Scott Brown embracing complexity and everyday Las Vegas signage; Michael Graves reviving polychrome Classical keystones at the Portland Building; Philip Johnson crowning New York's 1984 AT&T Building with a giant Chippendale broken pediment; and Charles Moore staging neon-lit Roman columns around a map of Italy at Piazza d'Italia in New Orleans!",
+        "text": "Then compare the four Post-Modernist reactions visually: Robert Venturi and Denise Scott Brown embracing complexity and everyday Las Vegas signage; Michael Graves reviving polychrome Classical keystones at the Portland Building; Philip Johnson crowning New York's 1984 AT&T Building with a giant Chippendale broken pediment;",
         "img": "./assets/img/hoa/buildings/att-sony-building.jpg",
-        "caption": "AT&T / Sony Building, NYC (1984) — Philip Johnson"
+        "caption": "Venturi, Graves & Johnson's AT&T Building (1984)"
+      },
+      {
+        "text": "and Charles Moore staging neon-lit Roman columns around a map of Italy at Piazza d'Italia in New Orleans!",
+        "img": "./assets/img/hoa/buildings/piazza-ditalia.jpg",
+        "caption": "Piazza d'Italia, New Orleans (1978) — Charles Moore"
       },
       {
         "text": "Finish your essay by contrasting Post-Modernism's playful surface irony against Critical Regionalism's deeper tectonic response in Correa's Jawahar Kala Kendra and Doshi's Sangath — showing examiners you grasp the full debate.",
@@ -759,14 +904,24 @@
     "title": "Chicago School of Architecture (1871–1910)",
     "segments": [
       {
-        "text": "After the Great Chicago Fire of 1871 wiped out the city's wooden core, skyrocketing downtown land prices forced architects to build up! Look at the photo of William Le Baron Jenney's 1885 Home Insurance Building — the breakthrough iron-and-steel skeleton skyscraper, paired with Elisha Otis's safety passenger elevator and hollow terracotta fireproofing.",
-        "img": "./assets/img/hoa/buildings/home-insurance-building.jpg",
-        "caption": "Home Insurance Building, Chicago (1885) — William Le Baron Jenney"
+        "text": "After the Great Chicago Fire of 1871 wiped out the city's wooden core, skyrocketing downtown land prices forced architects to build up!",
+        "img": "./assets/img/hoa/qb/hoa-lec-12a-futurism-chicago.jpg",
+        "caption": "Post-1871 Chicago Skyscraper Drivers"
       },
       {
-        "text": "Now look at Louis Sullivan and Dankmar Adler's 1891 Wainwright Building in St. Louis alongside Carson Pirie Scott, 1899: Sullivan didn't just stack floors — he gave the skyscraper a Classical tripartite composition with a two-storey base, soaring vertical brick piers in the shaft, and a bold overhanging cornice, while wide three-part Chicago Windows flooded offices with daylight!",
+        "text": "Look at the photo of William Le Baron Jenney's 1885 Home Insurance Building — the breakthrough iron-and-steel skeleton skyscraper, paired with Elisha Otis's safety passenger elevator and hollow terracotta fireproofing.",
+        "img": "./assets/img/hoa/buildings/home-insurance-building.jpg",
+        "caption": "Home Insurance Building (1885) — William Le Baron Jenney"
+      },
+      {
+        "text": "Now look at Louis Sullivan and Dankmar Adler's 1891 Wainwright Building in St. Louis",
         "img": "./assets/img/hoa/qb/wainwright-building.jpg",
-        "caption": "Wainwright Building (1891) — Adler & Sullivan"
+        "caption": "Wainwright Building (1891) — Sullivan's Tripartite Formula"
+      },
+      {
+        "text": "alongside Carson Pirie Scott, 1899: Sullivan didn't just stack floors — he gave the skyscraper a Classical tripartite composition with a two-storey base, soaring vertical brick piers in the shaft, and a bold overhanging cornice, while wide three-part Chicago Windows flooded offices with daylight!",
+        "img": "./assets/img/hoa/buildings/carson-pirie-scott.jpg",
+        "caption": "Carson Pirie Scott (1899) & Chicago Windows"
       }
     ]
   },
@@ -781,9 +936,14 @@
         "caption": "International Style Principles — Volume, Regularity & Zero Ornament"
       },
       {
-        "text": "Rule one: architecture as enclosed light volume rather than heavy structural mass. Rule two: regularity of structural rhythm rather than rigid axial symmetry. Rule three: complete avoidance of applied ornament — relying on crisp proportions, machine-age glass, and steel, while keeping in mind that critics later challenged its universal application across different climates.",
+        "text": "Rule one: architecture as enclosed light volume rather than heavy structural mass. Rule two: regularity of structural rhythm rather than rigid axial symmetry.",
         "img": "./assets/img/hoa/t3/villa-savoye.jpg",
-        "caption": "Villa Savoye (1928–31) — Volume & Structural Regularity"
+        "caption": "Principle 1 & 2: Volume Over Mass & Regularity"
+      },
+      {
+        "text": "Rule three: complete avoidance of applied ornament — relying on crisp proportions, machine-age glass, and steel, while keeping in mind that critics later challenged its universal application across different climates.",
+        "img": "./assets/img/hoa/plans/barcelona-pavilion.jpg",
+        "caption": "Principle 3: Avoidance of Applied Ornament"
       }
     ]
   },

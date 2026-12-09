@@ -2625,13 +2625,94 @@ html[data-theme="dark"] .exam-over-pill {
   padding: 6px;
   text-align: center;
 }
+.hsb-img-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #171411;
+  border-radius: 6px;
+  overflow: hidden;
+}
 .hsb-visual img {
   display: block;
   width: 100%;
-  max-height: 155px;
+  max-height: 165px;
   object-fit: contain;
-  border-radius: 4px;
   cursor: zoom-in;
+  transition: opacity 0.18s ease;
+}
+.hsb-visual img.is-swapping {
+  opacity: 0.45;
+}
+.hsb-slide-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 2;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(20, 18, 16, 0.78);
+  color: #f6f1e7;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.hsb-slide-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(20, 18, 16, 0.72);
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.hsb-slide-nav:hover {
+  background: var(--accent);
+}
+.hsb-slide-prev { left: 6px; }
+.hsb-slide-next { right: 6px; }
+.hsb-thumbs {
+  display: none;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 8px 2px 2px;
+  margin-top: 6px;
+  border-top: 1px dashed var(--border);
+}
+.hsb-thumb {
+  flex: 0 0 auto;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background: #171411;
+  cursor: pointer;
+  overflow: hidden;
+  opacity: 0.62;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+.hsb-thumb:hover { opacity: 0.95; }
+.hsb-thumb.is-active {
+  opacity: 1;
+  border-color: var(--accent);
+}
+.hsb-thumb img {
+  display: block;
+  width: 56px;
+  height: 38px;
+  max-height: 38px;
+  object-fit: cover;
+  cursor: pointer;
 }
 .hsb-img-cap {
   display: block;
@@ -2805,11 +2886,15 @@ body.hoa-presenting { overflow: hidden; }
   margin: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   min-height: 0;
   padding: 12px;
 }
-.hoa-story-bar.is-fullscreen .hsb-visual img {
+.hoa-story-bar.is-fullscreen .hsb-img-frame {
+  flex: 1;
+  min-height: 0;
+}
+.hoa-story-bar.is-fullscreen .hsb-img-frame img {
   flex: 1;
   min-height: 0;
   max-height: none;
@@ -2817,6 +2902,14 @@ body.hoa-presenting { overflow: hidden; }
   width: 100%;
   object-fit: contain;
   cursor: default;
+}
+.hoa-story-bar.is-fullscreen .hsb-thumbs {
+  display: flex;
+}
+.hoa-story-bar.is-fullscreen .hsb-slide-nav {
+  width: 34px;
+  height: 34px;
+  font-size: 20px;
 }
 .hoa-story-bar.is-fullscreen .hsb-img-cap { font-size: 14px; margin-top: 8px; }
 .hoa-story-bar.is-fullscreen .hsb-notes-col {
