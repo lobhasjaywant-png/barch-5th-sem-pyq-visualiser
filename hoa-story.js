@@ -3,137 +3,145 @@
 
   var STORIES = {
     'HOA-Q01': {
-      title: '1. Ten Landmarks That Rewired Architecture (1874–1989)',
+      title: '1. Speed-Dating 11 Architectural Icons (1874–1989)',
+      covers: 'Covers 1-a (10 Match) + 1-b (6 Illustrated — clubbed with deep-dives Q04, Q05, Q07, Q09, Q10)',
       text: [
-        'Picture this question as a world tour across a single century of architectural revolution, jumping from Victorian Bombay and Madras straight to Dutch modernism and Japanese minimalism.',
-        'Our first stop is 1874 Bombay. George Gilbert Scott designs the University Convocation Hall in crisp Porbandar limestone, bringing thirteenth-century French Gothic apses and rose windows to the Arabian Sea.',
-        'That very same year in Madras, Robert Fellowes Chisholm is building the Senate House, fusing a grand Byzantine hall with Mughal onion domes and polychrome stone bands, launching the Indo-Saracenic wave.',
-        'Move north to Jaipur in 1876, where Samuel Swinton Jacob crowns the Albert Hall Museum with Rajput chhatris and bangaldar roofs in local sandstone. Then travel south to Mysore in 1897, where Henry Irwin rebuilds Amba Vilas Palace with Hoysala and Mughal cusped arches alongside a cast-iron Durbar colonnade.',
-        'In 1906 Calcutta, William Emerson designs the white Makrana marble Victoria Memorial: an Italian Renaissance composition crowned with graceful Mughal chhatris.',
-        'Now leap to Europe! In 1911 Germany, Walter Gropius and Adolf Meyer strip away corner masonry piers at the Fagus Factory, wrapping a steel-and-glass curtain wall right around the building corners.',
-        'In 1924 Utrecht, Gerrit Rietveld turns a Mondrian painting into a living house, the Schröder House, complete with sliding upper partitions and primary-colored planes.',
-        'In 1935 Pennsylvania, Frank Lloyd Wright cantilevers reinforced-concrete floor slabs directly over a roaring Bear Run waterfall at Fallingwater.',
-        'Fast-forward to 1982 Oregon, where Michael Graves rebels against cold modernism with the Portland Building, slapping an oversized terracotta keystone and polychrome pilasters onto a civic block.',
-        'And finally, 1989 Japan. Tadao Ando pours silk-smooth, board-formed concrete for the Church of the Light, slicing a razor-sharp cross of daylight straight through the altar wall. Ten landmarks, one unforgettable arc from empire to modernism to poetry.'
+        'Alright, buckle up! Question One is basically speed-dating across one hundred and fifteen years of architecture — ten rapid-fire landmark matches in part A, plus six illustrated showstoppers in part B. Instead of cramming a dry list, let’s turn it into a memory movie!',
+        'Act One: Five Colonial Indian Giants! Start in 1874 Bombay. George Gilbert Scott drops a French Gothic Convocation Hall straight onto the Arabian Sea in crisp Porbandar limestone, complete with an apse and a glowing rose window. Literally that same year in Madras, Robert Fellowes Chisholm builds the Senate House — a Byzantine hall wearing Mughal onion domes — kicking off Indo-Saracenic architecture.',
+        'Jump two years north to 1876 Jaipur! Samuel Swinton Jacob dresses the Albert Hall Museum in Rajput chhatris, bangaldar roofs, and pink-gold sandstone. Hop south to 1897 Mysore, where Henry Irwin rebuilds Amba Vilas Palace with gilded domes, Hoysala-Mughal cusped arches, and a cast-iron Durbar colonnade. And finish India’s colonial tour in 1906 Calcutta: William Emerson carves the snowy Makrana marble Victoria Memorial — an Italian Renaissance dome flirting with Mughal corner chhatris over reflecting pools.',
+        'Act Two: Modernism crashes the party! In 1911 Germany, Walter Gropius — with Adolf Meyer — pulls a magic trick at the Fagus Factory: he deletes the heavy brick corner piers and wraps a glass-and-steel curtain wall straight around the corners! Fast-forward to 1924 Utrecht: Gerrit Rietveld builds the Schröder House, where sliding walls turn one big loft into bedrooms like origami.',
+        'Now cross the Atlantic to 1935 Pennsylvania, where Frank Lloyd Wright doesn’t just build near a waterfall at Fallingwater — he cantilevers concrete slabs right over the roaring stream! And don’t forget Le Corbusier’s 1928 Villa Savoye in Poissy, the ultimate white box on pilotis showing off his Five Points, plus F. W. Stevens’s 1878 Victoria Terminus in Bombay with carved peacocks and monkeys.',
+        'Act Three: The Rebel Finale! In 1982 Oregon, Michael Graves gets bored of sterile glass boxes and slaps a giant terracotta keystone and colorful pilasters onto the Portland Municipal Services Building — hello, Post-Modernism! And in 1989 Japan, Tadao Ando silences the room with the Church of the Light: raw, silk-smooth concrete sliced open by a blinding cross of pure daylight. Boom — all ten matches and all six short notes locked in your head forever!'
       ]
     },
     'HOA-Q02': {
-      title: '2. Iron, Glass & Concrete: How Factories Changed Space',
+      title: '2. Iron, Glass & Concrete: The Industrial Plot Twist',
+      covers: 'Covers 2-a (Railway, Glass House, Cultural) + 2-b (Exhibitions) + 2-c (Materials & RCC) + 2-d (Social Impact & Reforms)',
       text: [
-        'Before the Industrial Revolution, architecture obeyed gravity through thick stone and brick walls. Then coal, steam, and iron tore the rulebook in half.',
-        'First came cast iron, strong in compression and cast into slender columns inside textile mills. Next came wrought and puddled iron, tough in tension and able to bridge huge spans without a forest of columns. Finally came Bessemer steel and reinforced concrete.',
-        'Why did this matter? Because the nineteenth century needed brand-new building types that had never existed before: smoky railway train sheds, tropical botanical conservatories, and colossal world exhibition halls.',
-        'Watch what happened at St. Pancras Station in London in 1868. Engineer William Henry Barlow spanned seventy-three meters in a single pointed wrought-iron arch, with tie-rods hidden beneath the tracks, while George Gilbert Scott wrapped the street front in a Neo-Gothic hotel. Pure engineering at the back, dramatic theatre at the front!',
-        'Meanwhile, in 1844 Kew Gardens, Decimus Burton and Richard Turner bent wrought-iron ship-deck beams into the luminous Kew Palm House. And Joseph Paxton, building on his earlier Great Conservatory at Chatsworth, shocked the world in 1851 with the Crystal Palace: a kit-of-parts glass-and-iron palace assembled in just nine months in Hyde Park.',
-        'In 1889 Paris, two titans stunned the world. Gustave Eiffel stacked eighteen thousand prefabricated pieces of puddled iron three hundred meters into the sky, while Dutert and Contamin’s Galerie des Machines spanned one hundred and fifteen meters on three-hinged iron arches.',
-        'And by 1903 in Paris, Auguste Perret exposed a structural reinforced-concrete frame at 25 bis Rue Franklin, proving concrete wasn’t just a hidden filler, but a proud architectural language of its own.'
+        'Question Two looks huge — four sub-questions! — but it’s really one epic origin story: how the Industrial Revolution broke stone masonry’s monopoly and invented modern architecture.',
+        'First, meet the material superheroes from part C. Cast iron was the heavy-lifter: great in compression, molded into slender factory columns. Wrought and puddled iron brought tensile muscle for giant roof spans. Then Bessemer steel made skyscrapers possible, sheet glass turned walls into light, and Reinforced Cement Concrete — pioneered by François Hennebique’s monolithic frames and exposed proudly by Auguste Perret at 25 bis Rue Franklin in 1903 — fused steel’s tension with concrete’s compression!',
+        'Now watch part A: three brand-new building types born overnight! Number one: the split-personality Railway Station. Look at St. Pancras in London, 1868 — engineer William Henry Barlow, aided by Ordish, threw a jaw-dropping seventy-three-meter wrought-iron arch over the smoky tracks with hidden tie-rods below, while George Gilbert Scott hid it behind a fancy Neo-Gothic hotel. High-tech engineering in the back, Victorian theatre in the front!',
+        'Number two: the Glass House! At Kew Gardens Palm House in 1844, Decimus Burton and Richard Turner bent ship-deck wrought-iron beams into a 110-meter glowing tropical greenhouse — while Joseph Paxton’s earlier Chatsworth Conservatory served as the true dress rehearsal for his masterpiece. Number three: Cultural Buildings! Don’t forget Henri Labrouste’s Bibliothèque Sainte-Geneviève in Paris, 1843: a stone box outside, but step inside and boom — sixteen ultra-slender cast-iron Corinthian columns holding pierced wrought-iron arches bathed in skylight!',
+        'Next, part B: World’s Fairs — the Olympic Games of iron and glass! In 1851 London, Paxton shocked the planet with the Crystal Palace: a modular, twenty-four-foot grid kit-of-parts assembled in just nine months and dismantled right after! Then 1889 Paris doubled down: Dutert and Contamin’s Galerie des Machines spanned a wild one hundred and fifteen meters on three-hinged iron arches, while Gustave Eiffel stacked eighteen thousand puddled-iron pieces three hundred meters high.',
+        'Finally, part D: what did industrialization do to actual people? Rural villagers flooded into factory towns, triggering overcrowded slums, coal smog, and cholera — while architecture shifted to mass prefabrication. And two famous reform movements fought back: William Morris’s Arts and Crafts Movement, begging for honest handcraft, and Ebenezer Howard’s Garden City, marrying city jobs with green countryside! Four sub-questions, one seamless industrial saga!'
       ]
     },
     'HOA-Q03': {
-      title: '3. How the British Spatially Divided Colonial India',
+      title: '3. How the Raj Drew Invisible Walls Across India',
+      covers: 'Covers 3-a (Cantonment, Civil Lines, Hill Stations) + 3-b (Indian Bungalow 4-Stage Evolution) + 3-c (Shimla Race & Class)',
       text: [
-        'To understand colonial Indian cities, don’t just look at pretty facades. Look at a map of power, climate, and fear.',
-        'After the 1857 uprising, the British redesigned urban India around spatial separation. Every major town split into two worlds: the dense, organic Native Town, and the spacious, geometric British enclaves known as the Cantonment and the Civil Lines.',
-        'The Cantonment was the military city, laid out with straight parade grounds, barracks, and wide open buffers, creating a sanitary and defensive cordon separating troops from the old town.',
-        'Next door sat the Civil Lines for judges, collectors, and administrators, defined by broad tree-lined avenues and sprawling walled compounds.',
-        'Inside each compound sat the Indian Bungalow. Born from the rural Bengali bangla hut with its bent thatch roof and shaded porch, the British hybridized it into a raised-plinth pavilion wrapped in deep verandahs, high ceilings, clerestory vents, and detached rear servant quarters, turning domestic space into both a climate machine and a social hierarchy.',
-        'And when the North Indian plains baked at forty-five degrees every summer, the Raj packed up its files and climbed into the Himalayas and Nilgiris, creating Hill Stations like Shimla, Ooty, and Darjeeling.',
-        'Look at Shimla’s vertical social ladder. Up on the sunlit Ridge and Upper Mall sat Viceregal Lodge, Christ Church, and Tudor-style cottages. Tucked down the steeper slopes sat the crowded Lower Bazaar serving the hill capital. Topography itself became colonial architecture.'
+        'Ever wonder why colonial Indian towns feel split in two? Question Three — clubbing parts A, B, and C — is the story of how the British used urban planning as both an air-conditioner and a fortress.',
+        'After the 1857 revolt, the British grew deeply nervous of dense, winding Indian old towns. So they invented a dual city separated by a wide green buffer — a Cordon Sanitaire! On one side sat the Cantonment (think Meerut, Pune, Secunderabad, Bangalore): a razor-straight military grid with barracks, a massive Parade Ground, officers’ bungalows, and a controlled Sadar Bazaar.',
+        'Next door sat the Civil Lines (like Allahabad, Delhi, Lucknow, Nagpur) for British judges, collectors, and clubs — wide tree-lined avenues and sprawling walled compounds far away from the hustle of the native bazaar.',
+        'Now zoom right inside one of those compounds for part B: the Indian Bungalow! Fun twist: the British didn’t invent it in England! It came straight from the humble Bengali bangla hut — a single-storey pavilion with a curved thatch roof and shaded porch. Watch its four-stage glow-up: first, the vernacular mud-and-bamboo hut before 1750; second, the early Anglo-Indian thatched bungalow with a wrap-around verandah; third, the grand Classical masonry bungalow with a carriage porch, the porte-cochère; and fourth, the standardized Victorian cantonment bungalow with pitched tiles and quirky "monkey-top" window hoods.',
+        'Why did the Raj fall head over heels for the bungalow? Because it was a genius passive-cooling machine! Deep wrap-around verandahs killed the glare, high ceilings with clerestory ventilators let hot air escape by stack effect, wet khas-khas grass screens cooled the breeze, hand-pulled punkahs stirred the air, and rear detached servant blocks enforced strict colonial hierarchy.',
+        'And what happened when May hit forty-five degrees? Cue parts A and C: the great annual escape to Hill Stations like Shimla, Ooty, Darjeeling, and Mussoorie! Look at Shimla, the summer capital: altitude literally equaled race and power! Up on the sunlit Ridge and Upper Mall perched the Scottish-baronial Viceregal Lodge, Christ Church, and Tudor cottages; down the steep slopes huddled the crowded Lower Bazaar serving the elite. Even the Himalayan contours were zoned by class!'
       ]
     },
     'HOA-Q04': {
-      title: '4. Bombay: "Urbs Prima in Indis" & Victorian Gothic',
+      title: '4. Bombay’s Glow-Up: From Fishing Islands to Gothic Superstar',
+      covers: 'Covers 4-a ("Urbs Prima in Indis", Catalysts, VT/CSMT & High Court) + 4-b (University Convocation Hall & Rajabai Tower)',
       text: [
-        'Imagine seven marshy fishing islands on India’s west coast, stitched together by reclamation causeways like Hornby Vellard, suddenly catapulted into global wealth.',
-        'Two events changed Bombay forever. The American Civil War of 1861 cut off Southern cotton to Lancashire, sending cotton fortunes flooding into Bombay. Then the Suez Canal opened in 1869, making Bombay India’s front door to Europe.',
-        'Governor Sir Bartle Frere tore down the cramped Fort walls in the 1860s and lined the open Oval Maidan with a breathtaking skyline of High Victorian Gothic civic buildings, proudly reflected in Bombay’s 1877 motto, Urbs Prima in Indis, meaning First City in India, inscribed on F. W. Stevens’s Municipal Corporation building.',
-        'Why Gothic in tropical Bombay? Because Venetian Gothic brought deep shaded arcades, lancet windows for sea breezes, steep pitched roofs for the heavy monsoon, and polychrome local basalt and Porbandar stone.',
-        'Look at the Rajabai Clock Tower, designed by Sir George Gilbert Scott and built between 1869 and 1878. Rising eighty-five meters tall, it blends Venetian Gothic spires with twenty-four carved statues of Indian communities, funded by broker Premchand Roychand.',
-        'And crowning the ensemble is Victoria Terminus, now CSMT, designed by Frederick William Stevens between 1878 and 1888. Behind its grand central masonry dome and pointed arches, students from the Sir J. J. School of Art carved peacocks, monkeys, lions, and tropical foliage, turning a British railway palace into a masterpiece of Bombay craftsmanship.'
+        'Picture seven soggy, disconnected fishing islands on India’s west coast turning into Asia’s richest Victorian Gothic showpiece in a single generation. That is the entire drama of Question Four!',
+        'First, nail the phrase in part A: "Urbs Prima in Indis" — Latin for "First City in India." Quick exam save: Bombay officially adopted this motto in 1877, and it’s carved onto F. W. Stevens’s Municipal Corporation building — not the Gateway of India!',
+        'How did Bombay earn that crown? Four rocket boosters fired at once! First, land reclamation causeways like Hornby Vellard stitched the seven islands together. Second, the 1861 American Civil War blocked Southern US cotton, dumping a tidal wave of cotton wealth straight into Bombay’s pockets! Third, Governor Sir Bartle Frere smashed down the suffocating old Fort walls in 1862, opening up Horniman Circle and the breezy Oval and Azad Maidans. Fourth, railways linked the cotton hinterland, and the 1869 Suez Canal made Bombay India’s grand front door to Europe.',
+        'Now prove the title with Bombay’s jaw-dropping Gothic skyline! Example one: Victoria Terminus — today’s CSMT — designed by Frederick William Stevens between 1878 and 1888. It’s High Victorian Italianate Gothic turbocharged by Indian artisans from the Sir J. J. School of Art, who carved peacocks, monkeys, lions, and tropical creepers onto polychrome basalt and sandstone beneath a soaring central masonry dome! Example two: Col. James A. Fuller’s Bombay High Court, 1871 to 1878, a rugged Kurla basalt fortress with deep shaded arcades and octagonal towers.',
+        'Now swing to part B, right along the Oval Maidan: Sir George Gilbert Scott’s UNESCO-listed University of Bombay ensemble — and get this, Scott designed it from London without ever setting foot in India, while Col. Fuller built it on site!',
+        'First sits the Sir Cowasji Jehangir Convocation Hall, 1869 to 1874: fifteenth-century French Decorated Gothic in creamy Porbandar limestone, featuring a curved apse, deep monsoon verandahs, and a dazzling stained-glass rose window. Right beside it soars the University Library and eighty-five-meter Rajabai Clock Tower, 1869 to 1878 — funded by broker Premchand Roychand in memory of his blind mother — marrying Venetian Gothic spires with twenty-four carved statues of Indian communities. Tell me that isn’t a cinematic 15-mark answer!'
       ]
     },
     'HOA-Q05': {
-      title: '5. Indo-Saracenic Architecture & The Senate House, Madras',
+      title: '5. Indo-Saracenic: When Victorian Engineering Wore an Indian Crown',
+      covers: 'Covers 5-a (Definition, Ideology, Characteristics & 3 Exemplars) + 5-b (Deep-Dive: Senate House, Madras)',
       text: [
-        'In the late nineteenth century, British architects in India faced an identity crisis. Should imperial buildings look purely European, Classical or Gothic, or should the Raj wear an Indian architectural crown to look like the rightful heir to the Mughals?',
-        'Out of that political debate came Indo-Saracenic architecture, roughly between 1870 and 1915. Think of it as an architectural marriage of convenience: modern British structural engineering, steel trusses, and institutional plans for courthouses, colleges, and museums, clothed in a curated vocabulary of Mughal bulbous domes, cusped arches, chhatris, and Rajput jharokhas.',
-        'It wasn’t one rigid recipe; it changed by region and architect. Robert Fellowes Chisholm in Madras leaned toward Byzantine massing and Travancore timber roofs. Samuel Swinton Jacob in Jaipur documented Rajput stone craft in his Jeypore Portfolio. And Henry Irwin blended Mughal and Hoysala details at Mysore Palace.',
-        'The purest early manifesto is Chisholm’s Senate House at the University of Madras, built in the 1870s. Imagine a grand Byzantine-proportioned Convocation Hall raised on a high plinth, wrapped in deep shaded verandahs to block the Chennai glare, and topped at its four corners by polychrome onion-domed towers with stained-glass clerestories.',
-        'For the British, Indo-Saracenic architecture projected benevolent imperial continuity. For Indian craftsmen, it kept traditional stone-carving guilds alive inside modern public monuments.'
+        'Here’s the juiciest architectural identity crisis of the British Raj! After 1857, when the British Crown took direct rule from the East India Company, architects had a heated debate: should imperial colleges, museums, and courts look purely European, or should the Empire dress like the rightful successor to the Mughals?',
+        'Enter Indo-Saracenic architecture, booming from roughly 1870 to 1915! Think of it like a brilliant stage costume wrapped around cutting-edge engineering: inside, you had modern British institutional floor plans, iron trusses, and wide halls; outside, you had a rich Indian silhouette of bulbous onion domes, rooftop chhatris, pointed cusped arches, deep overhanging chhajjas for monsoon shade, pierced stone jaalis for cross-breezes, and polychrome brick-and-stone bands.',
+        'And here’s a top-scorer insight: it wasn’t one boring rubber stamp — every region had its own flavor! Look at three superstar examples from part A. Up in Jaipur, Samuel Swinton Jacob built the Albert Hall Museum between 1876 and 1887, celebrating pure Rajput sandstone craft, chhatris, and bangaldar roofs — he even published the Jeypore Portfolio to archive Indian stone details! Down in Mysore, Henry Irwin rebuilt Amba Vilas Palace from 1897 to 1912, fusing Hoysala and Mughal cusped arches with a glittering cast-iron Durbar colonnade and a gilded dome.',
+        'Now zoom in for part B on the granddaddy that started it all: the Senate House at the University of Madras, designed by Robert Fellowes Chisholm in the 1870s!',
+        'Walk up to it on Marina Beach: you see a massive, Byzantine-proportioned Great Convocation Hall elevated on a high plinth so sea breezes sweep through. Surrounding the hall are two-storey arcaded verandahs that block Chennai’s blistering sun. Look up at the four corners: four polychrome brick-and-stone towers crowned with Mughal onion domes! Inside, jewel-like stained-glass clerestory windows wash the hall in cool colored light. Byzantine massing, Mughal skyline, tropical climate smarts — Chisholm’s Senate House literally wrote the textbook for Indo-Saracenic design!'
       ]
     },
     'HOA-Q06': {
-      title: '6. Imperial New Delhi (1911): Lutyens, Baker & Raisina Hill',
+      title: '6. Imperial New Delhi: Rome Built for Eternity (and Lutyens’s Bakerloo!)',
+      covers: 'Covers 6-a (Rome Mandate) + 6-b (1911 Shift & Post-Independence Legacy) + 6-c (Spatial Hierarchy) + 6-d (Rashtrapati Bhavan)',
       text: [
-        'December 1911. King George V shocks the empire at the Delhi Durbar by announcing that India’s capital will move from revolutionary Calcutta to historic Delhi, a city of seven ancient empires.',
-        'Edwin Lutyens and Herbert Baker were handed a clear mandate: build an imperial city for eternity. Lutyens laid out a sweeping Garden City geometric web across Raisina Hill, structured around a grand three-kilometer ceremonial axis, Kingsway, today’s Kartavya Path, linking the Viceroy’s House all the way to the War Memorial Arch, India Gate.',
-        'Notice the spatial hierarchy. Lutyens placed the Viceroy’s House, now Rashtrapati Bhavan, atop Raisina Hill, while Baker designed the twin Secretariat blocks flanking the approach. Famous drama followed: Baker’s steeper incline meant the Viceroy’s dome partially disappeared from view as you walked up Kingsway, a visual betrayal Lutyens bitterly called his "Bakerloo"!',
-        'Inside Rashtrapati Bhavan, Lutyens refused to copy superficial Mughal arches. Instead, he merged Classical monumental symmetry with deep Indian climatic intelligence: red and cream Dholpur sandstone, wide stone chhajjas for monsoon shade, rooftop chhatris, and a massive copper-clad central dome inspired directly by the Great Stupa at Sanchi.',
-        'Even his columns invented the Delhi Order, replacing Greek acanthus leaves with carved Indian temple bells, because, as Lutyens joked, stone bells never ring to announce the fall of an empire.'
+        'Question Six clubs four separate past papers into one royal blockbuster — because whether the exam asks about the 1911 capital shift, Lutyens’s town plan, or Rashtrapati Bhavan, it’s all one connected story!',
+        'Scene One: December 1911, the Delhi Durbar! King George the Fifth drops a political bombshell: British India’s capital is moving out of rebellious, nationalist Calcutta to Delhi — the historic seat of seven empires — to project eternal imperial legitimacy, "a Rome built for eternity."',
+        'Scene Two: Sir Edwin Lutyens and Sir Herbert Baker take over Raisina Hill. Look at Lutyens’s urban formula — three genius ingredients blended into one! Ingredient one: Baroque City Beautiful drama, centered on the three-kilometer ceremonial axis of Kingsway, today’s Kartavya Path, marching straight from Raisina Hill to India Gate and Purana Qila, crossed by Queensway, Janpath. Ingredient two: Ebenezer Howard’s Garden City, with lush green avenues and spacious bungalow plots graded strictly by colonial rank! Ingredient three: a razor-sharp thirty-and-sixty-degree hexagonal radial grid linking ceremonial roundabouts to Robert Tor Russell’s gleaming white colonnaded hub, Connaught Place.',
+        'Now for the best piece of architectural gossip in Indian history! Lutyens placed the Viceroy’s House right on top of Raisina Hill, while Baker designed the twin North and South Secretariat blocks flanking the ramp. Baker insisted on a steeper incline — which meant as you marched up Kingsway, Baker’s blocks hid the Viceroy’s House from view! Lutyens was furious, calling it his personal "Bakerloo"!',
+        'Scene Three — part D: step inside the Viceroy’s House, now Rashtrapati Bhavan! Lutyens hated fake stick-on Mughal arches. Instead, he created an "Indo-Classical" synthesis: Classical H-shaped symmetry dressed in red and cream Dholpur sandstone, wide Indian chhajjas slicing razor-sharp shadows, stone jaalis, rooftop chhatris, and a monumental copper-clad dome inspired straight from the Buddhist Great Stupa at Sanchi! Even his columns invented the "Delhi Order," replacing Greek leaves with carved Indian temple bells — because, Lutyens joked, stone bells never ring to announce an empire’s fall! Behind it unrolled the geometric Mughal Gardens.',
+        'And Scene Four — part B’s legacy question: even after 1947, Lutyens’s Bungalow Zone and ceremonial spine shaped post-independence Delhi, setting the benchmark for Indian civic avenues while sparking modern debates over low-density elitism versus dense urban growth.'
       ]
     },
     'HOA-Q07': {
-      title: '7. De Stijl: Turning Painting into Living Architecture',
+      title: '7. De Stijl: When a Painting Exploded into a House!',
+      covers: 'Covers Q07 (De Stijl Theory, Neoplasticism, Schröder House & Café de Unie)',
       text: [
-        'World War One is raging across Europe in 1917. Neutral Holland becomes a sanctuary for artists disgusted by nationalism and nostalgic ornament. In Leiden, Theo van Doesburg launches a tiny journal called De Stijl, meaning The Style, joined by theorist-painter Piet Mondrian and architect Gerrit Rietveld.',
-        'Mondrian’s philosophy, Neoplasticism, asked a radical question: what if you stripped art down to pure universal truth? Only straight horizontal and vertical lines, asymmetrical balance, and the three primary colors, red, blue, and yellow, anchored by white, grey, and black.',
-        'Now, how do you turn a flat Mondrian canvas into a three-dimensional house? Enter Gerrit Rietveld in 1924 with the Schröder House in Utrecht.',
-        'Instead of a traditional brick box with punched windows, Rietveld exploded the house into floating stucco planes, thin steel lines, and bold primary-colored railings. When you open the famous corner window, the corner pillar literally vanishes, letting inside and outside flow together!',
-        'Even better, the entire upper floor has no fixed walls. With sliding wooden partitions, Mrs. Schröder could transform one huge open daytime loft into separate bedrooms at night.',
-        'Along with J. J. P. Oud’s graphic Café de Unie facade in Rotterdam, De Stijl proved that modern space didn’t have to be a heavy box. It could be dynamic, weightless, and transformable.'
+        'Picture Europe torn apart by World War One in 1917. Neutral Holland becomes a creative lab where artists are sick to death of messy nationalism and fussy Victorian ornament. In Leiden, Theo van Doesburg launches a tiny rebel magazine called De Stijl — simply "The Style" — with painter-theorist Piet Mondrian and furniture-maker-turned-architect Gerrit Rietveld.',
+        'Mondrian’s philosophy was called Neoplasticism, and it had the strictest diet in art history! Zero curves, zero diagonals, zero decoration. Only straight horizontal and vertical lines, dynamic asymmetrical balance, and a bold palette of three primary colors — red, blue, and yellow — anchored by three non-colors: white, grey, and black.',
+        'Now comes the fun architectural puzzle: how on earth do you live inside a flat Mondrian painting? Enter Gerrit Rietveld in 1924 with the iconic Schröder House in Utrecht — your star example number one!',
+        'Instead of a solid brick box with boring punched windows, Rietveld exploded the house into hovering stucco planes, slim cantilevered balconies, and thin steel lines painted in red, yellow, and blue. Walk up to the corner window and slide it open — plot twist! There is ZERO corner mullion! The corner of the building literally vanishes into thin air, dissolving inside and outside!',
+        'Wait, it gets cooler! Upstairs, Mrs. Truus Schröder wanted total freedom — so Rietveld eliminated permanent interior walls altogether! By day, the entire upper floor is one airy open loft; at night, sliding wooden partitions glide along tracks to carve out private bedrooms and a dining zone. A house that transforms like a Swiss Army knife!',
+        'And pair it with your second crisp example: J. J. P. Oud’s 1925 Café de Unie in Rotterdam — a flat, asymmetrical street facade composed like a glowing Neoplasticist billboard of red, yellow, blue, and white rectangles with bold sans-serif lettering. De Stijl proved modern space didn’t have to be heavy — it could float!'
       ]
     },
     'HOA-Q08': {
-      title: '8. Bauhaus (1919–1933) & "Form Follows Function"',
+      title: '8. Bauhaus, "Form Follows Function" & The International Style',
+      covers: 'Covers 8-a (Bauhaus & Form Follows Function) + 8-b (Modernism & International Style) + 8-c (1919 Manifesto & Dessau Campus)',
       text: [
-        'Picture Germany right after World War One, defeated, bankrupt, searching for a new democratic future. In 1919, Walter Gropius merges Weimar’s art academy and craft school into one bold experiment: the Bauhaus.',
-        'Be careful with the exam trap here! In 1919, Gropius’s first manifesto didn’t worship factories yet. It called for a medieval-style guild uniting all arts and crafts under architecture. Only around 1923 did the Bauhaus pivot toward industry with the famous slogan: Art and Technology, a New Unity.',
-        'Every student started in the Vorkurs, the preliminary course taught by Itten, Moholy-Nagy, and Albers, unlearning academic copying to master raw wood, metal, glass, and color, before pairing an artist-master with a craft-master in workshops.',
-        'When conservative politics forced the school out of Weimar in 1925, Gropius designed the iconic Bauhaus Dessau building: an asymmetrical pinwheel of three wings, classrooms, studios, and the famous three-storey glass curtain-wall workshop wing suspended across an iron-and-concrete frame.',
-        'Under Hannes Meyer, the school turned fiercely social and scientific. Under Mies van der Rohe in Berlin, it refined steel-and-glass discipline until the Nazis shut it down in 1933.',
-        'And remember Louis Sullivan’s 1896 Chicago School maxim, Form Follows Function. While Sullivan meant a skyscraper’s facade should express its internal steel frame and human purpose, the Bauhaus turned that idea into a global design revolution for everything from tubular steel chairs to mass housing.'
+        'Question Eight bundles three classic exam questions into one powerhouse Modernist story: the Bauhaus school, Sullivan’s "Form Follows Function," and the rise of the International Style!',
+        'Let’s start in 1919 Weimar, Germany. Fresh out of World War One, Walter Gropius merges an art academy and a craft school to found the Bauhaus. Watch out for the classic exam trap! In 1919, Gropius’s manifesto wasn’t about factories yet — it called for uniting all arts and crafts under architecture like a medieval guild, starting every student in the Vorkurs preliminary course with Itten, Moholy-Nagy, and Albers to master raw materials and color. Only in 1923 did Gropius flip the switch to industrial mass production with the famous motto: "Art and Technology: A New Unity!"',
+        'When conservative politicians kicked the school out of Weimar in 1925, Gropius built the ultimate Modernist poster child: the Bauhaus Dessau campus! Picture it from above: an asymmetrical Z-shaped pinwheel plan with no "front" or "back," where every wing shows off its exact job! One wing holds the Prellerhaus student studios with tiny projecting balconies; a hovering two-storey Bridge wing spans right over the street for Gropius’s administration offices; and the showstopper Workshop Wing hangs a dazzling three-storey glass curtain wall across a recessed iron-and-concrete frame — total structural honesty!',
+        'That brings in Louis Sullivan’s 1896 Chicago School slogan, "Form Follows Function." Sullivan meant a skyscraper should honestly express its steel skeleton and purpose; Gropius and the Bauhaus took that spark and applied it to everything from Marcel Breuer’s tubular steel chairs to clean typography and modern housing — until Hannes Meyer and Mies van der Rohe led the school right up to its 1933 Nazi closure.',
+        'Now zoom out for part B: Modern Architecture and the International Style! In 1932, Henry-Russell Hitchcock and Philip Johnson curated the famous MoMA exhibition in New York, distilling Modernism into three crisp rules: architecture as weightless volume rather than heavy mass; regularity rather than axial symmetry; and zero applied ornament — pure Zeitgeist, the spirit of the machine age!',
+        'Drop Mies van der Rohe’s mantra — "Less is More" — with two unforgettable exemplars: his 1929 Barcelona Pavilion, where chrome cruciform columns and floating onyx and travertine walls glide effortlessly around reflecting pools; and his 1945–51 Farnsworth House in Plano, Illinois, a crystalline white steel-and-glass jewel floating lightly above a river floodplain. Pair those with Villa Savoye and Bauhaus Dessau, and you own Question Eight!'
       ]
     },
     'HOA-Q09': {
-      title: '9. Le Corbusier: From Maison Dom-Ino to Villa Savoye',
+      title: '9. Le Corbusier: From 6-Column Skeleton to Sculptural Concrete Poetry',
+      covers: 'Covers 9-a (Maison Dom-Ino to Five Points) + 9-b (Villa Savoye & Promenade) + 9-c (Unité Marseille & Ronchamp)',
       text: [
-        'If one diagram unlocked twentieth-century architecture, it was Le Corbusier’s 1914 Maison Dom-Ino sketch, drawn during wartime devastation as a fast housing prototype.',
-        'Imagine three flat reinforced-concrete slabs stacked on six slender columns, connected by a single staircase, with zero load-bearing walls. That single skeleton set architecture free from stone masonry.',
-        'Twelve years later, Corbusier turned that skeleton into a manifesto: his Five Points of Architecture, perfected between 1928 and 1931 in the Villa Savoye at Poissy, outside Paris.',
-        'Walk through the Five Points like a story. First, Pilotis lift the white living box off the damp meadow, giving the ground back to cars turning in a wide curve matching the Savoye family’s automobile.',
-        'Second, because columns carry the weight, interior walls can curve wherever you want: the Free Plan. Third, exterior walls hang like a skin: the Free Facade. Fourth, continuous horizontal Ribbon Windows bathe every room in even daylight.',
-        'Fifth, instead of a pitched attic roof, Corbusier places a sunlit Roof Garden on top.',
-        'Connecting all three levels is a gentle central ramp, the architectural promenade, turning a simple weekend house into what Corbusier called a machine for living in.'
+        'Question Nine traces the wildest evolution of any twentieth-century architect: Le Corbusier going from crisp white machine-age boxes in parts A and B to raw sculptural concrete masterpieces in part C!',
+        'It all begins with a tiny 1914 napkin-level diagram: Maison Dom-Ino. Wartime Europe needed fast housing, so Corbusier stripped a building down to pure structural DNA — three flat reinforced-concrete slabs held up by just six slender square columns, linked by one cantilevered staircase, and zero load-bearing walls! That tiny skeleton unlocked the entire twentieth century.',
+        'Jump to 1928 Poissy, outside Paris, where Corbusier turns that structural DNA into pure spatial poetry: Villa Savoye, his famous "Machine for Living In." Walk through his Five Points of Architecture right inside the house! Point One, Pilotis: slender white columns lift the house off the damp grass, leaving a curved ground-floor driveway sized to the exact turning radius of the Savoye family’s car! Point Two, Plan Libre: since columns hold the roof, interior partitions curve freely wherever space needs them. Point Three, Facade Libre: the outer walls hang like a weightless skin. Point Four, Fenêtre en Longueur: continuous horizontal ribbon windows slice cleanly around all four sides for even daylight. Point Five, Toit-Jardin: a sunlit rooftop solarium gives back the green meadow stolen by the footprint!',
+        'And tying all three levels — ground arrival, main living floor, and sculptural roof terrace — is Corbusier’s signature move: the Promenade Architecturale, a gentle central ramp that choreographs sunlight and framed views as you climb!',
+        'Now plot twist for part C! After World War Two, Corbusier ditched smooth white stucco and fell in love with raw, tactile concrete — Béton Brut! First, look at Unité d’Habitation in Marseille, 1947 to 1952: a giant vertical city for sixteen hundred people lifted on muscular concrete pilotis, packing interlocking duplex apartments around interior "streets," proportioned by his human-scale Modulor system, and topped by a rooftop running track and kindergarten!',
+        'Then witness his boldest curveball: Notre Dame du Haut at Ronchamp, 1950 to 1955! Forget right angles — Corbusier sculpted a hovering dark crab-shell concrete roof floating on a sliver of light above thick, curved white walls punched with deep, jewel-colored stained-glass light cannons. From pure machine geometry to raw spiritual sculpture — that’s Corbusier’s full arc!'
       ]
     },
     'HOA-Q10': {
-      title: '10. Frank Lloyd Wright: Fallingwater & Organic Architecture',
+      title: '10. Frank Lloyd Wright: Prairie Horizons, Concrete Sanctuaries & Fallingwater',
+      covers: 'Covers 10-a (Fallingwater & Organic Architecture) + 10-b (Darwin D. Martin House & Unity Temple)',
       text: [
-        'When Edgar Kaufmann asked Frank Lloyd Wright for a weekend cabin overlooking a waterfall in rural Pennsylvania, he expected to sit on the opposite bank looking at the falls. Wright had a much bolder idea. "I want you to live with the waterfall," he said, "not just look at it."',
-        'Built between 1935 and 1939, Fallingwater is the supreme triumph of Organic Architecture, not because it looks like a leaf, but because building, material, site, and human experience grow together as one living organism.',
-        'Look at how it works structurally. Wright anchored a rugged vertical hearth and core of local Pottsville sandstone straight into the rocky cliffside. From that stone anchor, he thrust dramatic, ochre-toned reinforced-concrete floor slabs forward as bold horizontal cantilevers directly over the roaring Bear Run stream.',
-        'Inside, natural rock boulders actually poke through the waxed stone floor around the fireplace, corner-less glass frames dissolve the boundary between living room and forest, and a suspended stairway drops straight down to touch the water.',
-        'Even its later structural strengthening, with post-tensioning cables added in 2002 to halt cantilever sag, proves how audacious Wright’s engineering vision was back in 1936.'
+        'If Le Corbusier wanted houses to float cleanly above nature like sleek ocean liners, Frank Lloyd Wright wanted buildings to grow straight out of the American earth like ancient oak trees! Question Ten covers both his iconic Fallingwater in part A and his groundbreaking early works in part B.',
+        'Start with Wright’s early revolutions in part B! In 1903 Buffalo, he perfected the Prairie Style at the Darwin D. Martin House: hug the flat Midwest horizon with sweeping low-pitched hipped roofs, elongated Roman brick, deep overhanging eaves, glowing art-glass windows, and an open flowing plan linked by a sunlit pergola to a conservatory and carriage house — smashing the cramped Victorian box to pieces!',
+        'Literally two years later in Oak Park, Illinois, 1905 to 1908, Wright pulled off an engineering stunt at Unity Temple! On a tight budget beside a noisy trolley street, he poured monolithic reinforced concrete right on site, creating a bold, windowless cubic sanctuary that shuts out street clatter while flooding the tiered interior with heavenly warm light from a coffered amber glass skylight overhead!',
+        'Now fast-forward thirty years to 1935 Pennsylvania for part A: Wright’s supreme masterpiece, Fallingwater! When department-store owner Edgar Kaufmann asked for a weekend house looking at his favorite Bear Run waterfall, Wright grinned and said, "I want you to live WITH the waterfall, not just look at it."',
+        'Look at how Wright fused Organic Architecture with fearless engineering: he anchored a rugged vertical stone core and hearth built from local Pottsville sandstone straight into the natural cliffside. Shooting out from that stone anchor, dramatic ochre-toned reinforced-concrete floor slabs cantilever boldly right over the roaring waterfall!',
+        'Inside, natural rock boulders literally break through the waxed stone floor beside the fireplace; mitered, corner-less steel-and-glass windows dissolve the walls into forest leaves; and a glass hatch opens onto a suspended stairway dropping right down to touch the stream! Even the 2002 post-tensioning cable rescue proves how daring Wright’s cantilevers were — pure poetry carved into rock and water.'
       ]
     },
     'HOA-Q11': {
-      title: '11. Louis I. Kahn: Silence, Light & Served vs. Servant Spaces',
+      title: '11. Louis I. Kahn: Asking a Brick What It Wants to Be',
+      covers: 'Covers Q11 (Kahn’s Philosophy, Served vs Servant, Exeter Library, Richards Labs, Salk Institute & IIM Ahmedabad)',
       text: [
-        'By the 1950s, glass-and-steel boxes were starting to feel weightless and anonymous. Enter Louis I. Kahn, an architect who asked a timeless question: "What does a brick want to be?"',
-        'Kahn believed architecture begins in silence and becomes real only when light touches structure. To protect the serene dignity of major rooms, he invented one of modern architecture’s clearest spatial rules: Served versus Servant spaces.',
-        'Think of Served spaces as the main rooms where people think, read, worship, or experiment: classrooms, reading halls, and laboratories. Servant spaces are the mechanical shafts, staircases, restrooms, ducts, and structural piers that keep those rooms alive without cluttering them.',
-        'Look at the Richards Medical Research Laboratories in Philadelphia, 1957. Kahn pushed all exhaust ducts and stairs out into tall brick service towers, leaving the glass laboratory studios pure and column-free.',
-        'Then look at India: IIM Ahmedabad, built from 1962 to 1974! Here Kahn fused monumental red hand-made brick arches and concrete ties with deep shaded corridors, diagonal light courts, and circular cutouts that tame Gujarat’s fierce summer sun. Pure geometry, deep shadow, and unforgettable permanence.'
+        'By the late 1950s, architecture was drowning in slick, forgettable glass curtain walls. Then along came a soft-spoken philosopher-architect, Louis I. Kahn, who shook the entire profession by asking one unforgettable question: "You say to a brick, what do you want, brick? And brick says to you, I like an arch."',
+        'Remember Kahn’s golden triad for Question Eleven: one, Served versus Servant spaces; two, Silence and Light; and three, Truth to Materials! Kahn hated messy ducts, pipes, and staircases crashing into serene rooms. So he split every building into noble "Served" spaces — classrooms, reading halls, laboratories — and humble, dedicated "Servant" zones — stair shafts, mechanical towers, structural piers — that keep the main spaces pure and dignified.',
+        'Watch this philosophy shine in Exemplar One: Phillips Exeter Academy Library in New Hampshire, 1965 to 1972! Think of it as three concentric squares nested like a Russian doll. The outer warm brick ring holds sunlit individual wooden reading carrels; the middle concrete ring holds the heavy book stacks; and the heart explodes into a breathtaking, sky-lit central concrete atrium pierced by colossal circular cutouts — so the second you walk in, you see every floor of books glowing in natural light!',
+        'Now check Exemplar Two — two genius science temples! At the Richards Medical Research Laboratories in Philadelphia, 1957, Kahn pushed all smoky exhaust ducts and stairs outside into tall brick Servant towers, leaving the glass laboratory studios pure and open. Then in 1965 at the Salk Institute in La Jolla, California, Kahn built twin teak-and-raw-concrete labs separated by full-height interstitial mechanical truss floors — hidden Servant decks! — framing an austere, empty travertine plaza sliced by a single thin stream of water pointing straight into the Pacific Ocean sunset!',
+        'And never miss Kahn’s Indian crown jewel: IIM Ahmedabad, 1962 to 1974! Hand-made red brick arches tied with concrete beams, deep shaded corridors, diagonal light courts, and giant circular openings that tame Gujarat’s blazing summer glare. Silence, light, and eternal brick geometry!'
       ]
     },
     'HOA-Q12': {
-      title: '12. The Crisis of Modernism, Post-Modernism & Critical Regionalism',
+      title: '12. The Modernist Meltdown: Post-Modern Rebels vs. Critical Regionalists',
+      covers: 'Covers 12-a (Failure of Modernism & Critical Regionalism) + 12-b (Post-Modernism) + 12-c (Critique & Key Architects)',
       text: [
-        'At 3:32 PM on July 15, 1972, dynamite brought down the Pruitt-Igoe housing towers in St. Louis, a moment critic Charles Jencks famously declared the day Modern Architecture died.',
-        'Wait, be sharp in your exam! Architectural historian Katharine Bristol later showed in The Pruitt-Igoe Myth that the demolition wasn’t proof that flat roofs failed on their own. It was a tragedy of underfunded public housing, maintenance collapse, poverty, and segregation. Still, Pruitt-Igoe became the powerful symbol of Modernism’s crisis: sterile mega-blocks, placelessness, and top-down arrogance.',
-        'Two very different rebellions answered that crisis. First came Post-Modernism. In 1966, Robert Venturi published Complexity and Contradiction in Architecture, arguing for ambiguity and the both-and richness of history, famously quipping "Less is a bore" against Mies’s "Less is more." In 1972, Venturi, Denise Scott Brown, and Steven Izenour wrote Learning from Las Vegas. Soon Philip Johnson crowned the AT&T Building with a Chippendale pediment, and Michael Graves painted classical keystones onto the Portland Building.',
-        'Second came a deeper alternative defined by Kenneth Frampton in 1983: Critical Regionalism. Instead of slapping fake historical domes on glass towers, Critical Regionalism uses modern technology while grounding architecture in local climate, topography, light, and craft, never nostalgic pastiche.',
-        'Think of Charles Correa’s Jawahar Kala Kendra in Jaipur, reimagining the nine-square Navagraha mandala in red sandstone; B. V. Doshi’s Sangath studio in Ahmedabad with its vaulted earth-bermed roofs; and Tadao Ando’s Church of the Light. Universal modernism, rooted back into place.'
+        'Welcome to the grand finale — Question Twelve! Three sub-questions, all starting from one explosive turning point: why did High Modernism hit a crisis, and what two rival movements rose from the rubble?',
+        'July 15, 1972, 3:32 PM: dynamite brings down the Pruitt-Igoe public housing towers in St. Louis! Critic Charles Jencks dramatically called it "the day Modern Architecture died." Quick distinction that earns top marks: historian Katharine Bristol later proved in "The Pruitt-Igoe Myth" that architecture alone didn’t doom Pruitt-Igoe — chronic underfunding, poverty, and racial segregation did. Yet it became the ultimate symbol of Modernism’s four sins: placelessness, energy-guzzling glass boxes in hot climates, cold social alienation, and silent facades stripped of cultural meaning.',
+        'Rebellion One — parts B and C: Post-Modernism crashes in with wit, color, and irony! In 1966, Robert Venturi dropped "Complexity and Contradiction in Architecture," championing the playful "both-and" over sterile purity and firing the famous zinger "Less is a bore" right back at Mies’s "Less is more!" Then in 1972, Venturi, Denise Scott Brown, and Steven Izenour wrote "Learning from Las Vegas," celebrating popular signage and symbolism, while Charles Jencks coined "Double-Coding" — architecture speaking to both architects and everyday people.',
+        'Nail the Post-Modern exemplars: Venturi’s 1964 Vanna Venturi House in Philadelphia — a cheekily split gable, off-center chimney, and decorative arch slapped over a flat lintel; Michael Graves’s 1982 Portland Building in Oregon with oversized terracotta keystones and pastel pilasters; Philip Johnson’s AT&T skyscraper crowned like an antique Chippendale cabinet; and Charles Moore’s theatrical neon-lit Piazza d’Italia!',
+        'Rebellion Two — part A: Critical Regionalism! Coined by Alexander Tzonis and Liane Lefaivre and championed by Kenneth Frampton in 1983, Critical Regionalism rejected BOTH cold universal glass boxes AND cheesy Post-Modern theme-park pastiche! Instead, it fuses modern technology with local climate, topography, natural daylight, and tactile regional craft.',
+        'And India gave the world its finest masterpieces! First, Charles Correa’s Jawahar Kala Kendra in Jaipur, 1986 to 1992 — reimagining Jaipur’s ancient nine-square Navagraha mandala in red sandstone, open-to-sky courtyards, and cosmic symbolism. Second, B. V. Doshi’s Sangath studio in Ahmedabad, 1979 to 1981 — sunken earth-bermed vaults tiled in sparkling white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels. Modern spirit, deeply rooted in Indian soil — and that wraps all twelve HOA PYQs!'
       ]
     }
   };
@@ -147,7 +155,7 @@
   var FRACS = {};
   ORDER.forEach(function (qid) {
     var paras = STORIES[qid].text;
-    var lengths = paras.map(function (p) { return Math.max(20, p.length + 18); });
+    var lengths = paras.map(function (p) { return Math.max(20, p.length + 22); });
     var total = lengths.reduce(function (a, b) { return a + b; }, 0);
     var acc = 0;
     FRACS[qid] = lengths.map(function (len) {
@@ -206,13 +214,14 @@
     bar = document.createElement('aside');
     bar.id = 'hoaStoryBar';
     bar.className = 'hoa-story-bar';
-    bar.setAttribute('aria-label', 'HOA Story Narrator');
+    bar.setAttribute('aria-label', 'HOA PYQ Story Narrator');
     bar.hidden = true;
     bar.innerHTML =
       '<div class="hsb-head">' +
         '<div class="hsb-title-wrap">' +
-          '<span class="hsb-kicker">HOA Story Narrator &middot; Studio Neural Voice</span>' +
+          '<span class="hsb-kicker">HOA PYQ Story Mode &middot; Studio Neural Voice</span>' +
           '<strong id="hsbTitle" class="hsb-title">Select a PYQ Story</strong>' +
+          '<span id="hsbCovers" class="hsb-covers"></span>' +
         '</div>' +
         '<div class="hsb-head-btns">' +
           '<button type="button" class="btn btn-sm" id="hsbToggleScript" title="Show/Hide Story Script">Script</button>' +
@@ -226,10 +235,10 @@
       '<div id="hsbScript" class="hsb-script"></div>' +
       '<div class="hsb-controls">' +
         '<div class="hsb-btns">' +
-          '<button type="button" class="btn btn-sm" id="hsbPrev" title="Previous Story">&laquo; Prev</button>' +
+          '<button type="button" class="btn btn-sm" id="hsbPrev" title="Previous PYQ Story">&laquo; Prev</button>' +
           '<button type="button" class="btn btn-sm btn-primary" id="hsbPlayPause">Play</button>' +
           '<button type="button" class="btn btn-sm" id="hsbStop">Stop</button>' +
-          '<button type="button" class="btn btn-sm" id="hsbNext" title="Next Story">Next &raquo;</button>' +
+          '<button type="button" class="btn btn-sm" id="hsbNext" title="Next PYQ Story">Next &raquo;</button>' +
         '</div>' +
         '<div class="hsb-opts">' +
           '<label class="hsb-label">Speed <select id="hsbSpeed" class="hsb-select">' +
@@ -330,6 +339,8 @@
     if (!bar || !state.qid || !STORIES[state.qid]) return;
     var s = STORIES[state.qid];
     bar.querySelector('#hsbTitle').textContent = state.qid + ' · ' + s.title;
+    var cov = bar.querySelector('#hsbCovers');
+    if (cov) cov.textContent = s.covers || '';
     var box = bar.querySelector('#hsbScript');
     box.hidden = !state.showScript;
     box.innerHTML = s.text.map(function (para, i) {
@@ -385,7 +396,7 @@
     if (changed) {
       state.segIdx = 0;
       renderScript();
-      audio.src = './assets/audio/hoa/' + qid + '.mp3';
+      audio.src = './assets/audio/hoa/' + qid + '.mp3?v=2';
       audio.load();
     }
     audio.playbackRate = state.rate;
@@ -414,7 +425,7 @@
       btn.className = 'btn btn-sm hoa-story-btn';
       btn.setAttribute('data-story-qid', qid);
       btn.innerHTML = '&#128214; Story Voice';
-      btn.title = 'Listen to this answer narrated as a story';
+      btn.title = 'Listen to all sub-questions in this PYQ explained playfully as a story';
       btn.addEventListener('click', function () {
         ensureAudio();
         if (state.qid === qid && !audio.paused) {
@@ -435,8 +446,8 @@
       topBtn.id = 'hoaStoryAllBtn';
       topBtn.type = 'button';
       topBtn.className = 'btn btn-sm';
-      topBtn.innerHTML = '&#127911; Story Mode';
-      topBtn.title = 'Listen to HOA PYQ answers explained like stories';
+      topBtn.innerHTML = '&#127911; PYQ Stories';
+      topBtn.title = 'Listen to all 12 HOA PYQ answers explained playfully as stories';
       topBtn.addEventListener('click', function () {
         ensureBar();
         if (bar.hidden) {

@@ -2643,6 +2643,14 @@ html[data-theme="dark"] .exam-over-pill {
   line-height: 1.3;
   margin-top: 2px;
 }
+.hsb-covers {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.35;
+}
 .hsb-head-btns {
   display: flex;
   gap: 4px;
