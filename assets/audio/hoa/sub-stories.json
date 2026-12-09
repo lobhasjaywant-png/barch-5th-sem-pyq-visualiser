@@ -270,7 +270,7 @@
     "segments": [
       {
         "text": "The Indian bungalow is one of the best exam questions because it's a pure story of climatic intelligence! First, nail its origin: the word comes from 'bangla' — the rural Bengali single-storey pavilion with a curved thatch roof, raised mud plinth, and shaded porch.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-colonial-urbanism.png",
+        "img": "./assets/img/hoa/plans/indian-bungalow-plan-section.jpg",
         "caption": "From Bengali Bangla Hut to Classical Colonial Bungalow"
       },
       {
@@ -437,7 +437,7 @@
     "segments": [
       {
         "text": "In December 1911 at the Delhi Durbar, King George V announced that India's capital would shift from Calcutta to historic Delhi — pitching New Delhi as an imperial city 'like Rome, built for eternity.'",
-        "img": "./assets/img/hoa/drawings/hoa-draw-newdelhi-plan.png",
+        "img": "./assets/img/hoa/plans/lutyens-new-delhi-plan.jpg",
         "caption": "New Delhi Town Plan — Raisina Hill, Kingsway & Radial Grid"
       },
       {
@@ -486,7 +486,7 @@
     "segments": [
       {
         "text": "When an exam asks how New Delhi expressed imperial power through both urban planning and building design, link the map directly to the stone details! On the urban scale, look at how Raisina Hill elevates the seat of government above the surrounding plain, while Kingsway stages a theatrical approach.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-newdelhi-plan.png",
+        "img": "./assets/img/hoa/plans/lutyens-new-delhi-plan.jpg",
         "caption": "Raisina Hill & Kingsway Processional Vista"
       },
       {
@@ -508,7 +508,7 @@
     "segments": [
       {
         "text": "Look closely at the H-plan and dome section plate of Rashtrapati Bhavan! Why do historians call Viceroy's House a 'historical continuum' of Indian architecture rather than a copied English palace?",
-        "img": "./assets/img/hoa/plans/hoa-plan-vanna-portland-rashtrapati.jpg",
+        "img": "./assets/img/hoa/plans/rashtrapati-bhavan-plan.jpg",
         "caption": "H-Plan & Dome/Colonnade Section: Rashtrapati Bhavan"
       },
       {
@@ -530,7 +530,7 @@
     "segments": [
       {
         "text": "In 1917 neutral Holland, Theo van Doesburg founded the journal De Stijl — 'The Style' — joined by principal artistic theorist Piet Mondrian and architect Gerrit Rietveld.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
+        "img": "./assets/img/hoa/plans/schroder-house-axonometric.jpg",
         "caption": "De Stijl (1917) — Van Doesburg & Mondrian Neoplasticism"
       },
       {
@@ -567,12 +567,12 @@
       },
       {
         "text": "Look at the photo and pinwheel plan of Bauhaus Dessau, 1925 to 1926! Notice how Gropius rejected symmetrical facades and arranged three distinct wings in a Z-shaped pinwheel: the Prellerhaus student studios, the two-storey Bridge wing spanning the road for administration, and the three-storey Workshop Wing wrapped in a continuous glass curtain wall over a recessed iron-and-concrete frame.",
-        "img": "./assets/img/hoa/plans/bauhaus-dessau-plan.jpg",
+        "img": "./assets/img/hoa/plans/bauhaus-dessau-axonometric.jpg",
         "caption": "Bauhaus Dessau Pinwheel Plan — Function-Driven Zoning"
       },
       {
         "text": "Link this directly to Louis Sullivan's 1896 maxim 'Form Follows Function': Sullivan meant a building's exterior should honestly express its internal structure and human purpose, and the Bauhaus turned that principle into a total design pedagogy — before political pressure forced its move under Hannes Meyer and Mies van der Rohe until its 1933 closure.",
-        "img": "./assets/img/hoa/t3/fagus-factory.jpg",
+        "img": "./assets/img/hoa/plans/fagus-factory-plan.jpg",
         "caption": "Fagus Factory (1911–13) — Proto-Bauhaus Curtain Wall"
       }
     ]
@@ -611,7 +611,7 @@
     "segments": [
       {
         "text": "Think of 8-c as connecting Bauhaus pedagogy directly to the Dessau campus geometry!",
-        "img": "./assets/img/hoa/drawings/hoa-draw-destijl-bauhaus.png",
+        "img": "./assets/img/hoa/plans/bauhaus-dessau-axonometric.jpg",
         "caption": "1919 Manifesto & Vorkurs Material Studies"
       },
       {
@@ -633,12 +633,12 @@
     "segments": [
       {
         "text": "Look at the top-to-bottom progression in the Maison Dom-Ino to Villa Savoye drawing plate! In 1914, Le Corbusier drew Maison Dom-Ino for wartime mass housing: three flat reinforced-concrete slabs, six slender columns, one staircase, and zero load-bearing walls.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "img": "./assets/img/hoa/plans/maison-domino-drawing.jpg",
         "caption": "Maison Dom-Ino (1914–15) — 3 Slabs, 6 Columns, 1 Stair"
       },
       {
         "text": "That single structural skeleton freed architecture from stone masonry.",
-        "img": "./assets/img/hoa/plans/hoa-plan-unite-ronchamp-unity.jpg",
+        "img": "./assets/img/hoa/plans/villa-savoye-plans.jpg",
         "caption": "Freeing Architecture from Load-Bearing Masonry"
       },
       {
@@ -665,7 +665,7 @@
       },
       {
         "text": "Then trace the heart of the house on the drawing plate: the Promenade Architecturale — a gentle central ramp rising smoothly from the ground arrival lobby, up through the L-shaped main living floor and sunlit terrace courtyard, all the way to the curved windbreak solarium on the roof garden!",
-        "img": "./assets/img/hoa/drawings/hoa-draw-domino-savoye.png",
+        "img": "./assets/img/hoa/plans/villa-savoye-plans.jpg",
         "caption": "Promenade Architecturale — Central Ramp Across 3 Levels"
       },
       {
@@ -714,7 +714,7 @@
       },
       {
         "text": "Now trace the cross-section drawing carefully! Notice how Wright anchored a rugged vertical stone hearth and masonry core built from local Pottsville sandstone straight into the rocky cliffside. Extending from that central stone anchor, cantilevered reinforced-concrete floor slabs thrust boldly over the rushing stream — with natural rock boulders emerging right inside the living-room floor beside the hearth.",
-        "img": "./assets/img/hoa/drawings/hoa-draw-fallingwater.png",
+        "img": "./assets/img/hoa/plans/fallingwater-plan-section.jpg",
         "caption": "Fallingwater Section — Stone Core Anchor & Cantilevered Slabs"
       },
       {
@@ -753,12 +753,12 @@
     "segments": [
       {
         "text": "By the 1950s, slick glass boxes felt weightless and anonymous. Louis I. Kahn brought monumentality, shadow, and honesty back through three core ideas: Served versus Servant spaces, Silence and Light, and Truth to Materials — famously asking a brick what it wanted to be, and hearing 'an arch.'",
-        "img": "./assets/img/hoa/drawings/hoa-draw-kahn-served-servant.png",
+        "img": "./assets/img/hoa/buildings/richards-medical-labs.jpg",
         "caption": "Kahn's Served vs. Servant Spatial Diagram & Exeter Atrium"
       },
       {
         "text": "Look at the diagram and photo of Phillips Exeter Academy Library in New Hampshire, 1965 to 1972. Imagine three concentric squares: an outer warm brick ring with sunlit wooden reading carrels, a middle concrete ring holding the book stacks, and a soaring sky-lit concrete central atrium pierced by giant circular cutouts that reveal every floor of books at once!",
-        "img": "./assets/img/hoa/plans/exeter-library-kahn.jpg",
+        "img": "./assets/img/hoa/plans/exeter-library-section.jpg",
         "caption": "Phillips Exeter Academy Library (1965–72) — Three-Square Hierarchy"
       },
       {
@@ -773,7 +773,7 @@
       },
       {
         "text": "And in India, his red brick arches and circular cutouts at IIM Ahmedabad tame Gujarat's fierce sun with deep shadow.",
-        "img": "./assets/img/hoa/t4/iim-ahmedabad.jpg",
+        "img": "./assets/img/hoa/plans/iim-ahmedabad-plan.jpg",
         "caption": "IIM Ahmedabad (1962–74) — Brick Arches & Deep Shadow"
       }
     ]
@@ -795,12 +795,12 @@
       },
       {
         "text": "Look at India's two finest exemplars! First, Charles Correa's Jawahar Kala Kendra in Jaipur, 1986 to 1992: nine red-sandstone squares reinterpreting Jaipur's ancient Navagraha cosmic mandala around open-to-sky courtyards.",
-        "img": "./assets/img/hoa/plans/jawahar-kala-kendra.jpg",
+        "img": "./assets/img/hoa/plans/jawahar-kala-kendra-plan.jpg",
         "caption": "Jawahar Kala Kendra, Jaipur (1986–92) — Charles Correa"
       },
       {
         "text": "Second, B. V. Doshi's Sangath studio in Ahmedabad, 1979 to 1981: sunken earth-bermed ferrocement vaults clad in broken white china mosaic to bounce away desert heat, cooled by stepped amphitheatres and water channels!",
-        "img": "./assets/img/hoa/buildings/sangath-ahmedabad.jpg",
+        "img": "./assets/img/hoa/plans/sangath-ahmedabad-section.jpg",
         "caption": "Sangath, Ahmedabad (1979–81) — B. V. Doshi"
       }
     ]

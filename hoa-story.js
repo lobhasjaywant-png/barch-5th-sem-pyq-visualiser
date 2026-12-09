@@ -177,7 +177,7 @@
 
   function loadAllStories() {
     if (loadedPromise) return loadedPromise;
-    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209d')
+    loadedPromise = fetch('./assets/audio/hoa/sub-stories.json?v=20261209e')
       .then(function (r) { return r.json(); })
       .then(function (data) {
         Object.keys(data).forEach(function (sid) {
