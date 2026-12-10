@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261210h">
+  <link rel="stylesheet" href="./styles.css?v=20261210i">
 </head>
-<body data-subject="theory-of-structures">
+<body data-subject="theory-of-structures" class="hoa-layout-split">
   
 <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
   <defs>
@@ -56,6 +56,10 @@
       <input type="search" id="searchInput" class="search-input" placeholder="Search questions, formulas, IS 456, MDM...">
     </div>
     <div class="topbar-actions">
+      <div class="hoa-layout-toggle" role="group" aria-label="Image layout mode">
+        <button class="btn btn-sm hoa-layout-btn is-active" data-hoa-layout="split" type="button" title="Paired Split (Visual + Notes)">Split</button>
+        <button class="btn btn-sm hoa-layout-btn" data-hoa-layout="grid" type="button" title="Uniform 4:3 Grid">Grid</button>
+      </div>
       <div class="progress-pill">
         <span id="progressText">0/18</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
@@ -221,7 +225,9 @@
           </table>
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches" loading="lazy"><figcaption>Static (Ds) & Kinematic (Dk) Indeterminacy for Trusses, Frames & Arches</figcaption></figure>
-</div>
+
+            <figure class="plate"><img src="./assets/img/tos/steel-truss-gusset.jpg" alt="Pin-Jointed vs Rigid-Jointed Steel Gusset Connection" loading="lazy"><figcaption><strong>Field Reference &middot; Truss Gusset Joint</strong><span>Real gusseted steel truss node: idealized as a frictionless pin in Ds = m + r &minus; 2j truss analysis.</span></figcaption></figure>
+          </div>
       
           <h4>Worked Static &amp; Kinematic Indeterminacy Quick Table</h4>
           <table id="tos-tbl-ch1-indet" class="ref-table est-num-table">
@@ -334,7 +340,9 @@ Basic L/d Ratio:  Cantilever = 7,  Simply Supported = 20,  Continuous = 26  (Ã�
             <img src="./assets/img/tos/rcc-beam-rebar.jpg" alt="Deformed high-yield strength steel reinforcement bars for RCC" loading="lazy">
             <figcaption><strong>Fig 3.1 Â· Deformed HYSD Reinforcement (Fe 415 / Fe 500)</strong><span>Surface ribs ensure mechanical bond with concrete to develop full anchorage length (L<sub>d</sub>) per IS 456:2000.</span></figcaption>
           </figure>
-        </div>
+        
+            <figure class="plate"><img src="./assets/img/tos/rcc-beam-rebar.jpg" alt="RCC Beam Flexural &amp; Shear Stirrup Cage" loading="lazy"><figcaption><strong>Site Detailing &middot; RCC Beam Cage</strong><span>Main tension bars, hanger bars, and closely spaced 2-legged vertical shear stirrups near supports (IS 456 Cl. 26.5).</span></figcaption></figure>
+          </div>
       <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-rcc-beam-stressblock.png" alt="IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment" loading="lazy"><figcaption>IS 456:2000 Limit State Stress Block & Continuous Beam Curtailment</figcaption></figure>
 </div>
@@ -384,7 +392,9 @@ Biaxial Bending (Cl. 39.6):  (Mux / Mux1)^Î±n + (Muy / Muy1)^Î±n â‰¤ 1.0
           </table>
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-column-footing.png" alt="Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)" loading="lazy"><figcaption>Isolated RCC Footing Critical Sections (Bending, 1-Way & 2-Way Punching Shear)</figcaption></figure>
-</div>
+
+            <figure class="plate"><img src="./assets/img/tos/photos/raft-foundation-rebar.jpg" alt="Footing &amp; Mat Foundation Two-Way Reinforcement Mesh" loading="lazy"><figcaption><strong>Site Detailing &middot; Footing Rebar Mesh</strong><span>Orthogonal flexural reinforcement mesh and column starter dowels with development length Ld into footing pad.</span></figcaption></figure>
+          </div>
       
           <h4>IS 456:2000 Short Column &amp; Isolated Footing Checks</h4>
           <table id="tos-tbl-ch4-col" class="ref-table est-num-table">
@@ -430,7 +440,9 @@ With water table:     Use submerged Î³' = Î³sat âˆ’ Î³w below WT + hyd
         <div class="plate-grid">
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-types.png" alt="Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure" loading="lazy"><figcaption>Gravity, Cantilever & Counterfort Retaining Walls + Rankine Pressure</figcaption></figure>
 <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-retaining-wall-stability.png" alt="Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key" loading="lazy"><figcaption>Stability Checks (Overturning, Sliding, e <= B/6) & Shear Key</figcaption></figure>
-</div>
+
+            <figure class="plate"><img src="./assets/img/tos/photos/retaining-wall-rcc.jpg" alt="Cantilever RCC Retaining Wall Construction &amp; Weep Holes" loading="lazy"><figcaption><strong>Site Reference &middot; RCC Cantilever Retaining Wall</strong><span>Vertical stem reinforcement on earth tension face, drainage weep holes, and stepped base slab construction.</span></figcaption></figure>
+          </div>
       
           <h4>Retaining Wall: Rankine Earth Pressure &amp; 4 Safety Checks</h4>
           <table id="tos-tbl-ch5-checks" class="ref-table est-num-table">
@@ -689,7 +701,7 @@ Shear (Beam):  Vd = Av fy / (âˆš3 Î³m0)   [Av = D tw for rolled I-sections]
   <g data-step="1">
     <g data-hotspot="a" data-title="(a) 2-Bay Pin-Jointed Truss" data-desc="m = 9, j = 6, r = 4 (two pins). Ds = m + r - 2j = 9 + 4 - 12 = 1.">
       <rect x="12" y="12" width="148" height="124" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="20" y="30" font-size="10.5" font-weight="700" fill="var(--teal)">(a) Truss: Ds = 1</text>
+      <text x="20" y="30" font-size="12.8" font-weight="700" fill="var(--teal)">(a) Truss: Ds = 1</text>
       <path d="M32,96 L84,96 L136,96 M32,50 L84,50 L136,50 M32,50 L32,96 M84,50 L84,96 M136,50 L136,96" stroke="var(--ink)" stroke-width="2" fill="none"/>
       <path d="M84,50 L136,96 M84,96 L136,50" stroke="var(--accent)" stroke-width="1.8" class="anim-flow"/>
       <g fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.5">
@@ -697,48 +709,48 @@ Shear (Beam):  Vd = Av fy / (âˆš3 Î³m0)   [Av = D tw for rolled I-sections]
         <circle cx="32" cy="96" r="3"/><circle cx="84" cy="96" r="3"/><circle cx="136" cy="96" r="3"/>
       </g>
       <polygon points="32,96 24,108 40,108" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="20" y1="108" x2="44" y2="108" stroke="var(--ink)" stroke-width="1.8"/><path d="M23,108 l-4,5 M29,108 l-4,5 M35,108 l-4,5 M41,108 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><polygon points="136,96 128,108 144,108" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="124" y1="108" x2="148" y2="108" stroke="var(--ink)" stroke-width="1.8"/><path d="M127,108 l-4,5 M133,108 l-4,5 M139,108 l-4,5 M145,108 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/>
-      <text x="86" y="128" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">m=9, r=4, j=6</text>
+      <text x="86" y="128" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">m=9, r=4, j=6</text>
     </g>
     <g data-hotspot="b" data-title="(b) Pitched-Chord Truss" data-desc="m = 9, j = 6, r = 3 (roller + pin). Ds = 9 + 3 - 12 = 0 (Determinate).">
       <rect x="170" y="12" width="148" height="124" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="178" y="30" font-size="10.5" font-weight="700" fill="var(--ok)">(b) Truss: Ds = 0</text>
+      <text x="178" y="30" font-size="12.8" font-weight="700" fill="var(--ok)">(b) Truss: Ds = 0</text>
       <path d="M188,96 L300,96 M188,96 L224,54 L264,54 L300,96 M224,54 L224,96 M264,54 L264,96 M224,54 L264,96" stroke="var(--ink)" stroke-width="2" fill="none"/>
       <g fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.5">
         <circle cx="188" cy="96" r="3"/><circle cx="224" cy="96" r="3"/><circle cx="264" cy="96" r="3"/><circle cx="300" cy="96" r="3"/>
         <circle cx="224" cy="54" r="3"/><circle cx="264" cy="54" r="3"/>
       </g>
       <polygon points="188,96 181,105 195,105" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="184" cy="108" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="192" cy="108" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="176" y1="111" x2="200" y2="111" stroke="var(--ink)" stroke-width="1.8"/><polygon points="300,96 292,108 308,108" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="288" y1="108" x2="312" y2="108" stroke="var(--ink)" stroke-width="1.8"/><path d="M291,108 l-4,5 M297,108 l-4,5 M303,108 l-4,5 M309,108 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/>
-      <text x="244" y="128" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">m=9, r=3, j=6</text>
+      <text x="244" y="128" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">m=9, r=3, j=6</text>
     </g>
   </g>
   <g data-step="2">
     <g data-hotspot="c" data-title="(c) Multi-Storey Frame" data-desc="4 column lines (Fixed, Pin, Fixed, Fixed: r=11), m=19, j=15, internal hinge release rr=2 -> Ds = 3(19)+11-3(15)-2 = 21.">
       <rect x="328" y="12" width="180" height="124" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="336" y="30" font-size="10.5" font-weight="700" fill="var(--accent)">(c) Portal Frame: Ds = 21</text>
+      <text x="336" y="30" font-size="12.8" font-weight="700" fill="var(--accent)">(c) Portal Frame: Ds = 21</text>
       <path d="M350,102 L350,44 L446,44 L446,102 M398,44 L398,102 M350,64 L488,64 L488,102 M350,82 L488,82" stroke="var(--ink)" stroke-width="2" fill="none"/>
       <circle cx="350" cy="64" r="4" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="2" class="anim-pulse"/>
       <line x1="337" y1="102" x2="363" y2="102" stroke="var(--ink)" stroke-width="3"/><path d="M340,102 l-4,5 M347,102 l-4,5 M354,102 l-4,5 M361,102 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><polygon points="398,102 390,114 406,114" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="386" y1="114" x2="410" y2="114" stroke="var(--ink)" stroke-width="1.8"/><path d="M389,114 l-4,5 M395,114 l-4,5 M401,114 l-4,5 M407,114 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><line x1="433" y1="102" x2="459" y2="102" stroke="var(--ink)" stroke-width="3"/><path d="M436,102 l-4,5 M443,102 l-4,5 M450,102 l-4,5 M457,102 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><line x1="475" y1="102" x2="501" y2="102" stroke="var(--ink)" stroke-width="3"/><path d="M478,102 l-4,5 M485,102 l-4,5 M492,102 l-4,5 M499,102 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/>
-      <text x="418" y="128" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">r=11, hinge release rr=2</text>
+      <text x="418" y="128" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">r=11, hinge release rr=2</text>
     </g>
   </g>
   <g data-step="3">
     <g data-hotspot="d" data-title="(d) Three-Hinged Arch" data-desc="Two pin supports (r=4) and 1 crown hinge (rr=1). Ds = r - 3 - rr = 4 - 3 - 1 = 0.">
       <rect x="518" y="12" width="160" height="124" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="526" y="30" font-size="10.5" font-weight="700" fill="var(--ok)">(d) 3-Hinged Arch: Ds = 0</text>
+      <text x="526" y="30" font-size="12.8" font-weight="700" fill="var(--ok)">(d) 3-Hinged Arch: Ds = 0</text>
       <path d="M538,96 Q598,38 658,96" stroke="var(--ink)" stroke-width="2.5" fill="none"/>
       <circle cx="598" cy="67" r="4.5" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="2" class="anim-pulse"/>
       <polygon points="538,96 530,108 546,108" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="526" y1="108" x2="550" y2="108" stroke="var(--ink)" stroke-width="1.8"/><path d="M529,108 l-4,5 M535,108 l-4,5 M541,108 l-4,5 M547,108 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><polygon points="658,96 650,108 666,108" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="646" y1="108" x2="670" y2="108" stroke="var(--ink)" stroke-width="1.8"/><path d="M649,108 l-4,5 M655,108 l-4,5 M661,108 l-4,5 M667,108 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/>
-      <text x="598" y="128" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">r=4, rr=1 (Determinate)</text>
+      <text x="598" y="128" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">r=4, rr=1 (Determinate)</text>
     </g>
   </g>
   <g data-step="4">
     <g data-hotspot="e" data-title="(e) Beam-Column Frame" data-desc="Left fixed (r=3) + 2 rollers (r=2) + right fixed base (r=3) = 8 reactions. Ds = r - 3 = 8 - 3 = 5.">
       <rect x="12" y="148" width="666" height="98" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="26" y="168" font-size="11" font-weight="700" fill="var(--blue)">(e) Continuous Beam-Column Bent: Ds = r - 3 = 8 - 3 = 5</text>
+      <text x="26" y="168" font-size="13.2" font-weight="700" fill="var(--blue)">(e) Continuous Beam-Column Bent: Ds = r - 3 = 8 - 3 = 5</text>
       <path d="M90,192 L550,192 L550,226" stroke="var(--ink)" stroke-width="3" fill="none"/>
       <line x1="90" y1="177" x2="90" y2="207" stroke="var(--ink)" stroke-width="3"/><path d="M90,180 l-6,5 M90,188 l-6,5 M90,196 l-6,5 M90,204 l-6,5" stroke="var(--ink-muted)" stroke-width="1.3"/><polygon points="245,192 238,201 252,201" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="241" cy="204" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="249" cy="204" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="233" y1="207" x2="257" y2="207" stroke="var(--ink)" stroke-width="1.8"/><polygon points="400,192 393,201 407,201" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="396" cy="204" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="404" cy="204" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="388" y1="207" x2="412" y2="207" stroke="var(--ink)" stroke-width="1.8"/><line x1="537" y1="226" x2="563" y2="226" stroke="var(--ink)" stroke-width="3"/><path d="M540,226 l-4,5 M547,226 l-4,5 M554,226 l-4,5 M561,226 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/>
-      <text x="615" y="198" font-size="10.5" font-weight="700" fill="var(--blue)">r = 3+1+1+3 = 8</text>
-      <text x="615" y="216" font-size="10.5" font-weight="700" fill="var(--ink-muted)">Ds = 8 - 3 = 5</text>
+      <text x="615" y="198" font-size="12.8" font-weight="700" fill="var(--blue)">r = 3+1+1+3 = 8</text>
+      <text x="615" y="216" font-size="12.8" font-weight="700" fill="var(--ink-muted)">Ds = 8 - 3 = 5</text>
     </g>
   </g>
 </svg>
@@ -769,25 +781,25 @@ Shear (Beam):  Vd = Av fy / (âˆš3 Î³m0)   [Av = D tw for rolled I-sections]
     <line x1="200" y1="158" x2="490" y2="158" stroke="var(--ink)" stroke-width="2"/>
     <line x1="345" y1="72" x2="345" y2="202" stroke="var(--ink-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
     <rect x="200" y="42" width="290" height="28" fill="var(--blue)" opacity="0.08"/><line x1="200" y1="42" x2="490" y2="42" stroke="var(--blue)" stroke-width="1.8"/><line x1="200.0" y1="42" x2="200.0" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="248.3" y1="42" x2="248.3" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="296.7" y1="42" x2="296.7" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="345.0" y1="42" x2="345.0" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="393.3" y1="42" x2="393.3" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="441.7" y1="42" x2="441.7" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="490.0" y1="42" x2="490.0" y2="66" stroke="var(--blue)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
-    <text x="345" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)">Gravity: Dead Load (DL) + Live Load (LL) [IS 875 Pt 1 &amp; 2]</text>
+    <text x="345" y="34" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--blue)">Gravity: Dead Load (DL) + Live Load (LL) [IS 875 Pt 1 &amp; 2]</text>
   </g>
   <g data-step="2" data-hotspot="wind" data-title="Wind Load (IS 875 Part 3)" data-desc="Lateral pressure on windward wall, suction on leeward wall & roof; governs tall/lightweight structures.">
     <line x1="56" y1="92" x2="192" y2="92" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#arr-teal)" class="anim-flow"/>
     <line x1="56" y1="136" x2="192" y2="136" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#arr-teal)" class="anim-flow"/>
     <line x1="56" y1="178" x2="192" y2="178" stroke="var(--teal)" stroke-width="2.6" marker-end="url(#arr-teal)" class="anim-flow"/>
-    <text x="120" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)">Wind Load (WL)</text>
-    <text x="120" y="196" text-anchor="middle" font-size="9" fill="var(--teal)">IS 875 Part 3</text>
+    <text x="120" y="78" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--teal)">Wind Load (WL)</text>
+    <text x="120" y="196" text-anchor="middle" font-size="11.5" fill="var(--teal)">IS 875 Part 3</text>
   </g>
   <g data-step="3" data-hotspot="eq" data-title="Seismic / Earthquake Load (IS 1893)" data-desc="Inertial base shear VB = AhÂ·W generated by ground shaking; proportional to building mass.">
     <line x1="190" y1="220" x2="500" y2="220" stroke="var(--accent)" stroke-width="2.8" marker-start="url(#arr-accent)" marker-end="url(#arr-accent)" class="anim-pulse"/>
-    <text x="345" y="235" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">Seismic Base Shear V_B = A_h Â· W (IS 1893)</text>
+    <text x="345" y="235" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">Seismic Base Shear V_B = A_h Â· W (IS 1893)</text>
   </g>
   <g data-step="4" data-hotspot="other" data-title="Earth, Hydrostatic & Thermal Loads" data-desc="Lateral soil/water pressure on basements & retaining walls, plus temperature, shrinkage & creep.">
     <rect x="510" y="88" width="150" height="84" rx="7" fill="var(--bg-elevated)" stroke="var(--amber)"/>
-    <text x="585" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--amber)">Special &amp; Environmental</text>
-    <text x="585" y="130" text-anchor="middle" font-size="9.5" fill="var(--ink)">â€¢ Soil &amp; Hydrostatic</text>
-    <text x="585" y="146" text-anchor="middle" font-size="9.5" fill="var(--ink)">â€¢ Thermal / Shrinkage</text>
-    <text x="585" y="162" text-anchor="middle" font-size="9.5" fill="var(--ink)">â€¢ Snow / Impact</text>
+    <text x="585" y="110" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--amber)">Special &amp; Environmental</text>
+    <text x="585" y="130" text-anchor="middle" font-size="11.8" fill="var(--ink)">â€¢ Soil &amp; Hydrostatic</text>
+    <text x="585" y="146" text-anchor="middle" font-size="11.8" fill="var(--ink)">â€¢ Thermal / Shrinkage</text>
+    <text x="585" y="162" text-anchor="middle" font-size="11.8" fill="var(--ink)">â€¢ Snow / Impact</text>
   </g>
 </svg>
           </div>
@@ -810,15 +822,15 @@ Shear (Beam):  Vd = Av fy / (âˆš3 Î³m0)   [Av = D tw for rolled I-sections]
   <desc id="tos-q26-desc">âš¡ Static Indeterminacy (Ds) of Arch &amp; Frame for Find degree of static indeterminacy of following structures</desc>
   <g data-step="1" data-hotspot="arch" data-title="(a) Fixed Arch with Crown Hinge" data-desc="Fixed supports at A and B give r = 3 + 3 = 6. One internal hinge at crown gives rr = 1. Ds = 6 - 3 - 1 = 2.">
     <rect x="14" y="12" width="282" height="202" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="26" y="34" font-size="11.5" font-weight="700" fill="var(--teal)">(a) Fixed Arch + Crown Hinge: Ds = 2</text>
+    <text x="26" y="34" font-size="13.5" font-weight="700" fill="var(--teal)">(a) Fixed Arch + Crown Hinge: Ds = 2</text>
     <path d="M56,148 Q156,56 256,148" fill="none" stroke="var(--ink)" stroke-width="3"/>
     <circle cx="156" cy="102" r="5" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="2" class="anim-pulse"/>
     <line x1="43" y1="148" x2="69" y2="148" stroke="var(--ink)" stroke-width="3"/><path d="M46,148 l-4,5 M53,148 l-4,5 M60,148 l-4,5 M67,148 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><line x1="243" y1="148" x2="269" y2="148" stroke="var(--ink)" stroke-width="3"/><path d="M246,148 l-4,5 M253,148 l-4,5 M260,148 l-4,5 M267,148 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/>
-    <text x="156" y="194" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-muted)">Ds = (3+3) - 3 - 1 = 2</text>
+    <text x="156" y="194" text-anchor="middle" font-size="12.8" font-weight="600" fill="var(--ink-muted)">Ds = (3+3) - 3 - 1 = 2</text>
   </g>
   <g data-step="2" data-hotspot="frame" data-title="(b) 2-Storey Frame with Inclined Leg" data-desc="Supports from L to R: Hinge(2), Fixed(3), Fixed(3), Fixed(3), Hinge(2) -> r = 13. m = 15, j = 14.">
     <rect x="310" y="12" width="366" height="202" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="322" y="34" font-size="11.5" font-weight="700" fill="var(--accent)">(b) Multi-Bay Frame: 3m + r - 3j - rr</text>
+    <text x="322" y="34" font-size="13.5" font-weight="700" fill="var(--accent)">(b) Multi-Bay Frame: 3m + r - 3j - rr</text>
     <path d="M350,158 L395,62 L635,62 L635,158 M395,62 L395,158 M475,62 L475,158 M555,62 L555,158 M372,110 L635,110" fill="none" stroke="var(--ink)" stroke-width="2.2"/>
     <polygon points="350,158 342,170 358,170" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="338" y1="170" x2="362" y2="170" stroke="var(--ink)" stroke-width="1.8"/><path d="M341,170 l-4,5 M347,170 l-4,5 M353,170 l-4,5 M359,170 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><line x1="382" y1="158" x2="408" y2="158" stroke="var(--ink)" stroke-width="3"/><path d="M385,158 l-4,5 M392,158 l-4,5 M399,158 l-4,5 M406,158 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><line x1="462" y1="158" x2="488" y2="158" stroke="var(--ink)" stroke-width="3"/><path d="M465,158 l-4,5 M472,158 l-4,5 M479,158 l-4,5 M486,158 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><line x1="542" y1="158" x2="568" y2="158" stroke="var(--ink)" stroke-width="3"/><path d="M545,158 l-4,5 M552,158 l-4,5 M559,158 l-4,5 M566,158 l-4,5" stroke="var(--ink-muted)" stroke-width="1.3"/><polygon points="635,158 627,170 643,170" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="623" y1="170" x2="647" y2="170" stroke="var(--ink)" stroke-width="1.8"/><path d="M626,170 l-4,5 M632,170 l-4,5 M638,170 l-4,5 M644,170 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/>
   </g>
@@ -826,7 +838,7 @@ Shear (Beam):  Vd = Av fy / (âˆš3 Î³m0)   [Av = D tw for rolled I-sections]
     <circle cx="395" cy="62" r="4.5" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="2" class="anim-pulse"/>
     <circle cx="395" cy="110" r="6" fill="var(--bg-elevated)" stroke="var(--blue)" stroke-width="2" class="anim-pulse"/>
     <circle cx="395" cy="110" r="2.8" fill="var(--blue)"/>
-    <text x="493" y="196" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--blue)">r=13, m=15, j=14 â†’ Ds = 16 - rr (12 or 13)</text>
+    <text x="493" y="196" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--blue)">r=13, m=15, j=14 â†’ Ds = 16 - rr (12 or 13)</text>
   </g>
 </svg>
           </div>
@@ -979,24 +991,24 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
       <line x1="230" y1="115" x2="390" y2="115" stroke="var(--ink)" stroke-width="3.5"/>
       <line x1="230" y1="115" x2="230" y2="205" stroke="var(--ink)" stroke-width="3.5"/>
       <line x1="70" y1="99" x2="70" y2="131" stroke="var(--ink)" stroke-width="3"/><line x1="70" y1="103" x2="63" y2="109" stroke="var(--ink-muted)" stroke-width="1.5"/><line x1="70" y1="113" x2="63" y2="119" stroke="var(--ink-muted)" stroke-width="1.5"/><line x1="70" y1="123" x2="63" y2="129" stroke="var(--ink-muted)" stroke-width="1.5"/><polygon points="390,115 381,129 399,129" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="2"/><line x1="377" y1="129" x2="403" y2="129" stroke="var(--ink)" stroke-width="2"/><line x1="216" y1="205" x2="244" y2="205" stroke="var(--ink)" stroke-width="3"/><line x1="220" y1="205" x2="216" y2="212" stroke="var(--ink-muted)" stroke-width="1.5"/><line x1="230" y1="205" x2="226" y2="212" stroke="var(--ink-muted)" stroke-width="1.5"/><line x1="240" y1="205" x2="236" y2="212" stroke="var(--ink-muted)" stroke-width="1.5"/>
-      <text x="230" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="var(--accent)">Joint B (Î¸B = 1 rad)</text>
+      <text x="230" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="var(--accent)">Joint B (Î¸B = 1 rad)</text>
     </g>
     <g data-step="2" data-hotspot="abs" data-title="Absolute Stiffness (K)" data-desc="Moment required to rotate joint by 1 radian: K = 4EI/L (far end fixed) or K = 3EI/L (far end hinged).">
-      <text x="150" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">K_BA = 4EI/Lâ‚</text>
-      <text x="310" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="var(--teal)">K_BC = 3EI/Lâ‚‚</text>
-      <text x="278" y="165" font-size="11" font-weight="700" fill="var(--amber)">K_BD = 4EI/Lâ‚ƒ</text>
+      <text x="150" y="104" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--blue)">K_BA = 4EI/Lâ‚</text>
+      <text x="310" y="104" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--teal)">K_BC = 3EI/Lâ‚‚</text>
+      <text x="278" y="165" font-size="13.2" font-weight="700" fill="var(--amber)">K_BD = 4EI/Lâ‚ƒ</text>
     </g>
     <g data-step="3" data-hotspot="rel" data-title="Relative Stiffness (k)" data-desc="Used when E is constant: k = I/L (far end fixed), k = 3I/4L (far end hinged/roller).">
       <rect x="440" y="25" width="230" height="82" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-      <text x="454" y="47" font-size="11.5" font-weight="700" fill="var(--teal)">Relative Stiffness (E const):</text>
-      <text x="454" y="67" font-size="11" fill="var(--ink)">â€¢ Far end Fixed: k = I / L</text>
-      <text x="454" y="85" font-size="11" fill="var(--ink)">â€¢ Far end Pin: k = (3/4)Â·(I / L)</text>
+      <text x="454" y="47" font-size="13.5" font-weight="700" fill="var(--teal)">Relative Stiffness (E const):</text>
+      <text x="454" y="67" font-size="13.2" fill="var(--ink)">â€¢ Far end Fixed: k = I / L</text>
+      <text x="454" y="85" font-size="13.2" fill="var(--ink)">â€¢ Far end Pin: k = (3/4)Â·(I / L)</text>
     </g>
     <g data-step="4" data-hotspot="df" data-title="Distribution Factor (DF)" data-desc="DF_i = K_i / Î£K. Sum of all DFs at any rigid joint always equals 1.0.">
       <rect x="440" y="120" width="230" height="86" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/>
-      <text x="454" y="143" font-size="11.5" font-weight="700" fill="var(--accent)">Distribution Factor:</text>
-      <text x="454" y="165" font-size="12" font-family="var(--font-mono)" fill="var(--ink)">DF_i = K_i / Î£K</text>
-      <text x="454" y="186" font-size="11" fill="var(--ink-muted)">Î£(DF at joint B) = 1.00</text>
+      <text x="454" y="143" font-size="13.5" font-weight="700" fill="var(--accent)">Distribution Factor:</text>
+      <text x="454" y="165" font-size="14" font-family="var(--font-mono)" fill="var(--ink)">DF_i = K_i / Î£K</text>
+      <text x="454" y="186" font-size="13.2" fill="var(--ink-muted)">Î£(DF at joint B) = 1.00</text>
     </g>
     </svg>
           </div>
@@ -1019,27 +1031,27 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
               <desc id="tos-q37-desc">âš¡ Dec 2019 Q1 â€” Concept Map (Any Five) for Explain any five from the following; (5x8)a. Indeterminate structures and degree of indeterminacyb. Beams-cantilever, simply supported...</desc>
 <g data-step="1" data-hotspot="ab" data-title="a & b: Indeterminacy & Beam Types" data-desc="Ds = r - 3 (beams). Cantilever (Ds=0), SS (Ds=0), Propped Cantilever (Ds=1), Fixed (Ds=3), Continuous (Ds â‰¥ 1).">
       <rect x="18" y="20" width="320" height="82" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/>
-      <text x="32" y="44" font-size="11.5" font-weight="700" fill="var(--accent)">a &amp; b: Structural Forms &amp; Beams</text>
-      <text x="32" y="66" font-size="10.5" fill="var(--ink)">SS (Ds=0), Propped (Ds=1), Fixed (Ds=3)</text>
-      <text x="32" y="86" font-size="10.5" fill="var(--ink)">Continuous beams reduce midspan BM</text>
+      <text x="32" y="44" font-size="13.5" font-weight="700" fill="var(--accent)">a &amp; b: Structural Forms &amp; Beams</text>
+      <text x="32" y="66" font-size="12.8" fill="var(--ink)">SS (Ds=0), Propped (Ds=1), Fixed (Ds=3)</text>
+      <text x="32" y="86" font-size="12.8" fill="var(--ink)">Continuous beams reduce midspan BM</text>
     </g>
     <g data-step="2" data-hotspot="cd" data-title="c & d: Soil Exploration & SBC" data-desc="Field tests (SPT, CPT, Plate Load) + Lab tests (Triaxial, Consolidation) -> qu, qnu, qns, SBC.">
       <rect x="352" y="20" width="320" height="82" rx="8" fill="var(--blue-soft)" stroke="var(--blue)"/>
-      <text x="366" y="44" font-size="11.5" font-weight="700" fill="var(--blue)">c &amp; d: Geotech Investigation &amp; SBC</text>
-      <text x="366" y="66" font-size="10.5" fill="var(--ink)">SPT/PLT + Lab Shear/Consolidation</text>
-      <text x="366" y="86" font-size="10.5" fill="var(--ink)">SBC = (qu - Î³Df)/FOS + Î³Df</text>
+      <text x="366" y="44" font-size="13.5" font-weight="700" fill="var(--blue)">c &amp; d: Geotech Investigation &amp; SBC</text>
+      <text x="366" y="66" font-size="12.8" fill="var(--ink)">SPT/PLT + Lab Shear/Consolidation</text>
+      <text x="366" y="86" font-size="12.8" fill="var(--ink)">SBC = (qu - Î³Df)/FOS + Î³Df</text>
     </g>
     <g data-step="3" data-hotspot="ef" data-title="e & f: Foundations & Retaining Walls" data-desc="Isolated, Combined, Raft, Pile. Retaining walls: Gravity, Cantilever, Counterfort; failure by OT, Sliding, Bearing.">
       <rect x="18" y="118" width="320" height="82" rx="8" fill="var(--teal-soft)" stroke="var(--teal)"/>
-      <text x="32" y="142" font-size="11.5" font-weight="700" fill="var(--teal)">e &amp; f: Foundations &amp; Retaining Walls</text>
-      <text x="32" y="164" font-size="10.5" fill="var(--ink)">Shallow vs Deep foundations</text>
-      <text x="32" y="184" font-size="10.5" fill="var(--ink)">Failure: Overturning, Sliding, Bearing</text>
+      <text x="32" y="142" font-size="13.5" font-weight="700" fill="var(--teal)">e &amp; f: Foundations &amp; Retaining Walls</text>
+      <text x="32" y="164" font-size="12.8" fill="var(--ink)">Shallow vs Deep foundations</text>
+      <text x="32" y="184" font-size="12.8" fill="var(--ink)">Failure: Overturning, Sliding, Bearing</text>
     </g>
     <g data-step="4" data-hotspot="g" data-title="g: Moment Distribution Factors" data-desc="Stiffness K = 4EI/L (or 3EI/L), DF = K/Î£K, Carry-Over Factor COF = +1/2 (to fixed end).">
       <rect x="352" y="118" width="320" height="82" rx="8" fill="var(--amber-soft)" stroke="var(--amber)"/>
-      <text x="366" y="142" font-size="11.5" font-weight="700" fill="var(--amber)">g: Moment Distribution Method</text>
-      <text x="366" y="164" font-size="10.5" fill="var(--ink)">K = 4EI/L | DF = K / Î£K</text>
-      <text x="366" y="184" font-size="10.5" fill="var(--ink)">Carry Over Factor (COF) = +0.5</text>
+      <text x="366" y="142" font-size="13.5" font-weight="700" fill="var(--amber)">g: Moment Distribution Method</text>
+      <text x="366" y="164" font-size="12.8" fill="var(--ink)">K = 4EI/L | DF = K / Î£K</text>
+      <text x="366" y="184" font-size="12.8" fill="var(--ink)">Carry Over Factor (COF) = +0.5</text>
     </g>
     </svg>
           </div>
@@ -1089,7 +1101,14 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
 <h3>(v) Bearing Capacity Definitions</h3>
 <p><strong>Ultimate (qu):</strong> Gross shear-failure pressure. <strong>Net Ultimate (qnu):</strong> <code>qu &minus; &gamma;Â·Df</code>. <strong>SBC (qs):</strong> <code>(qnu / FOS) + &gamma;Â·Df</code> (FOS = 2.5â€“3).</p>
           </div>
-          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Doubly vs. Singly Reinforced Beam Check (IS 456:2000)</th></tr><tr><td><strong>Given</strong></td><td>b = 250 mm, d = 450 mm, M20 concrete, Fe 415 steel, factored moment M<sub>u</sub> = 180 kN&middot;m.</td></tr><tr><td><strong>Formula</strong></td><td>M<sub>u,lim</sub> = 0.138 f<sub>ck</sub> b d&sup2; = 0.138 &times; 20 &times; 250 &times; 450&sup2; / 10<sup>6</sup> = <strong>139.7 kN&middot;m</strong>.</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>Since M<sub>u</sub> (180) &gt; M<sub>u,lim</sub> (139.7), a <strong>doubly reinforced section</strong> (or deeper beam d &ge; 511 mm) is mandatory; M<sub>u2</sub> = 40.3 kN&middot;m carried by A<sub>sc</sub>.</td></tr></table></div>
+          <div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q02b-det-indet">
+<thead><tr><th>Parameter</th><th>Statically Determinate (D<sub>s</sub> = 0)</th><th>Statically Indeterminate (D<sub>s</sub> &gt; 0)</th></tr></thead>
+<tbody>
+<tr><td><strong>Analysis Equations</strong></td><td>Solved purely by 3 static equilibrium equations (&Sigma;F<sub>x</sub>=0, &Sigma;F<sub>y</sub>=0, &Sigma;M=0)</td><td>Requires equilibrium + compatibility / deformation equations (MDM, Slope Deflection)</td></tr>
+<tr><td><strong>Bending Moment &amp; Economy</strong></td><td>Higher peak span moments (e.g. +wL&sup2;/8); deeper, heavier sections</td><td>Hogging at supports reduces mid-span moments (~wL&sup2;/12 to wL&sup2;/16); shallower sections</td></tr>
+<tr><td><strong>Redundancy &amp; Collapse Safety</strong></td><td>Zero redundancy &mdash; loss of one support/member triggers immediate collapse</td><td>High redundancy &mdash; load redistributes via plastic hinges before collapse</td></tr>
+<tr><td><strong>Settlement &amp; Thermal Stress</strong></td><td><strong>Zero</strong> secondary stresses from differential settlement or temperature</td><td>Support sinking (&Delta;) or thermal expansion induces large parasitic moments (6EI&Delta;/L&sup2;)</td></tr>
+</tbody></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw mini-icons for each of the 5 parts (portal frame, retaining wall forces, shallow vs deep foundation).
           
           </div>
@@ -1198,35 +1217,35 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
     <polygon points="320,52 312,62 328,62" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="315.5" cy="65" r="2.3" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="324.5" cy="65" r="2.3" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.4"/><line x1="307" y1="68" x2="333" y2="68" stroke="var(--ink)" stroke-width="1.8"/>
     <polygon points="620,52 612,62 628,62" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="615.5" cy="65" r="2.3" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="624.5" cy="65" r="2.3" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.4"/><line x1="607" y1="68" x2="633" y2="68" stroke="var(--ink)" stroke-width="1.8"/>
     <rect x="70" y="22" width="250" height="26" fill="var(--accent)" opacity="0.08"/><line x1="70" y1="22" x2="320" y2="22" stroke="var(--accent)" stroke-width="1.8"/><line x1="70.0" y1="22" x2="70.0" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="105.7" y1="22" x2="105.7" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="141.4" y1="22" x2="141.4" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="177.1" y1="22" x2="177.1" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="212.9" y1="22" x2="212.9" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="248.6" y1="22" x2="248.6" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="284.3" y1="22" x2="284.3" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="320.0" y1="22" x2="320.0" y2="44" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/>
-    <text x="195" y="15" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">w = 24 kN/m (Lâ‚ = 8 m)</text>
+    <text x="195" y="15" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">w = 24 kN/m (Lâ‚ = 8 m)</text>
     <line x1="520" y1="16" x2="520" y2="48" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#arr-blue)"/>
-    <text x="520" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">36 kN (6 m | 3 m)</text>
-    <text x="80" y="72" font-size="9.5" font-weight="700" fill="var(--ink)">A</text>
-    <text x="320" y="80" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">B</text>
-    <text x="620" y="80" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">C</text>
+    <text x="520" y="12" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--blue)">36 kN (6 m | 3 m)</text>
+    <text x="80" y="72" font-size="11.8" font-weight="700" fill="var(--ink)">A</text>
+    <text x="320" y="80" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ink)">B</text>
+    <text x="620" y="80" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ink)">C</text>
   </g>
   <g data-step="2" data-hotspot="mdm" data-title="Moment Distribution Results" data-desc="DF_BA = 0.6, DF_BC = 0.4. Final moments: MA = -152 kNÂ·m, MB = -80 kNÂ·m (hogging), MC = 0.">
     <rect x="40" y="92" width="610" height="26" rx="6" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="345" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)">MDM: DF_BA = 0.60, DF_BC = 0.40  |  M_A = -152 kNÂ·m  |  M_B = -80 kNÂ·m  |  M_C = 0</text>
+    <text x="345" y="109" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--teal)">MDM: DF_BA = 0.60, DF_BC = 0.40  |  M_A = -152 kNÂ·m  |  M_B = -80 kNÂ·m  |  M_C = 0</text>
   </g>
   <g data-step="3" data-hotspot="sfd" data-title="Shear Force Diagram (SFD)" data-desc="RA = 105 kN, RB = 87 + 20.89 = 107.89 kN, RC = 15.11 kN. Zero shear in AB at x = 4.375 m from A.">
     <line x1="70" y1="168" x2="620" y2="168" stroke="var(--ink)" stroke-width="1.3"/>
-    <line x1="320" y1="130" x2="320" y2="205" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="320" y1="130" x2="320" y2="205" stroke="var(--border-strong)" stroke-width="1.3" stroke-dasharray="3 3"/>
     <polygon points="70,168 70,136 320,196 320,156 520,156 520,180 620,180 620,168" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"/>
     <circle cx="207" cy="168" r="3.5" fill="var(--accent)"/>
-    <text x="207" y="160" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--accent)">V=0 @ 4.375m</text>
-    <text x="86" y="144" font-size="9.5" font-weight="700" fill="var(--blue)">+105.0</text>
-    <text x="304" y="206" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--blue)">-87.0</text>
-    <text x="330" y="150" font-size="9.5" font-weight="700" fill="var(--blue)">+20.89</text>
-    <text x="598" y="193" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--blue)">-15.11 kN</text>
+    <text x="207" y="160" text-anchor="middle" font-size="11.2" font-weight="700" fill="var(--accent)">V=0 @ 4.375m</text>
+    <text x="86" y="144" font-size="11.8" font-weight="700" fill="var(--blue)">+105.0</text>
+    <text x="304" y="206" text-anchor="end" font-size="11.8" font-weight="700" fill="var(--blue)">-87.0</text>
+    <text x="330" y="150" font-size="11.8" font-weight="700" fill="var(--blue)">+20.89</text>
+    <text x="598" y="193" text-anchor="end" font-size="11.8" font-weight="700" fill="var(--blue)">-15.11 kN</text>
   </g>
   <g data-step="4" data-hotspot="bmd" data-title="Bending Moment Diagram (BMD)" data-desc="Hogging: MA = 152, MB = 80 kNÂ·m. Max sagging in AB = +77.69 kNÂ·m; under 36 kN in BC = +45.33 kNÂ·m.">
     <line x1="70" y1="246" x2="620" y2="246" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M70,246 L70,214 Q207,292 320,224 L520,270 L620,246" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="88" y="218" font-size="9.5" font-weight="700" fill="var(--accent)">-152</text>
-    <text x="207" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+77.69</text>
-    <text x="320" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">-80</text>
-    <text x="520" y="284" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+45.33 kNÂ·m</text>
+    <text x="88" y="218" font-size="11.8" font-weight="700" fill="var(--accent)">-152</text>
+    <text x="207" y="280" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+77.69</text>
+    <text x="320" y="218" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--accent)">-80</text>
+    <text x="520" y="284" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+45.33 kNÂ·m</text>
   </g>
 </svg>
           </div>
@@ -1253,23 +1272,23 @@ Members <code>m = 15</code> (5 ground cols + 4 upper cols + 3 first-floor beams 
     <polygon points="320,50 313,59 327,59" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="316" cy="62" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="324" cy="62" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="308" y1="65" x2="332" y2="65" stroke="var(--ink)" stroke-width="1.8"/><polygon points="620,50 613,59 627,59" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="616" cy="62" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="624" cy="62" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="608" y1="65" x2="632" y2="65" stroke="var(--ink)" stroke-width="1.8"/>
     <rect x="70" y="22" width="250" height="24" fill="var(--accent)" opacity="0.08"/><line x1="70" y1="22" x2="320" y2="22" stroke="var(--accent)" stroke-width="1.8"/><line x1="70.0" y1="22" x2="70.0" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="105.7" y1="22" x2="105.7" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="141.4" y1="22" x2="141.4" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="177.1" y1="22" x2="177.1" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="212.9" y1="22" x2="212.9" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="248.6" y1="22" x2="248.6" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="284.3" y1="22" x2="284.3" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="320.0" y1="22" x2="320.0" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
     <line x1="520" y1="16" x2="520" y2="46" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#arr-blue)"/>
-    <text x="195" y="15" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">w = 24 kN/m (Lâ‚ = 8 m)</text>
-    <text x="520" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">P = 36 kN (6 m | 3 m)</text>
+    <text x="195" y="15" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">w = 24 kN/m (Lâ‚ = 8 m)</text>
+    <text x="520" y="12" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--blue)">P = 36 kN (6 m | 3 m)</text>
   </g>
   <g data-step="2" data-hotspot="free-bm" data-title="Free (Simply Supported) BMD" data-desc="Max free BM in AB = wLÂ²/8 = 192 kNÂ·m; in BC = Pab/L = 36Ã—6Ã—3/9 = 72 kNÂ·m.">
     <line x1="70" y1="158" x2="620" y2="158" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M70,158 Q195,86 320,158 L520,114 L620,158" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="2"/>
-    <text x="195" y="110" text-anchor="middle" font-size="10" font-weight="700" fill="var(--teal)">Free BM: +192</text>
-    <text x="520" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="var(--teal)">Free BM: +72</text>
+    <text x="195" y="110" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--teal)">Free BM: +192</text>
+    <text x="520" y="108" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--teal)">Free BM: +72</text>
   </g>
   <g data-step="3" data-hotspot="fix-bm" data-title="Support (Hogging) Moment Line" data-desc="MA = 152 kNÂ·m, MB = 80 kNÂ·m, MC = 0 superimposed to get net BMD.">
     <polygon points="70,158 70,100 320,128 620,158" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 3"/>
-    <text x="92" y="96" font-size="10" font-weight="700" fill="var(--accent)">-152</text>
-    <text x="320" y="122" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">-80</text>
+    <text x="92" y="96" font-size="12.2" font-weight="700" fill="var(--accent)">-152</text>
+    <text x="320" y="122" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">-80</text>
   </g>
   <g data-step="4" data-hotspot="reactions" data-title="Final Support Reactions" data-desc="RA = 105 kN, RB = 107.89 kN, RC = 15.11 kN. Total vertical equilibrium: 105 + 107.89 + 15.11 = 228 kN.">
     <rect x="70" y="184" width="550" height="44" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="345" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">R_A = 105.00 kN  |  R_B = 107.89 kN  |  R_C = 15.11 kN  (Î£V = 228 kN âœ“)</text>
+    <text x="345" y="210" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--blue)">R_A = 105.00 kN  |  R_B = 107.89 kN  |  R_C = 15.11 kN  (Î£V = 228 kN âœ“)</text>
   </g>
 </svg>
           </div>
@@ -1375,24 +1394,24 @@ Unbalance at B = <code>+128 - 48 = +80 kNÂ·m</code>. Distribute: <code>Î”M_
     <line x1="60" y1="48" x2="630" y2="48" stroke="var(--ink)" stroke-width="3.5"/>
     <polygon points="250,48 243,57 257,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="246" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="254" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="238" y1="63" x2="262" y2="63" stroke="var(--ink)" stroke-width="1.8"/><polygon points="440,48 433,57 447,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="436" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="444" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="428" y1="63" x2="452" y2="63" stroke="var(--ink)" stroke-width="1.8"/><line x1="630" y1="33" x2="630" y2="63" stroke="var(--ink)" stroke-width="3"/><path d="M630,36 l6,5 M630,44 l6,5 M630,52 l6,5 M630,60 l6,5" stroke="var(--ink-muted)" stroke-width="1.3"/>
     <rect x="60" y="20" width="570" height="24" fill="var(--accent)" opacity="0.08"/><line x1="60" y1="20" x2="630" y2="20" stroke="var(--accent)" stroke-width="1.8"/><line x1="60.0" y1="20" x2="60.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="111.8" y1="20" x2="111.8" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="163.6" y1="20" x2="163.6" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="215.5" y1="20" x2="215.5" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="267.3" y1="20" x2="267.3" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="319.1" y1="20" x2="319.1" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="370.9" y1="20" x2="370.9" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="422.7" y1="20" x2="422.7" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="474.5" y1="20" x2="474.5" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="526.4" y1="20" x2="526.4" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="578.2" y1="20" x2="578.2" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="630.0" y1="20" x2="630.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
-    <text x="345" y="14" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">wu = 1.5(36 + 12) = 72 kN/m  |  6 m + 6 m + 6 m</text>
+    <text x="345" y="14" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">wu = 1.5(36 + 12) = 72 kN/m  |  6 m + 6 m + 6 m</text>
   </g>
   <g data-step="2" data-hotspot="sfd" data-title="IS 456 Table 13 Shear Force" data-desc="V_end = 178.2 kN, V_B(outer) = 259.2 kN (Max), V_B(inner) = 243.0 kN.">
     <line x1="60" y1="118" x2="630" y2="118" stroke="var(--ink)" stroke-width="1.3"/>
     <polygon points="60,118 60,94 250,150 250,88 440,146 440,90 630,142 630,118" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"/>
-    <text x="236" y="162" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--blue)">259.2 kN (Max)</text>
-    <text x="262" y="84" font-size="9.5" font-weight="700" fill="var(--blue)">243.0 kN</text>
+    <text x="236" y="162" text-anchor="end" font-size="11.8" font-weight="700" fill="var(--blue)">259.2 kN (Max)</text>
+    <text x="262" y="84" font-size="11.8" font-weight="700" fill="var(--blue)">243.0 kN</text>
   </g>
   <g data-step="3" data-hotspot="bmd" data-title="IS 456 Table 12 Bending Moment" data-desc="End span = +226.8 kNÂ·m, Interior span = +175.5 kNÂ·m, Support B/C = -266.4 kNÂ·m (Max).">
     <line x1="60" y1="194" x2="630" y2="194" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M60,194 Q155,234 250,164 Q345,222 440,164 Q535,234 630,194" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="250" y="158" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">-266.4 kNÂ·m</text>
-    <text x="155" y="226" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+226.8</text>
-    <text x="345" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+175.5</text>
+    <text x="250" y="158" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">-266.4 kNÂ·m</text>
+    <text x="155" y="226" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+226.8</text>
+    <text x="345" y="218" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+175.5</text>
   </g>
   <g data-step="4" data-hotspot="rcc" data-title="RCC Section (450Ã—600, M30, Fe500)" data-desc="Mu,lim = 543.1 kNÂ·m > 266.4 kNÂ·m (Singly Reinforced). Provide 4-20Ï† (1257 mmÂ²) & 2L-8Ï† @ 160 c/c.">
     <rect x="60" y="238" width="570" height="32" rx="6" fill="var(--ok-soft)" stroke="var(--ok)"/>
-    <text x="345" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ok)">450Ã—600 mm (M30, Fe500): 4-20Ï† Tension Steel + 2L-8Ï† @ 160 mm c/c âœ“</text>
+    <text x="345" y="258" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--ok)">450Ã—600 mm (M30, Fe500): 4-20Ï† Tension Steel + 2L-8Ï† @ 160 mm c/c âœ“</text>
   </g>
 </svg>
           <div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q04a-rcc">
@@ -1427,29 +1446,29 @@ Unbalance at B = <code>+128 - 48 = +80 kNÂ·m</code>. Distribute: <code>Î”M_
     <rect x="55" y="22" width="200" height="24" fill="var(--accent)" opacity="0.08"/><line x1="55" y1="22" x2="255" y2="22" stroke="var(--accent)" stroke-width="1.8"/><line x1="55.0" y1="22" x2="55.0" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="88.3" y1="22" x2="88.3" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="121.7" y1="22" x2="121.7" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="155.0" y1="22" x2="155.0" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="188.3" y1="22" x2="188.3" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="221.7" y1="22" x2="221.7" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="255.0" y1="22" x2="255.0" y2="42" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
     <line x1="428" y1="18" x2="428" y2="46" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#arr-blue)"/>
     <line x1="625" y1="18" x2="625" y2="46" stroke="var(--accent)" stroke-width="2.5" marker-end="url(#arr-accent)"/>
-    <text x="155" y="14" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">25 kN/m (5 m)</text>
-    <text x="428" y="14" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">50 kN (4 m | 2 m)</text>
-    <text x="625" y="14" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">20 kN (2 m)</text>
+    <text x="155" y="14" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">25 kN/m (5 m)</text>
+    <text x="428" y="14" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--blue)">50 kN (4 m | 2 m)</text>
+    <text x="625" y="14" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">20 kN (2 m)</text>
   </g>
   <g data-step="2" data-hotspot="mdm" data-title="MDM Moments" data-desc="MC = -40 kNÂ·m (overhang). DF_BA=0.615, DF_BC=0.385. MA = -60.58, MB = -35.07, MC = -40.00 kNÂ·m.">
     <rect x="40" y="80" width="610" height="26" rx="6" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="345" y="97" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--teal)">M_A = -60.58 kNÂ·m  |  M_B = -35.07 kNÂ·m  |  M_C = -40.00 kNÂ·m  |  M_D = 0</text>
+    <text x="345" y="97" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--teal)">M_A = -60.58 kNÂ·m  |  M_B = -35.07 kNÂ·m  |  M_C = -40.00 kNÂ·m  |  M_D = 0</text>
   </g>
   <g data-step="3" data-hotspot="sfd" data-title="Shear Force Diagram (SFD)" data-desc="RA = 67.60 kN, RB = 73.25 kN (57.40+15.85), RC = 54.15 kN (34.15+20).">
     <line x1="55" y1="150" x2="625" y2="150" stroke="var(--ink)" stroke-width="1.3"/>
     <polygon points="55,150 55,120 255,178 255,138 428,138 428,172 515,172 515,134 625,134 625,150" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="2"/>
-    <text x="72" y="126" font-size="9.5" font-weight="700" fill="var(--blue)">+67.6</text>
-    <text x="234" y="188" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--blue)">-57.4</text>
-    <text x="570" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--blue)">+20 kN</text>
+    <text x="72" y="126" font-size="11.8" font-weight="700" fill="var(--blue)">+67.6</text>
+    <text x="234" y="188" text-anchor="end" font-size="11.8" font-weight="700" fill="var(--blue)">-57.4</text>
+    <text x="570" y="128" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--blue)">+20 kN</text>
   </g>
   <g data-step="4" data-hotspot="bmd" data-title="Bending Moment Diagram (BMD)" data-desc="Hogging at A (-60.58), B (-35.07), C (-40). Sagging in AB (+30.92), under 50 kN in BC (+28.30).">
     <line x1="55" y1="224" x2="625" y2="224" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M55,224 L55,190 Q155,256 255,204 L428,248 L515,200 L625,224" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="75" y="194" font-size="9.5" font-weight="700" fill="var(--accent)">-60.58</text>
-    <text x="155" y="252" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+30.92</text>
-    <text x="255" y="198" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">-35.07</text>
-    <text x="428" y="260" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+28.30</text>
-    <text x="515" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">-40.0</text>
+    <text x="75" y="194" font-size="11.8" font-weight="700" fill="var(--accent)">-60.58</text>
+    <text x="155" y="252" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+30.92</text>
+    <text x="255" y="198" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--accent)">-35.07</text>
+    <text x="428" y="260" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+28.30</text>
+    <text x="515" y="194" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--accent)">-40.0</text>
   </g>
 </svg>
           </div>
@@ -1474,7 +1493,7 @@ Unbalance at B = <code>+128 - 48 = +80 kNÂ·m</code>. Distribute: <code>Î”M_
 <li><code>Ast = 1236 mmÂ²</code> â†’ Provide <strong>4-20Ï†</strong> (<code>1257 mmÂ²</code>) at top over supports B &amp; C (and 4-20Ï† at bottom in spans).</li>
 <li><strong>Shear (Tables 19 &amp; 20):</strong> <code>Ï„v = 259.2Ã—10Â³/(450Ã—550) = 1.05 MPa &lt; Ï„c,max = 3.5 MPa</code>. For <code>pt = 0.51%</code>, <code>Ï„c = 0.50 MPa</code> â†’ <code>Vus = 135.5 kN</code> â†’ Provide <strong>2L-8Ï† @ 160 mm c/c</strong>.</li>
 </ul></div>
-          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Two-Way Slab Steel &amp; Deflection Check (IS 456 Annex D)</th></tr><tr><td><strong>Given</strong></td><td>4.0 m &times; 5.0 m room (l<sub>y</sub>/l<sub>x</sub> = 1.25 &lt; 2 &rarr; Two-Way); D = 150 mm, d = 125 mm; w<sub>u</sub> = 12 kN/m&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>M<sub>x</sub> = &alpha;<sub>x</sub> w<sub>u</sub> l<sub>x</sub>&sup2;;  M<sub>y</sub> = &alpha;<sub>y</sub> w<sub>u</sub> l<sub>x</sub>&sup2;  (Table 26 IS 456);  Check l<sub>x</sub>/d = 4000/125 = 32.</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>Ensure modified L/d &le; 26 &times; k<sub>t</sub> (e.g., 26 &times; 1.35 = 35.1 &ge; 32) and provide torsion reinforcement at corners (3/4 A<sub>st,max</sub> over l<sub>x</sub>/5).</td></tr></table></div>
+          
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw 3-span beam, Table 13 SFD, Table 12 BMD, and 450Ã—600 mm cross-section with 4-20Ï† and 8Ï† stirrups.
           
           </div>
@@ -1594,47 +1613,47 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
   <desc id="tos-q11-desc">âš¡ Fixed-Base Portal Frame Qualitative BMD for Draw BMD for the portal frame shown in figure qualitatively.</desc>
   <g data-step="1" data-hotspot="frame" data-title="Fixed-Base Portal Frame (No Sidesway)" data-desc="Height = l, Span = l, UDL w kN/m on top beam BC. Symmetric geometry & loading -> Zero lateral sway.">
     <rect x="14" y="10" width="320" height="220" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="174" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">FRAME &amp; DEFLECTED SHAPE</text>
+    <text x="174" y="28" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--ink)">FRAME &amp; DEFLECTED SHAPE</text>
     <path d="M84,196 L84,72 L264,72 L264,196" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
     <line x1="70" y1="196" x2="98" y2="196" stroke="var(--ink)" stroke-width="3"/><path d="M73,196 l-4,6 M80,196 l-4,6 M87,196 l-4,6 M94,196 l-4,6" stroke="var(--ink-muted)" stroke-width="1.4"/>
     <line x1="250" y1="196" x2="278" y2="196" stroke="var(--ink)" stroke-width="3"/><path d="M253,196 l-4,6 M260,196 l-4,6 M267,196 l-4,6 M274,196 l-4,6" stroke="var(--ink-muted)" stroke-width="1.4"/>
     <rect x="84" y="44" width="180" height="24" fill="var(--accent)" opacity="0.08"/><line x1="84" y1="44" x2="264" y2="44" stroke="var(--accent)" stroke-width="1.8"/><line x1="84.0" y1="44" x2="84.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="114.0" y1="44" x2="114.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="144.0" y1="44" x2="144.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="174.0" y1="44" x2="174.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="204.0" y1="44" x2="204.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="234.0" y1="44" x2="234.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="264.0" y1="44" x2="264.0" y2="64" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arr-accent)"/>
-    <text x="174" y="40" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--accent)">w kN/m (Span = l)</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="53" y1="72" x2="63" y2="72"/><line x1="53" y1="196" x2="63" y2="196"/><line x1="58" y1="72" x2="58" y2="196"/><polygon points="58,72 55.5,77 60.5,77" fill="var(--ink-muted)" stroke="none"/><polygon points="58,196 55.5,191 60.5,191" fill="var(--ink-muted)" stroke="none"/></g><text x="44" y="137.5" text-anchor="start" font-size="9" font-weight="600" fill="var(--ink-muted)">l</text>
-    <text x="72" y="72" font-size="10" font-weight="700" fill="var(--ink)">B</text>
-    <text x="272" y="72" font-size="10" font-weight="700" fill="var(--ink)">C</text>
-    <text x="72" y="192" font-size="10" font-weight="700" fill="var(--ink)">A</text>
-    <text x="272" y="192" font-size="10" font-weight="700" fill="var(--ink)">D</text>
+    <text x="174" y="40" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--accent)">w kN/m (Span = l)</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="53" y1="72" x2="63" y2="72"/><line x1="53" y1="196" x2="63" y2="196"/><line x1="58" y1="72" x2="58" y2="196"/><polygon points="58,72 55.5,77 60.5,77" fill="var(--ink-muted)" stroke="none"/><polygon points="58,196 55.5,191 60.5,191" fill="var(--ink-muted)" stroke="none"/></g><text x="44" y="137.5" text-anchor="start" font-size="11.5" font-weight="600" fill="var(--ink-muted)">l</text>
+    <text x="72" y="72" font-size="12.2" font-weight="700" fill="var(--ink)">B</text>
+    <text x="272" y="72" font-size="12.2" font-weight="700" fill="var(--ink)">C</text>
+    <text x="72" y="192" font-size="12.2" font-weight="700" fill="var(--ink)">A</text>
+    <text x="272" y="192" font-size="12.2" font-weight="700" fill="var(--ink)">D</text>
   </g>
   <g data-step="2" data-hotspot="deflect" data-title="Qualitative Deflected Shape" data-desc="Beam BC sags downward, rotating joints B & C inward. Inflection points occur near l/3 from fixed bases A & D.">
     <path d="M84,196 Q98,134 84,72 Q174,104 264,72 Q250,134 264,196" fill="none" stroke="var(--teal)" stroke-width="2" stroke-dasharray="5 3" class="anim-pulse"/>
     <circle cx="90" cy="154" r="3.5" fill="var(--teal)"/><circle cx="258" cy="154" r="3.5" fill="var(--teal)"/>
-    <text x="174" y="218" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--teal)">Inflection Points (~l/3 from base)</text>
+    <text x="174" y="218" text-anchor="middle" font-size="11.8" font-weight="600" fill="var(--teal)">Inflection Points (~l/3 from base)</text>
   </g>
   <g data-step="3" data-hotspot="bmd-beam" data-title="Beam BMD (Plotted on Tension Side)" data-desc="Hogging (-wlÂ²/18) on top at joints B & C; Sagging (+5wlÂ²/72) below beam at midspan.">
     <rect x="350" y="10" width="326" height="220" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="513" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">QUALITATIVE BMD (TENSION SIDE)</text>
+    <text x="513" y="28" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--ink)">QUALITATIVE BMD (TENSION SIDE)</text>
     <path d="M414,196 L414,72 L612,72 L612,196" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
     <path d="M414,72 L414,48 Q513,124 612,48 L612,72" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2"/>
-    <text x="513" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">+5wlÂ²/72 (Sag)</text>
-    <text x="424" y="44" font-size="9.5" font-weight="700" fill="var(--accent)">-wlÂ²/18</text>
-    <text x="602" y="44" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--accent)">-wlÂ²/18</text>
+    <text x="513" y="114" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--ok)">+5wlÂ²/72 (Sag)</text>
+    <text x="424" y="44" font-size="11.8" font-weight="700" fill="var(--accent)">-wlÂ²/18</text>
+    <text x="602" y="44" text-anchor="end" font-size="11.8" font-weight="700" fill="var(--accent)">-wlÂ²/18</text>
   </g>
   <g data-step="4" data-hotspot="bmd-col" data-title="Column BMD (Tension Side)" data-desc="Linear moment from +wlÂ²/18 (outer tension) at top joints B/C to -wlÂ²/36 (inner tension) at fixed bases A/D.">
     <polygon points="414,72 384,72 429,196 414,196" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.8"/>
     <polygon points="612,72 642,72 597,196 612,196" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.8"/>
-    <text x="380" y="76" text-anchor="end" font-size="9" font-weight="700" fill="var(--blue)">wlÂ²/18</text>
-    <text x="380" y="198" text-anchor="end" font-size="9" font-weight="700" fill="var(--blue)">wlÂ²/36</text>
-    <text x="646" y="76" font-size="9" font-weight="700" fill="var(--blue)">wlÂ²/18</text>
-    <text x="646" y="198" font-size="9" font-weight="700" fill="var(--blue)">wlÂ²/36</text>
-    <text x="513" y="218" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Equal &amp; opposite joint equilibrium at B &amp; C</text>
+    <text x="380" y="76" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--blue)">wlÂ²/18</text>
+    <text x="380" y="198" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--blue)">wlÂ²/36</text>
+    <text x="646" y="76" font-size="11.5" font-weight="700" fill="var(--blue)">wlÂ²/18</text>
+    <text x="646" y="198" font-size="11.5" font-weight="700" fill="var(--blue)">wlÂ²/36</text>
+    <text x="513" y="218" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">Equal &amp; opposite joint equilibrium at B &amp; C</text>
   </g>
 </svg>
           </div>
           <div class="vis-hotspot-info"><strong>Tip:</strong> Click any highlighted element in the diagram above to inspect its structural formula or code rule.</div>
         </div>
         <div class="plate-grid qna-plates">
-            <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-mdm-slope-deflection.png" alt="Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points" loading="lazy"><figcaption>Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points</figcaption></figure>
+            <figure class="plate"><img src="./assets/img/tos/drawings/tos-draw-indeterminacy.png" alt="Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points" loading="lazy"><figcaption>Exam Sketch Ref: Qualitative Portal Frame Sway BMD & Inflection Points</figcaption></figure>
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Active Recall Mode â€” Try solving or sketching before clicking "Reveal Answer"</div>
@@ -1654,7 +1673,16 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
   <li><strong>Inflection points:</strong> each column has one at about <code>l/3</code> above the base (moments <code>wl&sup2;/18</code> at top and <code>wl&sup2;/36</code> of opposite sense at base); the beam has two, at about <code>0.127l</code> from each end.</li>
   <li><strong>Bonus (if a lateral load <code>P</code> acted instead):</strong> the frame would sway and both columns and the beam would bend in double curvature, with inflection points near mid-height and mid-span.</li>
 </ul>
-          </div>
+          
+<div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q05-portal">
+<thead><tr><th>Portal Joint / Member</th><th>Base A (Fixed)</th><th>Col BA</th><th>Beam BC</th><th>Beam CB</th><th>Col CD</th><th>Base D (Fixed)</th></tr></thead>
+<tbody>
+<tr><td><strong>Modified Stiffness K</strong></td><td class="est-num">&mdash;</td><td class="est-num">4EI / l</td><td class="est-num">2EI / l (sym.)</td><td class="est-num">2EI / l (sym.)</td><td class="est-num">4EI / l</td><td class="est-num">&mdash;</td></tr>
+<tr><td><strong>Distribution Factor (DF)</strong></td><td class="est-num">0</td><td class="est-num">2/3 (0.667)</td><td class="est-num">1/3 (0.333)</td><td class="est-num">1/3 (0.333)</td><td class="est-num">2/3 (0.667)</td><td class="est-num">0</td></tr>
+<tr><td>1. Fixed-End Moments (FEM)</td><td class="est-num">0</td><td class="est-num">0</td><td class="est-num">&minus;wl&sup2;/12</td><td class="est-num">+wl&sup2;/12</td><td class="est-num">0</td><td class="est-num">0</td></tr>
+<tr><td>2. Balance B &amp; C (&amp; CO 0.5 to A, D)</td><td class="est-num">+wl&sup2;/36</td><td class="est-num">+wl&sup2;/18</td><td class="est-num">+wl&sup2;/36</td><td class="est-num">&minus;wl&sup2;/36</td><td class="est-num">&minus;wl&sup2;/18</td><td class="est-num">&minus;wl&sup2;/36</td></tr>
+<tr class="est-total-row"><th>Final End Moments</th><th class="est-num">+wl&sup2;/36</th><th class="est-num">+wl&sup2;/18</th><th class="est-num">&minus;wl&sup2;/18</th><th class="est-num">+wl&sup2;/18</th><th class="est-num">&minus;wl&sup2;/18</th><th class="est-num">&minus;wl&sup2;/36</th></tr>
+</tbody></table></div></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the portal frame outline and plot the BMD on the tension side, clearly marking inflection points on the beam and columns.
           
           </div>
@@ -1807,7 +1835,16 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
   <li><strong>Balanced Section (<code>xu = xu,max</code>):</strong> Concrete and steel reach ultimate strains simultaneously; defines maximum singly reinforced moment capacity <code>Mu,lim</code>.</li>
   <li><strong>Why Over-Reinforced (<code>xu &gt; xu,max</code>) is Avoided:</strong> Concrete crushes explosively at <code>0.0035</code> strain while steel is still elasticâ€”causing sudden, brittle collapse with zero warning. If <code>Mu &gt; Mu,lim</code>, increase depth or design a <strong>doubly reinforced section</strong> instead.</li>
 </ul>
-          </div>
+          
+<p><strong>IS 456:2000 Cl. 38.1 Limiting Assumptions:</strong> Plane sections remain plane; maximum compressive strain in concrete at failure is <code>&epsilon;<sub>cu</sub> = 0.0035</code>; tensile strength of concrete is ignored; design stress block has peak stress <code>0.446 f<sub>ck</sub></code>, average stress <code>0.36 f<sub>ck</sub></code> over depth <code>x<sub>u</sub></code>, and resultant acting at <code>0.42 x<sub>u</sub></code> from the extreme compression fibre. Tension steel must reach at least <code>&epsilon;<sub>st</sub> = 0.002 + 0.87 f<sub>y</sub> / E<sub>s</sub></code> at ultimate limit state.</p>
+<div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q07-sections">
+<thead><tr><th>Parameter / Criterion</th><th>Under-Reinforced (x<sub>u</sub> &lt; x<sub>u,max</sub>)</th><th>Balanced (x<sub>u</sub> = x<sub>u,max</sub>)</th><th>Over-Reinforced (x<sub>u</sub> &gt; x<sub>u,max</sub>)</th></tr></thead>
+<tbody>
+<tr><td><strong>Primary Material Reaching Limit First</strong></td><td>Tension steel yields first (&epsilon;<sub>st</sub> &gt; &epsilon;<sub>y</sub>)</td><td>Steel yields &amp; concrete crushes simultaneously</td><td>Concrete crushes at 0.0035 while steel is elastic</td></tr>
+<tr><td><strong>Failure Mode &amp; Warning</strong></td><td><strong>Ductile</strong> — wide cracks &amp; large deflection warning</td><td>Threshold of ductile capacity (defines M<sub>u,lim</sub>)</td><td><strong>Sudden Brittle</strong> explosive crushing; ZERO warning</td></tr>
+<tr><td><strong>Limiting x<sub>u,max</sub> / d (IS 456)</strong></td><td class="est-num" colspan="2">Fe 250: 0.53 &middot; Fe 415: 0.48 &middot; Fe 500: 0.46</td><td>Exceeds x<sub>u,max</sub> / d &mdash; <strong>Prohibited</strong></td></tr>
+<tr><td><strong>Limiting Moment M<sub>u,lim</sub></strong></td><td class="est-num">&lt; M<sub>u,lim</sub> (Economical singly-RC)</td><td class="est-num">0.148 / 0.138 / 0.133 f<sub>ck</sub>bd&sup2;</td><td class="est-num">Redesign deeper or use Doubly Reinforced section</td></tr>
+</tbody></table></div></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 3 strain diagrams side-by-side showing xu < xu,max (ductile), xu = xu,max (balanced), and xu > xu,max (brittle).
           
           </div>
@@ -1857,22 +1894,22 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
     <line x1="60" y1="48" x2="630" y2="48" stroke="var(--ink)" stroke-width="3.5"/>
     <polygon points="60,48 52,60 68,60" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="48" y1="60" x2="72" y2="60" stroke="var(--ink)" stroke-width="1.8"/><path d="M51,60 l-4,5 M57,60 l-4,5 M63,60 l-4,5 M69,60 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><polygon points="250,48 243,57 257,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="246" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="254" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="238" y1="63" x2="262" y2="63" stroke="var(--ink)" stroke-width="1.8"/><polygon points="440,48 433,57 447,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="436" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="444" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="428" y1="63" x2="452" y2="63" stroke="var(--ink)" stroke-width="1.8"/><polygon points="630,48 623,57 637,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="626" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="634" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="618" y1="63" x2="642" y2="63" stroke="var(--ink)" stroke-width="1.8"/>
     <rect x="60" y="20" width="570" height="24" fill="var(--accent)" opacity="0.08"/><line x1="60" y1="20" x2="630" y2="20" stroke="var(--accent)" stroke-width="1.8"/><line x1="60.0" y1="20" x2="60.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="111.8" y1="20" x2="111.8" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="163.6" y1="20" x2="163.6" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="215.5" y1="20" x2="215.5" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="267.3" y1="20" x2="267.3" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="319.1" y1="20" x2="319.1" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="370.9" y1="20" x2="370.9" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="422.7" y1="20" x2="422.7" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="474.5" y1="20" x2="474.5" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="526.4" y1="20" x2="526.4" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="578.2" y1="20" x2="578.2" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="630.0" y1="20" x2="630.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
-    <text x="345" y="14" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">wu = 67.5 kN/m  |  Wu = 405 kN/span (6 m + 6 m + 6 m)</text>
+    <text x="345" y="14" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">wu = 67.5 kN/m  |  Wu = 405 kN/span (6 m + 6 m + 6 m)</text>
   </g>
   <g data-step="2" data-hotspot="bmd" data-title="IS 456 Table 12 BMD" data-desc="Support B/C: -WuL/10 = -243 kNÂ·m. End span: +WuL/12 = +202.5 kNÂ·m. Interior span: +WuL/16 = +151.9 kNÂ·m.">
     <line x1="60" y1="122" x2="630" y2="122" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M60,122 Q155,164 250,88 Q345,148 440,88 Q535,164 630,122" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="250" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="var(--accent)">-243 kNÂ·m</text>
-    <text x="155" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+202.5</text>
-    <text x="345" y="144" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ok)">+151.9</text>
+    <text x="250" y="82" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--accent)">-243 kNÂ·m</text>
+    <text x="155" y="158" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+202.5</text>
+    <text x="345" y="144" text-anchor="middle" font-size="11.8" font-weight="700" fill="var(--ok)">+151.9</text>
   </g>
   <g data-step="3" data-hotspot="sfd" data-title="IS 456 Table 13 SFD" data-desc="V_max = 0.6 Ã— 405 = 243 kN (outer side of B & C). End support = 0.4 Ã— 405 = 162 kN.">
     <rect x="60" y="176" width="275" height="44" rx="8" fill="var(--blue-soft)" stroke="var(--blue)"/>
-    <text x="197" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">V_max = 243 kN (IS 456 Table 13)</text>
+    <text x="197" y="203" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--blue)">V_max = 243 kN (IS 456 Table 13)</text>
   </g>
   <g data-step="4" data-hotspot="sec" data-title="Designed Section (300Ã—600, M25, Fe415)" data-desc="Mu,lim = 313.1 kNÂ·m > 243 kNÂ·m. Top at B: 4-20Ï† (1257 mmÂ²). Bot: 3-20Ï† + 2-16Ï†. Stirrups: 2L-8Ï† @ 130 c/c.">
     <rect x="350" y="176" width="280" height="44" rx="8" fill="var(--ok-soft)" stroke="var(--ok)"/>
-    <text x="490" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ok)">300Ã—600 mm: 4-20Ï† Top | 8Ï† @ 130 c/c âœ“</text>
+    <text x="490" y="203" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--ok)">300Ã—600 mm: 4-20Ï† Top | 8Ï† @ 130 c/c âœ“</text>
   </g>
 </svg>
           </div>
@@ -1984,21 +2021,21 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
     <line x1="70" y1="54" x2="620" y2="54" stroke="var(--ink)" stroke-width="3.5"/>
     <polygon points="345,54 338,63 352,63" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="341" cy="66" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="349" cy="66" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="333" y1="69" x2="357" y2="69" stroke="var(--ink)" stroke-width="1.8"/><polygon points="620,54 613,63 627,63" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="616" cy="66" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="624" cy="66" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="608" y1="69" x2="632" y2="69" stroke="var(--ink)" stroke-width="1.8"/>
     <rect x="70" y="24" width="550" height="26" fill="var(--accent)" opacity="0.08"/><line x1="70" y1="24" x2="620" y2="24" stroke="var(--accent)" stroke-width="1.8"/><line x1="70.0" y1="24" x2="70.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="120.0" y1="24" x2="120.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="170.0" y1="24" x2="170.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="220.0" y1="24" x2="220.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="270.0" y1="24" x2="270.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="320.0" y1="24" x2="320.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="370.0" y1="24" x2="370.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="420.0" y1="24" x2="420.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="470.0" y1="24" x2="470.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="520.0" y1="24" x2="520.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="570.0" y1="24" x2="570.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="620.0" y1="24" x2="620.0" y2="46" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
-    <text x="345" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">w = 40 kN/m (incl. self-weight)  |  Lâ‚ = 8 m, Lâ‚‚ = 8 m</text>
+    <text x="345" y="16" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">w = 40 kN/m (incl. self-weight)  |  Lâ‚ = 8 m, Lâ‚‚ = 8 m</text>
   </g>
   <g data-step="2" data-hotspot="moments" data-title="MDM Moments" data-desc="DF_BA = 4/7, DF_BC = 3/7. MA = -182.86 kNÂ·m, MB = -274.29 kNÂ·m (Max), MC = 0.">
     <line x1="70" y1="130" x2="620" y2="130" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M70,130 L70,100 Q207,166 345,88 Q482,172 620,130" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="95" y="96" font-size="10" font-weight="700" fill="var(--accent)">-182.9</text>
-    <text x="345" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">-274.29 kNÂ·m (Max)</text>
+    <text x="95" y="96" font-size="12.2" font-weight="700" fill="var(--accent)">-182.9</text>
+    <text x="345" y="82" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">-274.29 kNÂ·m (Max)</text>
   </g>
   <g data-step="3" data-hotspot="defl" data-title="Deflection Limit (Î´ â‰¤ 20 mm)" data-desc="Using Î´_max â‰¤ 20 mm, required moment of inertia I_req â‰ˆ 22,140 cmâ´ (end span) to 53,333 cmâ´ (conservative).">
     <path d="M70,54 Q207,64 345,54 Q482,76 620,54" fill="none" stroke="var(--teal)" stroke-width="2" stroke-dasharray="5 3" class="anim-pulse"/>
-    <text x="482" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="var(--teal)">Î´_max â‰¤ 20 mm</text>
+    <text x="482" y="72" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--teal)">Î´_max â‰¤ 20 mm</text>
   </g>
   <g data-step="4" data-hotspot="section" data-title="Designed Section" data-desc="Steel: Built-up / ISMB 550 (Z = 2360 cmÂ³, I = 64,894 cmâ´). RCC: 350Ã—750 mm (M25, Fe500, 6-25Ï† top at B).">
     <rect x="60" y="184" width="570" height="44" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="345" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">Steel: ISMB 550 (I = 64,894 cmâ´)  |  OR RCC: 350Ã—750 mm (Î´ = 11.4 mm &lt; 20 mm âœ“)</text>
+    <text x="345" y="210" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--blue)">Steel: ISMB 550 (I = 64,894 cmâ´)  |  OR RCC: 350Ã—750 mm (Î´ = 11.4 mm &lt; 20 mm âœ“)</text>
   </g>
 </svg>
           <div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q09a-steel">
@@ -2030,23 +2067,23 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
     <line x1="70" y1="48" x2="620" y2="48" stroke="var(--ink)" stroke-width="3.5"/>
     <polygon points="70,48 62,60 78,60" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><line x1="58" y1="60" x2="82" y2="60" stroke="var(--ink)" stroke-width="1.8"/><path d="M61,60 l-4,5 M67,60 l-4,5 M73,60 l-4,5 M79,60 l-4,5" stroke="var(--ink-muted)" stroke-width="1.2"/><polygon points="345,48 338,57 352,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="341" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="349" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="333" y1="63" x2="357" y2="63" stroke="var(--ink)" stroke-width="1.8"/><polygon points="620,48 613,57 627,57" fill="var(--bg-subtle)" stroke="var(--ink)" stroke-width="1.8"/><circle cx="616" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><circle cx="624" cy="60" r="2.1" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="1.3"/><line x1="608" y1="63" x2="632" y2="63" stroke="var(--ink)" stroke-width="1.8"/>
     <rect x="70" y="20" width="550" height="24" fill="var(--accent)" opacity="0.08"/><line x1="70" y1="20" x2="620" y2="20" stroke="var(--accent)" stroke-width="1.8"/><line x1="70.0" y1="20" x2="70.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="120.0" y1="20" x2="120.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="170.0" y1="20" x2="170.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="220.0" y1="20" x2="220.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="270.0" y1="20" x2="270.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="320.0" y1="20" x2="320.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="370.0" y1="20" x2="370.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="420.0" y1="20" x2="420.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="470.0" y1="20" x2="470.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="520.0" y1="20" x2="520.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="570.0" y1="20" x2="570.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/><line x1="620.0" y1="20" x2="620.0" y2="40" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-accent)"/>
-    <text x="345" y="14" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">w = 15 kN/m (5 m + 5 m)</text>
+    <text x="345" y="14" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">w = 15 kN/m (5 m + 5 m)</text>
   </g>
   <g data-step="2" data-hotspot="bmd" data-title="Max Bending Moment at Support B" data-desc="MB = wLÂ²/8 = 15Ã—25/8 = 46.875 kNÂ·m (hogging). Max span BM = 9wLÂ²/128 = 26.37 kNÂ·m.">
     <line x1="70" y1="118" x2="620" y2="118" stroke="var(--ink)" stroke-width="1.3"/>
     <path d="M70,118 Q207,158 345,78 Q482,158 620,118" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="2.2"/>
-    <text x="345" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">M_B = -46.875 kNÂ·m</text>
-    <text x="207" y="154" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">+26.37</text>
+    <text x="345" y="72" text-anchor="middle" font-size="12.8" font-weight="700" fill="var(--accent)">M_B = -46.875 kNÂ·m</text>
+    <text x="207" y="154" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--ok)">+26.37</text>
   </g>
   <g data-step="3" data-hotspot="ismb" data-title="Section Selection: ISMB 250" data-desc="Z_req = 46.875Ã—10â¶ / (0.6Ã—250) = 312.5 cmÂ³. From Steel Table: ISMB 250 gives Z_ez = 410.5 cmÂ³ > 312.5 cmÂ³.">
     <rect x="40" y="170" width="290" height="58" rx="8" fill="var(--blue-soft)" stroke="var(--blue)"/>
-    <text x="185" y="192" text-anchor="middle" font-size="11" font-weight="700" fill="var(--blue)">Select ISMB 250 (Z_ez = 410.5 cmÂ³)</text>
-    <text x="185" y="212" text-anchor="middle" font-size="10" fill="var(--ink)">D=250, bf=125, tf=12.5, tw=6.9 mm</text>
+    <text x="185" y="192" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--blue)">Select ISMB 250 (Z_ez = 410.5 cmÂ³)</text>
+    <text x="185" y="212" text-anchor="middle" font-size="12.2" fill="var(--ink)">D=250, bf=125, tf=12.5, tw=6.9 mm</text>
   </g>
   <g data-step="4" data-hotspot="check" data-title="Shear & Deflection Checks" data-desc="V_max = 5wL/8 = 46.875 kN -> Ï„v = 27.17 MPa << 100 MPa (0.4fy). Î´ = 4.94 mm < L/325 = 15.38 mm.">
     <rect x="350" y="170" width="300" height="58" rx="8" fill="var(--ok-soft)" stroke="var(--ok)"/>
-    <text x="500" y="192" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ok)">Ï„v = 27.2 MPa &lt; 100 MPa âœ“</text>
-    <text x="500" y="212" text-anchor="middle" font-size="10" fill="var(--ink)">Î´ = 4.94 mm &lt; 15.38 mm (Safe!)</text>
+    <text x="500" y="192" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--ok)">Ï„v = 27.2 MPa &lt; 100 MPa âœ“</text>
+    <text x="500" y="212" text-anchor="middle" font-size="12.2" fill="var(--ink)">Î´ = 4.94 mm &lt; 15.38 mm (Safe!)</text>
   </g>
 </svg>
           </div>
@@ -2073,7 +2110,7 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
 </ul>
 <h3>Alternative: R.C.C. Section (M25, Fe 500)</h3>
 <p>Provide <code>350 Ã— 750 mm</code> (<code>d = 700 mm</code>): <code>I_gross = 1.23Ã—10Â¹â° mmâ´</code>, <code>Ec = 25,000 MPa</code> â†’ <code>Î´ = 11.4 mm &lt; 20 mm</code>.</p></div>
-          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Portal Frame Indeterminacy Check (Fixed-Base Single Bay)</th></tr><tr><td><strong>Given</strong></td><td>Members m = 3 (2 columns + 1 beam); Joints j = 4; Fixed base reactions R = 3 + 3 = 6.</td></tr><tr><td><strong>Formula</strong></td><td>D<sub>s</sub> = 3m + R &minus; 3j = 3(3) + 6 &minus; 3(4) = <strong>3</strong>;  D<sub>k</sub> (no axial) = 2 rotations + 1 sway = <strong>3</strong>.</td></tr><tr><td><strong>Sanity Check</strong></td><td>Cutting the beam leaves two stable cantilevers with 3 internal stress resultants (M, V, N) &rarr; D<sub>s</sub> = 3 confirmed.</td></tr></table></div>
+          
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw continuous beam ABC with BMD (-182.86, -274.29) and a cross-section of ISMB 550 (or 350Ã—750 mm RCC beam).
           
           </div>
@@ -2096,7 +2133,14 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
 <li><strong>Shear:</strong> <code>Ï„v = 46,875 / (250 Ã— 6.9) = 27.17 MPa &lt; 0.4 fy (100 MPa)</code>. Safe!</li>
 <li><strong>Deflection:</strong> <code>Iz â‰ˆ 410.5 Ã— 12.5 = 5131 cmâ´</code>. <code>Î´ = wLâ´/(185 E Iz) = 4.94 mm &lt; L/325 (15.38 mm)</code>. Safe!</li>
 </ul></div>
-          <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Short Column Axial Load Check (300&times;450 mm, M20, Fe 415)</th></tr><tr><td><strong>Given</strong></td><td>A<sub>g</sub> = 135,000 mm&sup2;; 6&ndash;20 mm &phi; bars &rarr; A<sub>sc</sub> = 1,885 mm&sup2; (1.40% &isin; 0.8&ndash;6%); A<sub>c</sub> = 133,115 mm&sup2;.</td></tr><tr><td><strong>Formula</strong></td><td>P<sub>u</sub> = 0.4 f<sub>ck</sub> A<sub>c</sub> + 0.67 f<sub>y</sub> A<sub>sc</sub>  (IS 456 Cl. 39.3)</td></tr><tr><td><strong>Result &amp; Check</strong></td><td>P<sub>u</sub> = (0.4&times;20&times;133,115 + 0.67&times;415&times;1,885)/1000 = 1,064.9 + 524.1 = <strong>1,589 kN</strong> (Service load &approx; 1,059 kN).</td></tr></table></div>
+          <div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q09b-steel5m">
+<thead><tr><th>Design Step (2 &times; 5.0 m Continuous Steel Beam, IS 800:2007)</th><th>Formula / Check (Fe 410, f<sub>y</sub> = 250 MPa, &gamma;<sub>m0</sub> = 1.10)</th><th>Calculated Value &amp; Check</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Support &amp; Span Moments (MDM, 2 Equal Spans)</strong></td><td>Hogging M<sub>B</sub> = w<sub>u</sub>L&sup2;/8; Max Sagging = 9w<sub>u</sub>L&sup2;/128; Max Shear V<sub>u</sub> = 5w<sub>u</sub>L/8</td><td>With w<sub>u</sub> = 45 kN/m, L = 5 m: <strong>M<sub>u,max</sub> = 140.63 kN&middot;m</strong>, <strong>V<sub>u</sub> = 140.63 kN</strong></td></tr>
+<tr><td><strong>2. Required Plastic Modulus (Z<sub>p,req</sub>)</strong></td><td>Z<sub>p,req</sub> = M<sub>u,max</sub> &middot; &gamma;<sub>m0</sub> / f<sub>y</sub></td><td>140.63&times;10<sup>6</sup> &times; 1.10 / 250 = <strong>618.8 cm&sup3;</strong> &rarr; Try <strong>ISMB 350</strong> (Z<sub>p</sub> = 889.6 cm&sup3;)</td></tr>
+<tr><td><strong>3. Web Shear &amp; High-Shear Check (Cl. 8.4)</strong></td><td>V<sub>d</sub> = (h &middot; t<sub>w</sub> &middot; f<sub>y</sub>) / (&radic;3 &middot; &gamma;<sub>m0</sub>)</td><td>ISMB 350 (350&times;8.1 mm): V<sub>d</sub> = <strong>372.3 kN</strong> &gt; 140.6 kN (0.6V<sub>d</sub> = 223 kN &rarr; low shear, OK)</td></tr>
+<tr><td><strong>4. Service Deflection Check (Cl. 5.6.1)</strong></td><td>&delta;<sub>max</sub> = w<sub>serv</sub>L<sup>4</sup> / (185 E I<sub>z</sub>) &le; L / 300 (16.7 mm)</td><td>With w<sub>serv</sub>=30 kN/m, I<sub>z</sub>=13,630 cm<sup>4</sup>: <strong>&delta; = 3.7 mm &lt; 16.7 mm (SAFE)</strong></td></tr>
+</tbody></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the 2-span beam (5m + 5m), BMD (-46.875 kNÂ·m at B), and ISMB 250 cross-section with dimensions.
           
           </div>
@@ -2217,7 +2261,17 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
   <li><strong>Specific Gravity of Solids (G):</strong> Ratio of unit weight of soil solids to unit weight of water: <code>G = &gamma;s / &gamma;w</code> (typically 2.60â€“2.75 for inorganic sands/clays).</li>
   <li><strong>Bulk Density (&gamma; or &rho;) &amp; Dry Density (&gamma;d):</strong> Bulk density is total weight per unit total volume (<code>&gamma; = W / V</code>, kN/mÂ³); dry density is solids weight per total volume (<code>&gamma;d = Ws / V = &gamma; / (1 + w)</code>). Fundamental identity linking all terms: <code>eÂ·S = wÂ·G</code> and <code>&gamma; = (G + SÂ·e)Â·&gamma;w / (1 + e)</code>.</li>
 </ol>
-          </div>
+          
+<div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q10-soil">
+<thead><tr><th>Soil Property &amp; Symbol</th><th>Defining Formula</th><th>Inter-Relationship / Practical Range</th></tr></thead>
+<tbody>
+<tr><td><strong>Void Ratio (e)</strong></td><td class="est-num">e = V<sub>v</sub> / V<sub>s</sub></td><td>e = n / (1 &minus; n); coarse sand 0.4&ndash;0.8, soft clay &gt; 1.0 (no upper bound)</td></tr>
+<tr><td><strong>Porosity (n)</strong></td><td class="est-num">n = (V<sub>v</sub> / V) &times; 100%</td><td>n = e / (1 + e); strictly 0 &lt; n &lt; 100%</td></tr>
+<tr><td><strong>Water Content (w)</strong></td><td class="est-num">w = (W<sub>w</sub> / W<sub>s</sub>) &times; 100%</td><td>Oven-drying test at 105&ndash;110&deg;C (IS 2720 Part 2); can exceed 100%</td></tr>
+<tr><td><strong>Degree of Saturation (S<sub>r</sub>)</strong></td><td class="est-num">S<sub>r</sub> = (V<sub>w</sub> / V<sub>v</sub>) &times; 100%</td><td><strong>Master Identity: e &middot; S<sub>r</sub> = w &middot; G</strong> (Dry: S<sub>r</sub>=0; Saturated: S<sub>r</sub>=1)</td></tr>
+<tr><td><strong>Specific Gravity of Solids (G)</strong></td><td class="est-num">G = &gamma;<sub>s</sub> / &gamma;<sub>w</sub></td><td>Pycnometer test; Sand &approx; 2.65&ndash;2.67, Inorganic Clay &approx; 2.70&ndash;2.75</td></tr>
+<tr><td><strong>Bulk &amp; Dry Unit Weight (&gamma;, &gamma;<sub>d</sub>)</strong></td><td class="est-num">&gamma; = W / V = (G + eS<sub>r</sub>)&gamma;<sub>w</sub> / (1 + e)</td><td>&gamma;<sub>d</sub> = G&gamma;<sub>w</sub> / (1 + e) = &gamma; / (1 + w); Submerged &gamma;&prime; = &gamma;<sub>sat</sub> &minus; &gamma;<sub>w</sub></td></tr>
+</tbody></table></div></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw a compact 3-phase diagram alongside the master formula box SÂ·e = wÂ·Gs.
           
           </div>
@@ -2287,7 +2341,15 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
 </ul>
 <h3>2. Particle-Size (Textural / MIT) Classification</h3>
 <p>Classifies soils purely by sieve and hydrometer grain-size boundaries (Gravel &gt; 4.75 mm; Sand 0.075â€“4.75 mm; Silt 0.002â€“0.075 mm; Clay &lt; 0.002 mm) plotted on a triangular chartâ€”simple for sands/gravels but ignores clay plasticity.</p>
-          </div>
+          
+<div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q11b-class">
+<thead><tr><th>Classification System</th><th>Coarse-Grained (&gt;50% retained on 75 &mu;m)</th><th>Fine-Grained (&gt;50% passing 75 &mu;m) &amp; Plasticity Chart</th></tr></thead>
+<tbody>
+<tr><td><strong>IS 1498:1970 (Indian Standard)</strong></td><td>Gravel (&gt;4.75 mm): <strong>GW, GP, GM, GC</strong>; Sand (75 &mu;m&ndash;4.75 mm): <strong>SW, SP, SM, SC</strong> using C<sub>u</sub> &amp; C<sub>c</sub></td><td><strong>3 Compressibility Zones:</strong> Low (w<sub>L</sub> &lt; 35%: CL, ML), Intermediate (35&ndash;50%: CI, MI), High (&gt;50%: CH, MH)</td></tr>
+<tr><td><strong>USCS (Unified System)</strong></td><td>Same dual-symbol prefix (G/S + W/P/M/C); C<sub>u</sub> &ge; 4 (Gravel) or &ge; 6 (Sand), 1 &le; C<sub>c</sub> &le; 3</td><td><strong>2 Compressibility Zones</strong> split at w<sub>L</sub> = 50% (Low: CL, ML, OL; High: CH, MH, OH)</td></tr>
+<tr><td><strong>Casagrande A-Line Equation</strong></td><td>Separates inorganic Clays (above A-line) from Silts &amp; Organic soils (below A-line)</td><td><strong>I<sub>P</sub> = 0.73 (w<sub>L</sub> &minus; 20)</strong>; for 4 &le; I<sub>P</sub> &le; 7 use dual border symbol <strong>CL&ndash;ML</strong></td></tr>
+<tr><td><strong>HRB / AASHTO System</strong></td><td>Highway subgrade rating: Groups <strong>A-1, A-2, A-3</strong> (granular, excellent subgrade)</td><td>Groups <strong>A-4 to A-7</strong> (silty-clayey) + <strong>Group Index (GI)</strong>: lower GI (0) = stronger pavement subgrade</td></tr>
+</tbody></table></div></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw the IS:1498 75-micron split tree + Casagrande Plasticity Chart (Ip vs wL with A-line).
           
           </div>
@@ -2582,28 +2644,28 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
   <desc id="tos-q39-desc">âš¡ Isolated Pad Footing Design (3.6m Ã— 3.6m) for Design as isolated footing for a R.C.C column (450mm X 450mm) carrying an axial load of 2000 KN.S.B.C at 2m below G.L= 180 KN/m2D...</desc>
   <g data-step="1" data-hotspot="plan" data-title="Footing Plan (3.6 m Ã— 3.6 m)" data-desc="Column 450Ã—450 mm centered on 3.6 m Ã— 3.6 m pad. Area = 12.96 mÂ² > 12.22 mÂ² required.">
     <rect x="20" y="14" width="218" height="236" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="129" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">PLAN: 3.60 m Ã— 3.60 m PAD</text>
+    <text x="129" y="32" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--ink)">PLAN: 3.60 m Ã— 3.60 m PAD</text>
     <rect x="55" y="48" width="148" height="148" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="2.2"/>
-    <path d="M55,70 h148 M55,92 h148 M55,152 h148 M55,174 h148 M77,48 v148 M99,48 v148 M159,48 v148 M181,48 v148" stroke="var(--blue)" stroke-width="0.8" opacity="0.35"/>
+    <path d="M55,70 h148 M55,92 h148 M55,152 h148 M55,174 h148 M77,48 v148 M99,48 v148 M159,48 v148 M181,48 v148" stroke="var(--blue)" stroke-width="1.3" opacity="0.35"/>
     <rect x="86" y="79" width="86" height="86" fill="none" stroke="var(--ok)" stroke-width="1.6" stroke-dasharray="5 3" class="anim-pulse"/>
     <rect x="115" y="108" width="28" height="28" fill="var(--border-strong)" stroke="var(--ink)" stroke-width="2"/>
-    <text x="129" y="125" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--ink)">450</text>
-    <text x="129" y="73" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--ok)">d/2 Punching Perimeter</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="55" y1="207" x2="55" y2="217"/><line x1="203" y1="207" x2="203" y2="217"/><line x1="55" y1="212" x2="203" y2="212"/><polygon points="55,212 60,209.5 60,214.5" fill="var(--ink-muted)" stroke="none"/><polygon points="203,212 198,209.5 198,214.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="105.0" y="205" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="129.0" y="215.5" text-anchor="middle" font-size="9" font-weight="600" fill="var(--ink-muted)">3.60 m</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="207" y1="48" x2="217" y2="48"/><line x1="207" y1="196" x2="217" y2="196"/><line x1="212" y1="48" x2="212" y2="196"/><polygon points="212,48 209.5,53 214.5,53" fill="var(--ink-muted)" stroke="none"/><polygon points="212,196 209.5,191 214.5,191" fill="var(--ink-muted)" stroke="none"/></g><text x="216" y="125.5" text-anchor="start" font-size="9" font-weight="600" fill="var(--ink-muted)">3.6m</text>
-    <text x="129" y="236" text-anchor="middle" font-size="9.5" fill="var(--ink-muted)">Critical BM at Column Face</text>
+    <text x="129" y="125" text-anchor="middle" font-size="11.2" font-weight="700" fill="var(--ink)">450</text>
+    <text x="129" y="73" text-anchor="middle" font-size="11.2" font-weight="700" fill="var(--ok)">d/2 Punching Perimeter</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="55" y1="207" x2="55" y2="217"/><line x1="203" y1="207" x2="203" y2="217"/><line x1="55" y1="212" x2="203" y2="212"/><polygon points="55,212 60,209.5 60,214.5" fill="var(--ink-muted)" stroke="none"/><polygon points="203,212 198,209.5 198,214.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="105.0" y="205" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="129.0" y="215.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink-muted)">3.60 m</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="207" y1="48" x2="217" y2="48"/><line x1="207" y1="196" x2="217" y2="196"/><line x1="212" y1="48" x2="212" y2="196"/><polygon points="212,48 209.5,53 214.5,53" fill="var(--ink-muted)" stroke="none"/><polygon points="212,196 209.5,191 214.5,191" fill="var(--ink-muted)" stroke="none"/></g><text x="216" y="125.5" text-anchor="start" font-size="11.5" font-weight="600" fill="var(--ink-muted)">3.6m</text>
+    <text x="129" y="236" text-anchor="middle" font-size="11.8" fill="var(--ink-muted)">Critical BM at Column Face</text>
   </g>
   <g data-step="2" data-hotspot="sec" data-title="Section & Critical Shear Planes" data-desc="Df = 2.0 m below G.L., Overall depth D = 630 mm (d = 575 mm). SBC = 180 kN/mÂ²; net upward pressure qu = 231.5 kN/mÂ².">
     <rect x="252" y="14" width="424" height="236" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
-    <text x="464" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">SECTION Xâ€“X &amp; SOIL BEARING PRESSURE</text>
+    <text x="464" y="32" text-anchor="middle" font-size="13.2" font-weight="700" fill="var(--ink)">SECTION Xâ€“X &amp; SOIL BEARING PRESSURE</text>
     <line x1="274" y1="68" x2="654" y2="68" stroke="var(--ink-muted)" stroke-width="1.5" stroke-dasharray="6 3"/>
-    <text x="282" y="62" font-size="9" font-weight="700" fill="var(--ink-muted)">G.L. (Df = 2.0 m)</text>
+    <text x="282" y="62" font-size="11.5" font-weight="700" fill="var(--ink-muted)">G.L. (Df = 2.0 m)</text>
     <rect x="441" y="46" width="46" height="84" fill="var(--border-strong)" stroke="var(--ink)" stroke-width="2"/>
     <rect x="304" y="130" width="320" height="50" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="2.2"/>
     <line x1="464" y1="22" x2="464" y2="44" stroke="var(--accent)" stroke-width="2.8" marker-end="url(#arr-accent)"/>
-    <text x="548" y="42" font-size="10" font-weight="700" fill="var(--accent)">P = 2000 kN (Pu = 3000 kN)</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="631" y1="130" x2="641" y2="130"/><line x1="631" y1="180" x2="641" y2="180"/><line x1="636" y1="130" x2="636" y2="180"/><polygon points="636,130 633.5,135 638.5,135" fill="var(--ink-muted)" stroke="none"/><polygon points="636,180 633.5,175 638.5,175" fill="var(--ink-muted)" stroke="none"/></g><text x="641" y="158.5" text-anchor="start" font-size="9" font-weight="600" fill="var(--ink-muted)">D=630</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="304" y1="190" x2="304" y2="200"/><line x1="624" y1="190" x2="624" y2="200"/><line x1="304" y1="195" x2="624" y2="195"/><polygon points="304,195 309,192.5 309,197.5" fill="var(--ink-muted)" stroke="none"/><polygon points="624,195 619,192.5 619,197.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="440.0" y="188" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="464.0" y="198.5" text-anchor="middle" font-size="9" font-weight="600" fill="var(--ink-muted)">B = 3.60 m</text>
+    <text x="548" y="42" font-size="12.2" font-weight="700" fill="var(--accent)">P = 2000 kN (Pu = 3000 kN)</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="631" y1="130" x2="641" y2="130"/><line x1="631" y1="180" x2="641" y2="180"/><line x1="636" y1="130" x2="636" y2="180"/><polygon points="636,130 633.5,135 638.5,135" fill="var(--ink-muted)" stroke="none"/><polygon points="636,180 633.5,175 638.5,175" fill="var(--ink-muted)" stroke="none"/></g><text x="641" y="158.5" text-anchor="start" font-size="11.5" font-weight="600" fill="var(--ink-muted)">D=630</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="304" y1="190" x2="304" y2="200"/><line x1="624" y1="190" x2="624" y2="200"/><line x1="304" y1="195" x2="624" y2="195"/><polygon points="304,195 309,192.5 309,197.5" fill="var(--ink-muted)" stroke="none"/><polygon points="624,195 619,192.5 619,197.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="440.0" y="188" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="464.0" y="198.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink-muted)">B = 3.60 m</text>
   </g>
   <g data-step="3" data-hotspot="steel" data-title="Bottom Reinforcement Mesh" data-desc="Mu = 1033.6 kNÂ·m -> Ast â‰ˆ 5450 mmÂ². Provide 16Ï† @ 130 mm c/c both ways with 50 mm cover.">
     <path d="M314,142 v30 h300 v-30" fill="none" stroke="var(--blue)" stroke-width="3"/>
@@ -2611,13 +2673,13 @@ Max sagging in AB = <code>+30.92 kNÂ·m</code>; under 50 kN in BC = <code>+28.3
     <circle cx="425" cy="168" r="2.2" fill="var(--blue)"/><circle cx="503" cy="168" r="2.2" fill="var(--blue)"/><circle cx="533" cy="168" r="2.2" fill="var(--blue)"/>
     <circle cx="563" cy="168" r="2.2" fill="var(--blue)"/><circle cx="593" cy="168" r="2.2" fill="var(--blue)"/>
     <path d="M450,52 v116 h-12 M478,52 v116 h12" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-    <text x="464" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">Bottom Mesh: 16Ï† @ 130 mm c/c Both Ways (d = 575 mm)</text>
+    <text x="464" y="216" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--blue)">Bottom Mesh: 16Ï† @ 130 mm c/c Both Ways (d = 575 mm)</text>
   </g>
   <g data-step="4" data-hotspot="punch" data-title="Punching Shear (d/2) & Upward Soil Pressure" data-desc="At d/2 = 287.5 mm from column face, Ï„v = 1.18 MPa < 0.25âˆš25 = 1.25 MPa. Upward qu = 231.5 kN/mÂ².">
     <line x1="414" y1="130" x2="414" y2="180" stroke="var(--ok)" stroke-width="2" stroke-dasharray="4 3"/>
     <line x1="514" y1="130" x2="514" y2="180" stroke="var(--ok)" stroke-width="2" stroke-dasharray="4 3"/>
     <path d="M320,206 v-22 M360,206 v-22 M400,206 v-22 M464,206 v-22 M528,206 v-22 M568,206 v-22 M608,206 v-22" stroke="var(--teal)" stroke-width="1.4" marker-end="url(#arr-teal)"/>
-    <text x="464" y="236" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ok)">Punching @ d/2: Ï„v = 1.18 MPa &lt; 1.25 MPa âœ“ | qu = 231.5 kN/mÂ²</text>
+    <text x="464" y="236" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--ok)">Punching @ d/2: Ï„v = 1.18 MPa &lt; 1.25 MPa âœ“ | qu = 231.5 kN/mÂ²</text>
   </g>
 </svg>
           </div>
@@ -2638,7 +2700,17 @@ Factored upward pressure: <code>qu = (1.5 Ã— 2000) / 12.96 = 231.48 kN/mÂ²<
 From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two-way punching shear</strong> to <code>d = 575 mm</code>, <code>D = 630 mm</code>.</p>
 <h3>Step 3: Punching Shear &amp; Steel</h3>
 <div class="formula-box">Perimeter b0 = 4(450 + 575) = 4100 mm  |  Vu = 231.48Ã—(3.6Â² - 1.025Â²) = 2757 kN<br>Ï„v = 2757Ã—10Â³ / (4100 Ã— 575) = 1.17 MPa &lt; 0.25âˆš25 (1.25 MPa) âœ“</div>
-<p>Provide <strong>16 mm Ï† @ 130 mm c/c</strong> both ways at bottom (with 50 mm clear cover).</p><div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q14-footing">
+<p>Provide <strong>16 mm Ï† @ 130 mm c/c</strong> both ways at bottom (with 50 mm clear cover).</p><div class="prose-note" style="margin-bottom:10px;">
+<p><strong>IS 456:2000 Cl. 34 Step-by-Step Governing Checks (Write Before Table):</strong></p>
+<ol>
+  <li><strong>Service Plan Sizing (Unfactored):</strong> Add <code>10%</code> for footing self-weight &amp; backfill (<code>P<sub>total</sub> = 1.10 P</code>). Required area <code>A<sub>req</sub> = 1.10 P / SBC</code>. Choose square pad <code>B &times; B</code> so service pressure stays within SBC.</li>
+  <li><strong>Net Factored Soil Pressure (Limit State):</strong> Exclude self-weight (it balances directly against soil below) and compute net upward factored pressure <code>q<sub>u</sub> = 1.5 P / B&sup2;</code>.</li>
+  <li><strong>Critical Bending Moment (Cl. 34.2.3):</strong> Cantilever projection beyond column face <code>c = (B &minus; b<sub>col</sub>)/2</code>; factored moment <code>M<sub>u</sub> = q<sub>u</sub> &middot; B &middot; c&sup2; / 2</code>. Note: depth required by shear almost always exceeds flexural depth (~1.6&ndash;1.8&times;), so adopt generous trial <code>d</code>!</li>
+  <li><strong>One-Way (Wide-Beam) Shear (at <code>d</code> from column face):</strong> Critical strip width = <code>B</code>, overhang = <code>c &minus; d</code>; <code>V<sub>u1</sub> = q<sub>u</sub> &middot; B &middot; (c &minus; d)</code>; verify <code>&tau;<sub>v1</sub> = V<sub>u1</sub>/(B&middot;d) &le; &tau;<sub>c</sub></code> (IS 456 Table 19 for provided % steel).</li>
+  <li><strong>Two-Way (Punching) Shear (Cl. 31.6 at <code>d/2</code> perimeter):</strong> Punching perimeter <code>b<sub>0</sub> = 4(b<sub>col</sub> + d)</code>; punching force <code>V<sub>u2</sub> = q<sub>u</sub> [B&sup2; &minus; (b<sub>col</sub> + d)&sup2;]</code>; verify <code>&tau;<sub>v2</sub> = V<sub>u2</sub>/(b<sub>0</sub>&middot;d) &le; k<sub>s</sub> &middot; 0.25&radic;f<sub>ck</sub></code> (<code>k<sub>s</sub> = 1.0</code> for square column).</li>
+  <li><strong>Flexural Steel &amp; Development Length (Cl. 26.2.1):</strong> Compute <code>A<sub>st</sub></code> (&ge; <code>0.12% B&middot;D</code> for Fe 415/500), distribute uniformly across width <code>B</code>, and verify available anchorage <code>(c &minus; clear cover) &ge; L<sub>d</sub> = (&phi; &middot; 0.87 f<sub>y</sub>)/(4 &tau;<sub>bd</sub>)</code>.</li>
+</ol>
+</div><div class="table-scroll"><table class="exam-table est-num-table" id="tos-tbl-q14-footing">
 <thead><tr><th>Design Step (IS 456:2000)</th><th>Formula / Calculation</th><th>Value</th><th>Check / Provision</th></tr></thead>
 <tbody>
 <tr><td>1. Footing Plan Size</td><td>(2000 + 10% SW = 2200) / 180</td><td class="est-num">12.22 m&sup2; &rarr; 3.6 &times; 3.6 m</td><td>qu = 231.48 kN/m&sup2;</td></tr>
@@ -2939,6 +3011,11 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
   <li><strong>External Stability Checks:</strong> Verify Overturning FOS &ge; 1.55, Sliding FOS &ge; 1.55 (add shear key if needed), eccentricity <code>e &le; B/6</code>, and toe pressure <code>q_max &le; SBC</code>.</li>
   <li><strong>Structural Design (IS 456 Limit State):</strong> Design stem vertical main steel on earth face (<code>Mu = 1.5Â·M_stem</code>), heel top steel, and toe bottom steel; check one-way shear (<code>&tau;v &le; &tau;c</code>), development length <code>Ld</code>, and waterproofing/waterstop detailing at the raftâ€“wall construction joint.</li>
 </ol>
+<ul>
+  <li><strong>5. Hydrostatic Uplift &amp; Buoyancy Check:</strong> Where the Ground Water Table (GWT) rises above the basement raft soffit by <code>h<sub>w</sub></code>, full triangular hydrostatic lateral thrust <code>P<sub>w</sub> = &frac12;&gamma;<sub>w</sub>h<sub>w</sub>&sup2;</code> acts alongside submerged soil thrust (<code>K<sub>0</sub>&gamma;&prime;h<sub>w</sub></code>), and uniform uplift <code>u = &gamma;<sub>w</sub>h<sub>w</sub></code> acts beneath the raft (verify dead weight / tension piles give Uplift FOS &ge; 1.20).</li>
+  <li><strong>6. Reinforcement Detailing on Tension Faces:</strong> Provide main vertical flexural bars near the <strong>outer earth face</strong> near the fixed raft base (hogging moment <code>p<sub>0</sub>H&sup2;/15</code>) and near the <strong>inner basement face</strong> at mid-height (sagging moment), plus horizontal distribution/shrinkage steel (min <code>0.12% bD</code> on both faces to control thermal/shrinkage cracking).</li>
+  <li><strong>7. Basement Waterproofing &amp; Construction Joint Detail:</strong> Cast a <code>75&ndash;100 mm</code> monolithic concrete <strong>kicker</strong> with an embedded <code>230 mm</code> wide ribbed <strong>PVC / hydrophilic waterstop</strong> at the raft&ndash;wall joint; apply external crystalline / APP membrane tanking protected by dimpled protection board and a perforated perimeter agricultural French drain wrapped in geotextile.</li>
+</ul>
           </div>
           <div class="table-scroll"><table class="exam-table"><tr><th>Step</th><th>Worked Propped Basement Wall Check (assumed data)</th></tr><tr><td><strong>Given</strong></td><td>Wall height H = 4.0 m, &phi; = 30&deg;, &gamma; = 18 kN/m&sup3;, no surcharge or water; base fixed into raft, top propped by ground-floor slab. K<sub>0</sub> = 1 &minus; sin30&deg; = 0.50.</td></tr><tr><td><strong>Pressure</strong></td><td>Base pressure p<sub>0</sub> = K<sub>0</sub>&gamma;H = 0.5 &times; 18 &times; 4 = 36 kN/m&sup2;; thrust P<sub>0</sub> = &frac12; &times; 36 &times; 4 = <strong>72 kN/m</strong> at H/3 = 1.33 m above base.</td></tr><tr><td><strong>Propped cantilever (triangular load)</strong></td><td>Prop reaction R = p<sub>0</sub>H/10 = 36 &times; 4/10 = <strong>14.4 kN/m</strong>; base shear = 72 &minus; 14.4 = 57.6 kN/m; fixed-base moment M = p<sub>0</sub>H&sup2;/15 = 36 &times; 16/15 = <strong>38.4 kN&middot;m/m</strong>.</td></tr><tr><td><strong>Design</strong></td><td>M<sub>u</sub> = 1.5 &times; 38.4 = <strong>57.6 kN&middot;m/m</strong> &rarr; main steel on the earth face; check V<sub>u</sub> = 1.5 &times; 57.6 = 86.4 kN/m against &tau;<sub>c</sub>.</td></tr></table></div>
           <div class="sketch-guide"><strong>What to Draw in Exam:</strong> Draw basement wall propped by top slab, showing K0 soil + water pressure diagram and reinforcement on tension faces.
@@ -2989,34 +3066,34 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
     <rect x="14" y="12" width="662" height="248" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
     <rect x="208" y="42" width="165" height="122" fill="url(#hatch-soil)" opacity="0.5"/>
     <line x1="88" y1="142" x2="188" y2="142" stroke="var(--ink-muted)" stroke-width="1.4" stroke-dasharray="4 3"/>
-    <text x="128" y="136" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--ink-muted)">Df = 1.5 m</text>
+    <text x="128" y="136" text-anchor="middle" font-size="11.2" font-weight="700" fill="var(--ink-muted)">Df = 1.5 m</text>
     <polygon points="184,42 198,42 208,164 373,164 373,186 126,186 126,164 184,164" fill="var(--bg-elevated)" stroke="var(--ink)" stroke-width="2.2"/>
     <rect x="186" y="186" width="22" height="16" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
-    <text x="186" y="212" font-size="8.5" font-weight="700" fill="var(--accent)">Shear Key</text>
+    <text x="186" y="212" font-size="11.2" font-weight="700" fill="var(--accent)">Shear Key</text>
     <rect x="208" y="20" width="165" height="20" fill="var(--blue)" opacity="0.08"/><line x1="208" y1="20" x2="373" y2="20" stroke="var(--blue)" stroke-width="1.8"/><line x1="208.0" y1="20" x2="208.0" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="235.5" y1="20" x2="235.5" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="263.0" y1="20" x2="263.0" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="290.5" y1="20" x2="290.5" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="318.0" y1="20" x2="318.0" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="345.5" y1="20" x2="345.5" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/><line x1="373.0" y1="20" x2="373.0" y2="36" stroke="var(--blue)" stroke-width="1.4" marker-end="url(#arr-accent)"/>
-    <text x="290" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="var(--blue)">Surcharge q = 20 kN/mÂ²</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="105" y1="42" x2="115" y2="42"/><line x1="105" y1="186" x2="115" y2="186"/><line x1="110" y1="42" x2="110" y2="186"/><polygon points="110,42 107.5,47 112.5,47" fill="var(--ink-muted)" stroke="none"/><polygon points="110,186 107.5,181 112.5,181" fill="var(--ink-muted)" stroke="none"/></g><text x="72" y="117.5" text-anchor="start" font-size="9" font-weight="600" fill="var(--ink-muted)">H=5.5m</text>
-    <g stroke="var(--ink-muted)" stroke-width="1"><line x1="126" y1="219" x2="126" y2="229"/><line x1="373" y1="219" x2="373" y2="229"/><line x1="126" y1="224" x2="373" y2="224"/><polygon points="126,224 131,221.5 131,226.5" fill="var(--ink-muted)" stroke="none"/><polygon points="373,224 368,221.5 368,226.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="225.5" y="217" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="249.5" y="227.5" text-anchor="middle" font-size="9" font-weight="600" fill="var(--ink-muted)">B = 3.40 m (0.85 | 0.45 | 2.10)</text>
+    <text x="290" y="16" text-anchor="middle" font-size="12.2" font-weight="700" fill="var(--blue)">Surcharge q = 20 kN/mÂ²</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="105" y1="42" x2="115" y2="42"/><line x1="105" y1="186" x2="115" y2="186"/><line x1="110" y1="42" x2="110" y2="186"/><polygon points="110,42 107.5,47 112.5,47" fill="var(--ink-muted)" stroke="none"/><polygon points="110,186 107.5,181 112.5,181" fill="var(--ink-muted)" stroke="none"/></g><text x="72" y="117.5" text-anchor="start" font-size="11.5" font-weight="600" fill="var(--ink-muted)">H=5.5m</text>
+    <g stroke="var(--ink-muted)" stroke-width="1.3"><line x1="126" y1="219" x2="126" y2="229"/><line x1="373" y1="219" x2="373" y2="229"/><line x1="126" y1="224" x2="373" y2="224"/><polygon points="126,224 131,221.5 131,226.5" fill="var(--ink-muted)" stroke="none"/><polygon points="373,224 368,221.5 368,226.5" fill="var(--ink-muted)" stroke="none"/></g><rect x="225.5" y="217" width="48" height="14" fill="var(--bg-elevated)" opacity="0.88"/><text x="249.5" y="227.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink-muted)">B = 3.40 m (0.85 | 0.45 | 2.10)</text>
   </g>
   <g data-step="2" data-hotspot="thrust" data-title="Rankine Active Earth Pressure (Ka = 1/3)" data-desc="Rectangular surcharge pressure Pa1 = 36.67 kN; Triangular soil pressure Pa2 = 90.75 kN. Total Pa = 127.42 kN; Mo = 267.19 kNÂ·m.">
     <rect x="394" y="42" width="28" height="144" fill="var(--blue-soft)" stroke="var(--blue)" stroke-width="1.5"/>
     <polygon points="422,42 422,186 488,186" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8"/>
     <line x1="422" y1="114" x2="380" y2="114" stroke="var(--blue)" stroke-width="2" marker-end="url(#arr-blue)"/>
     <line x1="472" y1="142" x2="380" y2="142" stroke="var(--accent)" stroke-width="2.4" marker-end="url(#arr-accent)" class="anim-flow"/>
-    <text x="495" y="116" font-size="9.5" font-weight="700" fill="var(--blue)">Pa1 = 36.7 kN (H/2)</text>
-    <text x="495" y="146" font-size="9.5" font-weight="700" fill="var(--accent)">Pa2 = 90.8 kN (H/3)</text>
-    <text x="495" y="166" font-size="10" font-weight="700" fill="var(--ink)">Total Pa = 127.4 kN</text>
+    <text x="495" y="116" font-size="11.8" font-weight="700" fill="var(--blue)">Pa1 = 36.7 kN (H/2)</text>
+    <text x="495" y="146" font-size="11.8" font-weight="700" fill="var(--accent)">Pa2 = 90.8 kN (H/3)</text>
+    <text x="495" y="166" font-size="12.2" font-weight="700" fill="var(--ink)">Total Pa = 127.4 kN</text>
   </g>
   <g data-step="3" data-hotspot="stab" data-title="Stability & Shear Key Check" data-desc="Î£W = 309.02 kN, Î£MR = 653.04 kNÂ·m. FOS_OT = 2.44 (>1.55 âœ“). FOS_slide = 1.09 (<1.5 -> Needs Shear Key!).">
     <rect x="494" y="24" width="170" height="72" rx="7" fill="var(--bg-elevated)" stroke="var(--border)"/>
-    <text x="506" y="44" font-size="10" font-weight="700" fill="var(--ok)">FOS_OT = 2.44 (&gt; 1.55 âœ“)</text>
-    <text x="506" y="64" font-size="10" font-weight="700" fill="var(--accent)">FOS_slide = 1.09 (&lt; 1.5!)</text>
-    <text x="506" y="83" font-size="9.5" fill="var(--ink-muted)">â†’ Add Passive Shear Key</text>
+    <text x="506" y="44" font-size="12.2" font-weight="700" fill="var(--ok)">FOS_OT = 2.44 (&gt; 1.55 âœ“)</text>
+    <text x="506" y="64" font-size="12.2" font-weight="700" fill="var(--accent)">FOS_slide = 1.09 (&lt; 1.5!)</text>
+    <text x="506" y="83" font-size="11.8" fill="var(--ink-muted)">â†’ Add Passive Shear Key</text>
   </g>
   <g data-step="4" data-hotspot="sbp" data-title="Trapezoidal Soil Bearing Pressure" data-desc="e = 0.451 m < B/6 (0.567 m). q_max = 163.2 kN/mÂ² (< 207 kN/mÂ² gross SBC âœ“), q_min = 18.5 kN/mÂ².">
     <polygon points="126,238 373,238 373,244 126,256" fill="var(--teal-soft)" stroke="var(--teal)" stroke-width="1.8"/>
-    <text x="494" y="220" font-size="10" font-weight="700" fill="var(--teal)">q_max = 163.2 kN/mÂ² (Toe âœ“)</text>
-    <text x="494" y="238" font-size="10" font-weight="700" fill="var(--teal)">q_min = 18.5 kN/mÂ² (Heel)</text>
+    <text x="494" y="220" font-size="12.2" font-weight="700" fill="var(--teal)">q_max = 163.2 kN/mÂ² (Toe âœ“)</text>
+    <text x="494" y="238" font-size="12.2" font-weight="700" fill="var(--teal)">q_min = 18.5 kN/mÂ² (Heel)</text>
   </g>
 </svg>
           </div>
@@ -3212,6 +3289,21 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
   <script src="./tos-story.js?v=20261209j" defer></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'theory-of-structures' });
+    (function () {
+      var KEY = 'tos_layout_mode';
+      var btns = document.querySelectorAll('.hoa-layout-btn[data-hoa-layout]');
+      function applyLayout(mode) {
+        var m = mode === 'grid' ? 'grid' : 'split';
+        document.body.classList.toggle('hoa-layout-split', m === 'split');
+        document.body.classList.toggle('hoa-layout-grid', m === 'grid');
+        btns.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-hoa-layout') === m); });
+        try { localStorage.setItem(KEY, m); } catch (e) {}
+      }
+      var saved = 'split';
+      try { saved = localStorage.getItem(KEY) || 'split'; } catch (e) {}
+      applyLayout(saved);
+      btns.forEach(function (b) { b.addEventListener('click', function () { applyLayout(b.getAttribute('data-hoa-layout')); }); });
+    })();
   </script>
 </body>
 </html>

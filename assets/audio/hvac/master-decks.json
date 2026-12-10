@@ -1,0 +1,1048 @@
+{
+  "hvac-deck-01": {
+    "id": "hvac-deck-01",
+    "title": "Deck 01 · Psychrometrics, Human Thermal Comfort & VCR / VAM Cycles",
+    "covers": "Ch.1 · HVAC-Q02, Q03 | 6 ASHRAE 55 Comfort Parameters · Psychrometric Chart · 4-Stage VCR Cycle · COP & VAM",
+    "segments": [
+      {
+        "img": "./assets/img/diagrams/hvac-diag-psychrometric-chart.png",
+        "caption": "ASHRAE 55 — Six Parameters of Human Thermal Comfort (4 Environmental + 2 Personal)",
+        "examFact": "6 Comfort Parameters: DBT (°C), MRT (°C), RH (40–60%), Air Velocity (0.15–0.25 m/s), Metabolic Rate (met), Clothing (clo).",
+        "tableId": "hvac-tbl-q03-comfort",
+        "tableLabel": "6 ASHRAE 55 Comfort Parameters",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Welcome to AR 5.04 Master Deck One, covering Chapter One, HVAC-Q02, and HVAC-Q03 on Human Thermal Comfort, Psychrometrics, and Refrigeration Cycles. Start with the classic ten-mark exam question in Q03a: what determines human thermal comfort? Never stop at temperature and humidity! ASHRAE Standard 55 defines exactly six parameters—four environmental and two personal. Look at rows one to four in the table: first, Dry-Bulb Temperature, measured in degrees Celsius, kept around twenty-three to twenty-six degrees in Indian summers; second, Mean Radiant Temperature, measured with a black globe thermometer to capture radiant heat from hot roofs and glazing; third, Relative Humidity, maintained between forty and sixty percent; and fourth, Indoor Air Velocity, held around 0.15 to 0.25 meters per second so air feels fresh without creating a cold draft."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-psychrometric-processes.png",
+        "caption": "Personal Comfort Factors (met & clo) and Reading the Psychrometric Chart Axes",
+        "examFact": "1 met = 58.2 W/m² (~105 W seated adult); 1 clo = 0.155 m²·K/W. X-axis = DBT; Right Y-axis = Specific Humidity (g/kg).",
+        "tableId": "hvac-tbl-q03-comfort",
+        "tableLabel": "Personal Comfort & Metabolic Heat",
+        "highlightRows": [
+          5,
+          6
+        ],
+        "tableId2": "hvac-tbl-ch2-metabolic",
+        "tableLabel2": "Occupant Sensible/Latent Split",
+        "highlightRows2": [
+          1,
+          2,
+          3
+        ],
+        "text": "Now inspect rows five and six for the two personal parameters: Metabolic Rate, measured in met where one met equals 58.2 watts per square meter of body surface—roughly 105 to 130 watts for a seated office worker—and Clothing Insulation, measured in clo where one clo equals 0.155 square meter Kelvin per watt, like a full business suit compared to 0.5 clo for light summer wear. In Q03c, you must label the Psychrometric Chart cleanly: the horizontal X-axis is Dry-Bulb Temperature; the vertical right-hand Y-axis is Specific Humidity or Humidity Ratio in grams of moisture per kilogram of dry air; the curved upper left boundary is the one-hundred-percent Relative Humidity Saturation Line where Dew Point lives; and the diagonal lines sloping up and left represent Wet-Bulb Temperature and Enthalpy."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-psychrometric-processes.png",
+        "caption": "8 Psychrometric Processes — Sensible Heating/Cooling vs Dehumidification",
+        "examFact": "Horizontal movement = Pure Sensible ΔT; Vertical movement = Pure Latent Δω; Cooling + Dehumidifying = Down & Left.",
+        "tableId": "hvac-tbl-rev-hvac",
+        "tableLabel": "Psychrometric & Comfort Formulas",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "text": "Look at the eight directional arrows on the psychrometric process diagram—this single visual unlocks all air-conditioning physics. Moving horizontally left or right changes Dry-Bulb Temperature without adding or removing a single gram of water vapour—that is pure Sensible Cooling or Sensible Heating. Moving vertically up or down changes moisture content without changing temperature—pure Humidification or Dehumidification. In a hot-humid Indian monsoon climate like Mumbai or Chennai, an AHU cooling coil chilled to seven degrees Celsius sits below the air's Dew Point, pulling the air diagonally down and to the left: simultaneous Cooling and Dehumidification! Conversely, an evaporative desert cooler in dry Delhi summer moves air diagonally up and left along a constant Wet-Bulb line, trading sensible heat for latent moisture."
+      },
+      {
+        "img": "./assets/img/diagrams/hvac-diag-vcr-cycle.png",
+        "caption": "HVAC-Q02 — Vapour Compression Refrigeration (VCR) Circuit & 4 Core Components",
+        "examFact": "4 Components in order: (1) Compressor → (2) Condenser → (3) Expansion Valve → (4) Evaporator.",
+        "tableId": "hvac-tbl-q02-stages",
+        "tableLabel": "4-Stage VCR Phase & P-T Table",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "text": "Turn now to HVAC-Q02, asked across 2019, 2023, 2024, and the 12.5-mark December 2025 paper: the Vapour Compression Refrigeration cycle, or VCR. Heat naturally flows from hot to cold, so to pump heat out of a twenty-four-degree room into forty-two-degree outdoor air, we circulate a phase-change refrigerant around a closed four-component loop. Follow stages one and two in the diagram and table: first, the Compressor sucks in low-pressure, low-temperature saturated vapour from the evaporator and compresses it mechanically, spiking both its pressure and temperature into hot superheated vapour. Second, that hot high-pressure gas enters the Condenser coils outside, where outdoor air or cooling-tower water strips away its latent heat, condensing the gas into a warm, high-pressure liquid."
+      },
+      {
+        "img": "./assets/img/diagrams/hvac-diag-vcr-cycle.png",
+        "caption": "Expansion Valve Throttling & Evaporator Latent Heat Absorption (States 3 → 4 → 1)",
+        "examFact": "Exam Trap: Exiting the Expansion Valve (State 4) is a cold low-pressure TWO-PHASE wet mixture (~20% flash gas + 80% liquid)!",
+        "tableId": "hvac-tbl-q02-stages",
+        "tableLabel": "Expansion & Evaporator Stages",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "text": "Watch what happens next at stage three—the Expansion Valve or capillary metering device. As warm high-pressure liquid squeezes through a tiny throttling orifice, its pressure plummets instantaneously! Part of the liquid flashes into vapour, chilling the remaining refrigerant down to around two to five degrees Celsius. Memorize this December 2025 exam trap: refrigerant leaving the expansion valve is NOT pure liquid—it is a cold, low-pressure two-phase liquid-vapour mixture! Finally, in stage four, this icy wet mixture enters the indoor Evaporator coil. Warm room air or return chilled water flows over the fins, boiling the liquid refrigerant completely back into a low-pressure vapour and absorbing massive latent heat of vaporization before returning to the compressor."
+      },
+      {
+        "img": "./assets/img/hvac/photos/chiller-plant.jpg",
+        "caption": "Ton of Refrigeration (1 TR = 3.517 kW), COP & Condenser Heat Rejection",
+        "examFact": "1 TR = 3.517 kW = 12,000 BTU/hr. COP = Q_evap / W_comp. Condenser rejects Q_cond = Q_evap + W_comp (~1.24 TR per TR)!",
+        "tableId": "hvac-tbl-q02-cop",
+        "tableLabel": "VCR Tonnage, COP & Heat Rejection",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Lock in the three thermodynamic equations in Table Q02-COP so you earn full marks on analytical VCR questions. First, one Ton of Refrigeration—one TR—is the cooling rate produced by melting one short ton of pure ice at zero degrees Celsius in twenty-four hours, equal to 12,000 BTU per hour or 3.517 kilowatts. Second, Coefficient of Performance, COP, equals desired cooling effect Q_evap divided by compressor electrical input W_comp. A water-cooled centrifugal chiller achieves a COP around 4.2 to 5.5, needing only 0.65 to 0.85 kilowatts per TR, whereas an air-cooled chiller sits near COP 2.8 to 3.2. Third, by conservation of energy, the Condenser and Cooling Tower must reject Q_evap PLUS W_comp—roughly 435 kilowatts, or 124 TR of heat, for every 100 TR chiller!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-vcr-vs-vam.png",
+        "caption": "Vapour Compression (VCRS) vs. Vapour Absorption (VAM) Refrigeration",
+        "examFact": "VAM replaces mechanical Compressor with Absorber + Pump + Generator driven by waste steam/solar heat (LiBr–Water).",
+        "tableId": "hvac-tbl-ch1-vcr-vam",
+        "tableLabel": "VCRS vs VAM Comparison",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "text": "Compare mechanical VCRS with Vapour Absorption Machines, or VAM, shown in the schematic and Chapter One table. VAM keeps the exact same Condenser, Expansion Valve, and Evaporator, but completely eliminates the electricity-hungry mechanical compressor! Instead, it uses a thermal compression assembly—an Absorber, a tiny liquid solution pump, and a heat-driven Generator—typically running on a Lithium Bromide salt absorbent with pure water as the refrigerant. Even though VAM has a lower thermal COP of 0.7 to 1.4 compared to VCRS's 3.0 to 5.5, VAM runs silently with almost zero vibration on waste industrial steam, cogeneration exhaust, or solar thermal collectors—making it ideal for large hospital campuses and green district-cooling plants."
+      },
+      {
+        "img": "./assets/img/diagrams/hvac-diag-absorption-chiller.png",
+        "caption": "Deck 01 Exam Checklist — Sketching VCR, VAM & Psychrometric Comfort Zone",
+        "examFact": "Draw 2 diagrams for Q02/Q03: (1) 4-box VCR loop with High-P vs Low-P dashed divider, (2) Psychrometric Comfort Zone (23–26°C, 40–60% RH).",
+        "tableId": "hvac-tbl-q02-stages",
+        "tableLabel": "Final VCR Phase Verification",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Before moving to Deck Two, lock in your two high-scoring exam sketches for Q02 and Q03. Whenever asked about the refrigeration cycle, draw the four-box loop with a diagonal dashed line splitting the High-Pressure side—Condenser and discharge line—from the Low-Pressure side—Evaporator and suction line—and write the pressure, temperature, and phase state on all four legs. And whenever asked about thermal comfort, sketch the shoe-shaped Psychrometric Chart outline, label DBT on the horizontal axis and humidity ratio on the right vertical axis, and shade the central ASHRAE Comfort Polygon between twenty-three and twenty-six degrees Celsius and forty to sixty percent Relative Humidity."
+      }
+    ]
+  },
+  "hvac-deck-02": {
+    "id": "hvac-deck-02",
+    "title": "Deck 02 · AC System Typologies, Chiller Plants & Low-Side AHU Distribution",
+    "covers": "Ch.2 · HVAC-Q01a, Q01b, Q01c | Window/Split/VRF/Package vs Chilled Water · 4 Chiller Plant Loops · Low-Side AHU/FCU",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-hvac-systems-compare.png",
+        "caption": "HVAC-Q01a — Definition of Full Air Conditioning & 4 System Classifications",
+        "examFact": "True AC simultaneously controls 4 variables: Temperature, Relative Humidity, Air Filtration/Purity, and Air Velocity/Ventilation.",
+        "tableId": "hvac-tbl-q01-types",
+        "tableLabel": "Classification of AC Systems",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "text": "Welcome to Deck Two, covering Chapter Two and all fifteen-plus marks of HVAC-Q01 on Air-Conditioning System Typologies, Central Chiller Plants, and Low-Side Distribution. Start with the foundational definition in Q01a: true Air Conditioning is never just cooling! It is the simultaneous control of four indoor parameters—temperature, relative humidity, air cleanliness through filtration, and air motion plus fresh-air ventilation. Look at the five system families in Table Q01-Types: unitary Window and Split DX units for single rooms from 0.75 to 3 TR; Cassette and Ductable Package DX units from 5 to 25 TR for showrooms and restaurants; Variable Refrigerant Flow or VRF systems from 8 to 80-plus TR for multi-zone offices; and Central Chilled-Water Plants above 100 TR for hospitals, malls, airports, and high-rise towers."
+      },
+      {
+        "img": "./assets/img/hvac/photos/vrf-outdoor-unit.jpg",
+        "caption": "Direct Expansion (DX) & VRF / VRV Systems — Architectural Space & Pipe Limits",
+        "examFact": "VRF varies inverter compressor speed & refrigerant flow per indoor FCU; zero bulky shafts, up to ~150 m copper pipe run.",
+        "tableId": "hvac-tbl-ch2-systems",
+        "tableLabel": "Architectural Impact of HVAC Systems",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "text": "Understand why architects choose VRF—Variable Refrigerant Flow, also called VRV—for mid-sized commercial buildings and boutique hotels where floor-to-floor height is tight. In a VRF system, roof or balcony inverter-driven outdoor condenser modules pump refrigerant directly through slim insulated copper pipes up to 150 meters long to dozens of individual ceiling-cassette or concealed-duct indoor units. Each room's electronic expansion valve meters only the exact refrigerant mass flow that zone needs, giving independent zone temperature control without large vertical sheet-metal duct shafts or a basement chiller room! However, ASHRAE Standard 15 restricts huge refrigerant charges inside tiny bedrooms, and VRF cannot match the long-distance efficiency of chilled water in supertall complexes."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-chiller-ahu-plant.png",
+        "caption": "HVAC-Q01b (15 Marks) — Central Water-Cooled Chiller Plant & Its 4 Coupled Loops",
+        "examFact": "4 Chiller Plant Loops: (1) Internal Refrigerant, (2) Chilled Water 7°C→12°C, (3) Condenser Water 32°C→37°C, (4) AHU Air Loop.",
+        "tableId": "hvac-tbl-q01-loops",
+        "tableLabel": "4 Simultaneous Chiller Plant Loops",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Now master the fifteen-mark flagship essay in Q01b: explain the complete working of a Central Water-Cooled Chiller Plant! Look at the schematic and Table Q01-Loops—the secret to writing an effortless fifteen-mark answer is breaking the plant into four coupled heat-transfer loops passing heat outward like a relay race. Loop One is the sealed internal VCR Refrigerant Loop inside the basement chiller barrel itself, boiling in the chiller's shell-and-tube evaporator and condensing in its water-cooled condenser. Loop Two is the closed Chilled-Water Loop: primary and secondary pumps push chilled water out of the evaporator at seven degrees Celsius up insulated risers to AHUs and FCUs on every floor, returning warmed to twelve degrees Celsius."
+      },
+      {
+        "img": "./assets/img/hvac/photos/cooling-tower.jpg",
+        "caption": "Condenser-Water Loop (32°C → 37°C) & Induced-Draft Rooftop Cooling Tower",
+        "examFact": "Cooling Tower cools condenser water by ~5 K via evaporative latent heat, approaching outdoor Wet-Bulb Temperature (within 3–4°C approach).",
+        "tableId": "hvac-tbl-q01-loops",
+        "tableLabel": "Condenser & Cooling Tower Loop",
+        "highlightRows": [
+          3
+        ],
+        "text": "Follow Loop Three out of the basement up to the terrace: the open Condenser-Water Loop! Condenser water enters the chiller's condenser bundle at around thirty-two degrees Celsius, picks up both the building's cooling load and the compressor's heat, and leaves at thirty-seven degrees Celsius. Condenser pumps send this warm water to the top of the rooftop Induced-Draft Cooling Tower, where nozzles spray it down over PVC fill packs while an axial top fan pulls outdoor air upward. Roughly one to two percent of the water evaporates, rejecting massive latent heat to the atmosphere and cooling the remaining water back down to thirty-two degrees—approaching within three to four degrees of the outdoor Wet-Bulb Temperature! Always provide a make-up water tank to replace evaporation, drift, and blowdown losses."
+      },
+      {
+        "img": "./assets/img/diagrams/hvac-diag-ahu-schematic.png",
+        "caption": "Air-Cooled vs. Water-Cooled Chillers & Plant Room Spatial Planning",
+        "examFact": "Water-cooled chiller: basement plant (0.65–0.85 kW/TR) + cooling tower. Air-cooled chiller: open roof deck (1.1–1.3 kW/TR), zero tower water.",
+        "tableId": "hvac-tbl-ch2-systems",
+        "tableLabel": "Central Plant Spatial Allocation",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "text": "Contrast water-cooled and air-cooled chillers when advising a client. Water-cooled centrifugal or screw chillers sit in an acoustically isolated basement plant room taking roughly four to six percent of gross building area with 4.5-meter clear headroom, achieving superior energy efficiency because water transfers heat far better than hot summer air. Air-cooled chillers sit directly on an open roof or podium deck with giant condenser fans blowing outdoor air across finned coils—eliminating cooling towers, condenser pumps, and make-up water entirely, which is ideal in water-scarce regions like Rajasthan, at the cost of higher electricity draw per TR."
+      },
+      {
+        "img": "./assets/img/diagrams/hvac-diag-ahu-schematic.png",
+        "caption": "HVAC-Q01c — 'Low-Side' HVAC Layout: AHU Internal Anatomy & Air Distribution",
+        "examFact": "High-Side = Chiller + Pumps + Cooling Tower (produces cold water). Low-Side = AHU + FCU + Ducts + VAV + Diffusers (conditions air).",
+        "tableId": "hvac-tbl-q01-loops",
+        "tableLabel": "Loop 4 · Low-Side Air Distribution",
+        "highlightRows": [
+          4
+        ],
+        "text": "Examine HVAC-Q01c on the Low-Side of an HVAC system. In professional MEP terminology, the High-Side generates chilled water in the plant room, while the Low-Side distributes conditioned air across occupied floors! Trace the air path inside the Air Handling Unit schematic from left to right: return air from the ceiling plenum mixes with filtered fresh outdoor air in the Mixing Box; passes through Pre-Filters and fine Bag or HEPA Filters; crosses the six-row copper Chilled-Water Cooling Coil with its condensate drain pan below; and gets pushed by a centrifugal Supply Fan into insulated galvanized-iron Supply Ducts."
+      },
+      {
+        "img": "./assets/img/hvac/photos/ahu-ductwork.jpg",
+        "caption": "CAV vs. VAV Ducted Distribution, FCUs, Fire Dampers & Ceiling Void Coordination",
+        "examFact": "AHU serves large multi-zone floors via ducts + VAV boxes (~400 CFM/TR). FCU serves individual hotel rooms/cabins locally with chilled-water pipes.",
+        "tableId": "hvac-tbl-q01-types",
+        "tableLabel": "AHU vs FCU & VRF Comparison",
+        "highlightRows": [
+          3,
+          4,
+          5
+        ],
+        "text": "Distinguish an AHU from a Fan Coil Unit, or FCU, in your ceiling coordination notes! An AHU sits in a dedicated service room on each floor—typically fifteen to twenty-five square meters—pushing around 400 cubic feet per minute per TR through supply ducts, Variable Air Volume VAV terminal boxes, and ceiling supply diffusers, with motorized Fire and Smoke Dampers wherever a duct pierces a two-hour fire compartment wall. By contrast, an FCU is a compact local blower-and-coil unit tucked above a hotel room bathroom false ceiling, served only by four-pipe chilled-water and condensate lines plus a small treated Fresh-Air AHU duct—preventing odour or pathogen cross-contamination between guest rooms!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-chiller-ahu-plant.png",
+        "caption": "Deck 02 Summary — The 15-Mark Chiller Plant + Low-Side Master Diagram",
+        "examFact": "Label exact temps on your Q01b sketch: Chilled Water 7°C supply / 12°C return; Condenser Water 32°C in / 37°C out; Supply Air 13–14°C.",
+        "tableId": "hvac-tbl-q01-loops",
+        "tableLabel": "Complete 4-Loop Temp Checklist",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "To wrap up Deck Two, look at the master chiller-and-AHU schematic one last time. If Q01b appears for fifteen marks, draw the Basement Chiller at bottom-left, the Rooftop Cooling Tower at top-left, and the Floor AHU plus Conditioned Room on the right—and write the exact three temperature pairs on the pipes and ducts: seven-degree supply and twelve-degree return on the Chilled-Water loop, thirty-seven-degree out and thirty-two-degree back on the Condenser-Water loop, and thirteen-degree supply air entering the room to hold twenty-four degrees Celsius at fifty percent RH. Those exact engineering temperatures guarantee top marks!"
+      }
+    ]
+  },
+  "hvac-deck-03": {
+    "id": "hvac-deck-03",
+    "title": "Deck 03 · Building Cooling Loads, U-Value / SHGC & Worked Load Numericals",
+    "covers": "Ch.2 · HVAC-Q04, Q05a, Q05b, Q05c | External vs Internal vs Ventilation Loads · U-Value & SHGC · 3 Full Worked Numericals",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png",
+        "caption": "HVAC-Q04a & Q04d — Three Main Load Categories: External, Internal & Ventilation",
+        "examFact": "Envelope conduction & solar glass gains are 100% SENSIBLE. Occupants & outdoor fresh air/infiltration carry BOTH Sensible + Latent heat!",
+        "tableId": "hvac-tbl-q04-loads",
+        "tableLabel": "3 Cooling Load Categories & Equations",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Welcome to Deck Three, covering HVAC-Q04 and all three compulsory HVAC cooling-load numericals in HVAC-Q05 from December 2023, 2024, and 2025! Start with Q04a and Q04d: every watt of heat that an air-conditioning plant must remove falls into three clear buckets shown in the diagram and Table Q04-Loads. Bucket One is External Envelope Load—conductive heat through opaque walls, roofs, and glass, plus direct and diffuse solar radiation streaming through windows, all of which are one-hundred-percent Sensible heat. Bucket Two is Internal Gain—lights and computers adding sensible heat, plus human occupants adding both sensible body heat and latent sweat/respiration vapour. Bucket Three is Outdoor Ventilation and Infiltration air, bringing both hot dry-bulb sensible load and humid monsoon latent load onto the AHU coil."
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png",
+        "caption": "HVAC-Q04c — U-Value (Thermal Transmittance) vs. SHGC (Solar Heat Gain Coefficient)",
+        "examFact": "U-Value = 1 / R_total (W/m²·K, conduction driven by ΔT). SHGC = 0 to 1 ratio (solar radiation admitted through glazing, independent of ΔT).",
+        "tableId": "hvac-tbl-q04-loads",
+        "tableLabel": "Conduction (U) vs Solar Glazing (SHGC)",
+        "highlightRows": [
+          1
+        ],
+        "tableId2": "hvac-tbl-ch2-thumbs",
+        "tableLabel2": "Preliminary TR Thumb Rules",
+        "highlightRows2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Nail the ten-mark short notes in Q04c comparing U-Value and SHGC! U-Value, or overall thermal transmittance measured in watts per square meter Kelvin, is the reciprocal of total thermal resistance R across all wall or roof layers including indoor and outdoor air films—governing conductive heat flow Q equals U times Area times delta-T. ECBC prescribes low roof U-values around 0.20 to 0.33 watts per square meter Kelvin using XPS or polyurethane insulation. By contrast, SHGC—Solar Heat Gain Coefficient—is a dimensionless fraction from zero to one measuring how much incident solar radiation passes through a window both directly and by absorbed inward re-radiation. Double low-E spectrally selective glazing drops SHGC to 0.25 while keeping high Visible Light Transmittance!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-nptel-fig35-2.png",
+        "caption": "HVAC-Q04b — 7-Step Architectural Procedure for Sizing a Building HVAC System",
+        "examFact": "Room Sensible Heat Factor RSHF = RSH / (RSH + RLH); Supply Airflow CFM = RSH / [1.08 × (T_room − T_supply)]; TR = Total W / 3517.",
+        "tableId": "hvac-tbl-rev-hvac",
+        "tableLabel": "Psychrometric Airflow & Tonnage",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "In Q04b, write the HVAC sizing procedure as a crisp seven-step sequence: Step One, establish outdoor summer design DBT/WBT from climatic tables and indoor target conditions like twenty-four degrees and fifty percent RH. Step Two, zone the floor plate by orientation, perimeter glazing vs interior core, and occupancy schedule. Step Three, calculate External Envelope sensible loads using CLTD and SHGC. Step Four, sum Internal sensible and latent loads from occupants, lighting density, and plug equipment. Step Five, compute fresh-air Ventilation and door Infiltration sensible and latent loads per ASHRAE 62.1, accounting for coil bypass factor. Step Six, size supply duct airflow CFM from Room Sensible Heat and apparatus dew point. Step Seven, divide Grand Total Heat in watts by 3,517 to get cooling tonnage TR, adding ten to fifteen percent safety margin."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png",
+        "caption": "HVAC-Q05a (Dec 2023 · 15 Marks) — Step 1: Cold-Room Transmission Load (6 × 5 × 4 m)",
+        "examFact": "Exam Trap: Walls (88 m²) & Roof (30 m²) see ΔT = 30 − 1 = 29 K, while Floor (30 m²) touches 10°C ground so ΔT = 10 − 1 = 9 K!",
+        "tableId": "hvac-tbl-q05a",
+        "tableLabel": "Dec 2023 Worked Load Table (5-a)",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Now let us solve the fifteen-mark December 2023 numerical in Q05a step by step with Table Q05a! We have an insulated cold room six meters long, five meters wide, and four meters high—giving volume V equal to 120 cubic meters, four-wall perimeter area two times six-plus-five times four equal to 88 square meters, roof area 30 square meters, and floor area 30 square meters, all with U equal to 0.28 watts per square meter Kelvin. Watch the number-one exam trap on row three: indoor air is one degree Celsius and outdoor ambient air is thirty degrees, giving delta-T equal to 29 Kelvin for walls and roof—714.56 watts and 243.60 watts—but the floor sits on ten-degree ground, so floor delta-T is ten minus one equals 9 Kelvin, giving 75.60 watts! Total steady transmission equals 1,033.76 watts, or 89,316.9 kilojoules per day."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png",
+        "caption": "HVAC-Q05a (Dec 2023) — Step 2: Lighting, Door Infiltration & Final TR Selection",
+        "examFact": "1 day = 86,400 s (1 W × 24 h = 86.4 kJ/day). Total Daily = 163,236.9 kJ/day; Peak = 2,139.32 W = 0.61 TR (+15% → 0.70 TR).",
+        "tableId": "hvac-tbl-q05a",
+        "tableLabel": "Dec 2023 Lighting, Infiltration & Total",
+        "highlightRows": [
+          4,
+          5,
+          6
+        ],
+        "text": "Complete rows four, five, and six of Q05a cleanly! Always convert both daily kilojoules and instantaneous peak watts so whichever convention the examiner checks, your sheet has the exact figure. Row four: three 100-watt lamps equal 300 watts peak when switched on; running four hours a day, daily energy is 300 times four times 3.6 equal to 4,320 kilojoules per day. Row five: door infiltration brings ten air changes per day of 120 cubic meters at two kilojoules per cubic meter degree across twenty-nine degrees—ten times 120 times two times 29 equals 69,600 kilojoules per day! Divide 69,600 kilojoules by 86.4 to get 805.56 watts average continuous infiltration load. Summing row six gives 163,236.9 kilojoules per day, and a peak power of 2,139.32 watts—dividing by 3,517 gives 0.61 TR, or 0.70 TR with fifteen percent safety!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-nptel-fig35-1.png",
+        "caption": "HVAC-Q05b (Dec 2024 · 10 Marks) — Worked 12 × 9 × 3 m Cold-Room Numerical",
+        "examFact": "Dec 2024 Data: Walls/Roof ΔT = 33 − 3 = 30 K; Floor ΔT = 10 − 3 = 7 K; Infiltration uses given V = 270 m³, 8/day, ΔT = 29 K → 3,947.3 W (1.12 TR).",
+        "tableId": "hvac-tbl-q05b",
+        "tableLabel": "Dec 2024 Worked Load Table (5-b)",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "Look at how December 2024's ten-mark Q05b repeats the exact same template with updated numbers in Table Q05b! Here the room is twelve by nine by three meters: wall area is two times twenty-one times three equal to 126 square meters, and roof and floor are 108 square meters each. Read the prompt carefully: ambient is 33 degrees and internal is 3 degrees, so walls and roof use delta-T equal to 30 Kelvin—giving 1,058.40 and 907.20 watts—while the ten-degree ground gives floor delta-T equal to 7 Kelvin, or 211.68 watts, totaling 2,177.28 watts of transmission! Four 80-watt lamps for six hours add 320 watts peak or 6,912 kilojoules per day, and eight air changes of the specified 270 cubic meters at twenty-nine degrees add 125,280 kilojoules per day or 1,450 watts—giving 3,947.28 watts peak, equal to 1.12 TR!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-nptel-fig35-2.png",
+        "caption": "HVAC-Q05c (Dec 2025 · 12.5 Marks) — Full Office Envelope, Solar, People & Fresh-Air Table",
+        "examFact": "Office Load Summation: Conduction + Solar Glazing + Occupants (Sensible & Latent) + Lights/Equipment + Fresh Air CFM → Total TR.",
+        "tableId": "hvac-tbl-q05c",
+        "tableLabel": "Dec 2025 Full Office Load Table (5-c)",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "text": "Now inspect Table Q05c for the 12.5-mark December 2025 commercial building cooling-load numerical! Unlike a cold storage box, an occupied architectural office includes glazed windows, people, computers, and mechanical fresh-air ventilation. Walk down the eleven rows of Table Q05c: compute opaque wall and roof conduction using U times Area times CLTD; add window solar gain through glazing using Area times SHGC times solar intensity; add internal sensible heat from LED lighting and computers; split occupant heat into sensible watts per person and latent watts per person; and finally add sensible and latent outdoor fresh-air ventilation loads! Summing all watts and dividing by 3,517 converts any architectural room program cleanly into plant tonnage TR."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-cooling-load-components.png",
+        "caption": "Passive Architectural Strategies to Cut HVAC Cooling Loads Before Mechanical Sizing",
+        "examFact": "Always add 3 passive architectural reductions in 10–15M answers: WWR <= 30–40% + shading, roof XPS insulation, and Enthalpy Heat Recovery Wheel.",
+        "tableId": "hvac-tbl-ch2-thumbs",
+        "tableLabel": "Benchmark Occupancy Tonnage Density",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Close every HVAC load answer like an architect, not just a calculator: add three lines explaining how passive building design slashes peak TR before sizing chillers! First, orient long facades North–South, keep Window-to-Wall Ratio under thirty to forty percent, and shade East/West glass with external fins and double low-E glazing. Second, insulate the roof slab—which receives the fiercest overhead summer sun—with extruded polystyrene and cool high-albedo tiles. Third, pass exhaust air and incoming hot-humid fresh air through a rotary Enthalpy Heat Recovery Wheel inside the AHU to pre-cool and dehumidify ventilation air by sixty to seventy percent!"
+      }
+    ]
+  },
+  "hvac-deck-04": {
+    "id": "hvac-deck-04",
+    "title": "Deck 04 · Circulation Systems, Escalators, Travellators & Automated Parking",
+    "covers": "Ch.3–4 · HVAC-Q06, Q07 | Vertical vs Horizontal Transport · 30° Escalator Truss · 0–12° Travellators · Automated Parking Basements",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-escalator-travellator.png",
+        "caption": "HVAC-Q06 — Vertical, Inclined & Horizontal Mechanical Transport Systems in Buildings",
+        "examFact": "Batch discrete vertical = Lifts (high speed, tall rise). Continuous high-flow = Escalators (30°–35°, 4,500–9,000 p/hr) & Travellators (0°–12°).",
+        "tableId": "hvac-tbl-q06-transport",
+        "tableLabel": "Mechanical Transport Systems Matrix",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Welcome to Deck Four, launching Section Two on Mechanical Mobility and covering Chapters Three and Four alongside HVAC-Q06 and HVAC-Q07! In Q06a and Q06b, classify building circulation systems by both axis and flow continuity in Table Q06-Transport. Passive elements—ramps at 1 in 12 gradient, corridors, and staircases—handle short daily movement and mandatory emergency egress. For powered mechanical circulation, Elevators operate as discrete vertical batch vehicles serving mid- to supertall cores at one to ten meters per second, whereas Escalators and Travellators operate as continuous endless-loop conveyors moving massive crowds of 4,500 to 9,000 passengers per hour with zero waiting interval!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-escalator-travellator.png",
+        "caption": "Escalator Anatomy & NBC 2016 Part 8 Sec 5B Structural Planning Rules",
+        "examFact": "Escalator Standard Angle = 30° (35° only <= 6 m rise @ 0.5 m/s). Step widths = 600 / 800 / 1000 mm; Upper/Lower pit ~1.1–1.3 m; Clear headroom >= 2.30 m.",
+        "tableId": "hvac-tbl-ch4-escalators",
+        "tableLabel": "NBC Escalator Widths & Capacities",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Inspect the escalator structural truss section in the drawing and Table Ch4-Escalators—this is what earns full marks on Q06c! An escalator is a self-contained structural steel truss spanning between floor slab edge beams at a standard inclination of thirty degrees—thirty-five degrees is permitted only when vertical rise does not exceed six meters and speed stays at 0.50 meters per second. Notice the three standard step widths: 600 millimeters for single-file low traffic, 800 millimeters, and 1,000 millimeters—the commercial mall and metro standard allowing a passenger to stand beside luggage, requiring an overall floor cutout width around 1.60 meters. Always show the 1.2-meter upper drive-machine pit, lower tension-carriage pit, comb plates, moving handrails synchronized with step chains, and 2.3-meter minimum vertical headroom!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/escalator-travellator.jpg",
+        "caption": "Escalator Spatial Configurations (Parallel, Criss-Cross / Scissor) & Fire Safety",
+        "examFact": "Exam Rule: Escalators & Travellators NEVER count as fire-egress staircases! Void openings require drop fire curtains or draft-stop + sprinklers.",
+        "tableId": "hvac-tbl-ch4-escalators",
+        "tableLabel": "Escalator Throughput & Truss Sizing",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "text": "In architectural atrium planning, escalators are arranged either in Parallel banks—maximizing visual drama but forcing passengers to walk around the landing—or in Criss-Cross Scissor stacks, which occupy the smallest floor footprint and let riders spiral rapidly up four or five retail levels! Remember two critical NBC Part 4 fire-safety rules whenever you place an escalator in a mall or metro concourse: first, an escalator NEVER counts toward required fire-egress staircase width; second, because stacked escalator floor cutouts act like an open smoke chimney across storeys, you must protect the slab perimeter either with automatic two-hour drop fire shutters or an eighteen-inch downward smoke draft curtain backed by closely spaced deluge-style water curtain sprinklers!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/escalator-travellator.jpg",
+        "caption": "Travellators (Moving Walks) — 0° Horizontal Piers vs. 10°–12° Supermarket Ramps",
+        "examFact": "Travellators replace stepped risers with flat grooved metal pallets/rubber belts (0°–12° max slope, 800–1400 mm wide) for airport trolleys & wheelchairs.",
+        "tableId": "hvac-tbl-q06-transport",
+        "tableLabel": "Escalator vs Travellator Comparison",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "text": "Why can you never push a wheeled airport luggage cart, baby stroller, or supermarket shopping trolley onto an escalator? Because stepped risers tip wheeled carts violently! That is why airports, railway interchanges, and multi-level hypermarkets install Travellators—also called Moving Walks or Autowalks—shown in row three. A travellator replaces stepped risers with a continuous flat grooved aluminium pallet track or tensioned steel-reinforced belt running horizontally at zero degrees across 100-to-300-meter airport concourses, or inclined up to a maximum twelve-degree slope between hypermarket levels where magnetic or mechanical trolley wheel brakes lock automatically onto the grooved pallets!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/automated-parking-lift.jpg",
+        "caption": "HVAC-Q07 — Automated & Mechanical Car Parking Lift Systems (Stacker, Puzzle & Silo)",
+        "examFact": "2-Tier Stacker needs 3.6–4.2 m clear height; 3-Tier Puzzle Parking needs 5.5–7.2 m clear height with independent 45–75 s pallet retrieval.",
+        "tableId": "hvac-tbl-q07-parking",
+        "tableLabel": "Mechanical Parking Systems Table",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Now turn to HVAC-Q07 on Automated Parking Lift Mechanisms and designing a 50-by-100-meter basement parking layout! On tight urban sites in Delhi or Mumbai where excavating four deep basements is prohibitively expensive, mechanical parking multiplies car capacity vertically inside a higher-headroom basement. Compare the three mechanisms in Table Q07-Parking: first, a Two-Post or Four-Post Hydraulic Stacker lifts one car above another inside a 3.6-to-4.2-meter clear slab height—economical for residential valet bays, though the lower car must pull out first. Second, a Puzzle Parking matrix uses an empty slot per row so motorized pallets slide horizontally and lift vertically, delivering independent retrieval of any car in 45 to 75 seconds!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/automated-parking-lift.jpg",
+        "caption": "Fully Automated Robotic Tower / Underground Silo Parking & 5,000 m² Basement Layout",
+        "examFact": "50 m × 100 m (5,000 m²) Basement Design: 6.0 m two-way drive aisles, 2.5 × 5.0 m pallet bays, ground-level entry transfer bays, 12 ACH CO exhaust.",
+        "tableId": "hvac-tbl-q07-parking",
+        "tableLabel": "Automated Tower & Fire/Ventilation Norms",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "text": "Third, in a Fully Automated Robotic Parking Vault or Vertical Silo, the driver parks inside an illuminated ground-level Transfer Cabin, steps out, locks the car, and swipes a card—an automated laser-guided shuttle lift lowers the switched-off car and combs it onto high-density steel racks in 60 to 90 seconds! Because no humans walk inside a robotic vault, aisles shrink, ramp waste disappears, lighting drops, and vehicle theft is impossible. When sketching your 50-by-100-meter basement layout in Q07, show two independent two-way 6.0-meter ramps, rows of 2.5-by-5.0-meter puzzle-stacker modules along structural column grids, two enclosed fire staircases within 30-to-45-meter travel distance, 6 to 12 ACH jet-fan carbon-monoxide exhaust ventilation, and high-hazard automatic fire sprinklers at every pallet tier!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-escalator-travellator.png",
+        "caption": "Lobby Run-Off Buffers & Queueing Space at Escalator, Travellator & Parking Landings",
+        "examFact": "Escalator Landing Buffer: minimum 2.5–3.5 m unobstructed run-off zone at top & bottom comb plates so crowds never pile up!",
+        "tableId": "hvac-tbl-rev-mobility",
+        "tableLabel": "NBC Part 8 Mobility Quick Rules",
+        "highlightRows": [
+          2,
+          3,
+          4
+        ],
+        "text": "Never forget landing buffer geometry—a continuous conveyor keeps feeding people forward even if someone stops to check their phone at the exit! NBC Part 8 Section 5B requires an unobstructed landing run-off zone of at least 2.5 to 3.5 meters clear depth in front of both top and bottom escalator comb plates, free of retail kiosks, columns, or inward-swinging doors. Similarly, automated parking transfer cabins require an off-street queueing lane holding three to five waiting cars on-site so morning and evening peak arrivals never spill back onto the public arterial road!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-escalator-travellator.png",
+        "caption": "Deck 04 Exam Sketch Checklist — Escalator Truss Section & Automated Basement Plan",
+        "examFact": "Sketch Checklist: Escalator 30° truss + 1.2 m upper/lower pits + 1000 mm steps + 2.3 m headroom; Basement 50×100 m grid + 2 ramps + 2 fire stairs.",
+        "tableId": "hvac-tbl-q06-transport",
+        "tableLabel": "Mobility Systems Final Summary",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Lock in your two exam drawings for Deck Four before moving to Elevators in Deck Five. For Q06, draw the side section of a thirty-degree escalator truss spanning floor-to-floor, labelling the upper drive machine pit, lower tension pit, comb plates, 0.9-to-1.1-meter balustrade with synchronized moving handrail, and 2.3-meter vertical headroom line. For Q07, draw the 50-by-100-meter basement rectangle with dual 6-meter entry/exit ramps, central 6-meter circulation spine, perimeter puzzle-lift banks with clear 5.5-meter slab height noted in section, CO jet fans, sump pumps, and two remote two-hour fire-rated staircases."
+      }
+    ]
+  },
+  "hvac-deck-05": {
+    "id": "hvac-deck-05",
+    "title": "Deck 05 · 7 Elevator Types, Traction vs. Hydraulic & Shaft Components",
+    "covers": "Ch.3 · HVAC-Q08, Q09 | 7 Specialized Elevator Short Notes · Traction vs Hydraulic · Lift Pit, Overhead, Machine Room & Dumbwaiter",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "HVAC-Q09c (Dec 2025 · 12.5 Marks) — Counterweighted Traction vs. Hydraulic Elevators",
+        "examFact": "Traction: Steel ropes + sheave + counterweight (~car + 45% load); serves mid- to supertall towers. Hydraulic: Oil piston underneath; max 2–6 floors (~18 m).",
+        "tableId": "hvac-tbl-q09-trac-hyd",
+        "tableLabel": "Traction vs Hydraulic Comparison",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "Welcome to Deck Five, covering HVAC-Q08 and HVAC-Q09 on Elevator Drive Systems, Shaft Anatomy, and Specialized Lift Typologies—including two 12.5-mark questions from December 2025! Start with Q09c comparing Traction and Hydraulic elevators in Table Q09-Trac-Hyd. In a Traction Elevator, high-tensile steel wire ropes pass over a grooved VVVF electric motor traction sheave, connecting the passenger cab on one side to a heavy cast-iron Counterweight on the other—sized to balance the empty car weight plus forty to fifty percent of rated passenger load! Because the motor only lifts the net unbalanced difference, traction lifts achieve high speeds from 1.0 up to 10-plus meters per second across unlimited high-rise heights. By contrast, a Hydraulic Elevator pushes the cab up from below using an oil-pressurized ram—eliminating overhead machine loads, but limiting speed to under 1.0 meter per second and rise to five or six floors."
+      },
+      {
+        "img": "./assets/img/hvac/photos/elevator-machine-room.jpg",
+        "caption": "Geared vs. Gearless vs. Machine-Room-Less (MRL) Traction Drives",
+        "examFact": "Geared traction: worm gear, 1.0–2.5 m/s (mid-rise). Gearless PM motor: 2.5–10+ m/s (high-rise). MRL: compact gearless motor inside top shaft overhead!",
+        "tableId": "hvac-tbl-q09-trac-hyd",
+        "tableLabel": "Drive Efficiency & Machine Room Location",
+        "highlightRows": [
+          2,
+          4,
+          5
+        ],
+        "text": "Distinguish the three traction variants architects specify every day: Geared Traction uses a worm-and-wheel gearbox in a rooftop machine room for 8-to-20-storey residential and office blocks running at 1.0 to 2.5 meters per second. Gearless Traction couples the drive sheave directly to a slow-turning permanent-magnet synchronous motor for smooth, whisper-quiet high-rise towers above twenty floors. And Machine-Room-Less—MRL—mounts a compact flat permanent-magnet gearless motor directly onto the guide rails inside the top shaft overhead, putting the controller cabinet beside the top-floor landing door frame so architects get a clean flat terrace skyline without a protruding rooftop machine room!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "HVAC-Q09a & Q09b — Lift Pit, Overhead Headroom & Lift Machine Room (NBC Part 8 Sec 5A)",
+        "examFact": "Lift Pit: 1.5–1.8 m waterproofed sump + oil/spring buffers + stop switch + ladder. Overhead HR: ~4.15–4.8 m. Machine Room: >= 2.3–2.5 m clear height.",
+        "tableId": "hvac-tbl-q09-shaft",
+        "tableLabel": "NBC Lift Pit, Overhead & MR Specs",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Now examine rows one, two, and three of Table Q09-Shaft for the short notes on Lift Pit and Machine Room asked in both December 2024 and December 2025! First, the Lift Pit is the reinforced-concrete tanked well extending 1.5 to 2.5 meters below the lowest landing finished floor level: it must remain bone-dry with external waterproofing, housing energy-absorbing polyurethane or spring buffers for speeds up to 1.5 meters per second and hydraulic oil buffers for higher speeds, plus a fixed steel access ladder, pit light, and red emergency maintenance stop switch. Second, the Machine Room directly above the shaft requires a structural slab supporting the traction machine, 2.3 to 2.5 meters clear height, an overhead steel I-beam hoist above a lockable floor trapdoor, mechanical exhaust or split AC holding room temperature under forty degrees Celsius, and ZERO non-lift water or drainage pipes passing through!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "HVAC-Q08b & Q08c — Conventional vs. Handicapped (Barrier-Free Accessible) Elevator",
+        "examFact": "Accessible Lift (NBC / Harmonised Guidelines): Door >= 900 mm clear, Car >= 1400 × 1400 mm (or 1100 × 1400 mm), Braille buttons @ 900–1200 mm, grab bars, mirror & voice.",
+        "tableId": "hvac-tbl-ch3-lifts",
+        "tableLabel": "NBC Lift Sizes (8P, 13P Accessible, 20P Stretcher)",
+        "highlightRows": [
+          2,
+          3,
+          5
+        ],
+        "text": "Let us cover all seven elevator short notes in HVAC-Q08 so whichever four you pick in the exam, you score ten out of ten! Compare Q08b Non-Handicapping Conventional Lifts with Q08c Handicapped Barrier-Free Elevators using Table Ch3-Lifts. A small four- or six-passenger domestic lift with a 700-millimeter door cannot admit a standard wheelchair. Under NBC 2016 and India's Harmonised Accessibility Guidelines, a Barrier-Free Accessible Lift—minimum 13-passenger capacity—mandates a clear power-operated telescopic or centre-opening door width of at least 900 millimeters, internal car dimensions of at least 1,400 by 1,400 millimeters so a wheelchair can enter and manoeuvre, stainless-steel handrails at 900 millimeters on three walls, a rear full-width mirror so wheelchair users see behind them while backing out, illuminated Braille call buttons mounted between 900 and 1,200 millimeters height, infrared door light curtains, and bilingual voice floor announcements!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "HVAC-Q08e, Q08g & Q08h — Platform Lift, Inclined Elevator & Pneumatic Vacuum Elevator",
+        "examFact": "Platform Lift: 1–4 m split-level wheelchair stage lift (<=0.3 m/s). Inclined Lift: cab on 10°–75° sloped rails. Pneumatic: vacuum turbine pulls cab up acrylic tube!",
+        "tableId": "hvac-tbl-q08-elevators",
+        "tableLabel": "Specialized Elevator Mechanisms",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Look at the three architectural specialty lifts in Table Q08-Elevators! First, a Vertical Platform Lift is an unenclosed or half-height glazed hydraulic/screw platform rising 1 to 4 meters at slow speed—0.15 to 0.30 meters per second—to bridge auditorium stages, heritage building plinths, or mezzanine split-levels where excavating a 1.5-meter pit is impossible. Second, an Inclined Elevator runs a single enclosed, self-levelling passenger cabin along tilted steel guide rails at ten to seventy-five degrees—used on steep hillside resorts, dam faces, metro station diagonal shafts, and pyramid buildings like the Luxor Hotel. Third, a Pneumatic Vacuum Elevator stands inside a self-supporting transparent polycarbonate cylinder: exhaust turbines at the top suck air out above the cab's perimeter ceiling seal, allowing normal atmospheric air pressure underneath to push the cab smoothly upward with zero cables, zero pit, and zero counterweight across two to four domestic stops!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/elevator-machine-room.jpg",
+        "caption": "HVAC-Q08d, Q08f & Q09b — Grain Elevator, Construction Hoist & Dumbwaiter",
+        "examFact": "Grain Elevator = endless vertical bucket belt for silos. Hoist = external rack-and-pinion site lift. Dumbwaiter = small service lift (area <= 1.0 m², height <= 1.2 m, NO humans!).",
+        "tableId": "hvac-tbl-q09-shaft",
+        "tableLabel": "Service & Freight Shaft Summary",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "text": "Now nail the three freight and industrial mechanisms so you never fall for an exam trick! First, Q08d Grain Elevator is NOT for people at all—it is an agricultural bulk-storage facility using an endless vertical belt or chain of metal buckets inside a tall leg housing to scoop grain from ground hoppers up into concrete storage silos. Second, Q08f Construction Hoist—or Alimak rack-and-pinion hoist—is a temporary steel cage climbing a modular mast bolted externally to a high-rise facade during construction to lift workers and palletized bricks before internal shafts are commissioned. Third, Q09b Dumbwaiter is a miniature traction service lift inside hospitals, multi-level restaurants, banks, and libraries carrying food trays, surgical kits, or books—strictly limited to 1.0 square meter floor area and 1.2 meters cab height with a waist-high 800-millimeter loading sill so no human can ever climb inside!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "Elevator Safety Gear — Overspeed Governor, Car Safeties, Buffers & Interlocks",
+        "examFact": "4 Fail-Safes: (1) Centrifugal Overspeed Governor + Wedge Rail Clamps, (2) Door Electromechanical Interlocks, (3) Pit Buffers, (4) ARD Battery Rescue.",
+        "tableId": "hvac-tbl-ch3-lifts",
+        "tableLabel": "Hospital Stretcher & Fireman's Lift Sizes",
+        "highlightRows": [
+          4,
+          5,
+          6
+        ],
+        "text": "Every ten-mark lift shaft answer becomes bulletproof when you name the four mechanical safety devices originated by Elisha Otis and mandated by IS 14665: first, the Centrifugal Overspeed Governor in the machine room, which trips at 115 percent of rated speed and yanks mechanical wedge clamps onto the T-section steel guide rails to halt a falling car instantly; second, electromechanical Landing Door Interlocks that prevent the car from moving unless every shaft door is locked shut; third, pit spring or oil Buffers; and fourth, an Automatic Rescue Device—ARD—battery backup that brings a stalled car to the nearest floor and opens the doors during a power outage!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "Deck 05 Summary — Rapid Shaft Section Sketching Formula",
+        "examFact": "Draw any Lift Section in 45 seconds: Waterproofed Pit (1.5 m) → Guide Rails + Cab + Counterweight → Overhead (4.2 m) → Machine Room (2.5 m) with Hoist Beam.",
+        "tableId": "hvac-tbl-q09-trac-hyd",
+        "tableLabel": "Traction vs Hydraulic Final Review",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "text": "Wrap up Deck Five by memorizing the vertical shaft stack from bottom to top: a 1.5-to-1.8-meter waterproofed RCC Pit with buffers and access ladder; the vertical Hoistway with main car guide rails, counterweight guide rails, and landing sills; the 4.15-to-4.8-meter Overhead clearance above the top landing; and the 2.5-meter ventilated Machine Room slab on top with its traction sheave, governor, controller, and hoisting beam. Next, in Deck Six, we will calculate exact Round-Trip Time and draw the full NBC 2016 eight-passenger shaft set!"
+      }
+    ]
+  },
+  "hvac-deck-06": {
+    "id": "hvac-deck-06",
+    "title": "Deck 06 · Lift Traffic Scheduling, RTT Numericals & NBC 2016 Shaft Plans",
+    "covers": "Ch.3 · HVAC-Q10a, Q10b, Q10c | Round-Trip Time (RTT) · 5-Min Handling Capacity (80% Factor) · 8-Storey Duplex Check · 8P Shaft Drawings",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png",
+        "caption": "HVAC-Q10b (10 Marks) — 4-Step Elevator Traffic Planning & Scheduling Process",
+        "examFact": "2 Governing Metrics: (1) 5-Min Handling Capacity HC% (12–15% Offices, 6–8% Residential) and (2) Waiting Interval I = RTT / N (<= 25–30 s).",
+        "tableId": "hvac-tbl-q10b-hc",
+        "tableLabel": "Worked 10-Storey Office Lift Scheduling",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Welcome to Deck Six, dedicated entirely to HVAC-Q10—one of the highest-scoring technical clusters in AR 5.04, asked in 2019, 2022, and 2024 on Elevator Traffic Scheduling, Round-Trip Time calculations, and NBC 2016 Lift Shaft Construction Drawings! Start with Q10b: architects never guess how many elevators a building needs; we size lift banks using two simultaneous service targets during the morning five-minute up-peak rush. Target One is Quality of Service, measured by Average Waiting Interval I equals Round-Trip Time RTT divided by number of lifts N—kept under 25 to 30 seconds for prestigious offices and under 35 to 45 seconds for apartments. Target Two is Quantity of Service, measured by Five-Minute Handling Capacity HC—able to move twelve to fifteen percent of total upper-floor office population in five minutes!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png",
+        "caption": "Anatomy of Round-Trip Time (RTT) & the 80% Car Load Factor Rule",
+        "examFact": "RTT = 2H/v + (S + 1)(t_door + t_accel) + 2p·t_transfer. Always use p = 0.80 × Rated Capacity in HC₁ = (300 × 0.8P) / RTT!",
+        "tableId": "hvac-tbl-q10b-hc",
+        "tableLabel": "5-Min Capacity Formula (300 s / RTT)",
+        "highlightRows": [
+          2,
+          3
+        ],
+        "text": "Trace one complete Round-Trip Time cycle on the diagram: passengers board at the Ground Lobby; the doors close; the cab accelerates and makes probable stops S on the way up to the highest reversal floor H; passengers step out; and the empty cab expresses straight back down to the Ground Lobby and opens its doors for the next batch. Notice the number-one exam trap in the 5-minute capacity formula: five minutes equals 300 seconds, so trips per lift in five minutes equal 300 divided by RTT, and realistic passengers carried per trip equal EIGHTY PERCENT of rated car capacity—never one hundred percent! In Table Q10b-HC, a 13-passenger lift carries 0.8 times 13 equals 10.4 passengers per trip; at RTT 120 seconds, one lift moves 26 people in five minutes, so a 600-person office needing thirteen percent capacity—78 people—requires three to four lifts grouped in a central lobby!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png",
+        "caption": "HVAC-Q10a (Dec 2024) — Worked 8-Storey Residential Lift System Design (H = 28.8 m)",
+        "examFact": "8 Floors × 3.6 m = 28.8 m (> 15 m → Fireman's Lift mandatory!). RTT ≈ 52 s: 1 lift gives I = 52 s (> 30 s FAILS); N = 2 Duplex gives I = 26 s (< 30 s PASSES!).",
+        "tableId": "hvac-tbl-q10a-rtt",
+        "tableLabel": "Dec 2024 8-Storey RTT & Interval Check",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Now solve December 2024's Q10a numerical step by step using Table Q10a-RTT! We have an eight-storey residential block with 3,600 millimeter floor heights—total building height 28.8 meters, net seven-floor travel 25.2 meters—32 residents, rated lift speed 1.5 meters per second, and five-second door open plus five-second door close times, targeting a peak waiting time under thirty seconds! Look at row one and two: pure up-and-down travel takes roughly 33.6 seconds, plus door cycles and passenger transfer across roughly two peak residential stops yields an RTT around 52 seconds. Now check row three—this is why students who write 'one lift is enough for 32 residents' lose half their marks! With N equal to one lift, Waiting Interval I equals 52 seconds, failing the under-30-second target! Providing a Duplex bank of N equal to TWO 8-passenger lifts cuts Waiting Interval to 52 divided by 2 equals 26 seconds—and because 28.8 meters exceeds NBC's 15-meter threshold, one of those two 8-passenger lifts must be designated a Fireman's Lift!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png",
+        "caption": "Architectural Lift Lobby Grouping Rules (NBC 2016 Part 8 Sec 5A)",
+        "examFact": "Max 4 lifts side-by-side in one straight row! For 6–8 lifts, face two banks opposite across a 3.5–4.5 m wide central lobby; never open onto a fire stair.",
+        "tableId": "hvac-tbl-ch3-lifts",
+        "tableLabel": "NBC Standard Car & Shaft Sizes",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "Check your architectural core layout rules whenever drawing lift banks! Never string more than four elevators in a single straight line—otherwise passengers waiting at one end cannot reach an opening cab at the far end before its doors close! For four to eight elevators, arrange two facing banks across an alcove lobby at least 3.5 to 4.5 meters wide—roughly twice the car depth—closed off at one end so through-corridor foot traffic never slices through waiting passengers. For skyscrapers above thirty storeys, split lifts into Low-Rise, Mid-Rise, and High-Rise Express Sky-Lobby zones so upper shafts terminate or stack cleanly, freeing valuable rentable floor area!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "HVAC-Q10c (Dec 2019 · 10 Marks) — NBC 2016 8-Passenger (544 kg) Shaft Dimensions",
+        "examFact": "8-Passenger (544 kg @ 1.0 m/s): Car 1300 × 1100 mm, Clear Well 1900 × 1900 mm (+150 mm RCC walls = 2200 × 2200 ext), Door 800 mm COPD, Pit 1500 mm, HR 4150 mm.",
+        "tableId": "hvac-tbl-q10c-nbc",
+        "tableLabel": "NBC 2016 8-Passenger (544 kg) Table",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "text": "Now master the ten-mark architectural drafting question in Q10c using every exact millimeter dimension in Table Q10c-NBC! For an institutional Ground-plus-Two building served by one 8-passenger, 544-kilogram passenger lift at 1.0 meter per second with an overhead machine room, memorize these five NBC 2016 numbers: internal Car size is 1,300 millimeters wide by 1,100 millimeters deep; clear Shaft Well inside dimension is 1,900 by 1,900 millimeters surrounded by 150-millimeter RCC shear walls giving 2,200 by 2,200 outer dimensions; landing entrance is an 800-millimeter Centre-Opening Power-Operated Door; Pit depth below Ground FFL is 1,500 millimeters; and Overhead height above Second-Floor FFL is Car Height 2,200 plus 1,950 equal to 4,150 millimeters!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-elevator-shaft-section.png",
+        "caption": "Drawing Set 1 & 2 — Dimensioned Typical Shaft Plan & Full Vertical Hoistway Section",
+        "examFact": "Total Vertical Stack (Q10c): 1500 Pit + 3200 (G–1) + 3200 (1–2) + 4150 Overhead + 2500 Machine Room = 14,550 mm total height!",
+        "tableId": "hvac-tbl-q10c-nbc",
+        "tableLabel": "Vertical Section Chain Dimensions",
+        "highlightRows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "text": "When drafting Q10c, draw all three required views side by side! View One is the Typical Floor Lift Well Plan: draw the 2,200-by-2,200-millimeter hatched 150-millimeter RCC box, label 1,900-by-1,900 internal clear shaft, draw the 1,300-by-1,100 car centered on T-section steel guide rails on left and right, place the rectangular counterweight frame behind the car with its own pair of guide rails, and dimension the 800-millimeter centre-opening sliding car and landing doors with a 30-millimeter sill gap. View Two is the Full Vertical Section: run a continuous vertical dimension chain on the left reading 1,500 Pit, 3,200 Ground-to-First, 3,200 First-to-Second, 4,150 Overhead Headroom, and 2,500 Machine Room—summing to 14,550 millimeters!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/elevator-machine-room.jpg",
+        "caption": "Drawing Set 3 — Overhead Lift Machine Room Plan & Mandatory Safety Clearances",
+        "examFact": "Machine Room Plan Details: Traction motor/sheave centered over car/CWT rope holes, Overspeed Governor, VVVF Controller, Trapdoor + Hoist Beam, Louvers & Outward Fire Door.",
+        "tableId": "hvac-tbl-q09-shaft",
+        "tableLabel": "Machine Room Mandatory Checklist",
+        "highlightRows": [
+          3
+        ],
+        "text": "View Three—the Machine Room Plan directly above the shaft—is where most students lose three marks by drawing an empty square! Draw the machine room slab extending at least 600 millimeters beyond the shaft perimeter if space permits, mark the dashed 1,900-by-1,900 shaft outline below, place the geared traction motor and sheave directly over the rope drop holes aligning with the car center and counterweight center, draw the small Overspeed Governor beside its rope hole, place the VVVF Microprocessor Control Cabinet along one wall with 600-millimeter maintenance clearance, draw a dashed 1,000-by-1,000 lockable steel Trapdoor with an overhead I-beam hoist above it, add cross-ventilation louvers or split AC, and show a self-closing fire-rated access door swinging outward!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-lift-core-rtt.png",
+        "caption": "Deck 06 Recap — Fireman's Lift Integration in High-Rise Cores (>= 15 m)",
+        "examFact": "Any building >= 15 m height needs a Fireman's Lift: min 8P (544 kg, >= 1.44 m²), 2-hr enclosed fire lobby, GF Fireman's Switch, dual power, ground-to-top <= 60 s.",
+        "tableId": "hvac-tbl-rev-mobility",
+        "tableLabel": "Mobility & Fireman's Lift Recap",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Bridge Deck Six smoothly into Section Three on Fire Safety: whenever your building height reaches or exceeds fifteen meters—like our 28.8-meter eight-storey apartment in Q10a—NBC Part 4 mandates a dedicated Fireman's Lift! It must have at least an eight-passenger 544-kilogram car, open into a two-hour fire-rated ventilated or pressurized lobby rather than directly into an open office floor, run on dual emergency generator power isolated from normal circuits, reach the top floor from ground in sixty seconds or less, and feature a glass-fronted Ground-Floor Fireman's Toggle Switch that cancels all landing calls and recalls the cab immediately to Ground for firefighters!"
+      }
+    ]
+  },
+  "hvac-deck-07": {
+    "id": "hvac-deck-07",
+    "title": "Deck 07 · NBC Part 4 Passive Egress, Staircase Sizing & Refuge Floors",
+    "covers": "Ch.5 · HVAC-Q11, Q13, Q16 | NBC Occupancy Groups A–J · 3 Parts of Egress · Horizontal Exit · Stair Width Numerical · 32-Storey Refuge Area",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "NBC 2016 Part 4 Framework — Occupancy Groups A to J, Fire Zones & Compartmentation",
+        "examFact": "9 NBC Occupancy Groups: A Residential, B Educational, C Institutional, D Assembly, E Business, F Mercantile, G Industrial, H Storage, J Hazardous.",
+        "tableId": "hvac-tbl-ch5-olf",
+        "tableLabel": "NBC Part 4 Occupancy OLF & Travel Limits",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "Welcome to Deck Seven, launching Section Three on Fire and Life Safety under NBC 2016 Part 4 and covering Chapter Five plus HVAC-Q11, Q13, and Q16! Every fire-safety calculation in India starts by classifying the building into one of nine NBC Occupancy Groups: Group A Residential, B Educational, C Institutional like hospitals, D Assembly like theatres, E Business offices, F Mercantile shops and malls, G Industrial, H Storage, and J Hazardous. Look at Table Ch5-OLF: each group dictates three life-safety numbers—Occupant Load Factor in square meters per person, Maximum Travel Distance to the nearest fire exit, and Minimum Clear Staircase Width!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-growth-curve.png",
+        "caption": "Fire Growth–Decay Curve & Passive vs. Active Fire Protection Timing",
+        "examFact": "Compartment Fire Stages: Ignition → Growth → Flashover (~600°C!) → Fully Developed → Decay. Detectors/Sprinklers act BEFORE flashover; FRR walls resist AFTER!",
+        "tableId": "hvac-tbl-rev-fire",
+        "tableLabel": "NBC Part 4 Core Life-Safety Benchmarks",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "text": "Look at the Compartment Fire Growth Curve—temperature versus time—to understand why buildings need both active and passive systems! After Ignition, a fire enters the Growth phase where smoke rises to the ceiling: Smoke Detectors and automatic 68-degree Sprinklers must trigger HERE, during early growth, to extinguish the fire and allow safe human evacuation before Flashover! Around 600 degrees Celsius, Flashover erupts—every combustible surface in the room ignites simultaneously into a Fully Developed inferno exceeding 900 to 1,000 degrees! Once flashover occurs, only Passive Fire-Resistance-Rated two-to-four-hour RCC walls, floor slabs, and fire doors prevent structural collapse and stop fire from spreading to adjacent compartments."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q13c & Q13g — The Three Continuous Components of Means of Egress",
+        "examFact": "Means of Egress = (1) Exit Access (room/corridor <= 30 m / 45 m sprinklered) → (2) Exit (2-hr enclosed pressurized stair) → (3) Exit Discharge (direct to open street).",
+        "tableId": "hvac-tbl-q13-egress",
+        "tableLabel": "NBC Part 4 Egress Definitions",
+        "highlightRows": [
+          1,
+          2,
+          4
+        ],
+        "text": "Master the short notes in HVAC-Q13 using the egress diagram and Table Q13-Egress! Never define Means of Egress as 'just the staircase'—NBC Part 4 defines Egress as a continuous, unobstructed three-part chain. Part One is Exit Access: the unprotected path from any desk or bed through doorways and corridors to the fire-stair door, governed by maximum travel distance—30 meters unsprinklered or 45 meters sprinklered for Business Group E, with dead-end corridors strictly under 6 meters! Part Two is the Exit itself: the two-hour fire-rated enclosed staircase pressurized to 50 Pascals positive air pressure so smoke can never seep in when a door opens. Part Three—Q13g Exit Discharge—is the protected path from the bottom of that fire stair directly out to an open public street or assembly ground, never dumping evacuees into an open commercial lobby or basement!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q13b — Horizontal Exit (Phased Lateral Evacuation for Hospitals & Large Plates)",
+        "examFact": "Horizontal Exit = Self-closing 2-hr fire door piercing a 2-hr floor-to-slab Fire Compartment Wall into an adjacent independent fire zone with its own exit stair!",
+        "tableId": "hvac-tbl-q13-egress",
+        "tableLabel": "Horizontal Exit & Fireman's Lift Rules",
+        "highlightRows": [
+          1,
+          3
+        ],
+        "text": "Look closely at Q13b: what is a Horizontal Exit, and why is it indispensable in Group C Hospitals and huge 4,000-square-meter floor plates? You cannot carry thirty ICU patients on stretchers down twelve flights of stairs in three minutes! A Horizontal Exit divides a floor plate in half with a continuous two-hour fire-resistance-rated masonry or RCC firewall sealed slab-to-slab, pierced by self-closing two-hour fire- and smoke-sealed doors swinging in both directions of escape. Nurses wheel hospital beds laterally through that firewall into the adjacent smoke-free compartment—which must provide clear refuge floor space and its own independent enclosed fire staircase—cutting evacuation time from twenty minutes to thirty seconds!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q16 (10 Marks) — Step-by-Step Fire Staircase Width & Occupant Load Numerical",
+        "examFact": "3-Step Formula: (1) Occupants = Area ÷ OLF (Business 10, Res 12.5, Assembly 1.5) → (2) 500 mm Units = Occupants ÷ (50 Business / 25 Res) → (3) >= 2 Remote Stairs (N−1 rule!).",
+        "tableId": "hvac-tbl-q16-stair",
+        "tableLabel": "Worked NBC Part 4 Stair Width Sizing",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Now walk through the ten-mark December 2022 staircase-sizing numerical in HVAC-Q16 using Table Q16-Stair! Memorize the three-step NBC Part 4 algorithm. Step One: divide gross floor area by NBC Table 3 Occupant Load Factor—for our 1,500-square-meter Business office floor at 10 square meters per person, floor population equals 150 occupants. Step Two: divide floor occupants by NBC Table 4 Staircase Capacity per 500-millimeter unit width—50 persons per 500 millimeters for Business, or 25 for Residential and Assembly—giving 150 divided by 50 equals 3.0 units, or 1,500 millimeters required exit width! Step Three—apply the mandatory Remote Two-Stair and N-minus-One rule: never build one single stair! Provide TWO remote enclosed 1,500-millimeter fire stairs separated by at least half the floor diagonal—or one-third if fully sprinklered—so even if smoke blocks one stair, the second 1.5-meter stair alone evacuates all 150 people safely!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "Fire Staircase Architectural Detailing Rules (NBC 2016 Part 4 Cl. 4.4.2.4)",
+        "examFact": "Fire Stair Geometry: Min clear width 1.5 m (Public/Office), 2.0 m (Assembly/Hospital), 1.25 m (Res); Tread >= 300 mm, Riser <= 150 mm, <= 15 risers/flight, NO winders!",
+        "tableId": "hvac-tbl-q16-stair",
+        "tableLabel": "Mandatory Stair Geometry & Fire Doors",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "text": "Always add the five architectural detailing rules of an NBC fire staircase at the bottom of Q16 to clinch ten out of ten: first, minimum clear width between handrails is 1,500 millimeters for offices, schools, and malls, 2,000 millimeters for hospitals and auditoriums, and 1,250 millimeters for residential apartments; second, minimum tread is 300 millimeters and maximum riser is 150 millimeters, with at most 15 risers per single flight and zero winders or spiral stairs; third, handrails on both sides at 1,000 millimeters height; fourth, one-to-two-hour self-closing fire doors with panic bars swinging IN THE DIRECTION OF ESCAPE into the stair landing without blocking the landing turning radius; and fifth, emergency battery luminaires and photoluminescent exit signage!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q11 — Refuge Floor & Refuge Area Planning and 32-Storey Worked Calculation",
+        "examFact": "Refuge Trigger: Buildings > 24 m height → 1st Refuge at 24 m (~7th floor), then every 7th floor (14th, 21st, 28th). Area = 0.3 m²/person (min 15 m²), 2-hr rated, open air.",
+        "tableId": "hvac-tbl-q11-refuge",
+        "tableLabel": "Worked 32-Storey Commercial Refuge Sizing",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Now master HVAC-Q11 on High-Rise Refuge Areas using Table Q11-Refuge! Once a building exceeds twenty-four meters in height—roughly above seven storeys—elderly occupants, pregnant women, and wheelchair users cannot descend thirty flights at once, and external fire-brigade turntable ladders struggle above 24 to 45 meters. NBC Part 4 Clause 4.12.3 mandates 2-hour fire-separated Refuge Areas at 24 meters and every 15 meters or seventh floor thereafter! Solve the 32-storey commercial example in rows one to three: each 3,000-square-meter Business floor holds 3,000 divided by 10 equal to 300 occupants; refuge levels sit on the 7th, 14th, 21st, and 28th floors; and at 0.3 square meters per person, serving seven floors gives 2,100 times 0.3 equal to 630 square meters—or 180 square meters under the two-consecutive-floor phased evacuation norm!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "Deck 07 Recap — Refuge Area Do's & Don'ts on High-Rise Facades",
+        "examFact": "Refuge Area Rules: Direct access from pressurized fire stair + Fireman's Lift; cantilevered or open facade on exterior wall; ZERO storage, ACs, or electrical shafts!",
+        "tableId": "hvac-tbl-q11-refuge",
+        "tableLabel": "Refuge Architectural Compliance",
+        "highlightRows": [
+          4
+        ],
+        "text": "Finish every Refuge Area answer with four non-negotiable architectural planning rules: first, the refuge terrace or alcove must sit on an external wall facing the fire-tender access road so natural cross-ventilation clears smoke and firefighters can rescue occupants from outside; second, it must connect directly to the enclosed pressurized fire staircase and the Fireman's Lift lobby via self-closing two-hour fire doors; third, provide a First-Aid Hose Reel, emergency voice-communication intercom linked to the Ground-Floor Fire Control Room, and drinking water tap; and fourth, enforce strict prohibition against locking the refuge door or converting the space into office storage or AC outdoor-unit balconies!"
+      }
+    ]
+  },
+  "hvac-deck-08": {
+    "id": "hvac-deck-08",
+    "title": "Deck 08 · Active Fire Systems: Sprinklers (IS 15105), Hydrants, FHC & Detectors",
+    "covers": "Ch.5 · HVAC-Q12, Q14 | Wet/Dry/Deluge vs Pre-Action Sprinklers · Bulb Colours · Wet Riser & FHC · Smoke vs Heat Detectors · Addressable Loops",
+    "segments": [
+      {
+        "img": "./assets/img/diagrams/hvac-diag-sprinkler-cutaway.png",
+        "caption": "HVAC-Q12a — How an Automatic Wet-Pipe Sprinkler Head Works (Glass Bulb Cutaway)",
+        "examFact": "Movie Myth Busted: Sprinklers NEVER all fire together! Only the single head heated to 68°C (Red glycerin-alcohol glass bulb) shatters directly over the flames!",
+        "tableId": "hvac-tbl-ch5-bulbs",
+        "tableLabel": "IS 15105 Glass-Bulb Temp & Colour Code",
+        "highlightRows": [
+          1
+        ],
+        "tableId2": "hvac-tbl-q12-spacing",
+        "tableLabel2": "IS 15105 Sprinkler Hazard Spacing",
+        "highlightRows2": [
+          1,
+          2,
+          3
+        ],
+        "text": "Welcome to Deck Eight, covering Active Fire Suppression and Detection in Chapter Five, HVAC-Q12, and HVAC-Q14! Look closely at the cutaway diagram of an automatic sprinkler head to bust the biggest Hollywood movie myth in architecture: pulling a manual call point or lighting a match NEVER makes every sprinkler in an office spray at once! In a standard Wet-Pipe system, pressurized water waits silently behind a sealed valve plug held shut by a tiny heat-sensitive quartzoid glass bulb filled with coloured glycerin-alcohol liquid and a calibrated vapour bubble. When rising fire plume gases heat that single bulb to its rated temperature—68 degrees Celsius for standard Red office bulbs, 57 degrees Orange, 79 degrees Yellow for kitchens, or 93 degrees Green—the liquid expands, shatters the glass, drops the plug, and sprays pressurized water against the toothed deflector plate right onto the seat of the fire!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-is15105-fig1.png",
+        "caption": "IS 15105 Sprinkler Hazard Classes, Head Spacing & Flow-Switch Alarm Sequence",
+        "examFact": "Light Hazard (Office/Res): 21 m²/head, max 4.6 m spacing. Ordinary Hazard (Mall/Parking): 12 m²/head, max 4.0 m. High Hazard (Warehouse): 9 m²/head, max 3.7 m.",
+        "tableId": "hvac-tbl-ch5-sprinklers",
+        "tableLabel": "IS 15105 Hydraulics & Hazard Spacing",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "text": "Memorize the three IS 15105 sprinkler spacing rows in Table Ch5-Sprinklers—examiners test these exact square-meter numbers! Light Hazard—apartments, classrooms, hotels, and offices—allows up to 21 square meters per head at a maximum center-to-center spacing of 4.6 meters, keeping maximum distance from walls under half-spacing, or 2.3 meters. Moderate or Ordinary Hazard—shopping malls, commercial kitchens, and basement car parks—tightens coverage to 12 square meters per head at 4.0 meters max spacing. High Hazard—chemical plants and high-piled warehouses—tightens further to 9 square meters per head at 3.7 meters max spacing! As soon as one head opens, water movement trips the zone Flow Switch and Main Alarm Check Valve, sounding the fire gong and starting the main fire pump automatically."
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-is15105-fig29.png",
+        "caption": "HVAC-Q12b (Dec 2024) — Wet-Pipe vs. Dry-Pipe vs. Deluge vs. Pre-Action Sprinkler Systems",
+        "examFact": "Double-Interlock Pre-Action: Dry pipe + CLOSED bulbs; water enters pipe ONLY after smoke detector triggers AND sprays ONLY if a 68°C bulb bursts—zero leak risk!",
+        "tableId": "hvac-tbl-q12-preaction",
+        "tableLabel": "4 Sprinkler Systems Compared (Q12b)",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Now nail December 2024's Q12b on the Pre-Action Sprinkler System using Table Q12-Preaction! Why wouldn't you put an ordinary Wet-Pipe pressurized water pipe directly over a hundred-crore server data centre, hospital MRI suite, museum painting gallery, or rare-manuscript library? Because if a ladder or maintenance worker accidentally knocks a glass bulb, pressurized water sprays out immediately and ruins priceless electronics or artworks! A Double-Interlock Pre-Action System solves this brilliantly: the ceiling pipe network normally holds dry low-pressure supervisory air behind a closed electric Pre-Action Valve, AND every sprinkler head still has a closed glass bulb. Even if a bulb breaks accidentally, only harmless air hisses out! Water enters the pipe ONLY when an independent cross-zoned smoke detector confirms real fire AND a sprinkler bulb reaches 68 degrees—giving complete fire protection with zero accidental water-damage risk!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/fire-hydrant-riser.jpg",
+        "caption": "HVAC-Q14a & Q14b — Fire Hydrant System (Wet Riser, Downcomer, Yard Hydrants & Pumps)",
+        "examFact": "Wet Riser: 100–150 mm permanently pressurized pipe fed by UG Tank (100k–200k L) + Electric Main Pump + Diesel Standby + Jockey Pump; min 3.5 bar at top hydrant!",
+        "tableId": "hvac-tbl-q14-fhc",
+        "tableLabel": "NBC Part 4 Wet Riser, FHC & Yard Hydrants",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Move to HVAC-Q14a and Q14b on Fire Hydrant Systems and the Fire Hose Cabinet, or FHC! Distinguish a Downcomer—fed downward from a 10,000-to-20,000-liter terrace tank in moderate-height buildings—from a permanently pressurized Wet Riser mandatory in high-rises: a 100-to-150-millimeter vertical GI/MS main fed from an underground static fire tank holding 100,000 to 200,000 liters via three automatic basement pumps. Name all three pumps in your exam answer: first, the small Jockey Pump that compensates minor pressure drops so the riser stays constantly pressurized; second, the high-capacity Electric Main Fire Pump; and third, the automatic Diesel Engine Standby Fire Pump that kicks in if electricity fails, maintaining at least 3.5 bar running pressure at the topmost landing valve! Outside, an underground ring main feeds red post-type Yard Hydrants every 45 meters around the building perimeter plus a two-way Fire Brigade Inlet Connection."
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png",
+        "caption": "HVAC-Q14b — Inside the Fire Hose Cabinet (FHC): Placement, Dimensions & 4 Contents",
+        "examFact": "FHC (900 × 600 × 2100 mm red glazed door) sits at every fire-staircase landing (<= 30 m hose reach): 63 mm landing valve, 2×15 m RRL hoses + nozzle, 30 m hose reel, ABC/CO2.",
+        "tableId": "hvac-tbl-q14-fhc",
+        "tableLabel": "FHC Placement & Equipment Checklist",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Sketch the glazed red Fire Hose Cabinet—900 millimeters wide, 600 deep, and 2,100 high—recessed into the service shaft wall right beside every fire-staircase landing so no corner of the floor is further than 30 meters away! Label all four items inside: first, the 63-millimeter oblique gunmetal Landing Valve on the wet riser for trained firefighters; second, two 15-meter coils of 63-millimeter non-percolating Reinforced Rubber-Lined canvas delivery hose with instantaneous male-female couplings and a 20-millimeter gunmetal branch pipe nozzle; third, the swing-out First-Aid Hose Reel—30 meters of 20-millimeter non-collapsible thermoplastic tubing that any office worker can pull out and spray immediately without unrolling flat canvas hoses; and fourth, portable 4.5-kilogram CO2 and ABC dry-chemical fire extinguishers!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/smoke-detector.jpg",
+        "caption": "HVAC-Q14a — Automatic Fire Detectors: Optical/Ionization Smoke vs. Heat vs. Beam Detectors",
+        "examFact": "Optical Photoelectric = smouldering visible smoke (corridors/offices, ~50–80 m²). Heat / Rate-of-Rise = kitchens & DG rooms (no false steam alarms). Beam = tall atriums.",
+        "tableId": "hvac-tbl-ch5-detectors",
+        "tableLabel": "IS 2189 Detector Families & Coverage",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Now master Q14a on Smoke and Fire Detectors using Table Ch5-Detectors! Architects match the detector physics to the room environment to avoid false alarms. Optical Photoelectric Smoke Detectors shine an internal LED beam off a baffle inside a dark labyrinth chamber—when visible smoke particles enter, they scatter light onto a photodiode, triggering early warning for smouldering PVC cables, furniture, and paper across 50 to 80 square meters of flat office or hotel ceiling. Never put a smoke detector inside a commercial kitchen, basement car park, or diesel-generator room where cooking steam or exhaust triggers nuisance alarms—there, install a Rate-of-Rise or Fixed-Temperature Heat Detector! And in 15-meter-tall shopping mall atriums or warehouses where ceiling smoke stratifies, project an Infrared Linear Beam Detector across opposite walls!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-fire-loops.png",
+        "caption": "Conventional Radial Zones vs. Intelligent Addressable Loop Fire Alarm Systems",
+        "examFact": "Addressable Loop (Class-A return loop): every detector/MCP has a unique microchip ID—pinpoints exact room on GF FACP & survives a single wire break!",
+        "tableId": "hvac-tbl-ch5-alarm-loops",
+        "tableLabel": "Conventional vs Addressable Fire Alarm",
+        "highlightRows": [
+          1,
+          2,
+          3
+        ],
+        "text": "Compare Conventional and Addressable Fire Alarm architectures in the loop schematic and Table Ch5-Alarm-Loops! A small three-storey building uses a Conventional radial system where twenty detectors share one two-wire zone—the panel only tells you 'Floor Two East Wing is in alarm.' High-rise hospitals, hotels, and IT parks always specify an Intelligent Addressable Class-A Loop: every detector, manual break-glass call point, hooter-strobe, and monitor module carries a unique digital address on a closed loop returning to the Fire Alarm Control Panel, pinpointing 'Room 1408 Optical Smoke Detector Pre-Alarm,' surviving a single cable cut by communicating from both ends, and automatically tripping AHU dampers, lift homing, magnetic fire doors, and staircase pressurization fans!"
+      },
+      {
+        "img": "./assets/img/hvac/notes/hvac-note-detector-spacing.png",
+        "caption": "Deck 08 Recap — NBC 2016 Part 4 Three-Pillar Summary (HVAC-Q14d · Dec 2025)",
+        "examFact": "Structure Q14d (Dec 2025 · 12.5M) around NBC Part 4's 3 Official Sections: (1) Fire Prevention, (2) Life Safety (Egress), and (3) Fire Protection (Active Systems).",
+        "tableId": "hvac-tbl-rev-fire",
+        "tableLabel": "NBC Part 4 3-Pillar Cheat Sheet",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Wrap up Deck Eight with the exact blueprint for the 12.5-mark December 2025 question Q14d on NBC Part 4 Fire and Life Safety! Never dump a random list—organize your essay into NBC Part 4's three official sections: Pillar One, Fire Prevention—Occupancy Groups A to J, urban Fire Zones 1, 2, and 3, Type 1 to 4 fire-resistant construction, and shaft fire-stopping. Pillar Two, Life Safety—Occupant Load Table 3, Exit Width Table 4, 30-to-45-meter travel limits, 50-Pascal pressurized stairs, and 24-meter Refuge Areas. Pillar Three, Fire Protection—static UG/terrace fire water tanks, 3.5-bar wet risers with FHCs, IS 15105 automatic sprinklers, and IS 2189 addressable detection!"
+      }
+    ]
+  },
+  "hvac-deck-09": {
+    "id": "hvac-deck-09",
+    "title": "Deck 09 · High-Rise Mixed-Use Fire Strategy, Tender Access & Building Audits",
+    "covers": "Ch.5 · HVAC-Q13f, Q15a, Q15b, Q17 | Fire-Safe Design Flowchart · High-Rise Mixed-Use Plan · 6 m / 45 t Fire Tender Loop · College & Public Audits",
+    "segments": [
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q15a (10 Marks) — 7-Stage Architectural Flowchart for Designing a Fire-Safe Building",
+        "examFact": "Flowchart Spine: Occupancy & Height → Site Fire Tender Loop → 2-hr Compartmentation → Occupant Load & >=2 Remote Stairs → Smoke/Refuge (>24 m) → Active Water/Sprinklers → BMS Command.",
+        "tableId": "hvac-tbl-q15-highrise",
+        "tableLabel": "Integrated Fire-Safe Design Layers",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Welcome to Deck Nine, our capstone AR 5.04 presentation covering HVAC-Q15, Q13f, and Q17—including the 12.5-mark December 2025 High-Rise Mixed-Use Fire Plan and architectural fire-safety audits! Start with Q15a: when asked for a flowchart of making a building fire-safe, draw seven sequential decision boxes with a verification feedback loop! Box One: classify NBC Occupancy Group A to J and total building height—checking the 15-meter high-rise threshold and 24-meter refuge threshold. Box Two: lock in site planning and perimeter Fire Tender access. Box Three: zone passive two-hour fire compartments, shaft fire-stops, and surface flame-spread ratings. Box Four: compute occupant load and place two or more remote pressurized fire staircases within 30-to-45-meter travel limits. Box Five: add refuge floors and mechanical smoke extraction. Box Six: size UG/terrace fire tanks, wet risers, FHCs, sprinklers, and addressable detectors. Box Seven: integrate all life-safety triggers at the Ground-Floor Fire Command Centre!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png",
+        "caption": "HVAC-Q13f — Fire Tender Access & Site Podium Structural Design (NBC 2016 Part 4)",
+        "examFact": "4 Fire Tender Rules: >= 6.0 m clear hard road around perimeter, 9.0 m inner / 12.0 m outer turning radius, >= 4.5 m clear gate height, and 45-tonne podium slab structural capacity!",
+        "tableId": "hvac-tbl-q15-highrise",
+        "tableLabel": "Fire Tender & Site Perimeter Norms",
+        "highlightRows": [
+          4
+        ],
+        "tableId2": "hvac-tbl-q13-egress",
+        "tableLabel2": "Egress & External Access Benchmarks",
+        "highlightRows2": [
+          3,
+          4
+        ],
+        "text": "Inspect the site plan in the Fire Tender drawing—these four exact NBC Part 4 numbers win Q13f and high-rise studio viva checks every single time! First, provide an unobstructed motorable Fire Tender Loop Road at least 6.0 meters wide continuously around all four sides of any high-rise building, set 2 to 9 meters away from the facade so hydraulic aerial ladders can pitch at seventy-five degrees without hitting podium setbacks or overhead trees. Second, design corners with a 9.0-meter inner turning radius and 12.0-meter outer radius. Third, keep entrance gates and drop-off porte-cochere canopies at least 4.5 meters high! Fourth, where the fire-tender drive runs over an underground basement podium slab, structurally engineer that RCC slab for a 45-tonne concentrated fire-engine outrigger jack load!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q15b (Dec 2025 · 12.5 Marks) — High-Rise Mixed-Use Building Fire Strategy (Podium + Tower)",
+        "examFact": "Mixed-Use Rule #1: Complete 2-to-4-hr fire separation between Retail/Cinema Podium & Office/Hotel Tower + independent dedicated exit discharges (never mix crowds!).",
+        "tableId": "hvac-tbl-q15-highrise",
+        "tableLabel": "High-Rise Mixed-Use Fire Matrix",
+        "highlightRows": [
+          1,
+          2
+        ],
+        "text": "Now tackle the 12.5-mark December 2025 flagship question Q15b: design the complete fire plan for a High-Rise Mixed-Use development—say, three basement parking tiers, a four-storey Retail and Multiplex Podium, and a thirty-storey Office or Hotel Tower above! Look at rows one and two of Table Q15-Highrise: the cardinal rule of mixed-use life safety is strict occupancy isolation! Separate the high-density Assembly/Mercantile Podium from the Office/Hotel Tower with an unbroken two-to-four-hour fire-rated transfer slab and vertical shaft enclosures, and give the Podium its own independent perimeter fire stairs discharging directly outside so thousands of cinema and mall shoppers never collide with evacuating tower occupants!"
+      },
+      {
+        "img": "./assets/img/hvac/photos/fire-sprinkler-head.jpg",
+        "caption": "Smoke Management, Stairwell Pressurization (50 Pa) & Basement Jet-Fan Extraction",
+        "examFact": "Smoke kills 75%+ of fire victims! Pressurize fire stairs (+50 Pa) & Fireman's Lift lobby (+25–30 Pa); extract 12 ACH smoke from basements & atrium smoke reservoirs.",
+        "tableId": "hvac-tbl-q15-highrise",
+        "tableLabel": "Pressurization, Tanks & Command Centre",
+        "highlightRows": [
+          2,
+          3,
+          4
+        ],
+        "text": "Explain smoke control clearly in Q15b—because toxic smoke inhalation, not flame contact, causes over seventy-five percent of building fire fatalities! In a mixed-use tower, combine positive pressurization of escape cores with negative mechanical extraction of fire zones: rooftop supply fans inject fresh outdoor air into enclosed fire staircases to hold 50 Pascals positive pressure with doors closed—and 25 to 30 Pascals inside the Fireman's Lift lobby—pushing air outward whenever an evacuee opens a landing door! Simultaneously, motorized fire-smoke dampers isolate the fire floor's AHU ducts, atrium roof exhaust fans purge rising hot smoke at six to twelve air changes per hour, and basement CO/smoke impulse jet fans sweep car-park smoke to dedicated exhaust shafts."
+      },
+      {
+        "img": "./assets/img/hvac/photos/fire-hydrant-riser.jpg",
+        "caption": "Ground-Floor Fire Command Centre (16–20 m²) & Dedicated Wet-Riser / Sprinkler Zoning",
+        "examFact": "Fire Control Room (GF entrance, 2-hr rated, 16–20 m²): houses Addressable FACP, PA voice evacuation console, lift status/homing panel, pump status & CCTV.",
+        "tableId": "hvac-tbl-q15-highrise",
+        "tableLabel": "Active Suppression & Command Room",
+        "highlightRows": [
+          3,
+          4
+        ],
+        "text": "Complete your mixed-use plan with hydraulic zoning and the Ground-Floor Fire Command Centre! In towers taller than 60 meters, hydrostatic head at the bottom of a single water column exceeds 10 to 12 bar—bursting hoses—so provide Pressure-Reducing Valves or multi-stage high-zone/low-zone wet-riser and sprinkler pumps fed from a 200,000-liter underground static fire tank plus a 20,000-liter terrace gravity tank. Right beside the main Ground-Floor entrance lobby, draw a two-hour fire-rated 16-to-20-square-meter Fire Control Room housing the addressable Fire Alarm Control Panel, zoned Public-Address voice evacuation microphone, firefighter two-way intercom console, stair-pressurization fan overrides, and elevator homing status board!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "HVAC-Q17a — Fire-Safety Audit of a College Architecture Studio Block (SPA Case Study)",
+        "examFact": "Audit Structure (6 Marks): (1) Sketch Floor Plan + Occupancy Group B Educational, (2) Identify 4 NBC Part 4 Deficiencies (combustible models, dead-ends, unenclosed stair), (3) Prescribe Retrofits.",
+        "tableId": "hvac-tbl-ch5-olf",
+        "tableLabel": "Group B Educational NBC Norms (OLF = 4 m²/p)",
+        "highlightRows": [
+          2
+        ],
+        "text": "Now look at HVAC-Q17a—auditing your own college Architecture Block for fire safety! Never write vague generic bullets; treat it like a real NBC Part 4 Group B Educational building audit where Occupant Load Factor is 4 square meters per student! First, draw a crisp schematic floor plan of a typical studio wing—central corridor flanked by large drafting studios full of high-fire-load balsa wood, mountboard, foam sheets, laser cutters, and spray adhesives! Second, flag four realistic vulnerabilities: open monumental central staircases lacking two-hour fire doors and smoke enclosures; dead-end studio corridors exceeding 6 meters; inward-swinging studio doors or pin-up boards narrowing corridor clear width below 1.5 to 2.0 meters; and dry or obstructed landing hydrants. Third, prescribe concrete NBC Part 4 retrofits: enclose and pressurize two remote fire stairs with outward-swinging panic-bar fire doors, install optical smoke detectors plus wet-pipe sprinklers, place accessible ABC/CO2 extinguishers at laser-cutting labs, and clear a 6-meter external fire-tender bay!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-hydrant-tender.png",
+        "caption": "HVAC-Q17b — Fire-Safety Plan, Section & Legend of a Frequented Public Building",
+        "examFact": "Public Building Audit (Mall / Metro / Multiplex — Group D/F): Pair Schematic Floor Plan + Vertical Section + 6-Symbol Graphical Fire Legend!",
+        "tableId": "hvac-tbl-ch5-olf",
+        "tableLabel": "Group D Assembly & Group F Mercantile Limits",
+        "highlightRows": [
+          4,
+          5,
+          6
+        ],
+        "text": "Apply the exact same structured graphic method to Q17b for a public building you frequent—such as a three-storey shopping mall or multiplex under Group D Assembly and Group F Mercantile! Draw two crisp coordinated boxes: on the left, a Typical Floor Plan showing central atrium void with drop smoke curtains, two diagonally opposite two-hour enclosed fire stairs at the perimeter corners so every shop stays within 30-to-45-meter travel distance, FHC shafts beside each stair, and the 6-meter perimeter Fire Tender road with 45-meter yard hydrants and Ground-Floor Outdoor Assembly Point. On the right, draw a Vertical Building Section showing basement CO/smoke jet-fan extraction, roof atrium smoke exhaust louvers, terrace fire tank, basement pump room, and direct ground-floor Exit Discharge to open street—accompanied by a six-symbol Fire Legend!"
+      },
+      {
+        "img": "./assets/img/hvac/drawings/hvac-draw-fire-egress-refuge.png",
+        "caption": "AR 5.04 Final Exam Master Checklist — Numbers That Guarantee Distinction",
+        "examFact": "Top 6 Numbers: 1 TR = 3.517 kW | Chilled Water 7°C/12°C | 80% Lift Capacity Factor | 6 m Road / 45 t Tender | Refuge @ 24 m + 15 m (0.3 m²/p) | 68°C Red Bulb (21 / 12 m²).",
+        "tableId": "hvac-tbl-rev-fire",
+        "tableLabel": "Final AR 5.04 Revision Matrix",
+        "highlightRows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "Congratulations—you have completed all nine AR 5.04 Master Presentation Decks across HVAC, Mechanical Mobility, and Fire Safety! Walk into the exam room carrying six golden numbers at your fingertips: one, 1 TR equals 3.517 kilowatts with chilled water running 7 degrees supply and 12 degrees return; two, six ASHRAE 55 thermal comfort parameters led by DBT, MRT, 40-to-60 percent RH, velocity, met, and clo; three, 80 percent car load factor in Round-Trip Time and 5-minute Handling Capacity, with 1,900-by-1,900 clear well for an 8-passenger lift; four, 30-degree escalators and 0-to-12-degree travellators never count as fire exits; five, NBC Part 4 Refuge Areas start at 24 meters and repeat every 15 meters at 0.3 square meters per person; and six, 68-degree Red glass-bulb sprinklers cover 21 square meters in Light Hazard and 12 square meters in Ordinary Hazard alongside a 3.5-bar wet riser and 6-meter, 45-tonne Fire Tender loop!"
+      }
+    ]
+  }
+}

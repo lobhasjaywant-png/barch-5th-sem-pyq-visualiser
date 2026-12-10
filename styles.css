@@ -3489,20 +3489,11 @@ body.hoa-presenting { overflow: hidden; }
   color: #fff;
 }
 
-/* Shared HOA drawing/photo framing & table cell polish */
-body[data-subject="history-of-architecture"] .paper-scan-details .plate-grid {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-body[data-subject="history-of-architecture"] .paper-scan-details .plate-grid .plate img {
-  aspect-ratio: auto;
-  max-height: 520px;
-  object-fit: contain;
-  padding: 6px;
-}
-body[data-subject="history-of-architecture"] .photo-card.bldg-cell {
+/* Shared Monograph Split/Grid drawing & photo framing across HOA, TOS & HVAC */
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell {
   width: 148px;
 }
-body[data-subject="history-of-architecture"] .photo-card.bldg-cell img {
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img {
   height: auto;
   aspect-ratio: 16 / 10;
   max-height: 92px;
@@ -3510,14 +3501,14 @@ body[data-subject="history-of-architecture"] .photo-card.bldg-cell img {
   object-position: center 25%;
   padding: 0;
 }
-body[data-subject="history-of-architecture"] .photo-card.bldg-cell figcaption {
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell figcaption {
   padding: 4px 6px;
   font-size: 10.5px;
   line-height: 1.25;
 }
 
 /* Option 2 (Default): Paired Split Monograph Cards (Visual + Notes side by side) */
-body[data-subject="history-of-architecture"].hoa-layout-split .bldg-row-item {
+body.hoa-layout-split .bldg-row-item {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.95fr);
   gap: 16px;
@@ -3528,7 +3519,7 @@ body[data-subject="history-of-architecture"].hoa-layout-split .bldg-row-item {
   border-radius: var(--radius);
   margin-bottom: 12px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .bldg-thumb-stack {
+body.hoa-layout-split .bldg-thumb-stack {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 8px;
@@ -3536,12 +3527,12 @@ body[data-subject="history-of-architecture"].hoa-layout-split .bldg-thumb-stack 
   max-width: 100%;
   justify-content: start;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .photo-card.bldg-thumb {
+body.hoa-layout-split .photo-card.bldg-thumb {
   width: 100%;
   max-width: none;
   border-radius: 6px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .photo-card.bldg-thumb img {
+body.hoa-layout-split .photo-card.bldg-thumb img {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
@@ -3551,21 +3542,21 @@ body[data-subject="history-of-architecture"].hoa-layout-split .photo-card.bldg-t
   padding: 0;
   background: var(--bg-stage);
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .photo-card.bldg-thumb figcaption {
+body.hoa-layout-split .photo-card.bldg-thumb figcaption {
   padding: 5px 8px;
   font-size: 11px;
   line-height: 1.28;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) {
+body.hoa-layout-split .plate-grid:not(.paper-scan-grid) {
   grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
   gap: 14px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate {
+body.hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate {
   display: grid;
   grid-template-columns: minmax(150px, 46%) 1fr;
   align-items: stretch;
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate img {
+body.hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate img {
   width: 100%;
   height: 100%;
   min-height: 145px;
@@ -3575,7 +3566,7 @@ body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.p
   padding: 0;
   background: var(--bg-stage);
 }
-body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate figcaption {
+body.hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate figcaption {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -3586,15 +3577,15 @@ body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.p
 }
 
 /* Option 3: Full-width text + horizontal visual strip + uniform 4:3 grid */
-body[data-subject="history-of-architecture"].hoa-layout-grid .bldg-row-item {
+body.hoa-layout-grid .bldg-row-item {
   flex-direction: column;
   gap: 10px;
   margin-bottom: 14px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .bldg-row-item .bldg-text {
+body.hoa-layout-grid .bldg-row-item .bldg-text {
   width: 100%;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .bldg-thumb-stack {
+body.hoa-layout-grid .bldg-thumb-stack {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
   gap: 10px;
@@ -3602,12 +3593,12 @@ body[data-subject="history-of-architecture"].hoa-layout-grid .bldg-thumb-stack {
   max-width: 100%;
   justify-content: start;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .photo-card.bldg-thumb {
+body.hoa-layout-grid .photo-card.bldg-thumb {
   width: 100%;
   max-width: none;
   border-radius: 6px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .photo-card.bldg-thumb img {
+body.hoa-layout-grid .photo-card.bldg-thumb img {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
@@ -3617,16 +3608,16 @@ body[data-subject="history-of-architecture"].hoa-layout-grid .photo-card.bldg-th
   padding: 0;
   background: var(--bg-stage);
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .photo-card.bldg-thumb figcaption {
+body.hoa-layout-grid .photo-card.bldg-thumb figcaption {
   padding: 6px 8px;
   font-size: 11.5px;
   line-height: 1.3;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .plate-grid:not(.paper-scan-grid) {
+body.hoa-layout-grid .plate-grid:not(.paper-scan-grid) {
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 14px;
 }
-body[data-subject="history-of-architecture"].hoa-layout-grid .plate-grid .plate img {
+body.hoa-layout-grid .plate-grid .plate img {
   width: 100%;
   height: auto;
   aspect-ratio: 4 / 3;
@@ -3637,24 +3628,49 @@ body[data-subject="history-of-architecture"].hoa-layout-grid .plate-grid .plate 
   background: var(--bg-stage);
 }
 
+/* Keep Question Paper Scans uncropped & vertical */
+body:is(.hoa-layout-split, .hoa-layout-grid) .paper-scan-details .plate-grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+body:is(.hoa-layout-split, .hoa-layout-grid) .paper-scan-details .plate-grid .plate {
+  display: flex;
+  flex-direction: column;
+}
+body:is(.hoa-layout-split, .hoa-layout-grid) .paper-scan-details .plate-grid .plate img {
+  aspect-ratio: auto;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  padding: 6px;
+}
+body:is(.hoa-layout-split, .hoa-layout-grid) .paper-scan-details .plate-grid .plate figcaption {
+  border-left: 0;
+  border-top: 1px solid var(--border);
+  padding: 8px 10px;
+}
+
 @media (max-width: 720px) {
-  body[data-subject="history-of-architecture"].hoa-layout-split .bldg-row-item,
-  body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate {
+  body.hoa-layout-split .bldg-row-item,
+  body.hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate {
     grid-template-columns: 1fr;
   }
-  body[data-subject="history-of-architecture"].hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate figcaption {
+  body.hoa-layout-split .plate-grid:not(.paper-scan-grid) .plate figcaption {
     border-left: 0;
     border-top: 1px solid var(--border);
   }
 }
 
-/* Keep architectural drawings & plans uncropped in BOTH Split and Grid modes */
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/drawings/"],
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/plans/"],
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/drawings/"],
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/plans/"],
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/drawings/"],
-body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/plans/"] {
+/* Keep architectural/engineering drawings, plans, notes & diagrams uncropped in BOTH Split and Grid modes */
+body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/drawings/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/plans/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/notes/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/diagrams/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/drawings/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/plans/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/notes/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/diagrams/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/drawings/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/plans/"] {
   object-fit: contain;
   object-position: center center;
   padding: 8px;
