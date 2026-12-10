@@ -3486,17 +3486,6 @@ body.hoa-presenting { overflow: hidden; }
 }
 
 /* Shared HOA drawing/photo framing & table cell polish */
-body[data-subject="history-of-architecture"] .plate-grid .plate img[src*="/drawings/"],
-body[data-subject="history-of-architecture"] .plate-grid .plate img[src*="/plans/"],
-body[data-subject="history-of-architecture"] .photo-card.bldg-thumb img[src*="/drawings/"],
-body[data-subject="history-of-architecture"] .photo-card.bldg-thumb img[src*="/plans/"],
-body[data-subject="history-of-architecture"] .photo-card.bldg-cell img[src*="/drawings/"],
-body[data-subject="history-of-architecture"] .photo-card.bldg-cell img[src*="/plans/"] {
-  object-fit: contain;
-  object-position: center center;
-  padding: 8px;
-  background: var(--bg-stage);
-}
 body[data-subject="history-of-architecture"] .paper-scan-details .plate-grid {
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
@@ -3653,6 +3642,19 @@ body[data-subject="history-of-architecture"].hoa-layout-grid .plate-grid .plate 
     border-left: 0;
     border-top: 1px solid var(--border);
   }
+}
+
+/* Keep architectural drawings & plans uncropped in BOTH Split and Grid modes */
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/drawings/"],
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/plans/"],
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/drawings/"],
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/plans/"],
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/drawings/"],
+body[data-subject="history-of-architecture"]:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/plans/"] {
+  object-fit: contain;
+  object-position: center center;
+  padding: 8px;
+  background: var(--bg-stage);
 }
 
 
