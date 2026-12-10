@@ -1023,7 +1023,10 @@
 
   function closeDeck() {
     stopAudio();
-    if (modal) modal.hidden = true;
+    if (modal) {
+      modal.hidden = true;
+      modal.style.display = 'none';
+    }
     document.body.classList.remove('hoa-presenting');
   }
 
@@ -1100,6 +1103,7 @@
       });
 
       modal.hidden = false;
+      modal.style.display = '';
       document.body.classList.add('hoa-presenting');
       renderSlide(0, 'none');
 
