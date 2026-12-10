@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261210d">
+  <link rel="stylesheet" href="./styles.css?v=20261210e">
 </head>
-<body data-subject="history-of-architecture">
+<body data-subject="history-of-architecture" class="hoa-layout-split">
   <header class="topbar">
     <a class="back-link" href="./index.html">&larr; Hub</a>
     <div class="topbar-title">
@@ -28,6 +28,10 @@
       <input id="searchInput" class="search-input" type="search" placeholder="Search architects, buildings, QIDs...">
     </div>
     <div class="topbar-actions">
+      <div class="hoa-layout-toggle" role="group" aria-label="Image layout mode">
+        <button class="btn btn-sm hoa-layout-btn is-active" data-hoa-layout="split" type="button" title="Option 2: Paired Split (Visual + Notes)">Split</button>
+        <button class="btn btn-sm hoa-layout-btn" data-hoa-layout="grid" type="button" title="Option 3: Horizontal Strip &amp; 4:3 Grid">Grid</button>
+      </div>
       <div class="progress-pill">
         <span id="progressText">0/12</span>
         <div class="progress-bar-mini"><span id="progressBar"></span></div>
@@ -2829,6 +2833,27 @@
   <script src="./hoa-story.js?v=20261209i"></script>
   <script>
     PYQEngine.initSubjectPage({ subjectSlug: 'history-of-architecture' });
+    (function () {
+      var KEY = 'hoa_layout_mode';
+      var btns = document.querySelectorAll('.hoa-layout-btn[data-hoa-layout]');
+      function applyLayout(mode) {
+        var m = mode === 'grid' ? 'grid' : 'split';
+        document.body.classList.toggle('hoa-layout-split', m === 'split');
+        document.body.classList.toggle('hoa-layout-grid', m === 'grid');
+        btns.forEach(function (b) {
+          b.classList.toggle('is-active', b.getAttribute('data-hoa-layout') === m);
+        });
+        try { localStorage.setItem(KEY, m); } catch (e) {}
+      }
+      var saved = 'split';
+      try { saved = localStorage.getItem(KEY) || 'split'; } catch (e) {}
+      applyLayout(saved);
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          applyLayout(b.getAttribute('data-hoa-layout'));
+        });
+      });
+    })();
   </script>
 </body>
 </html>
