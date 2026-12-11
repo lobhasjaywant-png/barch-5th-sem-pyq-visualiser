@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261209c">
+  <link rel="stylesheet" href="./styles.css?v=20261211c">
 </head>
 <body>
   <header class="topbar">
@@ -39,23 +39,6 @@
     </section>
 
     <section class="flash-grid" id="subjectGrid">
-      <article class="flash-card" data-subject-slug="hoa">
-        <div class="flash-card-top">
-          <span class="flash-code">AR 5.07</span>
-          <span class="flash-meta">13 Lectures · 12 PYQs</span>
-        </div>
-        <h2><a href="./history-of-architecture.html">History of Architecture 4</a></h2>
-        <p>Industrial Revolution, British Colonial India, Indo-Saracenic, New Delhi, Avant-Garde, Bauhaus, Modernism, Post-Modernism &amp; Critical Regionalism.</p>
-        <div class="flash-progress"></div>
-        <div class="flash-foot">
-          <span>Dec 2022 – Dec 2025</span>
-          <div class="flash-foot-links">
-            <a href="./history-of-architecture.html">Study &rarr;</a>
-            <a href="./history-of-architecture.html?mode=focus">Focus</a>
-          </div>
-        </div>
-      </article>
-
       <article class="flash-card" data-subject-slug="tos">
         <div class="flash-card-top">
           <span class="flash-code">AR 5.03</span>
@@ -86,6 +69,23 @@
           <div class="flash-foot-links">
             <a href="./hvac-mobility-fire.html">Study &rarr;</a>
             <a href="./hvac-mobility-fire.html?mode=focus">Focus</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="flash-card is-exam-over" data-subject-slug="hoa">
+        <div class="flash-card-top">
+          <span class="flash-code">AR 5.07 <span class="exam-over-pill">Exam Over &check;</span></span>
+          <span class="flash-meta">13 Lectures · 12 PYQs</span>
+        </div>
+        <h2><a href="./history-of-architecture.html">History of Architecture 4</a></h2>
+        <p>Industrial Revolution, British Colonial India, Indo-Saracenic, New Delhi, Avant-Garde, Bauhaus, Modernism, Post-Modernism &amp; Critical Regionalism.</p>
+        <div class="flash-progress"></div>
+        <div class="flash-foot">
+          <span>Dec 2022 – Dec 2025</span>
+          <div class="flash-foot-links">
+            <a href="./history-of-architecture.html">Study &rarr;</a>
+            <a href="./history-of-architecture.html?mode=focus">Focus</a>
           </div>
         </div>
       </article>
@@ -146,6 +146,25 @@
   <script src="./core.js?v=20261209a"></script>
   <script>
     PYQEngine.initHub();
+    (function () {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var colors = ['#e06346', '#22c55e', '#f59e0b', '#3b82f6', '#ec4899', '#14b8a6'];
+      document.querySelectorAll('.flash-card.is-exam-over').forEach(function (card) {
+        var layer = document.createElement('div');
+        layer.className = 'card-confetti-layer';
+        layer.setAttribute('aria-hidden', 'true');
+        for (var i = 0; i < 18; i++) {
+          var p = document.createElement('span');
+          p.className = 'card-confetti-piece' + (i % 3 === 0 ? ' is-circle' : '');
+          p.style.left = ((i * 19 + 7) % 94 + 3) + '%';
+          p.style.backgroundColor = colors[i % colors.length];
+          p.style.animationDelay = ((i % 7) * -0.55) + 's';
+          p.style.animationDuration = (3.2 + (i % 4) * 0.65) + 's';
+          layer.appendChild(p);
+        }
+        card.appendChild(layer);
+      });
+    })();
   </script>
 </body>
 </html>

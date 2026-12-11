@@ -2540,10 +2540,46 @@ html[data-theme="dark"] .ep-unverified { color: #fca5a5; }
 
 /* Completed / Exam-Over Hub Cards (BC & ESR) */
 .flash-card.is-exam-over {
+  position: relative;
+  overflow: hidden;
   background: rgba(22, 163, 74, 0.06);
   border-color: rgba(22, 163, 74, 0.30);
-  opacity: 0.78;
+  opacity: 0.86;
   transition: opacity 0.18s ease, border-color 0.18s ease;
+}
+.flash-card.is-exam-over > :not(.card-confetti-layer) {
+  position: relative;
+  z-index: 1;
+}
+.card-confetti-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+@keyframes cardConfettiFall {
+  0% { transform: translateY(-14px) rotate(0deg); opacity: 0; }
+  12% { opacity: 0.85; }
+  85% { opacity: 0.75; }
+  100% { transform: translateY(230px) rotate(320deg); opacity: 0; }
+}
+.card-confetti-piece {
+  position: absolute;
+  top: 0;
+  width: 7px;
+  height: 11px;
+  border-radius: 2px;
+  opacity: 0;
+  animation: cardConfettiFall 4s linear infinite;
+}
+.card-confetti-piece.is-circle {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-confetti-layer { display: none; }
 }
 .flash-card.is-exam-over:hover {
   opacity: 1;
