@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700&family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
-  <link rel="stylesheet" href="./styles.css?v=20261211a">
+  <link rel="stylesheet" href="./styles.css?v=20261211d">
 </head>
 <body data-subject="theory-of-structures" class="hoa-layout-split">
   
@@ -96,6 +96,39 @@
         <span class="subject-kicker">AR 5.03 · B.Arch Semester V · Structural Analysis &amp; Design</span>
         <h1>Theory of Structures 5</h1>
         <p>Complete syllabus monograph and 41 worked past-year questions covering static and kinematic indeterminacy, moment distribution, IS 456:2000 RCC design, retaining walls, and IS 800:2007 steel design.</p>
+      </section>
+
+      <section class="paper-carousel" id="tosPapersCarousel" aria-label="SPA Original Question Paper Scans Carousel">
+        <div class="pc-head">
+          <div>
+            <span class="pc-kicker">SPA Original Question Papers &middot; 7 Scanned Pages</span>
+            <h2 class="pc-title">Original Past-Year Question Papers (Click Scan to Zoom)</h2>
+          </div>
+          <div class="pc-filters" role="group" aria-label="Filter paper scans by year">
+            <button type="button" class="btn btn-sm pc-filter-btn is-active" data-pc-year="all">All (7)</button>
+            <button type="button" class="btn btn-sm pc-filter-btn" data-pc-year="2024">Dec 2024 (2)</button>
+            <button type="button" class="btn btn-sm pc-filter-btn" data-pc-year="2023">Dec 2023 (2)</button>
+            <button type="button" class="btn btn-sm pc-filter-btn" data-pc-year="2019">Dec 2019 (3)</button>
+            <span class="badge badge-topic" id="tosPaperCount">Page 1 / 7</span>
+          </div>
+        </div>
+        <div class="pc-stage">
+          <button type="button" class="pc-nav pc-prev" id="tosPaperPrev" aria-label="Previous paper page">&#8249;</button>
+          <figure class="plate" style="border:0;background:transparent;">
+            <img id="tosPaperActiveImg" src="./assets/img/tos/papers/dec2024-p1.jpg" alt="SPA Dec 2024 Question Paper — Page 1">
+            <figcaption class="pc-caption" id="tosPaperCaption">SPA Dec 2024 — Page 1 (Click image to zoom)</figcaption>
+          </figure>
+          <button type="button" class="pc-nav pc-next" id="tosPaperNext" aria-label="Next paper page">&#8250;</button>
+        </div>
+        <div class="pc-thumbs" id="tosPaperThumbs">
+          <button type="button" class="pc-thumb is-active" data-pc-idx="0" data-pc-year="2024" data-pc-src="./assets/img/tos/papers/dec2024-p1.jpg" data-pc-cap="SPA Dec 2024 — Page 1 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2024-p1.jpg" alt="Dec 2024 P1" loading="lazy"><span>Dec 24 P1</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="1" data-pc-year="2024" data-pc-src="./assets/img/tos/papers/dec2024-p2.jpg" data-pc-cap="SPA Dec 2024 — Page 2 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2024-p2.jpg" alt="Dec 2024 P2" loading="lazy"><span>Dec 24 P2</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="2" data-pc-year="2023" data-pc-src="./assets/img/tos/papers/dec2023-p1.jpg" data-pc-cap="SPA Dec 2023 — Page 1 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2023-p1.jpg" alt="Dec 2023 P1" loading="lazy"><span>Dec 23 P1</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="3" data-pc-year="2023" data-pc-src="./assets/img/tos/papers/dec2023-p2.jpg" data-pc-cap="SPA Dec 2023 — Page 2 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2023-p2.jpg" alt="Dec 2023 P2" loading="lazy"><span>Dec 23 P2</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="4" data-pc-year="2019" data-pc-src="./assets/img/tos/papers/dec2019-p1.jpg" data-pc-cap="SPA Dec 2019 — Page 1 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2019-p1.jpg" alt="Dec 2019 P1" loading="lazy"><span>Dec 19 P1</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="5" data-pc-year="2019" data-pc-src="./assets/img/tos/papers/dec2019-p2.jpg" data-pc-cap="SPA Dec 2019 — Page 2 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2019-p2.jpg" alt="Dec 2019 P2" loading="lazy"><span>Dec 19 P2</span></button>
+          <button type="button" class="pc-thumb" data-pc-idx="6" data-pc-year="2019" data-pc-src="./assets/img/tos/papers/dec2019-p3.jpg" data-pc-cap="SPA Dec 2019 — Page 3 (Click image to zoom)"><img src="./assets/img/tos/papers/dec2019-p3.jpg" alt="Dec 2019 P3" loading="lazy"><span>Dec 19 P3</span></button>
+        </div>
       </section>
 
       
@@ -3315,6 +3348,56 @@ From flexure (M25, Fe415): <code>d_req = 289 mm</code>. Increase for <strong>two
       try { saved = localStorage.getItem(KEY) || 'split'; } catch (e) {}
       applyLayout(saved);
       btns.forEach(function (b) { b.addEventListener('click', function () { applyLayout(b.getAttribute('data-hoa-layout')); }); });
+    })();
+    (function () {
+      var wrap = document.getElementById('tosPapersCarousel');
+      if (!wrap) return;
+      var thumbs = Array.prototype.slice.call(wrap.querySelectorAll('.pc-thumb'));
+      var filterBtns = Array.prototype.slice.call(wrap.querySelectorAll('.pc-filter-btn'));
+      var activeImg = document.getElementById('tosPaperActiveImg');
+      var capEl = document.getElementById('tosPaperCaption');
+      var countEl = document.getElementById('tosPaperCount');
+      var currentYear = 'all';
+      var visible = thumbs.slice();
+      var pos = 0;
+
+      function renderPaper(idx) {
+        if (!visible.length) return;
+        pos = (idx + visible.length) % visible.length;
+        var t = visible[pos];
+        activeImg.src = t.getAttribute('data-pc-src');
+        activeImg.alt = t.getAttribute('data-pc-cap');
+        capEl.textContent = t.getAttribute('data-pc-cap');
+        countEl.textContent = 'Page ' + (pos + 1) + ' / ' + visible.length;
+        thumbs.forEach(function (el) { el.classList.toggle('is-active', el === t); });
+        t.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+      }
+
+      function applyFilter(yr) {
+        currentYear = yr;
+        visible = thumbs.filter(function (t) {
+          var ok = yr === 'all' || t.getAttribute('data-pc-year') === yr;
+          t.style.display = ok ? '' : 'none';
+          return ok;
+        });
+        filterBtns.forEach(function (b) {
+          b.classList.toggle('is-active', b.getAttribute('data-pc-year') === yr);
+        });
+        renderPaper(0);
+      }
+
+      document.getElementById('tosPaperPrev').addEventListener('click', function () { renderPaper(pos - 1); });
+      document.getElementById('tosPaperNext').addEventListener('click', function () { renderPaper(pos + 1); });
+      thumbs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          var i = visible.indexOf(t);
+          if (i !== -1) renderPaper(i);
+        });
+      });
+      filterBtns.forEach(function (b) {
+        b.addEventListener('click', function () { applyFilter(b.getAttribute('data-pc-year')); });
+      });
+      applyFilter('all');
     })();
   </script>
 </body>
