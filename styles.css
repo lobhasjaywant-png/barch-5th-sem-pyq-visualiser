@@ -333,6 +333,21 @@ body.is-drawer-open { overflow: hidden; }
   margin: 0 0 8px;
   display: block;
 }
+.jump-cat-heading {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 10px 4px 4px;
+  padding: 4px 5px 2px;
+  border-bottom: 1px solid var(--border);
+  display: block;
+}
+.jump-cat-heading:first-child {
+  margin-top: 2px;
+}
 
 .jump-list {
   display: flex;

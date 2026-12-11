@@ -382,7 +382,25 @@
 
     // Populate PYQ TOC
     if (jumpList && jumpList.children.length === 0) {
+      const isHvac = document.body.dataset.subject === 'hvac-mobility-fire';
+      let lastHvacCat = '';
+      const hvacCatLabel = (topic) => {
+        if (topic === 'hvac-systems' || topic === 'loads-comfort') return 'HVAC (Q01–Q05)';
+        if (topic === 'mobility-lifts') return 'Mechanical Mobility (Q06–Q10)';
+        if (topic === 'fire-safety') return 'Fire Safety (Q11–Q17)';
+        return '';
+      };
       cards.forEach((card) => {
+        if (isHvac) {
+          const cat = hvacCatLabel(card.dataset.topic || '');
+          if (cat && cat !== lastHvacCat) {
+            const catEl = document.createElement('span');
+            catEl.className = 'jump-cat-heading';
+            catEl.textContent = cat;
+            jumpList.appendChild(catEl);
+            lastHvacCat = cat;
+          }
+        }
         const qid = card.dataset.qid || card.id;
         const h2 = card.querySelector('.q-prompt h2');
         const title = h2 ? h2.textContent.trim() : qid;
@@ -502,7 +520,7 @@
         const text = card.textContent.toLowerCase();
 
         const okSession = activeSession === 'all' || sessions.includes(activeSession.toLowerCase());
-        const okTopic = topic === 'all' || cTopic === topic;
+        const okTopic = topic === 'all' || cTopic === topic || (topic === 'hvac-all' && (cTopic === 'hvac-systems' || cTopic === 'loads-comfort'));
         const okType = qtype === 'all' || cType === qtype;
         const okRep = !repOnly || cRep || sessions.includes('dec 2025');
         const okWeak = !weakOnly || isWeak;
