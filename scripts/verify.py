@@ -71,6 +71,11 @@ def check_js(code, label):
 
 with open(os.path.join(BASE_DIR, 'core.js'), 'r', encoding='utf-8') as f:
     check_js(f.read(), 'core.js')
+for extra_js in ('est-story.js', 'hoa-story.js', 'tos-story.js', 'hvac-story.js', 'sw.js'):
+    ep = os.path.join(BASE_DIR, extra_js)
+    if os.path.exists(ep):
+        with open(ep, 'r', encoding='utf-8') as ef:
+            check_js(ef.read(), extra_js)
 
 with open(os.path.join(BASE_DIR, 'index.html'), 'r', encoding='utf-8') as f:
     idx_html = f.read()
@@ -95,8 +100,23 @@ for fname, expected_count in EXPECTED_SUBJECTS.items():
     if f'./{fname}' not in links and fname not in links:
         errors.append(f'index.html missing link to {fname}')
 
-    with open(fpath, 'r', encoding='utf-8') as f:
-        html = f.read()
+    with open(fpath, 'rb') as fb:
+        raw_bytes = fb.read()
+    if raw_bytes.startswith(b'\xef\xbb\xbf'):
+        errors.append(f'{fname}: contains UTF-8 BOM')
+    html = raw_bytes.decode('utf-8')
+
+    if re.search(r'[\x80-\x9f]', html):
+        errors.append(f'{fname}: contains C1 control characters')
+    for moji in ('â–¶', 'Â·', 'â€“', 'â€”', 'âˆ’', 'Ã—', 'â‰¤', 'â‰¥', 'âœ“', 'â†', 'âˆ', 'â‚'):
+        if moji in html:
+            errors.append(f'{fname}: contains UTF-8 mojibake sequence {moji!r}')
+    if html.count('<main') != 1 or html.count('</main>') != 1:
+        errors.append(f'{fname}: expected exactly 1 <main> and 1 </main>, found {html.count("<main")}/{html.count("</main>")}')
+    no_script_html = re.sub(r'<script\b.*?</script>', '', html, flags=re.S)
+    escaped_tags = re.findall(r'&lt;(/?(?:main|caption|br|div|aside|section|article|table|nav))\b', no_script_html, re.I)
+    if escaped_tags:
+        errors.append(f'{fname}: contains accidentally escaped HTML5 tags: {escaped_tags[:5]}')
 
     # Verify all local ./assets/img/... files exist on disk
     for img_rel in re.findall(r'src="(\./assets/img/[^"]+)"', html):

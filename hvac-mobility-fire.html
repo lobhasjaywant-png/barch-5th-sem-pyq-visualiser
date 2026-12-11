@@ -150,6 +150,7 @@
         <article class="chapter" id="ch-1">
           <span class="chapter-num">Chapter 01</span>
           <h3>Psychrometrics &amp; Refrigeration Cycles</h3>
+          <div class="mental-model" style="margin:10px 0 14px;"><strong>Physical Intuition &amp; 60-Second Exam Playbook:</strong> Read the <strong>Psychrometric Chart</strong> like a 2D map of air: moving <em>horizontally</em> changes temperature only (Sensible), while moving <em>vertically</em> changes moisture only (Latent). In the <strong>VCR 4-Stage Loop</strong>, the Compressor raises vapour pressure/temp, the Condenser dumps heat outside to liquid, the Expansion Valve flashes liquid into a <strong>cold 2-phase wet mixture</strong> (state 4!), and the Evaporator boils it back to vapour using room heat (<code>1 TR = 3.517 kW</code>).</div>
           <p>Psychrometrics governs the thermodynamic behaviour of moist air (dry air + water vapour). Every air-conditioning process—cooling, dehumidification, heating, or evaporative cooling—is plotted on the psychrometric chart using two independent state properties.</p>
 
           <h4>Core Psychrometric Properties</h4>
@@ -238,6 +239,7 @@ Sensible Heat Factor (SHF) = Sensible Heat (Q<sub>s</sub>) / Total Heat (Q<sub>s
         <article class="chapter" id="ch-2">
           <span class="chapter-num">Chapter 02</span>
           <h3>HVAC Systems &amp; Cooling Load Calculation</h3>
+          <div class="mental-model" style="margin:10px 0 14px;"><strong>Physical Intuition &amp; 60-Second Exam Playbook:</strong> Separate <strong>High-Side</strong> (basement Chiller + Pumps + rooftop Cooling Tower: <code>7&deg;C/12&deg;C</code> chilled water, <code>32&deg;C/37&deg;C</code> condenser water) from <strong>Low-Side</strong> (floor AHU/FCU + ducts + VAV). Cooling load has 3 buckets: <strong>External</strong> (<code>U&middot;A&middot;CLTD</code> &amp; <code>A&middot;SHGC&middot;SHGF</code> &mdash; 100% sensible), <strong>Internal</strong> (people/lights), and <strong>Ventilation</strong> (sensible + monsoon latent).</div>
           <p>Architectural HVAC selection balances plant-room footprint, ceiling-plenum depth, acoustic criteria, zoning flexibility, and water availability. Systems fall into three families: Direct Expansion (DX), Variable Refrigerant Flow (VRF/VRV), and Central Chilled-Water plants.</p>
 
           <h4>System Architecture</h4>
@@ -386,6 +388,7 @@ If T<sub>out</sub> &gt; T<sub>out,bal</sub> &rarr; Cooling Required &nbsp;|&nbsp
         <article class="chapter" id="ch-3">
           <span class="chapter-num">Chapter 03</span>
           <h3>Mechanical Mobility — Elevators (NBC-2016 Part 8)</h3>
+          <div class="mental-model" style="margin:10px 0 14px;"><strong>Physical Intuition &amp; 60-Second Exam Playbook:</strong> Lift sizing balances two goals: <strong>Waiting Interval</strong> (<code>I = RTT / N &le; 30 s</code>) and <strong>5-Min Handling Capacity</strong> (<code>HC = 300 &times; 0.8P &times; N / RTT</code> &mdash; always use <strong>80% car load</strong>, never 100%!). Counterweighted Traction serves mid- to supertall towers; Hydraulic caps at <code>&le; 6</code> floors (~18 m). Any building <code>&ge; 15 m</code> tall mandates a <strong>Fireman's Lift</strong> (min 8P, 60 s run, 2-hr lobby).</div>
           <p>Vertical transportation design determines core efficiency and waiting-time quality of service. Under NBC-2016 Part 8 Section 5A, lift selection depends on building height, occupancy, Round Trip Time (RTT), and 5-minute Handling Capacity.</p>
 
           <h4>Drive Systems</h4>
@@ -485,6 +488,7 @@ Interval (I) = RTT / N (Target: 25–35 s for premium offices; 40–60 s residen
         <article class="chapter" id="ch-4">
           <span class="chapter-num">Chapter 04</span>
           <h3>Escalators, Travellators, Conveyors &amp; Automated Parking</h3>
+          <div class="mental-model" style="margin:10px 0 14px;"><strong>Physical Intuition &amp; 60-Second Exam Playbook:</strong> Unlike batch elevators, <strong>Escalators</strong> (<code>30&deg;</code> standard, <code>4,500&ndash;9,000 p/hr</code>, <code>1.2 m</code> upper/lower pits) and <strong>Travellators</strong> (<code>0&deg;&ndash;12&deg;</code> flat pallets for airport trolleys/wheelchairs) move crowds continuously &mdash; but <strong>NEVER count as fire exits</strong>! Automated <strong>Puzzle/Tower Parking</strong> multiplies basement bays inside <code>3.6&ndash;7.5 m</code> clear height with <code>6&ndash;12 ACH</code> CO exhaust.</div>
           <p>Escalators provide continuous high-volume vertical movement without waiting intervals, suited to retail malls, airports, and metro stations. Travellators (moving walks) handle horizontal or gently sloped (0°–12°) movement with baggage carts or wheelchairs.</p>
 
           <h4>Geometry &amp; Structural Planning</h4>
@@ -554,6 +558,7 @@ Practical Capacity ≈ 60–75% of Theoretical Capacity (due to hesitation &amp;
         <article class="chapter" id="ch-5">
           <span class="chapter-num">Chapter 05</span>
           <h3>Fire &amp; Life Safety: Growth Curve, Egress, Hydrants, Sprinklers &amp; Drawings (NBC Part 4)</h3>
+          <div class="mental-model" style="margin:10px 0 14px;"><strong>Physical Intuition &amp; 60-Second Exam Playbook:</strong> On the <strong>Fire Growth Curve</strong>, Smoke Detectors and <code>68&deg;C</code> Red Sprinklers must fire <em>before</em> Flashover (~600&deg;C), while 2&ndash;4 hr FRR walls resist <em>after</em>. Always design the 3-part egress chain (<code>Exit Access &le; 30/45 m</code> &rarr; <code>2-hr Pressurized Exit Stair (+50 Pa)</code> &rarr; <code>Exit Discharge to street</code>), Refuge Areas at <code>24 m</code> + every <code>15 m</code> (<code>0.3 m&sup2;/p</code>), and a <code>6 m</code>, <code>45 t</code> perimeter Fire Tender loop.</div>
           <p>NBC-2016 Part 4 governs life safety, fire prevention, and fire protection across nine occupancy groups. Architectural compliance rests on passive containment (compartmentation), protected means of egress, active suppression, and smoke control.</p>
 
           <h4>Occupancy Classification &amp; Compartmentation</h4>
@@ -820,7 +825,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>1-a &mdash; What is Air Conditioning? What are the various types of an Air Conditioning system...</h4>
+          <h4>1-a (Dec 2023 &middot; 5 Marks) &mdash; Definition of Air Conditioning &amp; Classification of AC Systems</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Air Conditioning = simultaneous control of Temperature, Humidity, Cleanliness, and Air Motion (HVAC). Systems scale from Window/Split DX (room) → VRF/Packaged (zone) → Central Chiller + AHU (building).</div>
           <div class="exam-answer">
             <h3>1. Definition of Air Conditioning</h3>
@@ -848,7 +853,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">AHU &amp; FCU</span>
           </div>
           <hr class="ans-divider">
-          <h4>1-b &mdash; Explain in detail the working of a Chiller Plant along with the working of its var...</h4>
+          <h4>1-b (Dec 2023 &middot; 15 Marks) &mdash; Working of a Central Chiller Plant &amp; Its 4 Coupled Loops</h4>
           <div class="mental-model"><strong>Mental Model:</strong> A Water-Cooled Chiller Plant is a heat-bucket brigade with 4 loops: (1) Room Air Loop → (2) Chilled Water Loop (7°C/12°C) → (3) Refrigerant Loop → (4) Condenser Water Loop (30°C/35°C) → Cooling Tower.</div>
           <div class="exam-answer">
             <h3>1. Major Units of a Central Chiller Plant</h3>
@@ -885,7 +890,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Cooling Tower</span>
           </div>
           <hr class="ans-divider">
-          <h4>1-c &mdash; The following schematic shows the layout of the &#x27;Low-Side&#x27; of an HVAC system. Writ...</h4>
+          <h4>1-c (Dec 2019 &middot; 5 Marks) &mdash; Low-Side HVAC Distribution Layout (AHU, FCU &amp; Ductwork)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Trace the air path from left to right: Exhaust/Fresh/Recirculated Dampers → AHU (Filter → Coils + Valve → Supply Fan + VSD) → Supply Duct + Pressure Detector → VAV Boxes → Supply Louvers → Zone (Thermometer + RH-meter) → Return Grilles.</div>
           <div class="exam-answer">
             <h3>HVAC 'Low-Side' Distribution Layout (5 Marks)</h3>
@@ -964,7 +969,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">High-P vs Low-P Side</span>
           </div>
           <hr class="ans-divider">
-          <h4>2-b &mdash; Define a refrigeration cycle and analyze its key components, including diagrams fo...</h4>
+          <h4>2-b (Dec 2024 &middot; 10 Marks) &mdash; Refrigeration Cycle Analysis, Core Components &amp; COP / TR</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Combine VCRS (Compressor → Condenser → Expansion Valve → Evaporator) with the Central Chiller Plant (Chiller + CHW Pump + CW Pump + Cooling Tower + AHU).</div>
           <div class="exam-answer">
             <h3>Refrigeration Cycle Analysis &amp; Cooling Efficiency (10 Marks)</h3>
@@ -1070,7 +1075,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>3-a &mdash; What are the six parameters that determine human thermal comfort? Mention their un...</h4>
+          <h4>3-a (Dec 2022 &middot; 10 Marks) &mdash; Six ASHRAE 55 Parameters of Human Thermal Comfort &amp; Units</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 4 Environmental (DBT °C, RH %, MRT °C, Air Velocity m/s) + 2 Personal (Metabolic Rate met, Clothing Insulation clo).</div>
           <div class="exam-answer">
             <h3>Six Parameters of Human Thermal Comfort (ASHRAE 55)</h3>
@@ -1106,7 +1111,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">1 clo = 0.155 m²K/W</span>
           </div>
           <hr class="ans-divider">
-          <h4>3-b &mdash; Which of the following parameters form part of &#x27;Human Thermal Comfort&#x27;? Accurately...</h4>
+          <h4>3-b (Dec 2019 &middot; 5 Marks) &mdash; Identifying Environmental vs. Personal Thermal Comfort Variables</h4>
           <div class="mental-model"><strong>Mental Model:</strong> From the 18-item table, ONLY 6 are ASHRAE 55 Thermal Comfort parameters: (1) Dry Bulb Temp, (2) Relative Humidity, (3) Mean Radiant Temp, (4) Wind/Air Velocity, (5) Metabolic Rate, (6) Clothing Factor. The other 12 are distractors!</div>
           <div class="exam-answer">
             <h3>Human Thermal Comfort Parameters (5 Marks)</h3>
@@ -1125,7 +1130,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">12 Distractors</span>
           </div>
           <hr class="ans-divider">
-          <h4>3-c &mdash; Fill in the labels in the following diagram. Also, write-down what parameters are ...</h4>
+          <h4>3-c (Dec 2019 &middot; 5 Marks) &mdash; Psychrometric Chart Axes, Saturation Curve &amp; Comfort Zone Sizing</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Map each of the 5 diagram labels to its sizing parameter: (1) Solar/Window → SHGC, SC, PF; (2) Walls/Roof → U-Value, CLTD; (3) Lights → W/m², CLF; (4) Equipment → Wattage; (5) Occupants → Sensible/Latent W/person; (6) Hot Air → ACH/CFM.</div>
           <div class="exam-answer">
             <h3>Psychrometric Chart Labels &amp; Comfort Sizing Parameters</h3>
@@ -1175,7 +1180,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>4-a &mdash; What are the components in a building that contribute to the space conditioning lo...</h4>
+          <h4>4-a (Dec 2022 &middot; 10 Marks) &mdash; Building Space-Conditioning (Sensible &amp; Latent) Load Components</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Split into External Loads (Solar through glass, Envelope conduction, Infiltration/Ventilation) and Internal Loads (Occupants, Lighting, Appliances/Equipment).</div>
           <div class="exam-answer">
             <h3>Components of Building Space-Conditioning (Cooling) Load</h3>
@@ -1205,7 +1210,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Sensible &amp; Latent</span>
           </div>
           <hr class="ans-divider">
-          <h4>4-b &mdash; What steps would you follow to calculate the sizing for the HVAC system in a build...</h4>
+          <h4>4-b (Dec 2022 &middot; 10 Marks) &mdash; 7-Step Architectural Procedure for Sizing a Building HVAC System</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 6-step workflow: (1) Design Conditions → (2) Building Envelope & Zoning → (3) Peak Cooling/Heating Load (kW/TR) → (4) Airflow (CFM) & Duct Sizing → (5) Equipment Selection → (6) Diversity & Safety Factor.</div>
           <div class="exam-answer">
             <h3>Step-by-Step HVAC System Sizing Procedure</h3>
@@ -1328,7 +1333,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>5-a &mdash; Calculate the HVAC Load [The transmission load (walls, roof and floor)+ Lighting L...</h4>
+          <h4>5-a (Dec 2023 &middot; 15 Marks) &mdash; Cold-Room Cooling Load Numerical (6 &times; 5 &times; 4 m: Transmission, Lighting &amp; Infiltration)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Sum 3 loads carefully: (1) Transmission Q = U·A·ΔT (walls & roof use 30−1=29K, floor uses ground 10−1=9K), (2) Lighting = 3×100W×4h, (3) Infiltration = 10 ACH × 120 m³ × 2 kJ/m³°C × 29°C.</div>
           <div class="exam-answer">
             <h3>1. Given Data &amp; Geometry</h3>
@@ -1387,7 +1392,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">15% Safety Factor</span>
           </div>
           <hr class="ans-divider">
-          <h4>5-b &mdash; Calculate the HVAC load by summing the transmission, lighting, and infiltration lo...</h4>
+          <h4>5-b (Dec 2024 &middot; 10 Marks) &mdash; Cold-Room Cooling Load Numerical (12 &times; 9 &times; 3 m: Transmission, Lighting &amp; Infiltration)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Follow the exact Dec 2024 data: Envelope uses 33°C amb / 3°C in (ΔT=30K) and 10°C ground (ΔT=7K); Infiltration uses the given 270 m³, 8 changes/day, and 30°C−1°C = 29°C.</div>
           <div class="exam-answer">
             <h3>1. Given Data</h3>
@@ -1511,7 +1516,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>6-a &mdash; What are various vertical and horizontal transport systems in a building? Explain ...</h4>
+          <h4>6-a (Dec 2023 &middot; 5 Marks) &mdash; Vertical &amp; Horizontal Mechanical Transport Systems in Buildings</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Classify by angle of travel: Vertical (90° — Traction, Hydraulic, MRL, Dumbwaiter), Inclined (30°/35° — Escalators, Inclined Lifts), Horizontal/Ramp (0°–12° — Travellators, Conveyors).</div>
           <div class="exam-answer">
             <h3>Vertical &amp; Horizontal Mechanical Transport Systems (NBC Part 8)</h3>
@@ -1533,7 +1538,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Travellator 0°–12°</span>
           </div>
           <hr class="ans-divider">
-          <h4>6-b &mdash; Provide a brief note on the ways of providing horizontal and vertical circulation ...</h4>
+          <h4>6-b (Dec 2022 &middot; 10 Marks) &mdash; Batch vs. Continuous Horizontal &amp; Vertical Circulation Systems</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Vertical = Lifts (Traction, Hydraulic, MRL, Dumbwaiter) + Escalators (30°/35°); Horizontal = Travellators (0°–12°), Baggage/Material Conveyors, and Automated People Movers.</div>
           <div class="exam-answer">
             <h3>Horizontal &amp; Vertical Circulation Systems in Buildings</h3>
@@ -1563,7 +1568,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Conveyors</span>
           </div>
           <hr class="ans-divider">
-          <h4>6-c &mdash; SECTION –II ( MOBILITY) (MM:15) Write short notes on Any ONE of the following: i. ...</h4>
+          <h4>6-c (Dec 2019 &middot; 5 Marks) &mdash; Mechanical Mobility Short Note (Escalators, Travellators &amp; Lifts)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Quantity of Service = 5-min Handling Capacity (% of population moved in 5 min). Quality of Service = Average Waiting Time / Interval (seconds). Classify lifts by mechanism (Traction, Hydraulic, MRL, Pneumatic) and use (Passenger, Service, Hospital, Fireman's).</div>
           <div class="exam-answer">
             <h3>Mobility Systems Short Note (15 Marks)</h3>
@@ -1600,6 +1605,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
         </div>
         <div class="q-prompt">
           <h2>Automated Parking Lift Mechanism &amp; Functioning</h2>
+          <div class="q-data-box"><strong>Dec 2023 &middot; 10 Marks:</strong> Explain the mechanism and functioning of an Automated Car Parking Lift system and design a 50 m &times; 100 m (5,000 m&sup2;) basement mechanical parking layout.</div>
           
         </div>
         <details class="paper-scan-details"><summary>&#128196; View Original SPA Question Paper Scan(s)</summary><div class="plate-grid"><figure class="plate"><img src="./assets/img/hvac/papers/dec2023-p1.jpg" alt="SPA Dec 2023 — Page 1" loading="lazy"><figcaption>SPA Dec 2023 — Page 1 (Click to zoom)</figcaption></figure><figure class="plate"><img src="./assets/img/hvac/papers/dec2023-p2.jpg" alt="SPA Dec 2023 — Page 2" loading="lazy"><figcaption>SPA Dec 2023 — Page 2 (Click to zoom)</figcaption></figure></div></details>
@@ -1856,7 +1862,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>9-a &mdash; Write Short notes any TWO of the following a) Lift Pit b) Machine room c) Travella...</h4>
+          <h4>9-a (Dec 2024 &middot; 10 Marks) &mdash; Short Notes on Lift Pit, Machine Room, Travellator &amp; Dumbwaiter</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 4 essential mobility terms: (a) Lift Pit = bottom buffer safety zone (1350–2200 mm); (b) Machine Room = top motor/controller room (2500 mm high); (c) Travellator = 0°–12° moving walkway; (d) Dumbwaiter = small goods-only lift (50–250 kg).</div>
           <div class="exam-answer">
             <h3>Elevator Shaft Components (Any 2 &times; 5 = 10 Marks)</h3>
@@ -2028,7 +2034,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>10-a &mdash; Design an elevator system for an 8-story residential building with 3600 mm floor h...</h4>
+          <h4>10-a (Dec 2024 &middot; 5 Marks) &mdash; 8-Storey Residential Lift System Design (RTT &amp; &lt; 30 s Interval Check)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Check both Quantity (Handling Capacity HC% ≥ 5–7% in 5 min) and Quality (Interval = RTT / N &lt; 30 s). Here 1 lift gives Interval ≈ 52 s (>30 s), so 2 lifts (duplex) are required to achieve ~26 s!</div>
           <div class="exam-answer">
             <h3>1. Given Parameters</h3>
@@ -2074,7 +2080,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Height 28.8m &gt; 15m</span>
           </div>
           <hr class="ans-divider">
-          <h4>10-b &mdash; Enumerate the process of providing lifts in a building along with the scheduling c...</h4>
+          <h4>10-b (Dec 2022 &middot; 10 Marks) &mdash; Elevator Planning Process, RTT &amp; 5-Min Handling Capacity Calculation</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 4-step lift scheduling: (1) Building Population & 5-min Peak % → (2) Round-Trip Time (RTT) → (3) Number of Lifts N = RTT / Target Interval → (4) Verify 5-min Handling Capacity (HC% ≥ target).</div>
           <div class="exam-answer">
             <h3>Elevator Planning &amp; Traffic Scheduling Process (NBC Part 8)</h3>
@@ -2099,7 +2105,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">NBC Part 8 Sec 5A</span>
           </div>
           <hr class="ans-divider">
-          <h4>10-c &mdash; Draw detailed, properly labelled, dimensional Plan View, the sectional view, along...</h4>
+          <h4>10-c (Dec 2019 &middot; 10 Marks) &mdash; NBC 2016 8-Passenger (544 kg) Lift Well Plan, Section &amp; Machine Room Drawings</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Exact NBC 2016 Annexure lookup for 8P (544 kg) @ 1.0 m/s: Car = 1300×1100 mm, Shaft = 1900×1900 mm (+150 mm RCC walls = 2200×2200 mm ext), COPD = 800 mm, Pit = 1500 mm, HR = CH+1950 mm = 4150 mm, MR = 2500 mm.</div>
           <div class="exam-answer">
             <h3>1. NBC 2016 Annexure Design Data (8 Persons / 544 kg @ 1.0 m/s)</h3>
@@ -2151,6 +2157,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
         </div>
         <div class="q-prompt">
           <h2>Refuge Floor &amp; Refuge Area Planning and Calculation</h2>
+          <div class="q-data-box"><strong>Dec 2023 &middot; 5 Marks:</strong> Define a Refuge Floor / Refuge Area under NBC 2016 Part 4, state its planning rules, and calculate required refuge levels and areas for a 32-storey commercial building (3,000 m&sup2;/floor).</div>
           
         </div>
         <details class="paper-scan-details"><summary>&#128196; View Original SPA Question Paper Scan(s)</summary><div class="plate-grid"><figure class="plate"><img src="./assets/img/hvac/papers/dec2023-p1.jpg" alt="SPA Dec 2023 — Page 1" loading="lazy"><figcaption>SPA Dec 2023 — Page 1 (Click to zoom)</figcaption></figure><figure class="plate"><img src="./assets/img/hvac/papers/dec2023-p2.jpg" alt="SPA Dec 2023 — Page 2" loading="lazy"><figcaption>SPA Dec 2023 — Page 2 (Click to zoom)</figcaption></figure></div></details>
@@ -2234,7 +2241,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>12-a &mdash; Explain in detail the working of the Sprinkler system of firefighting. Also, expla...</h4>
+          <h4>12-a (Dec 2023 &middot; 5 Marks) &mdash; Automatic Sprinkler System Working, Glass-Bulb Ratings &amp; Hazard Spacing</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 4 sprinkler systems (Wet, Dry, Pre-action, Deluge) + 3 pipe layouts (Tree, Loop, Grid). Head spacing (IS 15105): Light ≤ 4.5 m (21 m²), Moderate ≤ 4.0 m [4.6×4.0 m staggered] (12 m²), High ≤ 3.7 m (9 m²); min 2.0 m.</div>
           <div class="exam-answer">
             <h3>1. Working of an Automatic Sprinkler System</h3>
@@ -2274,7 +2281,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">IS 15105 Spacing</span>
           </div>
           <hr class="ans-divider">
-          <h4>12-b &mdash; Explain how a Pre-action Sprinkler System works, including its advantages, disadva...</h4>
+          <h4>12-b (Dec 2024 &middot; 5 Marks) &mdash; Double-Interlock Pre-Action Sprinkler System: Working, Pros &amp; Applications</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Pre-Action = Double-Interlock safety (Dry pipes + Electronic Smoke Detector + 68°C Bulb) so accidental pipe bumps never flood servers/art. Compartmentation = 2-hr fire walls/slabs/doors dividing floors into isolated boxes.</div>
           <div class="exam-answer">
             <h3>Pre-Action Sprinkler System: Working, Pros, Cons &amp; Applications</h3>
@@ -2514,7 +2521,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>14-a &mdash; Write Short notes any TWO of the following a) Hydrant system b) Smoke detector c) ...</h4>
+          <h4>14-a (Dec 2024 &middot; 10 Marks) &mdash; Fire Hydrant System (Wet Riser) &amp; Automatic Smoke/Heat Detectors</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Four high-yield fire basics: (a) Hydrant = pressurized water network; (b) Smoke Detector = Optical/Ionization early warning; (c) Sidewall Sprinkler = wall-mounted half-parabolic spray; (d) Fire Triangle = Heat + Fuel + O₂.</div>
           <div class="exam-answer">
             <h3>(a) Fire Hydrant System &amp; (b) Smoke Detectors (10 Marks)</h3>
@@ -2545,7 +2552,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Heat + Fuel + O₂</span>
           </div>
           <hr class="ans-divider">
-          <h4>14-b &mdash; Write short notes on the following: a. What is FHC? Where all is this placed. Expl...</h4>
+          <h4>14-b (Dec 2022 &middot; 10 Marks) &mdash; Fire Hose Cabinet (FHC) Placement, Dimensions &amp; Active Firefighting Equipment</h4>
           <div class="mental-model"><strong>Mental Model:</strong> FHC goes near every staircase/lift lobby with max 45 m spacing (30 m hose reach). For Electrical Panel fire: use CO₂ (Class E/C) or Clean Agent — NEVER water or foam!</div>
           <div class="exam-answer">
             <h3>Fire Hose Cabinet (FHC) &amp; Active Fire Fighting Notes</h3>
@@ -2575,7 +2582,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Class A/B/C/E</span>
           </div>
           <hr class="ans-divider">
-          <h4>14-c &mdash; SECTION –III ( FIRE SAFETY) (MM:15) Briefly explain Any THREE of the following - i...</h4>
+          <h4>14-c (Dec 2019 &middot; 9 Marks) &mdash; NBC 2016 Part 4 Fire Safety Short Notes (Occupancy, Compartmentation &amp; Hydrants)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 5 high-yield NBC Part 4 topics: (i) Codes & managing fire sources; (ii) Fire Tower (open-air lobby) vs Fire Staircase; (iii) Occupancy calculation (Area ÷ OLF); (iv) Containment (compartmentation + fire-stopping); (v) Fire Tender Path (6m width, 9m radius).</div>
           <div class="exam-answer">
             <h3>Notes on NBC 2016 Fire Safety Topics (Attempt Any Three)</h3>
@@ -2669,7 +2676,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>15-a &mdash; Provide in the form of steps or flowchart the process of making a building Fire Sa...</h4>
+          <h4>15-a (Dec 2022 &middot; 10 Marks) &mdash; Step-by-Step Flowchart for Designing a Fire-Safe Building (NBC Part 4)</h4>
           <div class="mental-model"><strong>Mental Model:</strong> 4-stage NBC 2016 Part 4 workflow: (1) Classify Occupancy & Height → (2) Passive Protection (Compartments & Setbacks) → (3) Means of Egress & Refuge → (4) Active Systems (Sprinklers/Hydrants/Alarms) → Fire NOC.</div>
           <div class="exam-answer">
             <h3>Building Fire-Safety Design Flowchart (NBC 2016 Part 4)</h3>
@@ -2751,6 +2758,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
         </div>
         <div class="q-prompt">
           <h2>Staircase Width &amp; Occupant Load Factor Calculation</h2>
+          <div class="q-data-box"><strong>Dec 2022 &middot; 10 Marks:</strong> Explain Occupant Load Factor (NBC 2016 Part 4 Table 3) and demonstrate the step-by-step calculation for fire staircase width and number of remote staircases.</div>
           
         </div>
         <details class="paper-scan-details"><summary>&#128196; View Original SPA Question Paper Scan(s)</summary><div class="plate-grid"><figure class="plate"><img src="./assets/img/hvac/papers/dec2022-p1.jpg" alt="SPA Dec 2022 — Page 1" loading="lazy"><figcaption>SPA Dec 2022 — Page 1 (Click to zoom)</figcaption></figure></div></details>
@@ -2821,7 +2829,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           </div>
         <div class="answer-panel">
           <div class="recall-banner">Answer hidden in Test Yourself mode — recall the key formulas, NBC clauses &amp; sketch before clicking Reveal Answer.</div>
-          <h4>17-a &mdash; Recall an area in your college premises (architecture block only) and analyse them...</h4>
+          <h4>17-a (Dec 2019 &middot; 6 Marks) &mdash; Fire-Safety Audit &amp; Retrofit Plan of College Architecture Studio Block</h4>
           <div class="mental-model"><strong>Mental Model:</strong> CPTED = 4 pillars: (1) Natural Surveillance ('eyes on the street'), (2) Natural Access Control, (3) Territorial Reinforcement, (4) Maintenance & Activity Support—balancing safety with open architectural character.</div>
           <div class="exam-answer">
             <h3>Fire-Safety Audit of Architecture College Block (6 Marks)</h3>
@@ -2840,7 +2848,7 @@ Required Exit Width (Units of 500 mm) = Occupant Load / Capacity per 500 mm Unit
           <span class="key-chip">Maintenance</span>
           </div>
           <hr class="ans-divider">
-          <h4>17-b &mdash; Recall any public building that you frequent and provide its brief plan, elevation...</h4>
+          <h4>17-b (Dec 2019 &middot; 6 Marks) &mdash; Fire-Safety Plan, Vertical Section &amp; Legend of a Public Building</h4>
           <div class="mental-model"><strong>Mental Model:</strong> Concentric 'Onion' Security Layering: Outer Perimeter (setback + bollards) → Site Entry (vehicle/bag check) → Building Lobby (metal detectors/turnstiles) → Inner Core (restricted staff/VIP zones).</div>
           <div class="exam-answer">
             <h3>Fire-Safety Plan &amp; Section Analysis of a Public Building (6 Marks)</h3>
