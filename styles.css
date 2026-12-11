@@ -3844,4 +3844,31 @@ body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-cell img[src*="/pl
   color: var(--ink);
 }
 
+/* One-carousel-per-year 2x2 grid */
+.paper-year-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 24px;
+}
+.paper-year-grid .paper-carousel {
+  margin: 0;
+  padding: 14px 16px;
+}
+.paper-year-grid .pc-title {
+  font-size: 16px;
+}
+.paper-year-grid .pc-stage {
+  min-height: 220px;
+  padding: 8px 42px;
+}
+.paper-year-grid .pc-stage img {
+  max-height: 360px;
+}
+@media (max-width: 900px) {
+  .paper-year-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
