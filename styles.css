@@ -3716,6 +3716,7 @@ body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/drawi
 body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/plans/"],
 body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/notes/"],
 body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/diagrams/"],
+body:is(.hoa-layout-split, .hoa-layout-grid) .plate-grid .plate img[src*="/net/"],
 body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/drawings/"],
 body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/plans/"],
 body:is(.hoa-layout-split, .hoa-layout-grid) .photo-card.bldg-thumb img[src*="/notes/"],
